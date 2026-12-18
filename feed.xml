@@ -6,7 +6,7 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Fri, 18 Dec 2026 21:56:19 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 23:04:17 +0000</lastBuildDate>
 <item><title>GigHQ.ai: description_change: update_profile</title><link>https://getotero.com/events/evt_20261218_0166/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261218_0166/</guid><pubDate>Fri, 18 Dec 2026 21:49:31 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of update_profile changed (input.career_stage.description)
 Before: Career stage: starter, advancer, or switcher.
 After: Career stage slug: starter (Career Starter), advancer (Experienced Professional, formerly Career Advancer), or switcher (Career Switcher).
