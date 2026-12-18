@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otero MCP watch: DecimalAI Skill Intelligence tool changes</title>
+<meta name="description" content="Tool changes, schema changes and downtime history for the DecimalAI Skill Intelligence MCP server.">
+<link rel="canonical" href="https://getotero.com/servers/ai-decimal-skill-intelligence/">
+<meta property="og:title" content="Otero MCP watch: DecimalAI Skill Intelligence tool changes">
+<meta property="og:description" content="Tool changes, schema changes and downtime history for the DecimalAI Skill Intelligence MCP server.">
+<meta property="og:url" content="https://getotero.com/servers/ai-decimal-skill-intelligence/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://getotero.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Otero MCP watch">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://getotero.com/og-image.png">
+<meta name="twitter:image:alt" content="Otero MCP watch">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; https://www.googletagmanager.com &#39;sha256-NZ0ZYUdkneMm1DGBsaYm9nKrmQgc7inR91lEzQN5A5o=&#39; &#39;sha256-qTwi4DemJudpE8en5511w0j7aOnpgGh2uoqiOO0Ynts=&#39;; connect-src &#39;self&#39; https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src &#39;self&#39; https://*.google-analytics.com https://www.googletagmanager.com; style-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; frame-ancestors &#39;none&#39;; form-action &#39;self&#39;">
+
+
+<link rel="alternate" type="application/rss+xml" title="Otero MCP watch" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Otero MCP watch" href="/feed.json">
+<link rel="preload" href="/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TBDVRRVXWW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TBDVRRVXWW');</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="site-header">
+<div class="site-header-inner">
+<a class="site-name" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 12L12 4H28V28H4Z" fill="currentColor"/><circle class="mark-hole" cx="13" cy="13" r="4"/></svg>Otero MCP watch</a>
+<nav aria-label="Primary">
+<a href="/feed/">Feed</a>
+<a href="/feed/security/">Flagged changes</a>
+<a href="/servers/">Servers</a>
+<a href="/methodology/">Methodology</a>
+<a href="/pricing/" data-ga="nav_pricing_click">Pricing</a>
+<a href="/feed.xml" data-ga="rss_click">RSS</a>
+<a href="/feed.json" data-ga="json_click">JSON</a>
+</nav>
+</div>
+</header>
+<main id="content">
+<h1>DecimalAI Skill Intelligence tool changes</h1>
+<p>Status: Up. Last checked: <time datetime="2026-12-18T21:49:06.698Z">2026-12-18 21:49:06 UTC</time>. Tools: 5.</p>
+<p>Source: <a href="https://api.decimal.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://api.decimal.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.decimal%2Fskill-intelligence" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
+<p>Rank basis: repo stars: 1. Added 2026-12-12.</p>
+<h2>Current tools</h2>
+<ul class="tools"><li><code>inspect_pack</code></li><li><code>inspect_skill_evidence</code></li><li><code>list_packs</code></li><li><code>rank_skill_evidence</code></li><li><code>search_skill_evidence</code></li></ul>
+<h2>Event history</h2>
+
+<section id="evt_20261216_0081" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0081/">Description text of search_skill_evidence changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T13:18:26.152Z" title="2026-12-16T13:18:26.152Z">2026-12-16 13:18:26 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Search metadata for a short, non-confidential legitimate productivity topic.
+
+Returns passed-review public skill evidence, measured model, lift, evidence
+counts, quality score and links. Null means unavailable, not zero. No skill
+contents or downloads. Category is an optional exact public category.
+</pre>
+<h4>After</h4><pre>Search metadata for a short, non-confidential legitimate productivity topic.
+
+Returns passed-review public skill evidence, measured model, lift, evidence
+counts, quality score and links. Null means unavailable, not zero. No skill
+contents or downloads.
+
+Args:
+    topic: Generic public topic, 2–10...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0080" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0080/">Description text of rank_skill_evidence changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T13:18:26.152Z" title="2026-12-16T13:18:26.152Z">2026-12-16 13:18:26 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Catalog rankings by quality, positive lift, or token efficiency.
+
+Optionally restrict to an exact public category. Returns the first rows of
+the ranking (its first 50 scanned) that passed review and carry the
+evidence the ranking needs, with the server&#39;s original ranks preserved;
+it is not a comp...</pre>
+<h4>After</h4><pre>Catalog rankings by quality, positive lift, or token efficiency.
+
+Optionally restrict to an exact public category. Returns the first rows of
+the ranking (its first 50 scanned) that passed review and carry the
+evidence the ranking needs, with the server&#39;s original ranks preserved;
+it is not a comp...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0079" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0079/">Constraints of &#39;note&#39; changed in list_packs (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T13:18:26.152Z" title="2026-12-16T13:18:26.152Z">2026-12-16 13:18:26 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{},&quot;title&quot;:&quot;list_packsArguments&quot;,&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;$defs&quot;:{&quot;PackSummary&quot;:{&quot;properties&quot;:{&quot;description&quot;:{&quot;anyOf&quot;:[{&quot;type&quot;:&quot;string&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;default&quot;:null,&quot;title&quot;:&quot;Description&quot;},&quot;name&quot;:{&quot;title&quot;:&quot;Name&quot;,&quot;type&quot;:&quot;string&quot;},&quot;pack_url&quot;:{&quot;title&quot;:&quot;Pack U...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{},&quot;title&quot;:&quot;list_packsArguments&quot;,&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;$defs&quot;:{&quot;PackSummary&quot;:{&quot;properties&quot;:{&quot;description&quot;:{&quot;anyOf&quot;:[{&quot;type&quot;:&quot;string&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;default&quot;:null,&quot;title&quot;:&quot;Description&quot;},&quot;name&quot;:{&quot;title&quot;:&quot;Name&quot;,&quot;type&quot;:&quot;string&quot;},&quot;pack_url&quot;:{&quot;title&quot;:&quot;Pack U...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<p>Read-only monitor. We never call tools. <a href="/methodology/">Methodology and opt-out</a>. <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></p>
+</div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>

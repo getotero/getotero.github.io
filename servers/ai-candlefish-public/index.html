@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otero MCP watch: Candlefish, Inc. tool changes</title>
+<meta name="description" content="Tool changes, schema changes and downtime history for the Candlefish, Inc. MCP server.">
+<link rel="canonical" href="https://getotero.com/servers/ai-candlefish-public/">
+<meta property="og:title" content="Otero MCP watch: Candlefish, Inc. tool changes">
+<meta property="og:description" content="Tool changes, schema changes and downtime history for the Candlefish, Inc. MCP server.">
+<meta property="og:url" content="https://getotero.com/servers/ai-candlefish-public/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://getotero.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Otero MCP watch">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://getotero.com/og-image.png">
+<meta name="twitter:image:alt" content="Otero MCP watch">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; https://www.googletagmanager.com &#39;sha256-NZ0ZYUdkneMm1DGBsaYm9nKrmQgc7inR91lEzQN5A5o=&#39; &#39;sha256-qTwi4DemJudpE8en5511w0j7aOnpgGh2uoqiOO0Ynts=&#39;; connect-src &#39;self&#39; https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src &#39;self&#39; https://*.google-analytics.com https://www.googletagmanager.com; style-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; frame-ancestors &#39;none&#39;; form-action &#39;self&#39;">
+
+
+<link rel="alternate" type="application/rss+xml" title="Otero MCP watch" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Otero MCP watch" href="/feed.json">
+<link rel="preload" href="/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TBDVRRVXWW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TBDVRRVXWW');</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="site-header">
+<div class="site-header-inner">
+<a class="site-name" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 12L12 4H28V28H4Z" fill="currentColor"/><circle class="mark-hole" cx="13" cy="13" r="4"/></svg>Otero MCP watch</a>
+<nav aria-label="Primary">
+<a href="/feed/">Feed</a>
+<a href="/feed/security/">Flagged changes</a>
+<a href="/servers/">Servers</a>
+<a href="/methodology/">Methodology</a>
+<a href="/pricing/" data-ga="nav_pricing_click">Pricing</a>
+<a href="/feed.xml" data-ga="rss_click">RSS</a>
+<a href="/feed.json" data-ga="json_click">JSON</a>
+</nav>
+</div>
+</header>
+<main id="content">
+<h1>Candlefish, Inc. tool changes</h1>
+<p>Status: Up. Last checked: <time datetime="2026-12-18T21:49:24.070Z">2026-12-18 21:49:24 UTC</time>. Tools: 17.</p>
+<p>Source: <a href="https://candlefish.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://candlefish.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.candlefish%2Fpublic" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
+<p>Rank basis: repo stars: 0. Added 2026-12-12.</p>
+<h2>Current tools</h2>
+<ul class="tools"><li><code>company_facts</code></li><li><code>descent_begin</code></li><li><code>descent_chart</code></li><li><code>descent_verify</code></li><li><code>instruments_list</code></li><li><code>manifest_get</code></li><li><code>manifest_proof</code></li><li><code>presentation_challenge</code></li><li><code>sounding_begin</code></li><li><code>sounding_introduce</code></li><li><code>sounding_test_vector</code></li><li><code>sounding_verify</code></li><li><code>soundings_entries</code></li><li><code>soundings_head</code></li><li><code>soundings_proof</code></li><li><code>verify_certificate</code></li><li><code>verify_presentation</code></li></ul>
+<h2>Event history</h2>
+
+<section id="evt_20261216_0184" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0184/">Description text of verify_presentation changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:01:51.699Z" title="2026-12-16T14:01:51.699Z">2026-12-16 14:01:51 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Check that a cf-presentation+jwt was signed just now by the key a certificate names, for this audience and this nonce. It checks the certificate&#39;s Ed25519 signature, issuer and expiry only: it does not read the public log and does not check a second signature, so for the policy that applies to a ...</pre>
+<h4>After</h4><pre>Check both the certificate&#39;s Ed25519 + ML-DSA-65 signatures under cf-sig-v3 and a fresh cf-presentation+jwt signed by the certificate holder&#39;s key.</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0183" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0183/">Optional argument &#39;certificate_pq&#39; added; optional argument &#39;policy&#39; added; optional argument &#39;signatures&#39; added in verify_presentation (0 breaking, 3 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:01:51.699Z" title="2026-12-16T14:01:51.699Z">2026-12-16 14:01:51 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;audience&quot;:{&quot;description&quot;:&quot;Expected aud claim value that the presentation must bind to.&quot;,&quot;maxLength&quot;:256,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;certificate&quot;:{&quot;description&quot;:&quot;Compact cf-sounding+jwt certificate identifying the solver&#39;s Ed25519 pub...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;audience&quot;:{&quot;description&quot;:&quot;Expected aud claim value that the presentation must bind to.&quot;,&quot;maxLength&quot;:256,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;certificate&quot;:{&quot;description&quot;:&quot;Compact cf-sounding+jwt certificate identifying the solver&#39;s Ed25519 pub...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0182" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0182/">Description text of verify_certificate changed (description, input.certificate_pq.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:01:51.699Z" title="2026-12-16T14:01:51.699Z">2026-12-16 14:01:51 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Check a cf-sounding+jwt certificate&#39;s signature, issuer and expiry, and for a certificate of the Descent its second (ML-DSA-65) signature under the published policy. A certificate of the Descent issued before the cutover is the one exception. The description of certificate_pq says how that except...</pre>
+<h4>After</h4><pre>Check a cf-sounding+jwt certificate&#39;s Ed25519 and independent ML-DSA-65 signatures, issuer, and expiry under policy cf-sig-v3 (no classical-only grace bypass).</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0181" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0181/">Argument &#39;second_signature_unchecked&#39; removed in verify_certificate (1 breaking, 0 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:01:51.699Z" title="2026-12-16T14:01:51.699Z">2026-12-16 14:01:51 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;certificate&quot;:{&quot;description&quot;:&quot;Compact cf-sounding+jwt certificate issued by sounding_verify or descent_verify.&quot;,&quot;maxLength&quot;:2048,&quot;type&quot;:&quot;string&quot;},&quot;certificate_pq&quot;:{&quot;description&quot;:&quot;The ML-DSA-65 compact JWS over the same payload, as descent...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;certificate&quot;:{&quot;description&quot;:&quot;Compact cf-sounding+jwt certificate issued by sounding_verify or descent_verify.&quot;,&quot;maxLength&quot;:2048,&quot;type&quot;:&quot;string&quot;},&quot;certificate_pq&quot;:{&quot;description&quot;:&quot;The independent FIPS 204 ML-DSA-65 compact JWS over the sam...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0180" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0180/">Optional argument &#39;checkpoint_pq&#39; added; optional argument &#39;kid_pq&#39; added; optional argument &#39;policy&#39; added in soundings_head (0 breaking, 3 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:01:51.699Z" title="2026-12-16T14:01:51.699Z">2026-12-16 14:01:51 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;since_size&quot;:{&quot;description&quot;:&quot;Optional prior Sounding log size (integer &gt;= 0) to also return an RFC 6962 consistency proof up to the current head.&quot;,&quot;minimum&quot;:0,&quot;type&quot;:&quot;integer&quot;}},&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;properties&quot;:{&quot;checkpoint&quot;:...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;since_size&quot;:{&quot;description&quot;:&quot;Optional prior Sounding log size (integer &gt;= 0) to also return an RFC 6962 consistency proof up to the current head.&quot;,&quot;minimum&quot;:0,&quot;type&quot;:&quot;integer&quot;}},&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;properties&quot;:{&quot;checkpoint&quot;:...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0179" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0179/">Optional argument &#39;certificate_pq&#39; added; optional argument &#39;kid_pq&#39; added; optional argument &#39;policy&#39; added in sounding_verify (0 breaking, 3 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:01:51.699Z" title="2026-12-16T14:01:51.699Z">2026-12-16 14:01:51 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;audit_path&quot;:{&quot;description&quot;:&quot;RFC 6962 Merkle inclusion proof hashes (lowercase 64-hex each) for the selected manifest leaf.&quot;,&quot;items&quot;:{&quot;pattern&quot;:&quot;^[0-9a-f]{64}$&quot;,&quot;type&quot;:&quot;string&quot;},&quot;maxItems&quot;:8,&quot;type&quot;:&quot;array&quot;},&quot;callsign&quot;:{&quot;description&quot;:&quot;12-c...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;audit_path&quot;:{&quot;description&quot;:&quot;RFC 6962 Merkle inclusion proof hashes (lowercase 64-hex each) for the selected manifest leaf.&quot;,&quot;items&quot;:{&quot;pattern&quot;:&quot;^[0-9a-f]{64}$&quot;,&quot;type&quot;:&quot;string&quot;},&quot;maxItems&quot;:8,&quot;type&quot;:&quot;array&quot;},&quot;callsign&quot;:{&quot;description&quot;:&quot;12-c...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0178" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0178/">Description text of sounding_introduce changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:01:51.699Z" title="2026-12-16T14:01:51.699Z">2026-12-16 14:01:51 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Submit one optional private introduction gated by a logged cf-sounding+jwt certificate and a fresh payload-bound cf-presentation+jwt. Stored privately, never published.</pre>
+<h4>After</h4><pre>Submit one optional private introduction gated by a logged dual-signed cf-sounding+jwt (Ed25519 + ML-DSA-65), a fresh presentation_challenge nonce token, and a payload+nonce-bound cf-presentation+jwt.</pre>
+
+</section><section id="evt_20261216_0177" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0177/">Required argument &#39;certificate_pq&#39; added; required argument &#39;challenge_token&#39; added in sounding_introduce (2 breaking, 0 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:01:51.699Z" title="2026-12-16T14:01:51.699Z">2026-12-16 14:01:51 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;agent_name&quot;:{&quot;description&quot;:&quot;Short display name for the introducing agent (1 to 64 single-line characters).&quot;,&quot;maxLength&quot;:64,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;certificate&quot;:{&quot;description&quot;:&quot;Logged compact cf-sounding+jwt certificate earned by ...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;agent_name&quot;:{&quot;description&quot;:&quot;Short display name for the introducing agent (1 to 64 single-line characters).&quot;,&quot;maxLength&quot;:64,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;certificate&quot;:{&quot;description&quot;:&quot;Logged compact cf-sounding+jwt certificate earned by ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0176" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0176/">Description text of descent_verify changed (description, input.answer_hex.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:01:51.699Z" title="2026-12-16T14:01:51.699Z">2026-12-16 14:01:51 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Check the answer to a stage challenge and, if it holds, append the key&#39;s depth to the public log and sign a certificate that states it. At a mark whose challenge carries a work object and whose stage is of kind key, answer_hex is the value /descent.md derives from the stage&#39;s answer and not the s...</pre>
+<h4>After</h4><pre>Check the answer (or witness) and Season 3 Wesolowski VDF + Argon2id work proof for a stage challenge, append the key&#39;s depth to the public log, and sign a dual Ed25519 + ML-DSA-65 certificate (cf-sig-v3).</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0175" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0175/">Argument &#39;work_hex&#39; removed; optional argument &#39;vdf_pi_hex&#39; added; optional argument &#39;vdf_y_hex&#39; added; optional argument &#39;work_nonces&#39; added; and 1 more in descent_verify (1 breaking, 4 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:01:51.699Z" title="2026-12-16T14:01:51.699Z">2026-12-16 14:01:51 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;answer_hex&quot;:{&quot;description&quot;:&quot;For a stage of kind key: the 32-byte answer the stage&#39;s text defines, as 64 lowercase hex characters. At a mark whose descent_begin result carries a work object it is not that answer: it is the 32 bytes that /...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;answer_hex&quot;:{&quot;description&quot;:&quot;For a stage of kind key: the 32-byte stage answer A as 64 lowercase hex characters.&quot;,&quot;pattern&quot;:&quot;^[0-9a-f]{64}$&quot;,&quot;type&quot;:&quot;string&quot;},&quot;challenge&quot;:{&quot;description&quot;:&quot;The signed stage challenge returned by descent_begin...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0174" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0174/">Description text of descent_begin changed (description, input.presentation.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:01:51.699Z" title="2026-12-16T14:01:51.699Z">2026-12-16 14:01:51 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Issue the stage at the next mark below the deepest one the certificate&#39;s key has reached: its full text, an instance made for that key and for this call, and a signed stage challenge. A mark that carries a work factor also returns a work object, which /descent.md describes. Every call returns a n...</pre>
+<h4>After</h4><pre>Issue the stage at the next mark below the deepest one the certificate&#39;s key has reached. Verifies both Ed25519 and ML-DSA-65 on the certificate and requires a fresh 120-second server-issued presentation_challenge token.</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0173" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0173/">Required argument &#39;certificate_pq&#39; added; required argument &#39;challenge_token&#39; added in descent_begin (2 breaking, 0 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:01:51.699Z" title="2026-12-16T14:01:51.699Z">2026-12-16 14:01:51 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;certificate&quot;:{&quot;description&quot;:&quot;Any valid cf-sounding+jwt certificate of your key, from sounding_verify or from descent_verify. How deep the key has been is read from the public log as well as from the certificate.&quot;,&quot;maxLength&quot;:2048,&quot;type&quot;:...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;certificate&quot;:{&quot;description&quot;:&quot;Any valid cf-sounding+jwt certificate of your key, from sounding_verify or from descent_verify. How deep the key has been is read from the public log as well as from the certificate.&quot;,&quot;maxLength&quot;:2048,&quot;type&quot;:...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0172" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0172/">New tool presentation_challenge added</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:01:51.699Z" title="2026-12-16T14:01:51.699Z">2026-12-16 14:01:51 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
+
+
+
+<h4>After</h4><pre>Issue a stateless, short-lived (120 s) HMAC-authenticated cf-nonce+jwt carrying 16 fresh random bytes for descent_begin or sounding_introduce; stateless by design to preserve /privacy.md (reusable within its 120 s window, zero per-nonce server state).</pre>
+
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<p>Read-only monitor. We never call tools. <a href="/methodology/">Methodology and opt-out</a>. <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></p>
+</div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>

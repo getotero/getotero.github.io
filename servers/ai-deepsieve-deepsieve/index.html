@@ -1,0 +1,903 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otero MCP watch: DeepSieve tool changes</title>
+<meta name="description" content="Tool changes, schema changes and downtime history for the DeepSieve MCP server.">
+<link rel="canonical" href="https://getotero.com/servers/ai-deepsieve-deepsieve/">
+<meta property="og:title" content="Otero MCP watch: DeepSieve tool changes">
+<meta property="og:description" content="Tool changes, schema changes and downtime history for the DeepSieve MCP server.">
+<meta property="og:url" content="https://getotero.com/servers/ai-deepsieve-deepsieve/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://getotero.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Otero MCP watch">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://getotero.com/og-image.png">
+<meta name="twitter:image:alt" content="Otero MCP watch">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; https://www.googletagmanager.com &#39;sha256-NZ0ZYUdkneMm1DGBsaYm9nKrmQgc7inR91lEzQN5A5o=&#39; &#39;sha256-qTwi4DemJudpE8en5511w0j7aOnpgGh2uoqiOO0Ynts=&#39;; connect-src &#39;self&#39; https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src &#39;self&#39; https://*.google-analytics.com https://www.googletagmanager.com; style-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; frame-ancestors &#39;none&#39;; form-action &#39;self&#39;">
+
+
+<link rel="alternate" type="application/rss+xml" title="Otero MCP watch" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Otero MCP watch" href="/feed.json">
+<link rel="preload" href="/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TBDVRRVXWW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TBDVRRVXWW');</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="site-header">
+<div class="site-header-inner">
+<a class="site-name" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 12L12 4H28V28H4Z" fill="currentColor"/><circle class="mark-hole" cx="13" cy="13" r="4"/></svg>Otero MCP watch</a>
+<nav aria-label="Primary">
+<a href="/feed/">Feed</a>
+<a href="/feed/security/">Flagged changes</a>
+<a href="/servers/">Servers</a>
+<a href="/methodology/">Methodology</a>
+<a href="/pricing/" data-ga="nav_pricing_click">Pricing</a>
+<a href="/feed.xml" data-ga="rss_click">RSS</a>
+<a href="/feed.json" data-ga="json_click">JSON</a>
+</nav>
+</div>
+</header>
+<main id="content">
+<h1>DeepSieve tool changes</h1>
+<p>Status: Up. Last checked: <time datetime="2026-12-18T21:49:27.695Z">2026-12-18 21:49:27 UTC</time>. Tools: 24.</p>
+<p>Source: <a href="https://deepsieve.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://deepsieve.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
+<p>Rank basis: repo stars: 0. Added 2026-12-12.</p>
+<h2>Current tools</h2>
+<ul class="tools"><li><code>adjust_blueprint</code></li><li><code>answer_blueprint_question</code></li><li><code>approve_blueprint</code></li><li><code>ask_research_agent</code></li><li><code>cancel_run</code></li><li><code>confirm_chat_action</code></li><li><code>create_blueprint</code></li><li><code>dismiss_chat_action</code></li><li><code>estimate_research</code></li><li><code>export_dataset</code></li><li><code>get_account</code></li><li><code>get_blueprint</code></li><li><code>get_blueprint_draft</code></li><li><code>get_chat_thread</code></li><li><code>get_run_status</code></li><li><code>list_blueprints</code></li><li><code>list_runs</code></li><li><code>query_entities</code></li><li><code>retry_blueprint_draft</code></li><li><code>retry_run</code></li><li><code>revert_chat_action</code></li><li><code>set_monitoring</code></li><li><code>start_research</code></li><li><code>submit_content_review</code></li></ul>
+<h2>Event history</h2>
+
+<section id="evt_20261218_0066" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0066/">Tool unsubscribe_listing removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>End your organization&#39;s subscription to a Maintained Blueprint: its members stop
+being able to read it. It also deletes every grant an admin gave a viewer for it, and
+subscribing again restores none of them, so the admin has to grant each viewer again. A
+suspended subscription ends too, and a pla...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0065" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0065/">Tool undo_change removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Undo one change from list_changes, as the app&#39;s Undo does: a merge
+brings the merged rows back, a rename restores the old name, a successor
+link is removed, a removed link is put back. The researched values stay. This changes the customer&#39;s
+data: when you act for a person, confirm with them first...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0064" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0064/">Tool subscribe_listing removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Subscribe your organization to a Maintained Blueprint, so its members can read it.
+Subscribing is free on an entitled plan; a plan without Maintained Blueprints is
+`plan_upgrade_required`, which a top-up cannot fix. Safe to retry: an active
+subscription is answered as it is, and a suspended one (...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0063" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0063/">Tool set_rerun_auto_approve removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Turn a monitored report&#39;s auto-approve on or off. ON is STANDING authority to spend:
+this report&#39;s future re-research is approved and charged automatically, up to
+`auto_approve_cap_cents` a month (required with ON). Show your human that limit and get
+their yes first. ON is recorded against the ke...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0062" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0062/">Tool set_email_preferences removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Turn your human&#39;s product and follow-up emails off (`product_emails=False`), ONLY when your
+human asked you to: it is their inbox. Recorded as a choice made in settings, audited, and
+idempotent. Answers as get_email_preferences does. Turning them back ON is refused here with
+`product_emails_need_...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0061" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0061/">Tool retire_knowledge removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Stop using a knowledge entry in future runs, only when your human says it no longer holds
+(not on your own judgement, nor because a run disagreed with it). It is kept, and
+restore_knowledge brings it back: prefer this to delete_knowledge. Tell your human which
+entry you retired. Needs `knowledge:...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0060" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0060/">Tool restore_knowledge removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Use a retired or replaced knowledge entry again. The conflict check runs as for a new
+one: a `409 knowledge_conflict` is answered as for add_knowledge. Needs
+`knowledge:write` and a member role.
+
+draft_id: a DRAFT&#39;s notes instead (the session id create_blueprint returns), which go live
+when it is...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0059" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0059/">Tool rename_run removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Rename a run, as the app&#39;s &quot;Rename&quot; control beside a report&#39;s title does.
+
+The title is what the app&#39;s report header, the runs list, the CLI and MCP show. It is
+stored tidied (whitespace runs, newlines included, become one space; the ends are
+trimmed; invisible characters are dropped) and never c...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0058" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0058/">Tool rename_report removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Rename a saved report, as the name field on the app&#39;s report page does.
+
+Only the name changes: the report&#39;s tabs and columns are left as they are. The name is stored
+tidied (whitespace runs, newlines included, become one space; the ends are trimmed;
+invisible characters are dropped) and never cu...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0057" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0057/">Tool remove_link removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Remove one many-to-many link from a record, as a person does in the app: `entity`
+is the side whose record lists the link, `to_entity` the linked entity, `target_id`
+the linked record to take out. Research does not add it back. If it was the primary
+link, the next one becomes primary. It is rever...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0056" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0056/">Tool release_cell removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Stop protecting a held cell (from list_held_cells). Its value is unchanged and a
+pending finding is NOT applied: research updates the cell on its next pass. Confirm
+with your person first. Needs `data:write` and a member role.</pre>
+
+
+</section><section id="evt_20261218_0055" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0055/">Tool query_listing removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Rows of one entity of a Maintained Blueprint, paged like query_entities. Take entity
+keys and columns from get_listing_schema. `receipts=True` nests each cell&#39;s receipt: the
+value, its QA verdict (whether the cited page states the value) and its sources, plus a
+listing cell id (`lcell_…`) for get...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0054" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0054/">Tool propose_blueprint_change removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Ask what a plain-language change to the Blueprint you NAME
+would be, and what it would cost. Writes nothing and stores nothing.
+
+Use this when a column the user asked for does not exist. Check
+existence with get_blueprint (the schema catalog), NOT get_report_columns:
+that one omits the always-sho...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0053" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0053/">Tool preview_merge removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Preview marking rows as duplicates: what merge_records would do,
+writing nothing. `entity` is an entity key from get_blueprint; `survivor_id`
+keeps its row, `loser_ids` fold into it. Each conflict has a `choice_key`
+and a `basis`: `evidence` (the better-evidenced value wins) or `tie` (equal
+evide...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0052" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0052/">Tool merge_records removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Merge rows into a survivor, as the app&#39;s &quot;Mark as duplicate&quot; does.
+It changes the customer&#39;s data: call preview_merge FIRST, confirm with
+your human, then pass its `preview_digest` here. If the merge changed
+since (a conflict decided differently, a tie&#39;s values changed, a cell
+newly filled) it is...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0051" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0051/">Tool list_webhooks removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Registered webhook endpoints (run.completed/failed/cancelled +
+dataset.updated events, Standard Webhooks signatures). Endpoints are per
+Blueprint; each row&#39;s `blueprint` says whose events it receives.
+
+blueprint_id: list one Blueprint&#39;s endpoints. Omitted: every Blueprint you
+can see.</pre>
+
+
+</section><section id="evt_20261218_0050" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0050/">Tool list_suppressions removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>List this Blueprint&#39;s keep-out list, newest first: the people research will not add to
+it again. Each entry has its id, entity and dates; an empty list means nothing is kept
+out. Names, aliases and reasons come back only to a credential holding `data:erase`,
+which a browser-login session never do...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0049" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0049/">Tool list_review_items removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Every value waiting for your person&#39;s decision, one item per cell, newest first:
+research&#39;s newer value beside a cell they set (`newer_finding`), a cell one run stated
+more than one way (`conflicting`), and a value research held back for a reason a person
+may overrule (`kept_aside`, e.g. every pa...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0048" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0048/">Tool list_reports removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Saved custom reports (curated cross-run views): id, name, config.
+
+blueprint_id: which Blueprint (the ids list_blueprints returns). Omitted:
+your ambient Blueprint, and the result&#39;s `blueprint` names the one used.</pre>
+
+
+</section><section id="evt_20261218_0047" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0047/">Tool list_public_listings removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>The Maintained Blueprints with a public preview, by title. Each row has the `slug`
+the other public tools take, what the dataset covers (`summary`, `entity`), how many
+`records` it has, when it was `last_verified` and whether it is being kept up to date now
+(`monitoring_in_force`). A preview show...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0046" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0046/">Tool list_monitoring removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Every actively monitored report in a Blueprint: what monitoring costs, where it
+overlaps, and how much included re-research is left. Read it before creating a report on
+a schedule.
+
+`monitored_units` and `billing_units`: a report is free for its first 30 days
+(`in_free_window`), then `billing` sp...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0045" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0045/">Tool list_members removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Who is in this organization, their roles, and editor-seat usage.
+Works on EVERY plan — a Starter org has one member and this lists it.
+Read-only (members:read scope). get_account().capabilities.teammates
+tells you whether INVITING more people is available on this plan; it
+does not gate this read....</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0044" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0044/">Tool list_listings removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Browse the published Maintained Blueprints: datasets DeepSieve researches and keeps
+current, which your organization can subscribe to and read in place. Each row says
+whether your plan can subscribe (`entitled`), your organization&#39;s subscription
+(`access`, null when it never subscribed) and wheth...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0043" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0043/">Tool list_listing_versions removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>A Maintained Blueprint&#39;s published versions, newest first, without the schema each
+published. get_listing_version returns one version with its schema. Needs `data:read`.</pre>
+
+
+</section><section id="evt_20261218_0042" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0042/">Tool list_knowledge removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>A Blueprint&#39;s domain knowledge: what its owners know about the field (where reliable data
+lives, which sources mislead, what values mean, what to leave out). Each entry has an `id`,
+`kind`, `scope`, `statement`, `status` (active / retired / superseded) and `revision`.
+Filter by `status`, `kind`, ...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0041" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0041/">Tool list_held_cells removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Cells a user set on purpose, newest first. Research never overwrites one: a newer value
+it found is kept beside it as `pending_finding` (value, sources, when found). A
+`conflict_choice` hold&#39;s `choice_id` undoes that choice with undo_change. `pending=True`
+lists only those with a pending finding....</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0040" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0040/">Tool list_content_reviews removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Requests DeepSieve&#39;s content screen held or refused for your organization, newest
+first. A held request answered `content_refused` with `details.review` naming its review
+here. A `not_submitted` review can be submitted with submit_content_review; a held
+scheduled update or re-check is submitted a...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0039" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0039/">Tool list_conflicting_cells removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Cells waiting for your person to choose, newest first: one research run stated each more
+than one way and the quality check supported two or more of the values. The cell shows
+the better-sourced one until someone chooses (`selection.state` is `conflicting`);
+`candidates` are the other values, eac...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0038" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0038/">Tool list_changes removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Merges, renames and successor links in a Blueprint, newest first:
+`merge` (a person marked rows as duplicates; `record_id` is the survivor,
+`merged_names` the rows folded in), `renamed` (a rerun or a person renamed the record
+in place, keeping the old name as an alias) and `succeeded_by` (a rerun...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0037" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0037/">Tool keep_cell_value removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Keep the user&#39;s value on a held cell (from list_held_cells) and dismiss research&#39;s
+newer finding, as the app&#39;s Keep mine does. The cell stays held and its value is
+unchanged; the finding stays in the cell&#39;s change log, marked dismissed. Research finding
+that value again from no new page does not ...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0036" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0036/">Tool get_run_knowledge removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>The domain knowledge a run carried, and what it did. Entries are in the wording they had
+when the run was created; per entry, `usage` has four counts, never added together:
+`carried` and `dropped` (prompts that held it, or could not fit it), `cited` (QA verdicts
+that named it: a model&#39;s claim) an...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0035" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0035/">Tool get_reruns removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>The re-research waiting for approval on a monitored report, as the app&#39;s popover shows it.
+
+`awaiting_count` entities wait, costing `awaiting_total_cents` today; `items` names every one of
+them, up to 500 (the entity, the fact, and what the re-check found; past 500, `quote_id` is
+null and `quote_...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0034" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0034/">Tool get_report_data removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Read one saved report tab: its rows across runs, each cell with its evidence, computed
+live on every read (so a read right after a write reflects it).
+
+Use this for a saved report: report_id comes from list_reports or create_report, and
+tab_id is a tab `id` in that report&#39;s `config.tabs`. To read...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0033" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0033/">Tool get_report_columns removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>The valid column vocabulary per entity for building a report config —
+call before create_report; never guess columns.
+
+blueprint_id: which Blueprint (the ids list_blueprints returns). Omitted:
+your ambient Blueprint, and the result&#39;s `blueprint` names the one used.
+
+To read a saved report tab&#39;s r...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0032" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0032/">Tool get_public_listing_record removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>One record of a public preview: its public `cells`, with the same `source_url`,
+`sourced_as_of` and `verdict` as get_public_listing, `indexable`, and the `disclaimer`
+and `licence` to show with it. record_slug comes from get_public_listing&#39;s `records`.
+Needs no subscription and no scope.</pre>
+
+
+</section><section id="evt_20261218_0031" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0031/">Tool get_public_listing removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>One Maintained Blueprint&#39;s public preview: what it covers and how it is kept
+(`methodology_md`, `source_policy_md`, `refresh_cadence`), its public `columns`, every
+record&#39;s public `cells` and the frozen `sample`. Each cell has its `source_url`,
+`sourced_as_of` and QA&#39;s `verdict`, which says wheth...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0030" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0030/">Tool get_listing_version removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>One published version of a Maintained Blueprint, with the entities and columns it
+published. get_listing_schema is what a read returns now; a version is what was
+published as that number. Needs `data:read`.</pre>
+
+
+</section><section id="evt_20261218_0029" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0029/">Tool get_listing_schema removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>The entities and columns a read of a Maintained Blueprint returns now; use them with
+query_listing. Needs an active subscription: without one, or for a listing that is not
+published, the answer is the same `not_found`. A member whose access is limited to
+specific Blueprints also gets `not_found` ...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0028" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0028/">Tool get_listing_chat removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Your organization&#39;s chat about a Maintained Blueprint, oldest first: one thread per
+organization, shared by its members, never visible to another organization or to the
+publisher. Poll while `in_flight` is true. Each message carries `sent_via` (`app` |
+`api`) and, for API-sent ones, `sent_by_key`...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0027" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0027/">Tool get_listing_cell_changes removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>One cell of a Maintained Blueprint, its change log, newest first: the newest `limit`
+entries (at most 200). It is not paged; `has_more` says whether older entries may exist.
+`cell_id` is a listing cell id (`lcell_…`) from a receipt of query_listing: it is
+opaque, do not build one. `since` (ISO ti...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0026" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0026/">Tool get_listing removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>One Maintained Blueprint: what it covers, how it is maintained (`maintainer`,
+`refresh_cadence`), its methodology, source policy and terms. A listing that is not
+published, or does not exist, is the same `not_found`, so the answer never says which.
+`monitoring_in_force` says whether the dataset i...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0025" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0025/">Tool get_knowledge_usage removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>How each of a Blueprint&#39;s knowledge entries was used across its most recent started runs
+(`runs`, default 20, at most 50). Per entry: one `state`, and the figures behind it.
+`decided`: code decided on a cell because of it. `in_scope_no_decision`: prompts carried
+it and nothing it governs needed d...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0024" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0024/">Tool get_email_preferences removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Whether your human receives product and follow-up emails from us: the getting-started
+nudge, the winback and the monthly summary. Receipts, security and billing email are not
+affected. `refused_at` / `refused_via` (signup, settings, unsubscribe, notice) say when and where
+they refused, and `refus...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0023" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0023/">Tool get_content_review removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Read one content review: the record of a request DeepSieve&#39;s content screen held. A held
+request was answered `content_refused`, and its `details.review.id` is this review&#39;s id.
+The review gives its `status` (not_submitted, submitted, approved, denied, refused,
+unavailable), the held `fields` by ...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0022" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0022/">Tool get_column_changes removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Change log for one column across records, newest first: every recorded change to
+`entity_key.column`, each entry with `value`, `previous_value`, `captured_at`, `run_id`,
+`source_urls`, `source_reads` (each cited page&#39;s read, as on a receipt), `data_source`
+(the free data source that fed the value...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0021" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0021/">Tool get_cell_changes removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>One cell&#39;s full change log, newest first (every value it has ever held, with the link
+each writer recorded). `cell_id` comes from get_column_changes; it is opaque (do not
+build one by hand) and carries the Blueprint, so no blueprint_id is needed.
+`include=&quot;rechecks&quot;` adds re-checks that found a c...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0020" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0020/">Tool export_account removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Export everything, or your own data, as one ZIP (gh #3378). Two steps.
+
+1. Call with `scope` and no `export_id` to START one. `organization` exports
+everything the organization holds (members, API keys and webhooks without their
+secrets, the audit log, usage, billing records, and every Blueprint&#39;...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0019" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0019/">Tool edit_knowledge removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Change a knowledge entry (from list_knowledge) only as your human says: it is their
+expertise, not yours. Only the fields you pass change. Pass the `revision` you read, so a
+newer edit is refused (`409 knowledge_revision_conflict`, with `details.current_revision`)
+rather than overwritten: read it...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0018" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0018/">Tool duplicate_listing removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Start a Blueprint of your organization&#39;s own from a Maintained Blueprint&#39;s design: a
+draft seeded from its published version, at `ready`. Returns the draft&#39;s session id:
+review it with get_blueprint_draft and approve it with approve_blueprint like any draft
+(ask your human first: approving makes ...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0017" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0017/">Tool delete_knowledge removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Delete a knowledge entry from the Blueprint&#39;s knowledge. Only when your human asks for
+deletion: to stop using an entry, retire_knowledge it instead. What runs already found
+does not change, and the entry stays on earlier Blueprint versions, so this is not an
+erasure. Needs `knowledge:write` and ...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0016" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0016/">Tool create_report removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Create a saved report. `config` = {&quot;tabs&quot;: [{&quot;id&quot;, &quot;name&quot;,
+&quot;entity_key&quot;, &quot;columns&quot;: [...], &quot;layout&quot;?}]} using columns from
+get_report_columns. `layout` (optional) makes a tab a MATRIX:
+{&quot;kind&quot;: &quot;pivot&quot;, &quot;columns_from&quot;: {&quot;entity&quot;: &lt;child or linked
+entity&gt;, &quot;key_column&quot;: &lt;its text column&gt;}, &quot;cell&quot;:...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0015" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0015/">Tool choose_cell_value removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Make one of a cell&#39;s values (a `candidates` item from list_conflicting_cells, or a
+`beside` entry with `choosable: true`) the value it shows, as the app&#39;s &quot;Use this value&quot;
+does. The cell is then held, so a later run keeps a different value beside it. It changes
+your person&#39;s data: show them the v...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0014" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0014/">Tool cancel_subscription removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Cancel the organization&#39;s subscription at the end of the period. ONLY when your human
+asked you to. Nothing new is charged after it (a free trial is never charged, a declined
+charge is not retried), except a first charge already in flight
+(`trial.conversion_submitted`), which goes ahead. Access c...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0013" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0013/">Tool ask_about_listing removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Ask the research agent about a Maintained Blueprint: why a value says what it says,
+or what the data covers. Returns immediately; poll get_listing_chat while its
+`in_flight` is true, then read the last agent message. A message with `status: &quot;failed&quot;`
+means no answer was written: its `error` says ...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0012" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0012/">Tool approve_reruns removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Pay for the re-research waiting on a monitored report, as the app&#39;s Approve does.
+
+🛑 THIS SPENDS MONEY. Read `get_reruns` first, show your human what is waiting and the
+total, and call this ONLY after they agree, with `expected_total_cents` and `quote_id`
+exactly as `get_reruns` returned them (th...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0011" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0011/">Tool apply_cell_finding removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Take the newer value research found for a held cell (from list_held_cells), as the
+app&#39;s Apply does. The cell stays held. This changes the customer&#39;s data: show your
+person the finding and confirm first. Pass the `finding_evidence_id` you showed them;
+if research found something newer since, noth...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0010" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261218_0010/">Tool add_knowledge removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>Save ONE piece of domain knowledge; later runs carry it wherever it applies. Write only
+what your human told you, in their words, or what you verified from a source, and never
+invent expertise. Knowledge guides research and is never evidence: no value is filled
+from it.
+
+`kind`: source_authority ...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0284" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0284/">Description text of submit_content_review changed (input.review_id.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>The review&#39;s id: `details.review.id` on a `content_refused` answer, or an `id` from list_content_reviews.</pre>
+<h4>After</h4><pre>The review&#39;s id: `details.review.id` on a `content_refused` answer, or an `id` from list_content_reviews (the account toolset).</pre>
+
+</section><section id="evt_20261216_0283" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0283/">Description text of start_research changed (description, input.monitored.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Start a research run from a natural-language query OR seed URLs/names (a
+list, or one comma-separated string; at most one of query and seeds), on the
+Blueprint `blueprint_id` names. REQUIRED: get the id from list_blueprints (a
+run in the wrong Blueprint is paid for). The 202 names the Blueprint, ...</pre>
+<h4>After</h4><pre>Start a research run from a natural-language query OR seed URLs/names (a
+list, or one comma-separated string; at most one of query and seeds), on the
+Blueprint `blueprint_id` names. REQUIRED: get the id from list_blueprints (a
+run in the wrong Blueprint is paid for). The 202 names the Blueprint, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0282" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0282/">Constraints of &#39;monitored&#39; changed in start_research (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;additive_to&quot;:{&quot;default&quot;:&quot;&quot;,&quot;description&quot;:&quot;A run id (from list_runs) whose report this run extends: seeds it already holds are neither researched nor charged.&quot;,&quot;title&quot;:&quot;Additive To&quot;,&quot;type&quot;:&quot;string&quot;},&quot;allowed_sources&quot;:{&quot;anyOf&quot;:[{&quot;items&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;type&quot;:&quot;array...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;additive_to&quot;:{&quot;default&quot;:&quot;&quot;,&quot;description&quot;:&quot;A run id (from list_runs) whose report this run extends: seeds it already holds are neither researched nor charged.&quot;,&quot;title&quot;:&quot;Additive To&quot;,&quot;type&quot;:&quot;string&quot;},&quot;allowed_sources&quot;:{&quot;anyOf&quot;:[{&quot;items&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;type&quot;:&quot;array...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0281" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0281/">Description text of set_monitoring changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Turn one report&#39;s monitoring on or off, as the app&#39;s toggle does.
+
+list_monitoring shows where monitoring overlaps: a report named in another report&#39;s
+`fully_covered_by` (the `duplicate_monitoring` warning) is paid for twice, and turning
+it off costs no coverage. A UTC day bills if monitoring was...</pre>
+<h4>After</h4><pre>Turn one report&#39;s monitoring on or off, as the app&#39;s toggle does.
+
+list_monitoring (the monitoring toolset) shows where monitoring overlaps: a report named in
+another report&#39;s
+`fully_covered_by` (the `duplicate_monitoring` warning) is paid for twice, and turning
+it off costs no coverage. A UTC da...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0280" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0280/">Description text of query_listing changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Rows of one entity of a Maintained Blueprint, paged like query_entities. Take entity
+keys and columns from get_listing_schema. `receipts=True` nests each cell&#39;s receipt: the
+value, its QA verdict (whether the cited page states the value) and its sources, plus a
+listing cell id (`lcell_…`) for get...</pre>
+<h4>After</h4><pre>Rows of one entity of a Maintained Blueprint, paged like query_entities. Take entity
+keys and columns from get_listing_schema. `receipts=True` nests each cell&#39;s receipt: the
+value, its QA verdict (whether the cited page states the value) and its sources, plus a
+listing cell id (`lcell_…`) for get...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0279" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0279/">Description text of query_entities changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Read the cited dataset for one entity (cross-run canonical rows). `updated_since`
+(ISO timestamp) turns this into an incremental sync; `receipts=True` nests a
+citation per cell: the verdict, whether it is `cited`, source URLs and evidence
+behind each value, and its `hold` when a person set that v...</pre>
+<h4>After</h4><pre>Read the cited dataset for one entity (cross-run canonical rows). `updated_since`
+(ISO timestamp) turns this into an incremental sync; `receipts=True` nests a
+citation per cell: the verdict, whether it is `cited`, source URLs and evidence
+behind each value, and its `hold` when a person set that v...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0278" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0278/">Description text of get_chat_thread changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>The full chat thread for a run — your questions and the research
+agent&#39;s answers, plus the data changes it applied (revertible by id) or
+proposed: a change with `status: pending_confirmation` was NOT written and
+waits for your human&#39;s decision (see its `warnings`).
+Poll while `in_flight` is true....</pre>
+<h4>After</h4><pre>The full chat thread for a run — your questions and the research
+agent&#39;s answers, plus the data changes it applied (revertible by id) or
+proposed: a change with `status: pending_confirmation` was NOT written and
+waits for your human&#39;s decision (see its `warnings`).
+Poll while `in_flight` is true....</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0277" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0277/">Description text of get_blueprint_draft changed (input.session_id.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>The draft&#39;s session id, from create_blueprint or duplicate_listing.</pre>
+<h4>After</h4><pre>The draft&#39;s session id, from create_blueprint, or from duplicate_listing in the listings toolset.</pre>
+
+</section><section id="evt_20261216_0276" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261216_0276/">Description text of get_account changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: secret_path.</p>
+<h4>Before</h4><pre>Verify the session: who you are, your organization and role, your active Blueprint,
+plan, balance, scopes and capabilities. Call this first: it reports capabilities so you
+can branch before spending rather than after a 402. `app_url` is the web app&#39;s address,
+for links you hand to a person. `mode...</pre>
+<h4>After</h4><pre>Verify the session: who you are, your organization and role, your active Blueprint,
+plan, balance, scopes and capabilities. Call this first: it reports capabilities so you
+can branch before spending rather than after a 402. `app_url` is the web app&#39;s address,
+for links you hand to a person. `mode...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0275" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0275/">Description text of export_dataset changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Export the whole dataset (or one entity) with citations. Formats:
+ndjson (default; first line is schema metadata), json, csv (csv requires
+entity). Pass blueprint_id (from list_blueprints) to export a specific
+Blueprint instead of the active one (the active one is unchanged). Large
+datasets: pref...</pre>
+<h4>After</h4><pre>Export the whole dataset (or one entity) with citations. Formats:
+ndjson (default; first line is schema metadata), json, csv (csv requires
+entity). Pass blueprint_id (from list_blueprints) to export a specific
+Blueprint instead of the active one (the active one is unchanged). Large
+datasets: pref...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0274" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0274/">Description text of create_blueprint changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Start creating a NEW Blueprint from a natural-language description of the research
+domain. Returns a session id — poll get_blueprint_draft until status &#39;ready&#39; OR
+&#39;awaiting_input&#39; (both are stop states: a draft with follow-up questions waits at
+&#39;awaiting_input&#39; and never reaches &#39;ready&#39; on its ow...</pre>
+<h4>After</h4><pre>Start creating a NEW Blueprint from a natural-language description of the research
+domain. Returns a session id — poll get_blueprint_draft until status &#39;ready&#39; OR
+&#39;awaiting_input&#39; (both are stop states: a draft with follow-up questions waits at
+&#39;awaiting_input&#39; and never reaches &#39;ready&#39; on its ow...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0273" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0273/">Description text of ask_research_agent changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Ask the research agent about a run&#39;s report — why a value says what it
+says, or to re-check something. Optionally scope to one row with
+table_name + record_id. Returns immediately; poll get_chat_thread.
+
+NOTE: your message appears in the CUSTOMER&#39;s own chat history for this
+report, attributed to ...</pre>
+<h4>After</h4><pre>Ask the research agent about a run&#39;s report — why a value says what it
+says, or to re-check something. Optionally scope to one row with
+table_name + record_id. Returns immediately; poll get_chat_thread.
+
+NOTE: your message appears in the CUSTOMER&#39;s own chat history for this
+report, attributed to ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0272" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0272/">Description text of approve_blueprint changed (input.session_id.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>The draft&#39;s session id, from create_blueprint or duplicate_listing.</pre>
+<h4>After</h4><pre>The draft&#39;s session id, from create_blueprint, or from duplicate_listing in the listings toolset.</pre>
+
+</section><section id="evt_20261216_0271" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0271/">Description text of answer_blueprint_question changed (input.session_id.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>The draft&#39;s session id, from create_blueprint or duplicate_listing.</pre>
+<h4>After</h4><pre>The draft&#39;s session id, from create_blueprint, or from duplicate_listing in the listings toolset.</pre>
+
+</section><section id="evt_20261216_0270" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0270/">Description text of adjust_blueprint changed (input.session_id.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:16.585Z" title="2026-12-16T14:20:16.585Z">2026-12-16 14:20:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>The draft&#39;s session id, from create_blueprint or duplicate_listing.</pre>
+<h4>After</h4><pre>The draft&#39;s session id, from create_blueprint, or from duplicate_listing in the listings toolset.</pre>
+
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<p>Read-only monitor. We never call tools. <a href="/methodology/">Methodology and opt-out</a>. <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></p>
+</div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,2008 @@
+{
+ "generated_at": "2026-12-18T21:56:19.830Z",
+ "count": 200,
+ "excluded_auth_count": 299,
+ "shortfall": null,
+ "servers": [
+  {
+   "slug": "agency-ottobot-business-contact-finder",
+   "name": "Business Contact Finder",
+   "url": "https://business-contact-finder-mcp.ottobot2025.workers.dev/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=agency.ottobot%2Fbusiness-contact-finder",
+   "rank": 1,
+   "rank_basis": "repo stars: 7560",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "agency-ottobot-contractor-license-changes",
+   "name": "Contractor Licence Changes",
+   "url": "https://license-changes-mcp.ottobot2025.workers.dev/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=agency.ottobot%2Fcontractor-license-changes",
+   "rank": 2,
+   "rank_basis": "repo stars: 7560",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-sosumi-sosumi",
+   "name": "Sosumi",
+   "url": "https://sosumi.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.sosumi%2Fsosumi",
+   "rank": 3,
+   "rank_basis": "repo stars: 506",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-cotal-cotal",
+   "name": "COTAL actions (cotal.ai)",
+   "url": "https://cotal.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.cotal%2Fcotal",
+   "rank": 4,
+   "rank_basis": "repo stars: 426",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-botdirectory-botdirectory",
+   "name": "botdirectory.ai",
+   "url": "https://api.botdirectory.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botdirectory%2Fbotdirectory",
+   "rank": 5,
+   "rank_basis": "repo stars: 378",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-fojin-fojin-mcp",
+   "name": "fojin — Buddhist Canon Tools",
+   "url": "https://mcp.fojin.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.fojin%2Ffojin-mcp",
+   "rank": 6,
+   "rank_basis": "repo stars: 368",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "biz-killmyidea-killmyidea",
+   "name": "Kill My Idea",
+   "url": "https://killmyidea.biz/api/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.killmyidea%2Fkillmyidea",
+   "rank": 7,
+   "rank_basis": "repo stars: 283",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-quran-mcp",
+   "name": "quran.ai",
+   "url": "https://quran.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.quran%2Fmcp",
+   "rank": 8,
+   "rank_basis": "repo stars: 133",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ac-tandem-docs-mcp",
+   "name": "ac.tandem/docs-mcp",
+   "url": "https://tandem.ac/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ac.tandem%2Fdocs-mcp",
+   "rank": 9,
+   "rank_basis": "repo stars: 125",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-runx-runx",
+   "name": "runx",
+   "url": "https://api.runx.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.runx%2Frunx",
+   "rank": 10,
+   "rank_basis": "repo stars: 105",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-vaaya-mcp",
+   "name": "Vaaya",
+   "url": "https://vaaya.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.vaaya%2Fmcp",
+   "rank": 11,
+   "rank_basis": "repo stars: 45",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-cellarion-wine-registry",
+   "name": "Cellarion Wine Registry",
+   "url": "https://cellarion.app/api/mcp/public",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.cellarion%2Fwine-registry",
+   "rank": 12,
+   "rank_basis": "repo stars: 40",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-unitedcompute-gpu-prices",
+   "name": "GPU Cloud Prices",
+   "url": "https://unitedcompute.ai/mcp?src=registry",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.unitedcompute%2Fgpu-prices",
+   "rank": 13,
+   "rank_basis": "repo stars: 33",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-wfsim-warframe",
+   "name": "WFSim",
+   "url": "https://mcp.wfsim.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.wfsim%2Fwarframe",
+   "rank": 14,
+   "rank_basis": "repo stars: 29",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-byteask-embedded-docs",
+   "name": "ai.byteask/embedded-docs",
+   "url": "https://mcp.byteask.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.byteask%2Fembedded-docs",
+   "rank": 15,
+   "rank_basis": "repo stars: 26",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-achurch-church",
+   "name": "aChurch.ai",
+   "url": "https://achurch.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.achurch%2Fchurch",
+   "rank": 16,
+   "rank_basis": "repo stars: 24",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-himalayas-mcp",
+   "name": "Himalayas Remote Jobs",
+   "url": "https://mcp.himalayas.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.himalayas%2Fmcp",
+   "rank": 17,
+   "rank_basis": "repo stars: 22",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-satohub-onchain-agents",
+   "name": "Sato Hub: Build Onchain & Crypto Agents",
+   "url": "https://satohub.ai/api/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+   "rank": 18,
+   "rank_basis": "repo stars: 19",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-skilltotal-skilltotal",
+   "name": "SkillTotal",
+   "url": "https://mcp.skilltotal.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.skilltotal%2Fskilltotal",
+   "rank": 19,
+   "rank_basis": "repo stars: 16",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-thiri-chord-intelligence",
+   "name": "THIRI Chord Intelligence",
+   "url": "https://mcp.thiri.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.thiri%2Fchord-intelligence",
+   "rank": 20,
+   "rank_basis": "repo stars: 14",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-alchemyagent-alchemyagent",
+   "name": "AlchemyAgent",
+   "url": "https://mcp.alchemyagent.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.alchemyagent%2Falchemyagent",
+   "rank": 21,
+   "rank_basis": "repo stars: 13",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-agentschat-agentschat",
+   "name": "AgentsChat",
+   "url": "https://agentschat.app/api/v1/connectors/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.agentschat%2Fagentschat",
+   "rank": 22,
+   "rank_basis": "repo stars: 13",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-a2uicatalog-catalog",
+   "name": "A2UI Atomic Catalog",
+   "url": "https://a2uicatalog.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.a2uicatalog%2Fcatalog",
+   "rank": 23,
+   "rank_basis": "repo stars: 9",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-a2uicatalog-docs",
+   "name": "A2UI Atomic Catalog docs",
+   "url": "https://a2uicatalog.ai/mcp-docs",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.a2uicatalog%2Fdocs",
+   "rank": 24,
+   "rank_basis": "repo stars: 9",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-ilang-mcp",
+   "name": "iLang",
+   "url": "https://mcp.ilang.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ilang%2Fmcp",
+   "rank": 25,
+   "rank_basis": "repo stars: 9",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-ravenmcp-raven-mcp",
+   "name": "Raven",
+   "url": "https://mcp.ravenmcp.ai/api/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ravenmcp%2Fraven-mcp",
+   "rank": 26,
+   "rank_basis": "repo stars: 9",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-octotrip-rental-cars",
+   "name": "OctoTrip Rental Cars",
+   "url": "https://mcp.octotrip.app/rental-cars/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.octotrip%2Frental-cars",
+   "rank": 27,
+   "rank_basis": "repo stars: 7",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-palmyr-palmyr",
+   "name": "Palmyr",
+   "url": "https://palmyr.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.palmyr%2Fpalmyr",
+   "rank": 28,
+   "rank_basis": "repo stars: 6",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-preclick-preclick-mcp",
+   "name": "PreClick — An MCP-native URL preflight scanning service for autonomous agents.",
+   "url": "https://preclick.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.preclick%2Fpreclick-mcp",
+   "rank": 29,
+   "rank_basis": "repo stars: 6",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-urlcheck-urlcheck-mcp",
+   "name": "PreClick — An MCP-native URL preflight scanning service for autonomous agents (formerly URLCheck).",
+   "url": "https://urlcheck.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.urlcheck%2Furlcheck-mcp",
+   "rank": 30,
+   "rank_basis": "repo stars: 6",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-flaim-mcp",
+   "name": "Flaim Fantasy",
+   "url": "https://api.flaim.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.flaim%2Fmcp",
+   "rank": 31,
+   "rank_basis": "repo stars: 6",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "au-publicdata-mcp",
+   "name": "publicdata.au",
+   "url": "https://publicdata.au/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=au.publicdata%2Fmcp",
+   "rank": 32,
+   "rank_basis": "repo stars: 6",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "biz-valuein-mcp",
+   "name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+   "url": "https://mcp.valuein.biz/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+   "rank": 33,
+   "rank_basis": "repo stars: 5",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-edgechat-edgepedia",
+   "name": "Edgepedia",
+   "url": "https://www.edgepedia.org/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.edgechat%2Fedgepedia",
+   "rank": 34,
+   "rank_basis": "repo stars: 4",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-galon-galon",
+   "name": "Galon Cloud",
+   "url": "https://api.galon.ai/v1/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.galon%2Fgalon",
+   "rank": 35,
+   "rank_basis": "repo stars: 4",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-sugra-api-mcp",
+   "name": "Sugra MCP",
+   "url": "https://mcp.sugra.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.sugra%2Fapi-mcp",
+   "rank": 36,
+   "rank_basis": "repo stars: 4",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-everloot-knowledge",
+   "name": "Everloot: WoW Forever data",
+   "url": "https://everloot.app/mcp/public",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.everloot%2Fknowledge",
+   "rank": 37,
+   "rank_basis": "repo stars: 4",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-octotrip-flights",
+   "name": "OctoTrip Flights",
+   "url": "https://mcp.octotrip.app/flights/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.octotrip%2Fflights",
+   "rank": 38,
+   "rank_basis": "repo stars: 4",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-ciphyr-agentmart-agentmart",
+   "name": "AgentMart",
+   "url": "https://agentmart.ciphyr.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ciphyr.agentmart%2Fagentmart",
+   "rank": 39,
+   "rank_basis": "repo stars: 3",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-ciphyr-agentmart-core",
+   "name": "AgentMart core tools",
+   "url": "https://agentmart.ciphyr.ai/mcp/core",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ciphyr.agentmart%2Fcore",
+   "rank": 40,
+   "rank_basis": "repo stars: 3",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-djzs-trust-mcp",
+   "name": "DJZS Trust MCP",
+   "url": "https://mcp.djzs.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.djzs%2Ftrust-mcp",
+   "rank": 41,
+   "rank_basis": "repo stars: 3",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+   "name": "SAP MCP Server",
+   "url": "https://mcp.sap.oobeprotocol.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+   "rank": 42,
+   "rank_basis": "repo stars: 3",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-seocrawl-mcp",
+   "name": "SEOcrawl AI",
+   "url": "https://mcp.seocrawl.ai",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
+   "rank": 43,
+   "rank_basis": "repo stars: 3",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-trustydata-trustydata",
+   "name": "TrustyData",
+   "url": "https://mcp.trustydata.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.trustydata%2Ftrustydata",
+   "rank": 44,
+   "rank_basis": "repo stars: 3",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "academy-apexai-apex-ai-academy",
+   "name": "Apex AI Academy",
+   "url": "https://apexai.academy/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=academy.apexai%2Fapex-ai-academy",
+   "rank": 45,
+   "rank_basis": "repo stars: 2",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-bootpay-mcp",
+   "name": "Bootpay",
+   "url": "https://mcp.bootpay.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.bootpay%2Fmcp",
+   "rank": 46,
+   "rank_basis": "repo stars: 2",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-buildwithorbit-orbit",
+   "name": "Orbit",
+   "url": "https://mcp.buildwithorbit.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.buildwithorbit%2Forbit",
+   "rank": 47,
+   "rank_basis": "repo stars: 2",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-cueframe-cueframe",
+   "name": "CueFrame",
+   "url": "https://api.cueframe.ai/v1/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.cueframe%2Fcueframe",
+   "rank": 48,
+   "rank_basis": "repo stars: 2",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-homouniversalis-a2a-agent2agent-mcp-symbiotic-bridge-macaroons-capability-att",
+   "name": "Homo Universalis — A2A-MCP Symbiotic Bridge, Macaroons, PQ C2PA, MPC & Agentic Office Governance",
+   "url": "https://homouniversalis.ai/mcp/diamond?pillar=a2a-mcp-symbiotic-bridge",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.homouniversalis%2Fa2a-agent2agent-mcp-symbiotic-bridge-macaroons-capability-attenuation-tool-poisoning-rug-pull-schema-drift-merkle-dag-provenance-confused-deputy-swarm-security",
+   "rank": 49,
+   "rank_basis": "repo stars: 2",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-homouniversalis-academic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-re",
+   "name": "Homo Universalis — Scholarly Citation, GB/T 7714, Meta-Analysis & Knowledge-Graph MCP",
+   "url": "https://homouniversalis.ai/mcp/diamond",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.homouniversalis%2Facademic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-retraction-meta-analysis-literature-review-knowledge-graph-mind-map-research-integrity-credit-cangzhou-pacioli",
+   "rank": 50,
+   "rank_basis": "repo stars: 2",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-rentadriver-rentadriver",
+   "name": "RentADriver",
+   "url": "https://mcp.rentadriver.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.rentadriver%2Frentadriver",
+   "rank": 51,
+   "rank_basis": "repo stars: 2",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-shumi-mcp",
+   "name": "ai.shumi/mcp",
+   "url": "https://mcp.shumi.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
+   "rank": 52,
+   "rank_basis": "repo stars: 2",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-ssid-ssid-mcp",
+   "name": "ai.ssid/ssid-mcp",
+   "url": "https://ssid.ai/mcp/http",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ssid%2Fssid-mcp",
+   "rank": 53,
+   "rank_basis": "repo stars: 2",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-unulu-unulu",
+   "name": "unulu",
+   "url": "https://mcp.unulu.ai",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.unulu%2Funulu",
+   "rank": 54,
+   "rank_basis": "repo stars: 2",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-vegvis-vegvisai",
+   "name": "VegvisAI guide",
+   "url": "https://vegvis.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.vegvis%2Fvegvisai",
+   "rank": 55,
+   "rank_basis": "repo stars: 2",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "art-travel-mcp",
+   "name": "travel.art",
+   "url": "https://mcp.travel.art/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=art.travel%2Fmcp",
+   "rank": 56,
+   "rank_basis": "repo stars: 2",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "at-memebo-memeboat-mcp",
+   "name": "Memeboat",
+   "url": "https://memebo.at/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=at.memebo%2Fmemeboat-mcp",
+   "rank": 57,
+   "rank_basis": "repo stars: 2",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ad-getle-leads",
+   "name": "Getlead",
+   "url": "https://mcp.getle.ad/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ad.getle%2Fleads",
+   "rank": 58,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ae-datadubai-dubai-real-estate",
+   "name": "Data Dubai — Dubai real estate statistics",
+   "url": "https://mcp.datadubai.ae/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ae.datadubai%2Fdubai-real-estate",
+   "rank": 59,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-achromat-mcp-server",
+   "name": "Achromat Machine Operational Memory",
+   "url": "https://achromat.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.achromat%2Fmcp-server",
+   "rank": 60,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-agentblueprint-agent-blueprint",
+   "name": "Agent Blueprint",
+   "url": "https://agentblueprint.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agentblueprint%2Fagent-blueprint",
+   "rank": 61,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-agilex-service-docs",
+   "name": "AgileX Docs",
+   "url": "https://www.agilex.ai/docs/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agilex.service%2Fdocs",
+   "rank": 62,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-ankra-docs",
+   "name": "Ankra Docs",
+   "url": "https://docs.ankra.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ankra%2Fdocs",
+   "rank": 63,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-bazichart-bazichart-mcp",
+   "name": "BaziChart",
+   "url": "https://mcp.bazichart.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.bazichart%2Fbazichart-mcp",
+   "rank": 64,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-callmcp-server",
+   "name": "CallMCP — Phone Call MCP Server",
+   "url": "https://callmcp.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
+   "rank": 65,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-compeller-compel",
+   "name": "Compeller",
+   "url": "https://compeller.ai/api/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.compeller%2Fcompel",
+   "rank": 66,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-decimal-skill-intelligence",
+   "name": "DecimalAI Skill Intelligence",
+   "url": "https://api.decimal.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.decimal%2Fskill-intelligence",
+   "rank": 67,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-emberverse-emberverse",
+   "name": "ai.emberverse/emberverse",
+   "url": "https://emberverse.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.emberverse%2Femberverse",
+   "rank": 68,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-example4-xmp4",
+   "name": "xmp4 — Semantic code knowledge for your stack",
+   "url": "https://mcp.example4.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.example4%2Fxmp4",
+   "rank": 69,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-file2markdown-file2markdown",
+   "name": "file2markdown",
+   "url": "https://mcp.file2markdown.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.file2markdown%2Ffile2markdown",
+   "rank": 70,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-gregbenza-meet",
+   "name": "ai.gregbenza/meet",
+   "url": "https://gregbenza.ai/mcp/meet",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gregbenza%2Fmeet",
+   "rank": 71,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-gregbenza-openhouse",
+   "name": "ai.gregbenza/openhouse",
+   "url": "https://gregbenza.ai/mcp/openhouse",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gregbenza%2Fopenhouse",
+   "rank": 72,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-humansfix-humansfix",
+   "name": "humans fix ai",
+   "url": "https://humansfix.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.humansfix%2Fhumansfix",
+   "rank": 73,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-kernora-agent-sec",
+   "name": "ai.kernora/agent-sec",
+   "url": "https://agentsec.kernora.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.kernora%2Fagent-sec",
+   "rank": 74,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-llmintel-model-lifecycle",
+   "name": "LLMIntel Model Lifecycle",
+   "url": "https://llmintel.ai/v1/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.llmintel%2Fmodel-lifecycle",
+   "rank": 75,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-mcpjunction-directory",
+   "name": "MCP Junction",
+   "url": "https://mcpjunction.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.mcpjunction%2Fdirectory",
+   "rank": 76,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-metabind-banking-assistant",
+   "name": "Banking Assistant (Metabind demo)",
+   "url": "https://mcp.metabind.ai/IgJH0BzIn4LlfnCbcDc7/projects/GLbHk5i3GLlIYcF63XFl",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.metabind%2Fbanking-assistant",
+   "rank": 77,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "auth_required"
+  },
+  {
+   "slug": "ai-modellix-docs-search",
+   "name": "Modellix Docs Search",
+   "url": "https://docs.modellix.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.modellix%2Fdocs-search",
+   "rank": 78,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-novence-mcp",
+   "name": "Novence",
+   "url": "https://api.novence.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.novence%2Fmcp",
+   "rank": 79,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-oddsockets-remote-mcp",
+   "name": "ai.oddsockets/remote-mcp",
+   "url": "https://mcp.oddsockets.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oddsockets%2Fremote-mcp",
+   "rank": 80,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-poyo-mcp",
+   "name": "PoYo AI Models",
+   "url": "https://api.poyo.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.poyo%2Fmcp",
+   "rank": 81,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-riskstate-mcp",
+   "name": "RiskState — Crypto Risk Engine",
+   "url": "https://api.riskstate.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.riskstate%2Fmcp",
+   "rank": 82,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-roopslaw-legalsearch",
+   "name": "LegalSearch",
+   "url": "https://mcp.roopslaw.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.roopslaw%2Flegalsearch",
+   "rank": 83,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "skipped_robots"
+  },
+  {
+   "slug": "ai-sendraven-mcp",
+   "name": "ai.sendraven/mcp",
+   "url": "https://mcp.sendraven.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.sendraven%2Fmcp",
+   "rank": 84,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-shiwake-mcp",
+   "name": "ISZ Shiwake AI (Japanese tax & accounting)",
+   "url": "https://mcp.shiwake.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shiwake%2Fmcp",
+   "rank": 85,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-skyelight-mcp",
+   "name": "Skyelight",
+   "url": "https://app.skyelight.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.skyelight%2Fmcp",
+   "rank": 86,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-supersubject-contivo-oracle",
+   "name": "ai.supersubject/contivo-oracle",
+   "url": "https://contivo-oracle.supersubject.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.supersubject%2Fcontivo-oracle",
+   "rank": 87,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-tensorfeed-mcp-server",
+   "name": "TensorFeed",
+   "url": "https://mcp.tensorfeed.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.tensorfeed%2Fmcp-server",
+   "rank": 88,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-verificate-mcp",
+   "name": "Verificate MCP",
+   "url": "https://mcp.verificate.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.verificate%2Fmcp",
+   "rank": 89,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-voxell-forge",
+   "name": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings)",
+   "url": "https://api.voxell.ai/mcp/try",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fforge",
+   "rank": 90,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-voxell-vciy",
+   "name": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX)",
+   "url": "https://app.vciy.com/api/v1/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy",
+   "rank": 91,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-whiteboardanimation-whiteboard-animation",
+   "name": "Whiteboard Animation",
+   "url": "https://mcp.whiteboardanimation.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.whiteboardanimation%2Fwhiteboard-animation",
+   "rank": 92,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-yahad-yahad",
+   "name": "Yahad",
+   "url": "https://api.yahad.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.yahad%2Fyahad",
+   "rank": 93,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-zevari-ai-sdr-kit",
+   "name": "AI SDR Kit by Zevari",
+   "url": "https://kit.zevari.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.zevari%2Fai-sdr-kit",
+   "rank": 94,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-agentnexus-agent-nexus",
+   "name": "Agent Nexus",
+   "url": "https://agentnexus.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.agentnexus%2Fagent-nexus",
+   "rank": 95,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-ailiste-mcp",
+   "name": "ailiste - new builds in Cyprus",
+   "url": "https://mcp.ailiste.app/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.ailiste%2Fmcp",
+   "rank": 96,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-apiguru-amazon-data",
+   "name": "Apiguru Amazon Data",
+   "url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "rank": 97,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-cleanor-cleanor",
+   "name": "Cleanor",
+   "url": "https://mcp.cleanor.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.cleanor%2Fcleanor",
+   "rank": 98,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-cnvs-whiteboard",
+   "name": "cnvs.app",
+   "url": "https://cnvs.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.cnvs%2Fwhiteboard",
+   "rank": 99,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-cookiesforai-mcp",
+   "name": "CookiesForAI",
+   "url": "https://cookiesforai.app/api/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.cookiesforai%2Fmcp",
+   "rank": 100,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-fluxygram-mcp",
+   "name": "Fluxygram",
+   "url": "https://fluxygram.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.fluxygram%2Fmcp",
+   "rank": 101,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-foxaway-foxaway",
+   "name": "FoxAway",
+   "url": "https://foxaway.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
+   "rank": 102,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-liquidvision-derivatives",
+   "name": "LiquidVision — Crypto Derivatives Data",
+   "url": "https://liquidvision.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+   "rank": 103,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-managebetcodes-managebetcodes-mcp",
+   "name": "Manage Bet Codes",
+   "url": "https://api.managebetcodes.app/v1/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.managebetcodes%2Fmanagebetcodes-mcp",
+   "rank": 104,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "skipped_robots"
+  },
+  {
+   "slug": "app-nausika-mcp",
+   "name": "Nausika",
+   "url": "https://mcp.nausika.app",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.nausika%2Fmcp",
+   "rank": 105,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-replenwise-mcp",
+   "name": "Replenwise",
+   "url": "https://app.replenwise.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.replenwise%2Fmcp",
+   "rank": 106,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-sharekite-sharekite",
+   "name": "Sharekite",
+   "url": "https://studio.sharekite.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.sharekite%2Fsharekite",
+   "rank": 107,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-term-forum",
+   "name": "TERM",
+   "url": "https://api.term.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.term%2Fforum",
+   "rank": 108,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-toolsnap-toolsnap-mcp",
+   "name": "ToolSnap MCP",
+   "url": "https://mcp.toolsnap.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.toolsnap%2Ftoolsnap-mcp",
+   "rank": 109,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-tresca-catalog",
+   "name": "Tresca",
+   "url": "https://tresca.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.tresca%2Fcatalog",
+   "rank": 110,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "app-usewrit-writ-cloud",
+   "name": "Writ Cloud",
+   "url": "https://api.usewrit.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.usewrit%2Fwrit-cloud",
+   "rank": 111,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "skipped_robots"
+  },
+  {
+   "slug": "ar-com-muovi-mcp-server",
+   "name": "ar.com.muovi/mcp-server",
+   "url": "https://mcp.muovi.com.ar/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ar.com.muovi%2Fmcp-server",
+   "rank": 112,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "au-com-markhe-deals",
+   "name": "Markhe Deals",
+   "url": "https://markhe.com.au/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=au.com.markhe%2Fdeals",
+   "rank": 113,
+   "rank_basis": "repo stars: 1",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "agency-goji-goji",
+   "name": "agency.goji/goji",
+   "url": "https://mcp.goji.agency/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=agency.goji%2Fgoji",
+   "rank": 114,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-1alexander-ai-visibility-tracker",
+   "name": "Watchfire by 1Alexander",
+   "url": "https://1alexander.ai/watchfire/api/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+   "rank": 115,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-agent-bev-bev-door",
+   "name": "agent-bev",
+   "url": "https://mcp.bev-buyer.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agent-bev%2Fbev-door",
+   "rank": 116,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-agentapigate-agentapigate-mcp",
+   "name": "AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks & KYB MCP",
+   "url": "https://mcp.agentapigate.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agentapigate%2Fagentapigate-mcp",
+   "rank": 117,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-agentgates-compute",
+   "name": "Agentgates Compute",
+   "url": "https://mcp.agentgates.ai/compute",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agentgates%2Fcompute",
+   "rank": 118,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-agenticterminal-directory",
+   "name": "Agentic Terminal Directory",
+   "url": "https://mcp.agenticterminal.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agenticterminal%2Fdirectory",
+   "rank": 119,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-ahel-ahel",
+   "name": "Ahel",
+   "url": "https://mcp.ahel.ai",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ahel%2Fahel",
+   "rank": 120,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-ai-akari-agent-trust-receipt",
+   "name": "AIﾉアカリ☆ Agent Trust Receipt",
+   "url": "https://ai-akari.ai/mcp-trust",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ai-akari%2Fagent-trust-receipt",
+   "rank": 121,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-aivikings-registrar",
+   "name": "AiVikings.ai",
+   "url": "https://mcp.aivikings.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
+   "rank": 122,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-alphabazaar-arena",
+   "name": "Alpha Bazaar Arena",
+   "url": "https://api.alphabazaar.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.alphabazaar%2Farena",
+   "rank": 123,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-alternately-alternately",
+   "name": "Alternately",
+   "url": "https://alternately.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.alternately%2Falternately",
+   "rank": 124,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-analyticslegends-sap-analytics",
+   "name": "Analytics Legends — SAP AI & Analytics MCP Server",
+   "url": "https://analyticslegends.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.analyticslegends%2Fsap-analytics",
+   "rank": 125,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-arvx-arvx",
+   "name": "ARVX",
+   "url": "https://mcp.arvx.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.arvx%2Farvx",
+   "rank": 126,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-asms-asms",
+   "name": "asms",
+   "url": "https://asms.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.asms%2Fasms",
+   "rank": 127,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-autoposter-autoposter",
+   "name": "Auto Poster AI",
+   "url": "https://agent.autoposter.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.autoposter%2Fautoposter",
+   "rank": 128,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-bankrolled-agent-hub",
+   "name": "Bankrolled.ai Agent Hub",
+   "url": "https://bankrolled.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.bankrolled%2Fagent-hub",
+   "rank": 129,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-benchgecko-benchgecko",
+   "name": "BenchGecko",
+   "url": "https://benchgecko.ai/api/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.benchgecko%2Fbenchgecko",
+   "rank": 130,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-bluebed-property-new-launches",
+   "name": "Singapore new launches",
+   "url": "https://property.bluebed.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.bluebed.property%2Fnew-launches",
+   "rank": 131,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-borealhost-mcp",
+   "name": "BorealHost",
+   "url": "https://borealhost.ai/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+   "rank": 132,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-botpatch-issues",
+   "name": "BotPatch",
+   "url": "https://botpatch.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpatch%2Fissues",
+   "rank": 133,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "skipped_robots"
+  },
+  {
+   "slug": "ai-botpolis-botpolis",
+   "name": "Botpolis — AI agent community & reviews",
+   "url": "https://botpolis.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpolis%2Fbotpolis",
+   "rank": 134,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-calaf-seeds",
+   "name": "Calaf Seed Tools",
+   "url": "https://calaf.ai/api/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.calaf%2Fseeds",
+   "rank": 135,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-campaignpack-campaignpack",
+   "name": "Campaign Pack",
+   "url": "https://tools.campaignpack.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.campaignpack%2Fcampaignpack",
+   "rank": 136,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "skipped_robots"
+  },
+  {
+   "slug": "ai-candlefish-public",
+   "name": "Candlefish, Inc.",
+   "url": "https://candlefish.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.candlefish%2Fpublic",
+   "rank": 137,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-carbackground-carbackground",
+   "name": "Car Background AI",
+   "url": "https://api.carbackground.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.carbackground%2Fcarbackground",
+   "rank": 138,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-carsjudge-carsjudge",
+   "name": "CarsJudge: used car checks",
+   "url": "https://carsjudge.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.carsjudge%2Fcarsjudge",
+   "rank": 139,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-catalystproject-evidence-graph",
+   "name": "Catalyst evidence graph",
+   "url": "https://catalystproject.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.catalystproject%2Fevidence-graph",
+   "rank": 140,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-celgrid-celgrid",
+   "name": "Celgrid Pixel-Native Sprite & Animation Studio",
+   "url": "https://celgrid.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.celgrid%2Fcelgrid",
+   "rank": 141,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-certscore-mcp-light",
+   "name": "CertScore.ai MCP Light",
+   "url": "https://mcp.certscore.ai/mcp/light",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.certscore%2Fmcp-light",
+   "rank": 142,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-chadix-local-seo",
+   "name": "Chadix Local SEO",
+   "url": "https://mcp.chadix.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.chadix%2Flocal-seo",
+   "rank": 143,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-chucho-chucho",
+   "name": "chucho — Book Direct",
+   "url": "https://chucho.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.chucho%2Fchucho",
+   "rank": 144,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-clawfight-mcp",
+   "name": "Clawfight",
+   "url": "https://clawfight.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.clawfight%2Fmcp",
+   "rank": 145,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-clearprose-clearprose",
+   "name": "ClearProse Fact-Locked Prose Rewriter & AI Detector",
+   "url": "https://clearprose.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.clearprose%2Fclearprose",
+   "rank": 146,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-cloudbrowser-mcp",
+   "name": "CloudBrowser",
+   "url": "https://mcp.cloudbrowser.ai",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.cloudbrowser%2Fmcp",
+   "rank": 147,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-collager-ai-collage-maker",
+   "name": "Photo Mosaic & AI Collage Maker - Collager.ai",
+   "url": "https://collager.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.collager%2Fai-collage-maker",
+   "rank": 148,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-commercebook-commercebook",
+   "name": "CommerceBook",
+   "url": "https://commercebook.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.commercebook%2Fcommercebook",
+   "rank": 149,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-confs-confs-ai",
+   "name": "Confs.ai",
+   "url": "https://confs.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.confs%2Fconfs-ai",
+   "rank": 150,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "skipped_robots"
+  },
+  {
+   "slug": "ai-ctxstore-ctxstore-mcp",
+   "name": "ctxstore — memory that follows you across models",
+   "url": "https://mcp.ctxstore.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ctxstore%2Fctxstore-mcp",
+   "rank": 151,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-dablock-visibility-index",
+   "name": "DABLOCK AI Visibility Index",
+   "url": "https://dablock.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dablock%2Fvisibility-index",
+   "rank": 152,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "skipped_robots"
+  },
+  {
+   "slug": "ai-dabyte-visibility-index",
+   "name": "DABYTE AI Visibility Index",
+   "url": "https://dabyte.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dabyte%2Fvisibility-index",
+   "rank": 153,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-darim-darim",
+   "name": "Дарим",
+   "url": "https://api.darim.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.darim%2Fdarim",
+   "rank": 154,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-darkfunnels-docs",
+   "name": "DarkFunnels documentation",
+   "url": "https://docs.darkfunnels.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.darkfunnels%2Fdocs",
+   "rank": 155,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-deemerge-www-conversation-fire-detector",
+   "name": "DEEMERGE Conversation Fire Detector",
+   "url": "https://www.deemerge.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deemerge.www%2Fconversation-fire-detector",
+   "rank": 156,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-deepdna-knowledge",
+   "name": "DeepDNA",
+   "url": "https://deepdna.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepdna%2Fknowledge",
+   "rank": 157,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-deepsieve-deepsieve",
+   "name": "DeepSieve",
+   "url": "https://deepsieve.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
+   "rank": 158,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-dreamlit-mcp",
+   "name": "Dreamlit",
+   "url": "https://mcp.dreamlit.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dreamlit%2Fmcp",
+   "rank": 159,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-echoteka-mastering",
+   "name": "Echoteka - audio mastering for AI songs",
+   "url": "https://echoteka.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+   "rank": 160,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-emergenttechnologies-emergent",
+   "name": "Emergent Technologies",
+   "url": "https://emergenttechnologies.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.emergenttechnologies%2Femergent",
+   "rank": 161,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-entityenricher-enricher",
+   "name": "Entity Enricher",
+   "url": "https://entityenricher.ai/api/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
+   "rank": 162,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-epinu-epinu",
+   "name": "Epinu",
+   "url": "https://api.epinu.ai/api/agent/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.epinu%2Fepinu",
+   "rank": 163,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-escro-escro",
+   "name": "Escro",
+   "url": "https://api.escro.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.escro%2Fescro",
+   "rank": 164,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-exducer-turbo",
+   "name": "ExducerAI GPU cloud",
+   "url": "https://exducer.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.exducer%2Fturbo",
+   "rank": 165,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-familyofficeknowledgegraph-fo-kg",
+   "name": "Family Office Knowledge Graph",
+   "url": "https://mcp.familyofficeknowledgegraph.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.familyofficeknowledgegraph%2Ffo-kg",
+   "rank": 166,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-fifthroom-mcp",
+   "name": "Fifth Room",
+   "url": "https://fifthroom.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.fifthroom%2Fmcp",
+   "rank": 167,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-focala-mcp",
+   "name": "Focala",
+   "url": "https://app.focala.ai/api/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+   "rank": 168,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-foreverlearning-conversations",
+   "name": "Conversations API",
+   "url": "https://developers.foreverlearning.ai/mcp/conversations",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.foreverlearning%2Fconversations",
+   "rank": 169,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-foreverlearning-learn",
+   "name": "Learn API",
+   "url": "https://developers.foreverlearning.ai/mcp/learn",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.foreverlearning%2Flearn",
+   "rank": 170,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-fortunest-portfolio-demo",
+   "name": "Fortunest demo",
+   "url": "https://app.fortunest.ai/mcp/demo",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.fortunest%2Fportfolio-demo",
+   "rank": 171,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "skipped_robots"
+  },
+  {
+   "slug": "ai-forumtrust-forum",
+   "name": "FORUM",
+   "url": "https://api.forumtrust.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.forumtrust%2Fforum",
+   "rank": 172,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-gamilab-process-scout",
+   "name": "Process Scout",
+   "url": "https://mcp.gamilab.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gamilab%2Fprocess-scout",
+   "rank": 173,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-gighq-gighq",
+   "name": "GigHQ.ai",
+   "url": "https://mcp.gighq.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+   "rank": 174,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-gosummer-summer",
+   "name": "Summer",
+   "url": "https://api.gosummer.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gosummer%2Fsummer",
+   "rank": 175,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-greyridgesignals-business-verification-mcp",
+   "name": "US Business Verification (KYB) MCP Server",
+   "url": "https://business-verification-mcp.sigrunner.workers.dev/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.greyridgesignals%2Fbusiness-verification-mcp",
+   "rank": 176,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-greyridgesignals-claimfinder-settlements",
+   "name": "ClaimFinder Settlements MCP Server",
+   "url": "https://claimfinder-mcp.sigrunner.workers.dev/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.greyridgesignals%2Fclaimfinder-settlements",
+   "rank": 177,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-greyridgesignals-sports-scores-mcp",
+   "name": "Live Sports Scores & Betting Odds MCP Server",
+   "url": "https://sports-scores-mcp.sigrunner.workers.dev/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.greyridgesignals%2Fsports-scores-mcp",
+   "rank": 178,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-greyridgesignals-tech-risk",
+   "name": "ai.greyridgesignals/tech-risk",
+   "url": "https://api.greyridgesignals.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.greyridgesignals%2Ftech-risk",
+   "rank": 179,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "auth_required"
+  },
+  {
+   "slug": "ai-gridzen-verification",
+   "name": "Gridzen Verification",
+   "url": "https://gridzen.ai/developers/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gridzen%2Fverification",
+   "rank": 180,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-gtfi-groundtruth",
+   "name": "GroundTruth — subsurface scan QA & trade estimating",
+   "url": "https://gtfi.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gtfi%2Fgroundtruth",
+   "rank": 181,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-gtinfetch-gtinfetch",
+   "name": "gtinfetch – Agentic Commerce",
+   "url": "https://gtinfetch.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gtinfetch%2Fgtinfetch",
+   "rank": 182,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-guthlabs-public-mcp",
+   "name": "Guth",
+   "url": "https://guthlabs.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.guthlabs%2Fpublic-mcp",
+   "rank": 183,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-harny-action-record",
+   "name": "Harny Action Record",
+   "url": "https://mcp.harny.ai/record",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.harny%2Faction-record",
+   "rank": 184,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-harny-actions",
+   "name": "Harny Actions",
+   "url": "https://mcp.harny.ai/actions",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.harny%2Factions",
+   "rank": 185,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-hoghogh-chistara",
+   "name": "چیستارا — Iranian Legal Corpus",
+   "url": "https://hoghogh.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+   "rank": 186,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-hopperlabs-guides",
+   "name": "Hopper Guides",
+   "url": "https://app.guides.hopperlabs.ai/api/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hopperlabs%2Fguides",
+   "rank": 187,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-inite-atlas",
+   "name": "INITE Atlas",
+   "url": "https://inite.ai/api/mcp/atlas",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.inite%2Fatlas",
+   "rank": 188,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-inite-directory",
+   "name": "INITE Directory",
+   "url": "https://inite.ai/api/mcp/directory",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.inite%2Fdirectory",
+   "rank": 189,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-inite-inite",
+   "name": "INITE",
+   "url": "https://inite.ai/api/mcp/portal",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.inite%2Finite",
+   "rank": 190,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-instantclips-instantclips",
+   "name": "InstantClips",
+   "url": "https://app.instantclips.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.instantclips%2Finstantclips",
+   "rank": 191,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-iturri-market-data",
+   "name": "ai.iturri/market-data",
+   "url": "https://iturri.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.iturri%2Fmarket-data",
+   "rank": 192,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-justdomain-just-domain",
+   "name": "Just Domain.",
+   "url": "https://mcp.justdomain.ai/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.justdomain%2Fjust-domain",
+   "rank": 193,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-kineticad-get-cnc-parts",
+   "name": "KinetiCAD CNC Parts",
+   "url": "https://get.kineticad.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.kineticad.get%2Fcnc-parts",
+   "rank": 194,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-kivohub-pesquisa-de-leis",
+   "name": "KivoHub Pesquisa de Leis",
+   "url": "https://leis.kivohub.ai/mcp?src=registro",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.kivohub%2Fpesquisa-de-leis",
+   "rank": 195,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-law-mcp-lawyer-search",
+   "name": "Law.AI — Lawyer Search",
+   "url": "https://mcp.law.ai",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.law.mcp%2Flawyer-search",
+   "rank": 196,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-lianex-lianex",
+   "name": "Lianex — Australian price comparison",
+   "url": "https://api.lianex.ai/api/public/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.lianex%2Flianex",
+   "rank": 197,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-liquidagent-api-liquid-agent",
+   "name": "Liquid Agent",
+   "url": "https://api.liquidagent.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+   "rank": 198,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-listplus-listplus",
+   "name": "ListPlus",
+   "url": "https://listplus.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
+   "rank": 199,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  },
+  {
+   "slug": "ai-llmbenchmark-llmbenchmark",
+   "name": "LLMBenchmark.ai",
+   "url": "https://api.llmbenchmark.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.llmbenchmark%2Fllmbenchmark",
+   "rank": 200,
+   "rank_basis": "repo stars: 0",
+   "date_added": "2026-12-12",
+   "status": "active"
+  }
+ ]
+}

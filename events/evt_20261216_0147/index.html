@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otero MCP watch: Apiguru Amazon Data schema_change delete_watch</title>
+<meta name="description" content="Argument &#39;alert_id&#39; no longer required; type of &#39;alert_id&#39; changed; constraints of &#39;alert_id&#39; changed; optional argument &#39;seller_watch_id&#39; added in de">
+<link rel="canonical" href="https://getotero.com/events/evt_20261216_0147/">
+<meta property="og:title" content="Otero MCP watch: Apiguru Amazon Data schema_change delete_watch">
+<meta property="og:description" content="Argument &#39;alert_id&#39; no longer required; type of &#39;alert_id&#39; changed; constraints of &#39;alert_id&#39; changed; optional argument &#39;seller_watch_id&#39; added in de">
+<meta property="og:url" content="https://getotero.com/events/evt_20261216_0147/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://getotero.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Otero MCP watch">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://getotero.com/og-image.png">
+<meta name="twitter:image:alt" content="Otero MCP watch">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; https://www.googletagmanager.com &#39;sha256-NZ0ZYUdkneMm1DGBsaYm9nKrmQgc7inR91lEzQN5A5o=&#39; &#39;sha256-qTwi4DemJudpE8en5511w0j7aOnpgGh2uoqiOO0Ynts=&#39;; connect-src &#39;self&#39; https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src &#39;self&#39; https://*.google-analytics.com https://www.googletagmanager.com; style-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; frame-ancestors &#39;none&#39;; form-action &#39;self&#39;">
+
+
+<link rel="alternate" type="application/rss+xml" title="Otero MCP watch" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Otero MCP watch" href="/feed.json">
+<link rel="preload" href="/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TBDVRRVXWW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TBDVRRVXWW');</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="site-header">
+<div class="site-header-inner">
+<a class="site-name" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 12L12 4H28V28H4Z" fill="currentColor"/><circle class="mark-hole" cx="13" cy="13" r="4"/></svg>Otero MCP watch</a>
+<nav aria-label="Primary">
+<a href="/feed/">Feed</a>
+<a href="/feed/security/">Flagged changes</a>
+<a href="/servers/">Servers</a>
+<a href="/methodology/">Methodology</a>
+<a href="/pricing/" data-ga="nav_pricing_click">Pricing</a>
+<a href="/feed.xml" data-ga="rss_click">RSS</a>
+<a href="/feed.json" data-ga="json_click">JSON</a>
+</nav>
+</div>
+</header>
+<main id="content">
+<h1>Apiguru Amazon Data schema_change delete_watch</h1>
+<p class="lede">Argument &#39;alert_id&#39; no longer required; type of &#39;alert_id&#39; changed; constraints of &#39;alert_id&#39; changed; optional argument &#39;seller_watch_id&#39; added in delete_watch (1 breaking, 3 non-breaking)</p>
+<p class="event-meta">Detected <time datetime="2026-12-16T13:41:54.408Z" title="2026-12-16T13:41:54.408Z">2026-12-16 13:41:54 UTC</time>. Severity: <span class="sev stamp-breaking">breaking</span>. </p>
+<p><a href="/servers/app-apiguru-amazon-data/">Apiguru Amazon Data</a></p>
+
+
+<h2>Before</h2><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;alert_id&quot;:{&quot;title&quot;:&quot;Alert Id&quot;,&quot;type&quot;:&quot;integer&quot;}},&quot;required&quot;:[&quot;alert_id&quot;],&quot;title&quot;:&quot;delete_watchArguments&quot;,&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;properties&quot;:{&quot;result&quot;:{&quot;title&quot;:&quot;Result&quot;,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;result&quot;],&quot;title&quot;:&quot;delete_watchOutput&quot;,&quot;type&quot;:&quot;object&quot;}}</pre>
+<h2>After</h2><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;alert_id&quot;:{&quot;anyOf&quot;:[{&quot;type&quot;:&quot;integer&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;default&quot;:null,&quot;title&quot;:&quot;Alert Id&quot;},&quot;seller_watch_id&quot;:{&quot;anyOf&quot;:[{&quot;type&quot;:&quot;integer&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;default&quot;:null,&quot;title&quot;:&quot;Seller Watch Id&quot;}},&quot;title&quot;:&quot;delete_watchArguments&quot;,&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;pr...</pre>
+<p>Excerpt. Full text is not published.</p>
+<p>Server version before: 1.1.73. After: 1.1.76.</p>
+
+<p>Source: <a href="https://mcp.apiguru.app/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://mcp.apiguru.app/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a>. <a href="/servers/app-apiguru-amazon-data/#evt_20261216_0147">Server history</a></p>
+
+</main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<p>Read-only monitor. We never call tools. <a href="/methodology/">Methodology and opt-out</a>. <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></p>
+</div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>

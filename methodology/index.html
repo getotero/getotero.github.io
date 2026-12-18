@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otero MCP watch: methodology and opt-out</title>
+<meta name="description" content="What Otero reads, what it never does, how servers were picked, and how to request removal.">
+<link rel="canonical" href="https://getotero.com/methodology/">
+<meta property="og:title" content="Otero MCP watch: methodology and opt-out">
+<meta property="og:description" content="What Otero reads, what it never does, how servers were picked, and how to request removal.">
+<meta property="og:url" content="https://getotero.com/methodology/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://getotero.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Otero MCP watch">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://getotero.com/og-image.png">
+<meta name="twitter:image:alt" content="Otero MCP watch">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; https://www.googletagmanager.com &#39;sha256-NZ0ZYUdkneMm1DGBsaYm9nKrmQgc7inR91lEzQN5A5o=&#39; &#39;sha256-qTwi4DemJudpE8en5511w0j7aOnpgGh2uoqiOO0Ynts=&#39;; connect-src &#39;self&#39; https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src &#39;self&#39; https://*.google-analytics.com https://www.googletagmanager.com; style-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; frame-ancestors &#39;none&#39;; form-action &#39;self&#39;">
+
+
+<link rel="alternate" type="application/rss+xml" title="Otero MCP watch" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Otero MCP watch" href="/feed.json">
+<link rel="preload" href="/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TBDVRRVXWW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TBDVRRVXWW');</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="site-header">
+<div class="site-header-inner">
+<a class="site-name" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 12L12 4H28V28H4Z" fill="currentColor"/><circle class="mark-hole" cx="13" cy="13" r="4"/></svg>Otero MCP watch</a>
+<nav aria-label="Primary">
+<a href="/feed/">Feed</a>
+<a href="/feed/security/">Flagged changes</a>
+<a href="/servers/">Servers</a>
+<a href="/methodology/">Methodology</a>
+<a href="/pricing/" data-ga="nav_pricing_click">Pricing</a>
+<a href="/feed.xml" data-ga="rss_click">RSS</a>
+<a href="/feed.json" data-ga="json_click">JSON</a>
+</nav>
+</div>
+</header>
+<main id="content">
+<h1>Methodology and opt-out</h1>
+<h2>What we read</h2>
+<p>From each server we read only its public tool list (the MCP tools/list method). The only messages we send are initialize, notifications/initialized and tools/list. We never call tools, read resources or send prompts.</p>
+<h2>How often</h2>
+<p>About once every 3 hours per server, with random timing. Downtime is reported after 3 failed checks in a row, so it shows up 6 to 9 hours after it starts.</p>
+<h2>How servers were picked</h2>
+<p>From the official MCP Registry: active, latest version, a streamable HTTP endpoint with no sign-in, no required header and no URL template. Ranked by repo stars (the GitHub count of the listed source repository, shared by every server from that repo), then a hand-picked list, then registry order. At most 2 servers from the same repo are watched; others from that repo are kept for later expansion. Each server passed a read-only check and its robots.txt was checked. We watch up to 200 servers.</p>
+<p>Watching 200 servers, the current limit, out of 727 candidates checked.</p>
+
+<p>Candidates checked but not selected, by reason:</p>
+<ul><li>Need sign-in: 299</li><li>Blocked by robots.txt or unreachable: 161</li><li>HTTP 4xx errors: 32</li><li>Held back by the limit of 2 servers per repo: 17</li><li>Excluded by terms of service: 17</li><li>Other failures: 1</li></ul>
+<h2>Change types</h2>
+<ul><li><code>tool_added</code>: a new tool name appeared (info)</li><li><code>tool_removed</code>: a tool name is gone (breaking)</li><li><code>schema_change</code>: the input or output schema changed; breaking if a required argument was added, an argument removed, a type changed, allowed values narrowed or a schema removed; non-breaking otherwise</li><li><code>description_change</code>: tool or argument description, title or annotations changed (notice)</li><li><code>downtime</code>: 3 failed checks in a row (breaking)</li><li><code>recovered</code>: first successful check after downtime (info)</li><li><code>auth_now_required</code>: a previously public server now asks for sign-in; we stop polling it (breaking)</li></ul>
+<h2>Suspicious wording flags</h2>
+<p>Suspicious wording flagged by pattern match. This is not a finding that the server is malicious.</p>
+<p>Pattern list version 1:</p>
+<ul><li><code>instruction_override</code>: Phrasing that tries to override instructions or hide actions from the user</li><li><code>hidden_tag</code>: HTML or pseudo tags used to hide or stress instructions, such as &lt;IMPORTANT&gt;</li><li><code>hidden_chars</code>: Zero-width, bidi-control or Unicode tag characters</li><li><code>base64_blob</code>: Long base64-like string (40 or more characters)</li><li><code>secret_path</code>: References to sensitive local paths or secrets</li><li><code>exfil_instruction</code>: Instructions to send data to another tool or a URL</li><li><code>new_url</code>: A URL that was not in the server&#39;s text before</li><li><code>length_growth</code>: Text grew more than 3x or by more than 1000 characters</li></ul>
+<h2>Excerpts</h2>
+<p>We show at most 300 characters of each changed field, as plain text, with a link to the source. Full text is not published. Links inside tool text are never made clickable. Hidden characters are shown as markers such as [U+200B].</p>
+<h2>Limits</h2>
+<p>We never say a server is safe or secure. "No change detected" means only that the tool list we read did not change. Limits per check: 20 s timeout, 2 MB response, 20 pages, 500 tools.</p>
+<h2>Removal and corrections</h2>
+<p>To remove your server or report a mistake, email <a href="mailto:oteroget@gmail.com">oteroget@gmail.com</a>. We remove servers promptly on request: polling stops, and the server and its history disappear from all pages and feeds. Event history is kept and not deleted on a schedule.</p>
+<p>Our crawler identifies itself as: <code>Otero MCP watch/0.1 (+https://getotero.com/methodology/; read-only tools/list monitor; opt-out: oteroget@gmail.com)</code></p>
+
+</main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<p>Read-only monitor. We never call tools. <a href="/methodology/">Methodology and opt-out</a>. <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></p>
+</div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,408 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otero MCP watch: Entity Enricher tool changes</title>
+<meta name="description" content="Tool changes, schema changes and downtime history for the Entity Enricher MCP server.">
+<link rel="canonical" href="https://getotero.com/servers/ai-entityenricher-enricher/">
+<meta property="og:title" content="Otero MCP watch: Entity Enricher tool changes">
+<meta property="og:description" content="Tool changes, schema changes and downtime history for the Entity Enricher MCP server.">
+<meta property="og:url" content="https://getotero.com/servers/ai-entityenricher-enricher/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://getotero.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Otero MCP watch">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://getotero.com/og-image.png">
+<meta name="twitter:image:alt" content="Otero MCP watch">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
+<link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+<link rel="manifest" href="/site.webmanifest">
+<meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39; https://www.googletagmanager.com &#39;sha256-NZ0ZYUdkneMm1DGBsaYm9nKrmQgc7inR91lEzQN5A5o=&#39; &#39;sha256-qTwi4DemJudpE8en5511w0j7aOnpgGh2uoqiOO0Ynts=&#39;; connect-src &#39;self&#39; https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com; img-src &#39;self&#39; https://*.google-analytics.com https://www.googletagmanager.com; style-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;none&#39;; frame-ancestors &#39;none&#39;; form-action &#39;self&#39;">
+
+
+<link rel="alternate" type="application/rss+xml" title="Otero MCP watch" href="/feed.xml">
+<link rel="alternate" type="application/feed+json" title="Otero MCP watch" href="/feed.json">
+<link rel="preload" href="/fonts/chivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/site.css">
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TBDVRRVXWW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TBDVRRVXWW');</script>
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="site-header">
+<div class="site-header-inner">
+<a class="site-name" href="/"><svg class="mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><path d="M4 12L12 4H28V28H4Z" fill="currentColor"/><circle class="mark-hole" cx="13" cy="13" r="4"/></svg>Otero MCP watch</a>
+<nav aria-label="Primary">
+<a href="/feed/">Feed</a>
+<a href="/feed/security/">Flagged changes</a>
+<a href="/servers/">Servers</a>
+<a href="/methodology/">Methodology</a>
+<a href="/pricing/" data-ga="nav_pricing_click">Pricing</a>
+<a href="/feed.xml" data-ga="rss_click">RSS</a>
+<a href="/feed.json" data-ga="json_click">JSON</a>
+</nav>
+</div>
+</header>
+<main id="content">
+<h1>Entity Enricher tool changes</h1>
+<p>Status: Up. Last checked: <time datetime="2026-12-18T21:49:28.394Z">2026-12-18 21:49:28 UTC</time>. Tools: 75.</p>
+<p>Source: <a href="https://entityenricher.ai/api/mcp/" rel="nofollow noopener" data-ga="outbound_source_click">https://entityenricher.ai/api/mcp/</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
+<p>Rank basis: repo stars: 0. Added 2026-12-12.</p>
+<h2>Current tools</h2>
+<ul class="tools"><li><code>ack_database_deltas</code></li><li><code>add_schema_property</code></li><li><code>add_semantic_concept</code></li><li><code>analyze_sample</code></li><li><code>analyze_schema</code></li><li><code>answer_job_question</code></li><li><code>answer_llm_request</code></li><li><code>ask_database</code></li><li><code>ask_support</code></li><li><code>assign_sync_host</code></li><li><code>cancel_job</code></li><li><code>classify_database_model</code></li><li><code>confirm_entity_write</code></li><li><code>confirm_support_action</code></li><li><code>create_benchmark_scenario</code></li><li><code>create_database_sync</code></li><li><code>create_schema_from_description</code></li><li><code>create_schema_from_documents</code></li><li><code>create_schema_from_sample</code></li><li><code>delete_attachment</code></li><li><code>delete_benchmark_scenario</code></li><li><code>delete_database_sync</code></li><li><code>delete_schema</code></li><li><code>delete_semantic_concepts</code></li><li><code>describe_database</code></li><li><code>enrich_entity</code></li><li><code>extend_schema</code></li><li><code>fetch_database_deltas</code></li><li><code>generate_sample</code></li><li><code>get_benchmark_result</code></li><li><code>get_benchmark_scenario</code></li><li><code>get_benchmark_scenario_results</code></li><li><code>get_database_setup_instructions</code></li><li><code>get_enum_candidates</code></li><li><code>get_job_status</code></li><li><code>get_record</code></li><li><code>get_schema</code></li><li><code>get_schema_part</code></li><li><code>get_semantic_concept</code></li><li><code>get_stats</code></li><li><code>get_support_conversation</code></li><li><code>import_semantic_concepts</code></li><li><code>link_schemas</code></li><li><code>list_benchmark_scenarios</code></li><li><code>list_database_syncs</code></li><li><code>list_entity_states</code></li><li><code>list_models</code></li><li><code>list_records</code></li><li><code>list_schemas</code></li><li><code>list_semantic_concepts</code></li><li><code>list_support_conversations</code></li><li><code>merge_records</code></li><li><code>merge_semantic_concepts</code></li><li><code>migrate_semantic_embeddings</code></li><li><code>move_schema_property</code></li><li><code>nest_schema_region</code></li><li><code>patch_schema</code></li><li><code>preview_entity_write</code></li><li><code>probe_semantic_concept</code></li><li><code>publish_schema</code></li><li><code>query_entities</code></li><li><code>resolve_unify_proposal</code></li><li><code>retry_expertises</code></li><li><code>run_benchmark</code></li><li><code>run_database_query</code></li><li><code>save_schema</code></li><li><code>set_benchmark_reference</code></li><li><code>start_batch_enrichment</code></li><li><code>sync_records_to_database</code></li><li><code>unlink_schema</code></li><li><code>update_benchmark_scenario</code></li><li><code>update_concept_alias</code></li><li><code>update_schema</code></li><li><code>update_schema_property</code></li><li><code>upload_attachment</code></li></ul>
+<h2>Event history</h2>
+
+<section id="evt_20261217_0080" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261217_0080/">Description text of preview_entity_write changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-17T21:52:51.656Z" title="2026-12-17T21:52:51.656Z">2026-12-17 21:52:51 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Preview an UPDATE, INSERT or DELETE in SQL with schema paths on a database sync&#39;s entities — nothing is written. `UPDATE &lt;Type&gt; SET path = value, … WHERE …` sets values of the entity&#39;s own row (a multilingual value per language: `name.fr = …`); a database key may be set (the entity is re-keyed in...</pre>
+<h4>After</h4><pre>Preview an UPDATE, INSERT or DELETE in SQL with schema paths on a database sync&#39;s entities — nothing is written. `UPDATE &lt;Type&gt; SET path = value, … WHERE …` sets values of the entity&#39;s own row (a multilingual value per language: `name.fr = …`); a database key may be set (the entity is re-keyed in...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261217_0079" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261217_0079/">Description text of describe_database changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-17T21:52:51.656Z" title="2026-12-17T21:52:51.656Z">2026-12-17 21:52:51 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>List the objects of the database a database sync writes to — tables, views, indexes, constraints, sequences, functions, procedures, triggers, types, extensions — with the columns of tables and views and the foreign keys. Tables the sync owns are annotated: for each column, the schema property it ...</pre>
+<h4>After</h4><pre>List the objects of the database a database sync writes to — tables, views, indexes, constraints, sequences, functions, procedures, triggers, types, extensions — with the columns of tables and views and the foreign keys. Tables the sync owns are annotated: for each column, the schema property it ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261217_0078" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261217_0078/">Description text of create_database_sync changed (input.state_mode.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-17T21:52:51.656Z" title="2026-12-17T21:52:51.656Z">2026-12-17 21:52:51 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>stored (default): entity state kept server-side, the merge base of every write. live: nothing kept — before each write the server reads the entity from the database through the ee-database client (1.8.0+, --queries read or write) and ships only what differs; without such a client, enrichments wai...</pre>
+<h4>After</h4><pre>stored (default): entity state kept server-side, the merge base of every write. live: nothing kept — before each write the server reads the entity from the database through the ee-database client (1.8.0+, not --app-access=off) and ships only what differs; without such a client, enrichments wait (...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0421" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0421/">Description text of update_schema_property changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T21:53:32.158Z" title="2026-12-16T21:53:32.158Z">2026-12-16 21:53:32 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Edit or remove one property by path without replacing the full schema. Requires editor; no LLM call. Only supplied fields change; null clears an entry in flags. Server validation rejects or normalizes invalid combinations and reports applied_repairs. Editing inside $defs affects every usage site....</pre>
+<h4>After</h4><pre>Edit or remove one property by path without replacing the full schema. Requires editor; no LLM call. Only supplied fields change; null clears an entry in flags. Server validation rejects or normalizes invalid combinations and reports applied_repairs. Editing inside $defs affects every usage site....</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0420" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0420/">Optional argument &#39;everywhere&#39; added in update_schema_property (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T21:53:32.158Z" title="2026-12-16T21:53:32.158Z">2026-12-16 21:53:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;description&quot;:{&quot;anyOf&quot;:[{&quot;type&quot;:&quot;string&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;default&quot;:null,&quot;title&quot;:&quot;Description&quot;},&quot;examples&quot;:{&quot;anyOf&quot;:[{&quot;items&quot;:{&quot;anyOf&quot;:[{&quot;type&quot;:&quot;string&quot;},{&quot;type&quot;:&quot;integer&quot;},{&quot;type&quot;:&quot;number&quot;},{&quot;type&quot;:&quot;boolean&quot;}]},&quot;type&quot;:&quot;array&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;default&quot;:null,&quot;title...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;description&quot;:{&quot;anyOf&quot;:[{&quot;type&quot;:&quot;string&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;default&quot;:null,&quot;title&quot;:&quot;Description&quot;},&quot;everywhere&quot;:{&quot;default&quot;:false,&quot;description&quot;:&quot;With remove: from the linked schemas too, which keep it by default.&quot;,&quot;title&quot;:&quot;Everywhere&quot;,&quot;type&quot;:&quot;boolean&quot;},&quot;examples&quot;:{&quot;anyO...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0419" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0419/">Description text of update_schema changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T21:53:32.158Z" title="2026-12-16T21:53:32.158Z">2026-12-16 21:53:32 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Edit a saved schema&#39;s metadata or replace its full schema_content without an LLM call. Requires editor. Only supplied values change. To change part of the document, prefer patch_schema, which takes only that part; for one property, update_schema_property, add_schema_property or move_schema_proper...</pre>
+<h4>After</h4><pre>Edit a saved schema&#39;s metadata or replace its full schema_content without an LLM call. Requires editor. Only supplied values change. To change part of the document, prefer patch_schema, which takes only that part; for one property, update_schema_property, add_schema_property or move_schema_proper...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0418" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0418/">Optional argument &#39;expected_content_hash&#39; added; optional argument &#39;remove_everywhere&#39; added in update_schema (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T21:53:32.158Z" title="2026-12-16T21:53:32.158Z">2026-12-16 21:53:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;ambiguity_check_enabled&quot;:{&quot;anyOf&quot;:[{&quot;type&quot;:&quot;boolean&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;default&quot;:null,&quot;description&quot;:&quot;Enable/disable the ambiguity check for this schema — the pass that flags properties whose name admits more than one meaning (gates analyze_schema and the generation ...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;ambiguity_check_enabled&quot;:{&quot;anyOf&quot;:[{&quot;type&quot;:&quot;boolean&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;default&quot;:null,&quot;description&quot;:&quot;Enable/disable the ambiguity check for this schema — the pass that flags properties whose name admits more than one meaning (gates analyze_schema and the generation ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0417" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0417/">Description text of publish_schema changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T21:53:32.158Z" title="2026-12-16T21:53:32.158Z">2026-12-16 21:53:32 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Publish a database-linked schema&#39;s working copy as the contract used by enrichment and replicas. A newly linked schema sends nothing until first publication; unlinked drafts cannot be published. Requires editor; no LLM call. Call validate_only=true to inspect the diff, blockers, warnings and per-...</pre>
+<h4>After</h4><pre>Publish a database-linked schema&#39;s working copy as the contract used by enrichment and replicas. A newly linked schema sends nothing until first publication; unlinked drafts cannot be published. Requires editor; no LLM call. Call validate_only=true to inspect the diff, blockers, warnings and per-...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0416" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0416/">Description text of delete_schema changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T21:53:32.158Z" title="2026-12-16T21:53:32.158Z">2026-12-16 21:53:32 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Soft-delete a saved schema by UUID. Requires editor; no LLM call. Restoration and permanent deletion are available in the web app, not through this tool. Returns the deletion outcome.</pre>
+<h4>After</h4><pre>Soft-delete a saved schema by UUID. Requires editor; no LLM call. Refused while a benchmark, a database sync or a linked schema uses it (unlink_schema). Restoration and permanent deletion are available in the web app, not through this tool. Returns the deletion outcome.</pre>
+
+</section><section id="evt_20261216_0415" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0415/">New tool unlink_schema added</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T21:53:32.158Z" title="2026-12-16T21:53:32.158Z">2026-12-16 21:53:32 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> Flags: version_unchanged.</p>
+
+
+
+<h4>After</h4><pre>Take a schema out of the schemas it is linked to, and off the database they feed. The others keep the stored state of the entities they have; the schema leaves with none and becomes a draft. Database tables and rows, and enrichment records, stay. Refused when the others would no longer have an en...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0414" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0414/">New tool link_schemas added</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T21:53:32.158Z" title="2026-12-16T21:53:32.158Z">2026-12-16 21:53:32 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> Flags: version_unchanged.</p>
+
+
+
+<h4>After</h4><pre>Link two saved schemas that have a root or shared entity in common, by name. What has the same name in both becomes one thing: edited in one, it changes in the other, and linked schemas feed one database. Link a schema to a database by linking it to a schema the database has. Requires editor, and...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0408" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0408/">Description text of create_schema_from_sample changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T18:02:44.577Z" title="2026-12-16T18:02:44.577Z">2026-12-16 18:02:44 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Generate and auto-save a schema from records, returning schema_id, schema content and record links. Supply entity_samples (or samples_csv), sample_record_id, or both; explicit samples override stored JSON while attachment inheritance is preserved. Two structures, chosen by keep_structure. Busines...</pre>
+<h4>After</h4><pre>Generate and auto-save a schema from records, returning schema_id, schema content and record links. Supply entity_samples (or samples_csv), sample_record_id, or both; explicit samples override stored JSON while attachment inheritance is preserved. Two structures, chosen by keep_structure. Busines...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0407" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0407/">Description text of create_schema_from_documents changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T18:02:44.577Z" title="2026-12-16T18:02:44.577Z">2026-12-16 18:02:44 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Generate and auto-save a schema directly from uploaded documents (PDF, image, office, text), with no sample step, returning schema_id, schema content and record links. The documents are read for the business they describe: which entities they are about, which fact belongs to which entity, how the...</pre>
+<h4>After</h4><pre>Generate and auto-save a schema directly from uploaded documents (PDF, image, office, text), with no sample step, returning schema_id, schema content and record links. The documents are read for the business they describe: which entities they are about, which fact belongs to which entity, how the...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0406" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0406/">Description text of create_schema_from_description changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T18:02:44.577Z" title="2026-12-16T18:02:44.577Z">2026-12-16 18:02:44 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Generate and auto-save a schema straight from a description of a subject, with no document and no sample step, returning schema_id, schema content and record links. The model proposes, from its own knowledge, the entities the subject involves and how they are linked; the job then pauses once on t...</pre>
+<h4>After</h4><pre>Generate and auto-save a schema straight from a description of a subject, with no document and no sample step, returning schema_id, schema content and record links. The model proposes, from its own knowledge, the entities the subject involves and how they are linked; the job then pauses on its qu...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0405" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0405/">New tool extend_schema added</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T18:02:44.577Z" title="2026-12-16T18:02:44.577Z">2026-12-16 18:02:44 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> Flags: version_unchanged.</p>
+
+
+
+<h4>After</h4><pre>Extend a saved schema with new entities and facts, keeping everything it holds. The job reads the schema&#39;s business model back from the schema — its entities, plus those an earlier generation or extension left out (unchecked) — and pauses on it as create_schema_from_documents does, with pause.ext...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0269" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0269/">Description text of update_schema changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Edit a saved schema&#39;s metadata or replace its full schema_content without an LLM call. Requires editor. Only supplied values change. For one property, prefer update_schema_property, add_schema_property or move_schema_property. Replacements must use GeneratedJsonSchema; unknown keywords are droppe...</pre>
+<h4>After</h4><pre>Edit a saved schema&#39;s metadata or replace its full schema_content without an LLM call. Requires editor. Only supplied values change. To change part of the document, prefer patch_schema, which takes only that part; for one property, update_schema_property, add_schema_property or move_schema_proper...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0268" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0268/">Description text of start_batch_enrichment changed (input.use_platform_models.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; no credits are consumed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read your own copies, whatev...</pre>
+<h4>After</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; only the plan&#39;s own-model commission is billed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0267" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0267/">Description text of save_schema changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Save a directly authored schema and return its ID and link. Mostly for a document that starts from a schema Entity Enricher generated — read with get_schema, revised, saved as a new schema or variant — or one the user already holds (an import). Not for creating a schema from scratch: to derive on...</pre>
+<h4>After</h4><pre>Save a directly authored schema and return its ID and link. Mostly for a document that starts from a schema Entity Enricher generated — read with get_schema, revised, saved as a new schema or variant — or one the user already holds (an import). Not for creating a schema from scratch: to derive on...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0266" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0266/">Description text of retry_expertises changed (description, input.languages.description, input.use_platform_models.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Retry only an existing record&#39;s failed expertise domains, then update its output and attempt the run&#39;s fusion/synchronization. Billed for retried work. Requires failed_expertises on that record (get_record); a surviving successful sibling is not retryable and returns no_failed_expertises. Supply ...</pre>
+<h4>After</h4><pre>Retry only an existing record&#39;s failed expertise domains, then update its output and attempt the run&#39;s fusion/synchronization. Billed for retried work. Requires failed_expertises on that record (get_record); a surviving successful sibling is not retryable and returns no_failed_expertises. Supply ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0265" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0265/">Description text of query_entities changed (description, input.max_rows.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Read the entities a database sync holds, in the schema&#39;s terms rather than the tables&#39;: `SELECT &lt;Type&gt; [(path, …)] [WHERE …] [ORDER BY path [DESC]] [LIMIT n] [OFFSET n]`, where a path is property names joined by dots. Crossing an embedded object reads its column; a reference joins the referenced ...</pre>
+<h4>After</h4><pre>Read the entities a database sync holds, in the schema&#39;s terms rather than the tables&#39;: `SELECT &lt;Type&gt; [(path, …)] [WHERE …] [ORDER BY path [DESC]] [LIMIT n] [OFFSET n]`, where a path is property names joined by dots. Crossing an embedded object reads its column; a reference joins the referenced ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0264" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0264/">Description text of preview_entity_write changed (description, input.text.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Preview an UPDATE, INSERT, DELETE or ENRICH in SQL with schema paths on a database sync&#39;s entities — nothing is written. `UPDATE &lt;Type&gt; SET path = value, … WHERE …` sets values of the entity&#39;s own row (a multilingual value per language: `name.fr = …`); a database key may be set (the entity is re-...</pre>
+<h4>After</h4><pre>Preview an UPDATE, INSERT or DELETE in SQL with schema paths on a database sync&#39;s entities — nothing is written. `UPDATE &lt;Type&gt; SET path = value, … WHERE …` sets values of the entity&#39;s own row (a multilingual value per language: `name.fr = …`); a database key may be set (the entity is re-keyed in...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0263" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0263/">Description text of nest_schema_region changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Materialize an entity region from get_schema&#39;s x-entityMap. Ordinary flat members (e.g. product_id, product_name on an order line) move into a new object named after the region, regions hanging from it move along (nest them in turn inside the new object), pairing facts stay on the host, and the m...</pre>
+<h4>After</h4><pre>Materialize an entity region from get_schema&#39;s x-entityMap. Ordinary flat members (e.g. product_id, product_name on an order line) move into a new object named after the region, regions hanging from it move along (nest them in turn inside the new object), pairing facts stay on the host, and the m...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0262" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0262/">Description text of merge_records changed (description, input.use_platform_models.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Fuse two or more records of the same entity into a new arbitration record. Without arbitration_model use voting, median and union rules; with an arbiter, conflicts may incur LLM cost. Returns output, conflicts, fusion metadata and a new record ID. The merged result can feed linked databases and o...</pre>
+<h4>After</h4><pre>Fuse two or more records of the same entity, one per model, into a new arbitration record; two records produced by the same model are refused (duplicate_model). Without arbitration_model use voting, median and union rules; with an arbiter, conflicts may incur LLM cost. Returns output, conflicts, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0261" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0261/">Description text of get_enum_candidates changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>List observed values outside each open enum&#39;s current vocabulary, with counts from recent enrichment records. No LLM call. Use the report to propose admitted members or rejected_values, or close a vocabulary only when it is exhaustive. This read does not edit the enum. An open enum allows other v...</pre>
+<h4>After</h4><pre>List observed values outside each open enum&#39;s current vocabulary, with counts from recent enrichment records. No LLM call. Use the report to propose admitted members or rejected_values, or close a vocabulary only when it is exhaustive. This read does not edit the enum. An open enum allows other v...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0260" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0260/">Description text of generate_sample changed (input.use_platform_models.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; no credits are consumed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read your own copies, whatev...</pre>
+<h4>After</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; only the plan&#39;s own-model commission is billed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0259" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0259/">Description text of fetch_database_deltas changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Read the next ordered window of SQL deltas and canonical payloads for a database sync. claim=false is replayable; claim=true leases the window for 120 seconds. Apply a claimed window transactionally, including schema deltas, before ack_database_deltas. Each delta&#39;s sql is one executable batch in ...</pre>
+<h4>After</h4><pre>Read the next ordered window of SQL deltas for a database sync. Requires editor. claim=false is replayable; claim=true leases the window for 120 seconds. Apply a claimed window transactionally, including schema deltas, before ack_database_deltas. Each delta&#39;s sql is one executable batch in the re...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0258" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0258/">Description text of enrich_entity changed (input.use_platform_models.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; no credits are consumed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read your own copies, whatev...</pre>
+<h4>After</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; only the plan&#39;s own-model commission is billed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0257" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0257/">Description text of create_schema_from_sample changed (input.use_platform_models.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; no credits are consumed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read your own copies, whatev...</pre>
+<h4>After</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; only the plan&#39;s own-model commission is billed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0256" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0256/">Optional argument &#39;detect_multilingual&#39; added in create_schema_from_sample (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;attachment_ids&quot;:{&quot;anyOf&quot;:[{&quot;items&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;type&quot;:&quot;array&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;default&quot;:null,&quot;description&quot;:&quot;UUIDs used as source context and persisted for regeneration. With sample_record_id, omit to inherit its linked attachments; pass [] to deliberately us...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;attachment_ids&quot;:{&quot;anyOf&quot;:[{&quot;items&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;type&quot;:&quot;array&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;default&quot;:null,&quot;description&quot;:&quot;UUIDs used as source context and persisted for regeneration. With sample_record_id, omit to inherit its linked attachments; pass [] to deliberately us...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0255" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0255/">Description text of create_schema_from_documents changed (input.use_platform_models.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; no credits are consumed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read your own copies, whatev...</pre>
+<h4>After</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; only the plan&#39;s own-model commission is billed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0254" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0254/">Optional argument &#39;detect_multilingual&#39; added; optional argument &#39;enable_web_search&#39; added in create_schema_from_documents (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;attachment_ids&quot;:{&quot;description&quot;:&quot;UUIDs of the uploaded documents to read (upload_attachment).&quot;,&quot;items&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;minItems&quot;:1,&quot;title&quot;:&quot;Attachment Ids&quot;,&quot;type&quot;:&quot;array&quot;},&quot;generate_semantic_ids&quot;:{&quot;default&quot;:false,&quot;description&quot;:&quot;Add a semantic ID to the root and to...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;attachment_ids&quot;:{&quot;description&quot;:&quot;UUIDs of the uploaded documents to read (upload_attachment).&quot;,&quot;items&quot;:{&quot;type&quot;:&quot;string&quot;},&quot;minItems&quot;:1,&quot;title&quot;:&quot;Attachment Ids&quot;,&quot;type&quot;:&quot;array&quot;},&quot;detect_multilingual&quot;:{&quot;default&quot;:true,&quot;description&quot;:&quot;true (default): text whose value change...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0253" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0253/">Description text of create_database_sync changed (input.use_platform_models.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>By default (false) the registration&#39;s classification pass runs on YOUR model: its calls come back as pending requests on classification_job_id, to answer with answer_llm_request; no credits are consumed. true runs it on the platform (billed). Protocol: enricher://docs/llm-delegation.</pre>
+<h4>After</h4><pre>By default (false) the registration&#39;s classification pass runs on YOUR model: its calls come back as pending requests on classification_job_id, to answer with answer_llm_request; only the plan&#39;s own-model commission is billed. true runs it on the platform (billed at the platform price). Protocol:...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0252" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0252/">Description text of confirm_entity_write changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Apply a write previewed with preview_entity_write. Each entity is written through the entity layer (admission gate, entity state, deltas to the database) unless it changed since the preview (`conflict`: preview again). pin=true pins the values it sets, so every later enrichment keeps them; by def...</pre>
+<h4>After</h4><pre>Apply a write previewed with preview_entity_write. Each entity is written through the entity layer (admission gate, entity state, deltas to the database) unless it changed since the preview (`conflict`: preview again). pin=true pins the values it sets, so every later enrichment keeps them; by def...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0251" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0251/">Description text of classify_database_model changed (input.use_platform_models.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; no credits are consumed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read your own copies, whatev...</pre>
+<h4>After</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; only the plan&#39;s own-model commission is billed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0250" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261216_0250/">Description text of ask_support changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: secret_path.</p>
+<h4>Before</h4><pre>Ask Entity Enricher&#39;s product-support assistant a question about the application itself: how a feature, a tool or a setting works, what an error_code, a limit, a status or a warning means, why a result or a schema looks the way it does, which plan a feature needs. Use it when the guides (enricher...</pre>
+<h4>After</h4><pre>Ask Entity Enricher&#39;s product-support assistant a question about the application itself: how a feature, a tool or a setting works, what an error_code, a limit, a status or a warning means, why a result or a schema looks the way it does, which plan a feature needs. Use it when the guides (enricher...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0249" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0249/">Description text of ask_database changed (input.use_platform_models.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; no credits are consumed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read your own copies, whatev...</pre>
+<h4>After</h4><pre>false (default): every LLM call of this job runs on YOUR model — the job parks each call as a pending request you answer with answer_llm_request; only the plan&#39;s own-model commission is billed. Attachments are no reason to leave this default: the requests name the files you uploaded and you read ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0248" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0248/">Description text of answer_llm_request changed (description, input.model.description, input.response.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Submit the result of one pending model call of a delegated job: a job the user started on the client&#39;s own model (every start tool&#39;s default unless use_platform_models=true or an explicit platform model), so no platform model is called and no credits are spent. The request is under get_job_status...</pre>
+<h4>After</h4><pre>Submit the result of one pending model call of a delegated job: a job the user started on the client&#39;s own model (every start tool&#39;s default unless use_platform_models=true or an explicit platform model), so no platform model is called. The call is billed like one on the organization&#39;s own provid...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0247" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0247/">Description text of ack_database_deltas changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Acknowledge every delta through up_to_id after successful application, releasing its lease. Acknowledgement can permanently purge delivered deltas and entity state according to registration options; never acknowledge unapplied or failed work. Returns acknowledged and purged counts. No LLM call. A...</pre>
+<h4>After</h4><pre>Acknowledge every delta through up_to_id after successful application, releasing its lease. Requires editor. Acknowledgement can permanently purge delivered deltas and entity state according to registration options; never acknowledge unapplied or failed work. Returns acknowledged and purged count...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0246" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0246/">Tool revert_benchmark_reference_updates removed</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Undo automatic edits a scoring pass made to a scenario&#39;s reference. Every scoring pass folds what the scored models showed the reference should be (a candidate the judge found better, a rule the samples prove, a value the reference lacked) and writes it into the reference — an edit a pass already...</pre>
+
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0245" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0245/">New tool patch_schema added</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> Flags: version_unchanged.</p>
+
+
+
+<h4>After</h4><pre>Change part of a saved schema by sending only that part: a JSON Merge Patch (RFC 7396) merged into the working copy&#39;s schema_content. An object merges key by key, null removes a key, any other value — a list included — replaces the stored one. A longer enum list is therefore sent whole, and nothi...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0244" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0244/">New tool create_schema_from_description added</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> Flags: version_unchanged.</p>
+
+
+
+<h4>After</h4><pre>Generate and auto-save a schema straight from a description of a subject, with no document and no sample step, returning schema_id, schema content and record links. The model proposes, from its own knowledge, the entities the subject involves and how they are linked; the job then pauses once on t...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0243" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261216_0243/">New tool confirm_support_action added</a></h3>
+<p class="event-meta"><time datetime="2026-12-16T14:20:05.218Z" title="2026-12-16T14:20:05.218Z">2026-12-16 14:20:05 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> Flags: version_unchanged.</p>
+
+
+
+<h4>After</h4><pre>Give the user&#39;s decision on a change the product-support assistant proposed. When the organization lets the assistant act on its data (Settings › Organization, Support access to data), the assistant reads freely but every change waits for the user: ask_support then returns pending_action (the too...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section>
+
+</main>
+<footer class="site-footer">
+<div class="site-footer-inner">
+<p>Read-only monitor. We never call tools. <a href="/methodology/">Methodology and opt-out</a>. <a href="/terms/">Terms</a> · <a href="/privacy/">Privacy</a></p>
+</div>
+</footer>
+<script src="/site.js" defer></script>
+</body>
+</html>
