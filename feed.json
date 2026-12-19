@@ -6,6 +6,399 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261219_0067",
+   "url": "https://getotero.com/events/evt_20261219_0067/",
+   "title": "Liquid Agent: description_change: malware_scan_repo",
+   "date_published": "2026-12-19T18:54:51.233Z",
+   "content_text": "Description text of malware_scan_repo changed (description)\nBefore: PAID over x402 inside this tool call ($0.05 USDC on Base or Arc): static PolinRider / Contagious Interview malware scan for a public GitHub repo (working tree + history) before cloning it for use. Public repos only — no tokens, no private repos, nothing stored. Call once without payment to get th...\nAfter: PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a public GitHub repo (working tree + history) before cloning it for use. Public repos only — no tokens, no private repos, nothing stored. Call once without payment ...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0067",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "malware_scan_repo",
+    "detected_at": "2026-12-19T18:54:51.233Z",
+    "summary": "Description text of malware_scan_repo changed (description)",
+    "before_excerpt": "PAID over x402 inside this tool call ($0.05 USDC on Base or Arc): static PolinRider / Contagious Interview malware scan for a public GitHub repo (working tree + history) before cloning it for use. Public repos only — no tokens, no private repos, nothing stored. Call once without payment to get th...",
+    "after_excerpt": "PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a public GitHub repo (working tree + history) before cloning it for use. Public repos only — no tokens, no private repos, nothing stored. Call once without payment ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.13.0",
+    "server_version_after": "1.13.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0066",
+   "url": "https://getotero.com/events/evt_20261219_0066/",
+   "title": "Liquid Agent: description_change: malware_scan_batch",
+   "date_published": "2026-12-19T18:54:51.233Z",
+   "content_text": "Description text of malware_scan_batch changed (description)\nBefore: PAID over x402 inside this tool call ($0.05 USDC on Base or Arc): static PolinRider / Contagious Interview malware scan for up to 100 files (2 MB each, 10 MB total) in one call, one verdict for the folder. Static only — files are never executed, scanned in memory, never stored. Call once without ...\nAfter: PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for up to 100 files (2 MB each, 10 MB total) in one call, one verdict for the folder. Static only — files are never executed, scanned in memory, never stored. Call once...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0066",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "malware_scan_batch",
+    "detected_at": "2026-12-19T18:54:51.233Z",
+    "summary": "Description text of malware_scan_batch changed (description)",
+    "before_excerpt": "PAID over x402 inside this tool call ($0.05 USDC on Base or Arc): static PolinRider / Contagious Interview malware scan for up to 100 files (2 MB each, 10 MB total) in one call, one verdict for the folder. Static only — files are never executed, scanned in memory, never stored. Call once without ...",
+    "after_excerpt": "PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for up to 100 files (2 MB each, 10 MB total) in one call, one verdict for the folder. Static only — files are never executed, scanned in memory, never stored. Call once...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.13.0",
+    "server_version_after": "1.13.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0065",
+   "url": "https://getotero.com/events/evt_20261219_0065/",
+   "title": "Liquid Agent: description_change: malware_scan",
+   "date_published": "2026-12-19T18:54:51.233Z",
+   "content_text": "Description text of malware_scan changed (description)\nBefore: PAID over x402 inside this tool call ($0.05 USDC on Base or Arc): static PolinRider / Contagious Interview malware scan for a file's text before installing, building, or running it. Returns verdict clean/suspicious/dangerous, a 0-100 score, action allow/review/block, summary, top findings and fac...\nAfter: PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a file's text before installing, building, or running it. Returns verdict clean/suspicious/dangerous, a 0-100 score, action allow/review/block, summary, top finding...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0065",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "malware_scan",
+    "detected_at": "2026-12-19T18:54:51.233Z",
+    "summary": "Description text of malware_scan changed (description)",
+    "before_excerpt": "PAID over x402 inside this tool call ($0.05 USDC on Base or Arc): static PolinRider / Contagious Interview malware scan for a file's text before installing, building, or running it. Returns verdict clean/suspicious/dangerous, a 0-100 score, action allow/review/block, summary, top findings and fac...",
+    "after_excerpt": "PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a file's text before installing, building, or running it. Returns verdict clean/suspicious/dangerous, a 0-100 score, action allow/review/block, summary, top finding...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.13.0",
+    "server_version_after": "1.13.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0064",
+   "url": "https://getotero.com/events/evt_20261219_0064/",
+   "title": "Liquid Agent: description_change: link_check",
+   "date_published": "2026-12-19T18:54:51.233Z",
+   "content_text": "Description text of link_check changed (description)\nBefore: Phishing, typosquat, scam — is this link safe to click? PAID over x402 inside this tool call (quick $0.01, full $0.05 USDC on Base or Arc): check a URL before you click it. Returns a fixed-schema security assessment — verdict (safe / suspicious / dangerous / unknown), score 0-100, action (allow /...\nAfter: Phishing, typosquat, scam — is this link safe to click? PAID over x402 inside this tool call (quick $0.01, full $0.05 USDC on Base, Polygon or Arc): check a URL before you click it. Returns a fixed-schema security assessment — verdict (safe / suspicious / dangerous / unknown), score 0-100, action...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0064",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "link_check",
+    "detected_at": "2026-12-19T18:54:51.233Z",
+    "summary": "Description text of link_check changed (description)",
+    "before_excerpt": "Phishing, typosquat, scam — is this link safe to click? PAID over x402 inside this tool call (quick $0.01, full $0.05 USDC on Base or Arc): check a URL before you click it. Returns a fixed-schema security assessment — verdict (safe / suspicious / dangerous / unknown), score 0-100, action (allow /...",
+    "after_excerpt": "Phishing, typosquat, scam — is this link safe to click? PAID over x402 inside this tool call (quick $0.01, full $0.05 USDC on Base, Polygon or Arc): check a URL before you click it. Returns a fixed-schema security assessment — verdict (safe / suspicious / dangerous / unknown), score 0-100, action...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.13.0",
+    "server_version_after": "1.13.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0063",
+   "url": "https://getotero.com/events/evt_20261219_0063/",
+   "title": "Liquid Agent: description_change: leads_tech",
+   "date_published": "2026-12-19T18:54:51.233Z",
+   "content_text": "Description text of leads_tech changed (description)\nBefore: PAID over x402 inside this tool call ($0.005 USDC on Base or Arc per lookup that finds a verified site; no match, no charge): give a website or a US phone number and get the site platform (WordPress, Wix, Squarespace, Shopify...), online booking tool (Square Appointments, Vagaro, Calendly, Zocdoc...\nAfter: PAID over x402 inside this tool call ($0.005 USDC on Base, Polygon or Arc per lookup that finds a verified site; no match, no charge): give a website or a US phone number and get the site platform (WordPress, Wix, Squarespace, Shopify...), online booking tool (Square Appointments, Vagaro, Calendl...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0063",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "leads_tech",
+    "detected_at": "2026-12-19T18:54:51.233Z",
+    "summary": "Description text of leads_tech changed (description)",
+    "before_excerpt": "PAID over x402 inside this tool call ($0.005 USDC on Base or Arc per lookup that finds a verified site; no match, no charge): give a website or a US phone number and get the site platform (WordPress, Wix, Squarespace, Shopify...), online booking tool (Square Appointments, Vagaro, Calendly, Zocdoc...",
+    "after_excerpt": "PAID over x402 inside this tool call ($0.005 USDC on Base, Polygon or Arc per lookup that finds a verified site; no match, no charge): give a website or a US phone number and get the site platform (WordPress, Wix, Squarespace, Shopify...), online booking tool (Square Appointments, Vagaro, Calendl...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.13.0",
+    "server_version_after": "1.13.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0062",
+   "url": "https://getotero.com/events/evt_20261219_0062/",
+   "title": "Liquid Agent: description_change: leads_search",
+   "date_published": "2026-12-19T18:54:51.233Z",
+   "content_text": "Description text of leads_search changed (description)\nBefore: PAID over x402 inside this tool call (USDC on Base or Arc, $0.03 per lead returned, flat, with or without an email; default 3 leads = $0.09; set sample=true for 3 free leads first; the PaymentRequired quotes the exact total; no leads, no charge): local businesses by category and place with a grad...\nAfter: PAID over x402 inside this tool call (USDC on Base, Polygon or Arc, $0.03 per lead returned, flat, with or without an email; default 3 leads = $0.09; set sample=true for 3 free leads first; the PaymentRequired quotes the exact total; no leads, no charge): local businesses by category and place wi...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0062",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "leads_search",
+    "detected_at": "2026-12-19T18:54:51.233Z",
+    "summary": "Description text of leads_search changed (description)",
+    "before_excerpt": "PAID over x402 inside this tool call (USDC on Base or Arc, $0.03 per lead returned, flat, with or without an email; default 3 leads = $0.09; set sample=true for 3 free leads first; the PaymentRequired quotes the exact total; no leads, no charge): local businesses by category and place with a grad...",
+    "after_excerpt": "PAID over x402 inside this tool call (USDC on Base, Polygon or Arc, $0.03 per lead returned, flat, with or without an email; default 3 leads = $0.09; set sample=true for 3 free leads first; the PaymentRequired quotes the exact total; no leads, no charge): local businesses by category and place wi...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.13.0",
+    "server_version_after": "1.13.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0061",
+   "url": "https://getotero.com/events/evt_20261219_0061/",
+   "title": "Liquid Agent: description_change: leads_lookup",
+   "date_published": "2026-12-19T18:54:51.233Z",
+   "content_text": "Description text of leads_lookup changed (description)\nBefore: PAID over x402 inside this tool call ($0.01 USDC on Base or Arc per lookup that finds a business; no match, no charge): give a US phone number or a website and get the local business behind it: name, address, category, the best email graded A/B/C, a contact name when the email shows one, socials ...\nAfter: PAID over x402 inside this tool call ($0.01 USDC on Base, Polygon or Arc per lookup that finds a business; no match, no charge): give a US phone number or a website and get the local business behind it: name, address, category, the best email graded A/B/C, a contact name when the email shows one,...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0061",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "leads_lookup",
+    "detected_at": "2026-12-19T18:54:51.233Z",
+    "summary": "Description text of leads_lookup changed (description)",
+    "before_excerpt": "PAID over x402 inside this tool call ($0.01 USDC on Base or Arc per lookup that finds a business; no match, no charge): give a US phone number or a website and get the local business behind it: name, address, category, the best email graded A/B/C, a contact name when the email shows one, socials ...",
+    "after_excerpt": "PAID over x402 inside this tool call ($0.01 USDC on Base, Polygon or Arc per lookup that finds a business; no match, no charge): give a US phone number or a website and get the local business behind it: name, address, category, the best email graded A/B/C, a contact name when the email shows one,...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.13.0",
+    "server_version_after": "1.13.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0060",
+   "url": "https://getotero.com/events/evt_20261219_0060/",
+   "title": "DABYTE AI Visibility Index: description_change: list_tracked_brands",
+   "date_published": "2026-12-19T18:54:41.572Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of list_tracked_brands changed (description)\nBefore: The names and slugs of every brand in the DABYTE index — a lookup table, nothing else. No scores, no ranks.\n\nUse it for two things: to turn a brand name into the slug get_brand_visibility needs, and to answer whether a brand is tracked at all.\n\nDo NOT use it when you want figures — get_visibility...\nAfter: The names and slugs of every brand in the DABYTE index — a lookup table, nothing else. No scores, no ranks.\n\nUse it for two things: to turn a brand name into the slug get_brand_visibility needs, and to answer whether a brand is tracked at all.\n\nDo NOT use it when you want figures — get_visibility...\nSource: https://dabyte.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0060",
+    "server_slug": "ai-dabyte-visibility-index",
+    "server_name": "DABYTE AI Visibility Index",
+    "server_url": "https://dabyte.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dabyte%2Fvisibility-index",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "list_tracked_brands",
+    "detected_at": "2026-12-19T18:54:41.572Z",
+    "summary": "Description text of list_tracked_brands changed (description)",
+    "before_excerpt": "The names and slugs of every brand in the DABYTE index — a lookup table, nothing else. No scores, no ranks.\n\nUse it for two things: to turn a brand name into the slug get_brand_visibility needs, and to answer whether a brand is tracked at all.\n\nDo NOT use it when you want figures — get_visibility...",
+    "after_excerpt": "The names and slugs of every brand in the DABYTE index — a lookup table, nothing else. No scores, no ranks.\n\nUse it for two things: to turn a brand name into the slug get_brand_visibility needs, and to answer whether a brand is tracked at all.\n\nDo NOT use it when you want figures — get_visibility...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "new_url"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261219_0059",
+   "url": "https://getotero.com/events/evt_20261219_0059/",
+   "title": "DABYTE AI Visibility Index: description_change: get_visibility_index",
+   "date_published": "2026-12-19T18:54:41.572Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of get_visibility_index changed (description)\nBefore: The whole current release in one call: every tracked brand in Russian B2B SaaS, Cloud & AI (российские B2B SaaS, облака и ИИ-сервисы РФ) with its rank, share of answer overall and per engine, commercial intent and quadrant. Share of answer is the percentage of a fixed panel of category buyer prom...\nAfter: The whole current release in one call: every tracked brand in Russian B2B SaaS, Cloud & AI (российские B2B SaaS, облака и ИИ-сервисы РФ) with its rank, share of answer overall and per engine, commercial intent and quadrant. Share of answer is the percentage of a fixed panel of category buyer prom...\nSource: https://dabyte.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0059",
+    "server_slug": "ai-dabyte-visibility-index",
+    "server_name": "DABYTE AI Visibility Index",
+    "server_url": "https://dabyte.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dabyte%2Fvisibility-index",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_visibility_index",
+    "detected_at": "2026-12-19T18:54:41.572Z",
+    "summary": "Description text of get_visibility_index changed (description)",
+    "before_excerpt": "The whole current release in one call: every tracked brand in Russian B2B SaaS, Cloud & AI (российские B2B SaaS, облака и ИИ-сервисы РФ) with its rank, share of answer overall and per engine, commercial intent and quadrant. Share of answer is the percentage of a fixed panel of category buyer prom...",
+    "after_excerpt": "The whole current release in one call: every tracked brand in Russian B2B SaaS, Cloud & AI (российские B2B SaaS, облака и ИИ-сервисы РФ) with its rank, share of answer overall and per engine, commercial intent and quadrant. Share of answer is the percentage of a fixed panel of category buyer prom...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "new_url"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261219_0058",
+   "url": "https://getotero.com/events/evt_20261219_0058/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: list_restatements",
+   "date_published": "2026-12-19T18:54:16.290Z",
+   "content_text": "Description text of list_restatements changed (description)\nBefore: Figures a later SEC filing changed from what was first reported. Each event has the original and restated value, the change, both accessions, an importance tier and `disclosure_class`: `non_reliance` (an 8-K Item 4.02), `amended` (a 10-K/A or 10-Q/A) or `undisclosed` (changed inside a routine fil...\nAfter: Figures a later SEC filing changed from what was first reported. Each event has the original and restated value, the change, both accessions, an importance tier and `disclosure_class`: `non_reliance` (an 8-K Item 4.02), `amended` (a 10-K/A or 10-Q/A) or `undisclosed` (changed inside a routine fil...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0058",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "list_restatements",
+    "detected_at": "2026-12-19T18:54:16.290Z",
+    "summary": "Description text of list_restatements changed (description)",
+    "before_excerpt": "Figures a later SEC filing changed from what was first reported. Each event has the original and restated value, the change, both accessions, an importance tier and `disclosure_class`: `non_reliance` (an 8-K Item 4.02), `amended` (a 10-K/A or 10-Q/A) or `undisclosed` (changed inside a routine fil...",
+    "after_excerpt": "Figures a later SEC filing changed from what was first reported. Each event has the original and restated value, the change, both accessions, an importance tier and `disclosure_class`: `non_reliance` (an 8-K Item 4.02), `amended` (a 10-K/A or 10-Q/A) or `undisclosed` (changed inside a routine fil...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.55.0",
+    "server_version_after": "3.55.3",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0057",
+   "url": "https://getotero.com/events/evt_20261219_0057/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: list_restatements",
+   "date_published": "2026-12-19T18:54:16.290Z",
+   "content_text": "Optional argument 'events[].current_display' added; optional argument 'events[].current_fact_id' added; optional argument 'events[].current_fact_ref' added; optional argument 'events[].first_display' added; and 2 more in list_restatements (0 breaking, 6 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"amendments_only\":{\"description\":\"Only restatements that arrived in an AMENDED filing (10-K/A, 10-Q/A) — the company formally telling the SEC it got a number wrong. The sharpest cut...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"amendments_only\":{\"description\":\"Only restatements that arrived in an AMENDED filing (10-K/A, 10-Q/A) — the company formally telling the SEC it got a number wrong. The sharpest cut...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0057",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "list_restatements",
+    "detected_at": "2026-12-19T18:54:16.290Z",
+    "summary": "Optional argument 'events[].current_display' added; optional argument 'events[].current_fact_id' added; optional argument 'events[].current_fact_ref' added; optional argument 'events[].first_display' added; and 2 more in list_restatements (0 breaking, 6 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"amendments_only\":{\"description\":\"Only restatements that arrived in an AMENDED filing (10-K/A, 10-Q/A) — the company formally telling the SEC it got a number wrong. The sharpest cut...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"amendments_only\":{\"description\":\"Only restatements that arrived in an AMENDED filing (10-K/A, 10-Q/A) — the company formally telling the SEC it got a number wrong. The sharpest cut...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.55.0",
+    "server_version_after": "3.55.3",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261219_0056",
    "url": "https://getotero.com/events/evt_20261219_0056/",
    "title": "DABYTE AI Visibility Index: description_change: list_tracked_brands",
@@ -3098,389 +3491,6 @@
     "summary": "Optional argument 'arrival_delay_min' added; optional argument 'date' added; optional argument 'next_date' added; optional argument 'passport' added; and 1 more in flight_punctuality (0 breaking, 5 non-breaking)",
     "before_excerpt": "{\"inputSchema\":{\"properties\":{\"connection_min\":{\"description\":\"Minutes between this flight's scheduled arrival and the next flight's departure.\",\"maximum\":1440,\"minimum\":10,\"type\":\"integer\"},\"destination\":{\"description\":\"Arrival city or airport code — for the most punctual flights of a route.\",\"m...",
     "after_excerpt": "{\"inputSchema\":{\"properties\":{\"arrival_delay_min\":{\"description\":\"Expected arrival delay of the first flight in minutes, for a «what if it is late» estimate. Optional.\",\"maximum\":1440,\"minimum\":0,\"type\":\"integer\"},\"connection_min\":{\"description\":\"Minutes between this flight's scheduled arrival an...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0133",
-   "url": "https://getotero.com/events/evt_20261218_0133/",
-   "title": "FoxAway: description_change: explore_destinations",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Description text of explore_destinations changed (description)\nBefore: Use this when the user has no destination yet: where to fly cheaply from a city (300+ departure cities), cheapest first, by period, budget, region, country, theme (sea, warm, visa_free, weekend) or N nights — also loose wishes: «удиви меня», «куда сбежать от зимы», «I have $300 and a week». visa_...\nAfter: Use when the traveler knows where they start but not where to go. The budget is for flights per person; a budget including accommodation is a different request (ask, then calculate_trip for chosen places). From 300+ cities, cheapest first, by period, budget, region, country, theme (sea, warm, vis...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0133",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "explore_destinations",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Description text of explore_destinations changed (description)",
-    "before_excerpt": "Use this when the user has no destination yet: where to fly cheaply from a city (300+ departure cities), cheapest first, by period, budget, region, country, theme (sea, warm, visa_free, weekend) or N nights — also loose wishes: «удиви меня», «куда сбежать от зимы», «I have $300 and a week». visa_...",
-    "after_excerpt": "Use when the traveler knows where they start but not where to go. The budget is for flights per person; a budget including accommodation is a different request (ask, then calculate_trip for chosen places). From 300+ cities, cheapest first, by period, budget, region, country, theme (sea, warm, vis...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0132",
-   "url": "https://getotero.com/events/evt_20261218_0132/",
-   "title": "FoxAway: description_change: delay_compensation",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Description text of delay_compensation changed (input.delay_hours.description, input.notice_days.description)\nBefore: Arrival delay in hours, if known.\nAfter: Arrival delay at the final destination in hours, if known. Leave out if the user did not say: the answer then asks.\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0132",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "delay_compensation",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Description text of delay_compensation changed (input.delay_hours.description, input.notice_days.description)",
-    "before_excerpt": "Arrival delay in hours, if known.",
-    "after_excerpt": "Arrival delay at the final destination in hours, if known. Leave out if the user did not say: the answer then asks.",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0131",
-   "url": "https://getotero.com/events/evt_20261218_0131/",
-   "title": "FoxAway: schema_change: delay_compensation",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Optional argument 'replacement_offered' added in delay_compensation (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"airline\":{\"description\":\"Airline IATA code, e.g. «SU», «LH». Optional: taken from the flight number.\",\"maxLength\":3,\"type\":\"string\"},\"cancelled\":{\"description\":\"The flight was cancelled.\",\"type\":\"boolean\"},\"date\":{\"description\":\"Scheduled departure date YYYY-MM-DD (...\nAfter: {\"inputSchema\":{\"properties\":{\"airline\":{\"description\":\"Airline IATA code, e.g. «SU», «LH». Optional: taken from the flight number.\",\"maxLength\":3,\"type\":\"string\"},\"cancelled\":{\"description\":\"The flight was cancelled.\",\"type\":\"boolean\"},\"date\":{\"description\":\"Scheduled departure date YYYY-MM-DD (...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0131",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "delay_compensation",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Optional argument 'replacement_offered' added in delay_compensation (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"airline\":{\"description\":\"Airline IATA code, e.g. «SU», «LH». Optional: taken from the flight number.\",\"maxLength\":3,\"type\":\"string\"},\"cancelled\":{\"description\":\"The flight was cancelled.\",\"type\":\"boolean\"},\"date\":{\"description\":\"Scheduled departure date YYYY-MM-DD (...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"airline\":{\"description\":\"Airline IATA code, e.g. «SU», «LH». Optional: taken from the flight number.\",\"maxLength\":3,\"type\":\"string\"},\"cancelled\":{\"description\":\"The flight was cancelled.\",\"type\":\"boolean\"},\"date\":{\"description\":\"Scheduled departure date YYYY-MM-DD (...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0130",
-   "url": "https://getotero.com/events/evt_20261218_0130/",
-   "title": "FoxAway: description_change: calculate_trip",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Description text of calculate_trip changed (description)\nBefore: Use this when the user asks what a whole trip costs, not just the flight: «сколько стоит поездка в Стамбул на неделю вдвоем», «бюджет поездки в Сочи с 10 по 17 марта», «how much is a week in Bangkok with flights and hotel». Takes a route, departure date, return date or number of nights, traveller...\nAfter: Use for a selected destination and travel party. Show what the estimate includes, what is missing and whether the requested dates and budget are met. For airfare alone, use find_cheap_flights. («сколько стоит поездка в Стамбул на неделю вдвоем», «how much is a week in Bangkok with flights and hot...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0130",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "calculate_trip",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Description text of calculate_trip changed (description)",
-    "before_excerpt": "Use this when the user asks what a whole trip costs, not just the flight: «сколько стоит поездка в Стамбул на неделю вдвоем», «бюджет поездки в Сочи с 10 по 17 марта», «how much is a week in Bangkok with flights and hotel». Takes a route, departure date, return date or number of nights, traveller...",
-    "after_excerpt": "Use for a selected destination and travel party. Show what the estimate includes, what is missing and whether the requested dates and budget are met. For airfare alone, use find_cheap_flights. («сколько стоит поездка в Стамбул на неделю вдвоем», «how much is a week in Bangkok with flights and hot...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0129",
-   "url": "https://getotero.com/events/evt_20261218_0129/",
-   "title": "FoxAway: schema_change: calculate_trip",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Optional argument 'budget' added; optional argument 'currency' added in calculate_trip (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"adults\":{\"description\":\"Adults. Default 1.\",\"maximum\":9,\"minimum\":1,\"type\":\"integer\"},\"baggage\":{\"description\":\"A checked bag is needed. Default false.\",\"type\":\"boolean\"},\"children\":{\"description\":\"Children. Default 0.\",\"maximum\":8,\"minimum\":0,\"type\":\"integer\"},\"dep...\nAfter: {\"inputSchema\":{\"properties\":{\"adults\":{\"description\":\"Adults. Default 1.\",\"maximum\":9,\"minimum\":1,\"type\":\"integer\"},\"baggage\":{\"description\":\"A checked bag is needed. Default false.\",\"type\":\"boolean\"},\"budget\":{\"description\":\"Optional total budget for everyone: the answer says whether the requir...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0129",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "calculate_trip",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Optional argument 'budget' added; optional argument 'currency' added in calculate_trip (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"adults\":{\"description\":\"Adults. Default 1.\",\"maximum\":9,\"minimum\":1,\"type\":\"integer\"},\"baggage\":{\"description\":\"A checked bag is needed. Default false.\",\"type\":\"boolean\"},\"children\":{\"description\":\"Children. Default 0.\",\"maximum\":8,\"minimum\":0,\"type\":\"integer\"},\"dep...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"adults\":{\"description\":\"Adults. Default 1.\",\"maximum\":9,\"minimum\":1,\"type\":\"integer\"},\"baggage\":{\"description\":\"A checked bag is needed. Default false.\",\"type\":\"boolean\"},\"budget\":{\"description\":\"Optional total budget for everyone: the answer says whether the requir...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0128",
-   "url": "https://getotero.com/events/evt_20261218_0128/",
-   "title": "FoxAway: description_change: buy_or_wait",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Description text of buy_or_wait changed (description, input.price.description)\nBefore: Use this when the user asks whether to buy a flight now or wait, or whether a fare is a good price: «брать сейчас или ждать», «это нормальная цена Москва — Стамбул на 12 января?», «is this a good price or will it drop?». Takes a route and a departure date (optional return date and the price the u...\nAfter: Use when the user asks whether to buy a flight now or wait, or found a fare elsewhere and asks if it is good: «брать сейчас или ждать», «нашел Москва — Стамбул за 18 тысяч на 15–22 января, брать?». Takes a route, dates and optionally the price they saw (per person or total, travellers, bag, direc...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0128",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "buy_or_wait",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Description text of buy_or_wait changed (description, input.price.description)",
-    "before_excerpt": "Use this when the user asks whether to buy a flight now or wait, or whether a fare is a good price: «брать сейчас или ждать», «это нормальная цена Москва — Стамбул на 12 января?», «is this a good price or will it drop?». Takes a route and a departure date (optional return date and the price the u...",
-    "after_excerpt": "Use when the user asks whether to buy a flight now or wait, or found a fare elsewhere and asks if it is good: «брать сейчас или ждать», «нашел Москва — Стамбул за 18 тысяч на 15–22 января, брать?». Takes a route, dates and optionally the price they saw (per person or total, travellers, bag, direc...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0127",
-   "url": "https://getotero.com/events/evt_20261218_0127/",
-   "title": "FoxAway: schema_change: buy_or_wait",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Optional argument 'adults' added; optional argument 'bag_included' added; optional argument 'direct' added; optional argument 'price_is' added in buy_or_wait (0 breaking, 4 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"currency\":{\"description\":\"ISO code of `price` (RUB, USD, EUR, KZT, UZS…). Default RUB for Russian cities, else USD.\",\"maxLength\":3,\"type\":\"string\"},\"depart\":{\"description\":\"Departure date YYYY-MM-DD.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"destination\"...\nAfter: {\"inputSchema\":{\"properties\":{\"adults\":{\"description\":\"Travellers the price is for. Default 1.\",\"maximum\":9,\"minimum\":1,\"type\":\"integer\"},\"bag_included\":{\"description\":\"The user's fare includes a checked bag. Omit if unknown.\",\"type\":\"boolean\"},\"currency\":{\"description\":\"ISO code of `price` (RUB,...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0127",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "buy_or_wait",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Optional argument 'adults' added; optional argument 'bag_included' added; optional argument 'direct' added; optional argument 'price_is' added in buy_or_wait (0 breaking, 4 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"currency\":{\"description\":\"ISO code of `price` (RUB, USD, EUR, KZT, UZS…). Default RUB for Russian cities, else USD.\",\"maxLength\":3,\"type\":\"string\"},\"depart\":{\"description\":\"Departure date YYYY-MM-DD.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"destination\"...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"adults\":{\"description\":\"Travellers the price is for. Default 1.\",\"maximum\":9,\"minimum\":1,\"type\":\"integer\"},\"bag_included\":{\"description\":\"The user's fare includes a checked bag. Omit if unknown.\",\"type\":\"boolean\"},\"currency\":{\"description\":\"ISO code of `price` (RUB,...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0126",
-   "url": "https://getotero.com/events/evt_20261218_0126/",
-   "title": "ar.com.muovi/mcp-server: description_change: muovi_search_professionals",
-   "date_published": "2026-12-18T15:51:52.524Z",
-   "content_text": "Description text of muovi_search_professionals changed (description)\nBefore: Find up to 5 Muovi professionals per page for one service in one barrio, or in one Argentine city or locality. `service` (a slug from `muovi_list_services`) is required, with either `neighborhood` (a barrio slug from `muovi_list_cities`) or `place` (a city or locality slug from the `places` list ...\nAfter: Find up to 5 Muovi professionals per page for one service in one barrio, or in one Argentine city or locality. `service` (a slug from `muovi_list_services`) is required, with either `neighborhood` (a barrio slug from `muovi_list_cities`) or `place` (a city or locality slug from the `places` list ...\nSource: https://mcp.muovi.com.ar/",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0126",
-    "server_slug": "ar-com-muovi-mcp-server",
-    "server_name": "ar.com.muovi/mcp-server",
-    "server_url": "https://mcp.muovi.com.ar/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ar.com.muovi%2Fmcp-server",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "muovi_search_professionals",
-    "detected_at": "2026-12-18T15:51:52.524Z",
-    "summary": "Description text of muovi_search_professionals changed (description)",
-    "before_excerpt": "Find up to 5 Muovi professionals per page for one service in one barrio, or in one Argentine city or locality. `service` (a slug from `muovi_list_services`) is required, with either `neighborhood` (a barrio slug from `muovi_list_cities`) or `place` (a city or locality slug from the `places` list ...",
-    "after_excerpt": "Find up to 5 Muovi professionals per page for one service in one barrio, or in one Argentine city or locality. `service` (a slug from `muovi_list_services`) is required, with either `neighborhood` (a barrio slug from `muovi_list_cities`) or `place` (a city or locality slug from the `places` list ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0125",
-   "url": "https://getotero.com/events/evt_20261218_0125/",
-   "title": "FoxAway: tool_added: where_to_meet",
-   "date_published": "2026-12-18T15:51:50.088Z",
-   "content_text": "New tool where_to_meet added\nAfter: Use this when people in two to six different cities want to meet somewhere and ask where it is easiest to get together: «я в Москве, друг в Ташкенте: где встретиться», «где встретиться втроем из Алматы, Стамбула и Тбилиси», «we fly from London and Berlin, where should we meet». Pass origins (2–6 ...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0125",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "where_to_meet",
-    "detected_at": "2026-12-18T15:51:50.088Z",
-    "summary": "New tool where_to_meet added",
-    "before_excerpt": null,
-    "after_excerpt": "Use this when people in two to six different cities want to meet somewhere and ask where it is easiest to get together: «я в Москве, друг в Ташкенте: где встретиться», «где встретиться втроем из Алматы, Стамбула и Тбилиси», «we fly from London and Berlin, where should we meet». Pass origins (2–6 ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0124",
-   "url": "https://getotero.com/events/evt_20261218_0124/",
-   "title": "FoxAway: tool_added: weekend_trips",
-   "date_published": "2026-12-18T15:51:50.088Z",
-   "content_text": "New tool weekend_trips added\nAfter: Use this when the user asks where to fly for a holiday window or a weekend: «куда улететь из Казани на майские», «куда на выходные из Ташкента», with a budget or trip length. Pass date_from and date_to of the window from holiday_windows, or when=weekend or a month. Returns destinations with dates...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0124",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "weekend_trips",
-    "detected_at": "2026-12-18T15:51:50.088Z",
-    "summary": "New tool weekend_trips added",
-    "before_excerpt": null,
-    "after_excerpt": "Use this when the user asks where to fly for a holiday window or a weekend: «куда улететь из Казани на майские», «куда на выходные из Ташкента», with a budget or trip length. Pass date_from and date_to of the window from holiday_windows, or when=weekend or a month. Returns destinations with dates...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0123",
-   "url": "https://getotero.com/events/evt_20261218_0123/",
-   "title": "FoxAway: tool_added: warm_escapes",
-   "date_published": "2026-12-18T15:51:50.088Z",
-   "content_text": "New tool warm_escapes added\nAfter: Use this when the user wants a warm place or a beach holiday and has no destination yet: where it is warm or the sea is good in a given month from their city («где тепло и море в январе из Москвы», «куда сбежать от зимы из Ташкента без визы»). kind=sea (default) keeps places whose sea season fits...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0123",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "warm_escapes",
-    "detected_at": "2026-12-18T15:51:50.088Z",
-    "summary": "New tool warm_escapes added",
-    "before_excerpt": null,
-    "after_excerpt": "Use this when the user wants a warm place or a beach holiday and has no destination yet: where it is warm or the sea is good in a given month from their city («где тепло и море в январе из Москвы», «куда сбежать от зимы из Ташкента без визы»). kind=sea (default) keeps places whose sea season fits...",
     "excerpt_truncated": true,
     "flags": [
      "version_unchanged"
