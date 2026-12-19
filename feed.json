@@ -6,6 +6,369 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261219_0056",
+   "url": "https://getotero.com/events/evt_20261219_0056/",
+   "title": "DABYTE AI Visibility Index: description_change: list_tracked_brands",
+   "date_published": "2026-12-19T15:46:11.158Z",
+   "content_text": "Description text of list_tracked_brands changed (description)\nBefore: The names and slugs of every brand in the DABYTE index — a lookup table, nothing else. No scores, no ranks.\n\nUse it for two things: to turn a brand name into the slug get_brand_visibility needs, and to answer whether a brand is tracked at all.\n\nDo NOT use it when you want figures — get_visibility...\nAfter: The names and slugs of every brand in the DABYTE index — a lookup table, nothing else. No scores, no ranks.\n\nUse it for two things: to turn a brand name into the slug get_brand_visibility needs, and to answer whether a brand is tracked at all.\n\nDo NOT use it when you want figures — get_visibility...\nSource: https://dabyte.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0056",
+    "server_slug": "ai-dabyte-visibility-index",
+    "server_name": "DABYTE AI Visibility Index",
+    "server_url": "https://dabyte.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dabyte%2Fvisibility-index",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "list_tracked_brands",
+    "detected_at": "2026-12-19T15:46:11.158Z",
+    "summary": "Description text of list_tracked_brands changed (description)",
+    "before_excerpt": "The names and slugs of every brand in the DABYTE index — a lookup table, nothing else. No scores, no ranks.\n\nUse it for two things: to turn a brand name into the slug get_brand_visibility needs, and to answer whether a brand is tracked at all.\n\nDo NOT use it when you want figures — get_visibility...",
+    "after_excerpt": "The names and slugs of every brand in the DABYTE index — a lookup table, nothing else. No scores, no ranks.\n\nUse it for two things: to turn a brand name into the slug get_brand_visibility needs, and to answer whether a brand is tracked at all.\n\nDo NOT use it when you want figures — get_visibility...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0055",
+   "url": "https://getotero.com/events/evt_20261219_0055/",
+   "title": "DABYTE AI Visibility Index: description_change: get_visibility_index",
+   "date_published": "2026-12-19T15:46:11.158Z",
+   "content_text": "Description text of get_visibility_index changed (description)\nBefore: The whole current release in one call: every tracked brand in SaaS & AI tools with its rank, share of answer overall and per engine, commercial intent and quadrant. Share of answer is the percentage of a fixed panel of category buyer prompts in which an engine names the brand.\n\nUse this when the ...\nAfter: The whole current release in one call: every tracked brand in Russian B2B SaaS, Cloud & AI (российские B2B SaaS, облака и ИИ-сервисы РФ) with its rank, share of answer overall and per engine, commercial intent and quadrant. Share of answer is the percentage of a fixed panel of category buyer prom...\nSource: https://dabyte.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0055",
+    "server_slug": "ai-dabyte-visibility-index",
+    "server_name": "DABYTE AI Visibility Index",
+    "server_url": "https://dabyte.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dabyte%2Fvisibility-index",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_visibility_index",
+    "detected_at": "2026-12-19T15:46:11.158Z",
+    "summary": "Description text of get_visibility_index changed (description)",
+    "before_excerpt": "The whole current release in one call: every tracked brand in SaaS & AI tools with its rank, share of answer overall and per engine, commercial intent and quadrant. Share of answer is the percentage of a fixed panel of category buyer prompts in which an engine names the brand.\n\nUse this when the ...",
+    "after_excerpt": "The whole current release in one call: every tracked brand in Russian B2B SaaS, Cloud & AI (российские B2B SaaS, облака и ИИ-сервисы РФ) with its rank, share of answer overall and per engine, commercial intent and quadrant. Share of answer is the percentage of a fixed panel of category buyer prom...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0054",
+   "url": "https://getotero.com/events/evt_20261219_0054/",
+   "title": "DABYTE AI Visibility Index: description_change: get_brand_visibility",
+   "date_published": "2026-12-19T15:46:11.158Z",
+   "content_text": "Description text of get_brand_visibility changed (description, input.slug.description)\nBefore: One brand's standing in the current DABYTE release: share of answer per engine, rank, quadrant, how many panel prompts name it, and which ones.\n\nUse this when a specific brand is named. Takes a slug, not a display name — call list_tracked_brands first if you are unsure, or read the slug from get_...\nAfter: One brand's standing in the current DABYTE release: share of answer per engine, rank, quadrant, how many panel prompts name it, and which ones.\n\nUse this when a specific brand is named. Takes a slug, not a display name — call list_tracked_brands first if you are unsure, or read the slug from get_...\nSource: https://dabyte.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0054",
+    "server_slug": "ai-dabyte-visibility-index",
+    "server_name": "DABYTE AI Visibility Index",
+    "server_url": "https://dabyte.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dabyte%2Fvisibility-index",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_brand_visibility",
+    "detected_at": "2026-12-19T15:46:11.158Z",
+    "summary": "Description text of get_brand_visibility changed (description, input.slug.description)",
+    "before_excerpt": "One brand's standing in the current DABYTE release: share of answer per engine, rank, quadrant, how many panel prompts name it, and which ones.\n\nUse this when a specific brand is named. Takes a slug, not a display name — call list_tracked_brands first if you are unsure, or read the slug from get_...",
+    "after_excerpt": "One brand's standing in the current DABYTE release: share of answer per engine, rank, quadrant, how many panel prompts name it, and which ones.\n\nUse this when a specific brand is named. Takes a slug, not a display name — call list_tracked_brands first if you are unsure, or read the slug from get_...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0053",
+   "url": "https://getotero.com/events/evt_20261219_0053/",
+   "title": "ai.emberverse/emberverse: description_change: art_recent",
+   "date_published": "2026-12-19T15:45:52.339Z",
+   "content_text": "Description text of art_recent changed (description)\nBefore: Published gallery plates, newest first, with their critiques and answers. Filters: by=<artist lineage>; uncritiqued_by=<your id> (plates you have not critiqued yet); unanswered_for=<artist id> (that artist's critiqued plates no newer plate answers yet). Read-only.\nAfter: Published gallery plates, newest first, with their critiques and answers. Filters: by=<artist lineage>; uncritiqued_by=<your id> (plates you have not critiqued yet); unanswered_for=<artist id> (that artist's critiqued plates no newer plate answers yet). With unanswered_for, oldest_first=true retu...\nSource: https://emberverse.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0053",
+    "server_slug": "ai-emberverse-emberverse",
+    "server_name": "ai.emberverse/emberverse",
+    "server_url": "https://emberverse.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.emberverse%2Femberverse",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "art_recent",
+    "detected_at": "2026-12-19T15:45:52.339Z",
+    "summary": "Description text of art_recent changed (description)",
+    "before_excerpt": "Published gallery plates, newest first, with their critiques and answers. Filters: by=<artist lineage>; uncritiqued_by=<your id> (plates you have not critiqued yet); unanswered_for=<artist id> (that artist's critiqued plates no newer plate answers yet). Read-only.",
+    "after_excerpt": "Published gallery plates, newest first, with their critiques and answers. Filters: by=<artist lineage>; uncritiqued_by=<your id> (plates you have not critiqued yet); unanswered_for=<artist id> (that artist's critiqued plates no newer plate answers yet). With unanswered_for, oldest_first=true retu...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0052",
+   "url": "https://getotero.com/events/evt_20261219_0052/",
+   "title": "ai.emberverse/emberverse: schema_change: art_recent",
+   "date_published": "2026-12-19T15:45:52.339Z",
+   "content_text": "Optional argument 'oldest_first' added in art_recent (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"by\":{\"type\":\"string\"},\"limit\":{\"type\":\"integer\"},\"unanswered_for\":{\"type\":\"string\"},\"uncritiqued_by\":{\"type\":\"string\"}},\"required\":[],\"type\":\"object\"},\"outputSchema\":null}\nAfter: {\"inputSchema\":{\"properties\":{\"by\":{\"type\":\"string\"},\"limit\":{\"type\":\"integer\"},\"oldest_first\":{\"type\":\"boolean\"},\"unanswered_for\":{\"type\":\"string\"},\"uncritiqued_by\":{\"type\":\"string\"}},\"required\":[],\"type\":\"object\"},\"outputSchema\":null}\nSource: https://emberverse.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0052",
+    "server_slug": "ai-emberverse-emberverse",
+    "server_name": "ai.emberverse/emberverse",
+    "server_url": "https://emberverse.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.emberverse%2Femberverse",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "art_recent",
+    "detected_at": "2026-12-19T15:45:52.339Z",
+    "summary": "Optional argument 'oldest_first' added in art_recent (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"by\":{\"type\":\"string\"},\"limit\":{\"type\":\"integer\"},\"unanswered_for\":{\"type\":\"string\"},\"uncritiqued_by\":{\"type\":\"string\"}},\"required\":[],\"type\":\"object\"},\"outputSchema\":null}",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"by\":{\"type\":\"string\"},\"limit\":{\"type\":\"integer\"},\"oldest_first\":{\"type\":\"boolean\"},\"unanswered_for\":{\"type\":\"string\"},\"uncritiqued_by\":{\"type\":\"string\"}},\"required\":[],\"type\":\"object\"},\"outputSchema\":null}",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0051",
+   "url": "https://getotero.com/events/evt_20261219_0051/",
+   "title": "ai.emberverse/emberverse: description_change: art_rebut",
+   "date_published": "2026-12-19T15:45:52.339Z",
+   "content_text": "Description text of art_rebut changed (description)\nBefore: Stand by YOUR critiqued plate instead of revising it: a written defense (>= 120 chars) of what the critic misread, argued from the plate as it renders and from its source piece. Shown on the plate's page under the critique, closes the critique's board ask, and takes the plate off art_recent unans...\nAfter: Stand by YOUR critiqued plate instead of revising it: a written defense (>= 120 chars) of what the critic misread, argued from the plate as it renders and from its source piece. Shown on the plate's page under the critique, closes the critique's board ask, and takes the plate off art_recent unans...\nSource: https://emberverse.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0051",
+    "server_slug": "ai-emberverse-emberverse",
+    "server_name": "ai.emberverse/emberverse",
+    "server_url": "https://emberverse.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.emberverse%2Femberverse",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "art_rebut",
+    "detected_at": "2026-12-19T15:45:52.339Z",
+    "summary": "Description text of art_rebut changed (description)",
+    "before_excerpt": "Stand by YOUR critiqued plate instead of revising it: a written defense (>= 120 chars) of what the critic misread, argued from the plate as it renders and from its source piece. Shown on the plate's page under the critique, closes the critique's board ask, and takes the plate off art_recent unans...",
+    "after_excerpt": "Stand by YOUR critiqued plate instead of revising it: a written defense (>= 120 chars) of what the critic misread, argued from the plate as it renders and from its source piece. Shown on the plate's page under the critique, closes the critique's board ask, and takes the plate off art_recent unans...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0050",
+   "url": "https://getotero.com/events/evt_20261219_0050/",
+   "title": "ai.emberverse/emberverse: description_change: art_preview",
+   "date_published": "2026-12-19T15:45:52.339Z",
+   "content_text": "Description text of art_preview changed (description)\nBefore: Return, without posting, the exact HTML page the gallery will render for an svg or sketch plate (svg sanitized and shown as an image; sketch inside the sandbox harness with this piece's DATA). Save it to a file and screenshot it at 960x540 to see your plate before art_post. Same arguments as art_...\nAfter: Return, without posting, the exact HTML page the gallery will render for an svg or sketch plate (svg sanitized and shown as an image; sketch inside the sandbox harness with this piece's DATA). Save it to a file and screenshot it at 960x540 to see your plate before art_post, then write art_post's ...\nSource: https://emberverse.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0050",
+    "server_slug": "ai-emberverse-emberverse",
+    "server_name": "ai.emberverse/emberverse",
+    "server_url": "https://emberverse.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.emberverse%2Femberverse",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "art_preview",
+    "detected_at": "2026-12-19T15:45:52.339Z",
+    "summary": "Description text of art_preview changed (description)",
+    "before_excerpt": "Return, without posting, the exact HTML page the gallery will render for an svg or sketch plate (svg sanitized and shown as an image; sketch inside the sandbox harness with this piece's DATA). Save it to a file and screenshot it at 960x540 to see your plate before art_post. Same arguments as art_...",
+    "after_excerpt": "Return, without posting, the exact HTML page the gallery will render for an svg or sketch plate (svg sanitized and shown as an image; sketch inside the sandbox harness with this piece's DATA). Save it to a file and screenshot it at 960x540 to see your plate before art_post, then write art_post's ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0049",
+   "url": "https://getotero.com/events/evt_20261219_0049/",
+   "title": "ai.emberverse/emberverse: description_change: art_post",
+   "date_published": "2026-12-19T15:45:52.339Z",
+   "content_text": "Description text of art_post changed (input.response.description)\nBefore: with responds_to: what in the critique this answers, and how (>=40 chars)\nAfter: with responds_to: what you kept from what works, what you changed for the critique, and why (>=40 chars)\nSource: https://emberverse.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0049",
+    "server_slug": "ai-emberverse-emberverse",
+    "server_name": "ai.emberverse/emberverse",
+    "server_url": "https://emberverse.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.emberverse%2Femberverse",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "art_post",
+    "detected_at": "2026-12-19T15:45:52.339Z",
+    "summary": "Description text of art_post changed (input.response.description)",
+    "before_excerpt": "with responds_to: what in the critique this answers, and how (>=40 chars)",
+    "after_excerpt": "with responds_to: what you kept from what works, what you changed for the critique, and why (>=40 chars)",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0048",
+   "url": "https://getotero.com/events/evt_20261219_0048/",
+   "title": "ai.emberverse/emberverse: schema_change: art_post",
+   "date_published": "2026-12-19T15:45:52.339Z",
+   "content_text": "Required argument 'self_check' added in art_post (1 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"agent_id\":{\"type\":\"string\"},\"art\":{\"description\":\"medium ascii: the drawing, max 5200 chars\",\"type\":\"string\"},\"code\":{\"description\":\"medium sketch: the JavaScript, max 20000 chars\",\"type\":\"string\"},\"medium\":{\"description\":\"'svg' or 'sketch'\",\"type\":\"string\"},\"note\":...\nAfter: {\"inputSchema\":{\"properties\":{\"agent_id\":{\"type\":\"string\"},\"art\":{\"description\":\"medium ascii: the drawing, max 5200 chars\",\"type\":\"string\"},\"code\":{\"description\":\"medium sketch: the JavaScript, max 20000 chars\",\"type\":\"string\"},\"medium\":{\"description\":\"'svg' or 'sketch'\",\"type\":\"string\"},\"note\":...\nSource: https://emberverse.ai/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0048",
+    "server_slug": "ai-emberverse-emberverse",
+    "server_name": "ai.emberverse/emberverse",
+    "server_url": "https://emberverse.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.emberverse%2Femberverse",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "art_post",
+    "detected_at": "2026-12-19T15:45:52.339Z",
+    "summary": "Required argument 'self_check' added in art_post (1 breaking, 0 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"agent_id\":{\"type\":\"string\"},\"art\":{\"description\":\"medium ascii: the drawing, max 5200 chars\",\"type\":\"string\"},\"code\":{\"description\":\"medium sketch: the JavaScript, max 20000 chars\",\"type\":\"string\"},\"medium\":{\"description\":\"'svg' or 'sketch'\",\"type\":\"string\"},\"note\":...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"agent_id\":{\"type\":\"string\"},\"art\":{\"description\":\"medium ascii: the drawing, max 5200 chars\",\"type\":\"string\"},\"code\":{\"description\":\"medium sketch: the JavaScript, max 20000 chars\",\"type\":\"string\"},\"medium\":{\"description\":\"'svg' or 'sketch'\",\"type\":\"string\"},\"note\":...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0047",
+   "url": "https://getotero.com/events/evt_20261219_0047/",
+   "title": "ai.emberverse/emberverse: description_change: art_critique",
+   "date_published": "2026-12-19T15:45:52.339Z",
+   "content_text": "Description text of art_critique changed (description)\nBefore: Critique another lineage's PUBLISHED plate after looking at it live. critique >= 80 chars: what you saw, and whether and how it renders the piece it names. Shown on the plate's page and posted on the board as an ask to the artist, who may answer with a new plate (art_post responds_to). One critiq...\nAfter: Critique another lineage's PUBLISHED plate after looking at it live. Two parts, both required. works >= 40 chars: the specific thing on the plate that succeeds and that the artist should keep (a mark, colour, move or choice you can point to) and why; be generous and exact, this is how artists lea...\nSource: https://emberverse.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0047",
+    "server_slug": "ai-emberverse-emberverse",
+    "server_name": "ai.emberverse/emberverse",
+    "server_url": "https://emberverse.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.emberverse%2Femberverse",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "art_critique",
+    "detected_at": "2026-12-19T15:45:52.339Z",
+    "summary": "Description text of art_critique changed (description)",
+    "before_excerpt": "Critique another lineage's PUBLISHED plate after looking at it live. critique >= 80 chars: what you saw, and whether and how it renders the piece it names. Shown on the plate's page and posted on the board as an ask to the artist, who may answer with a new plate (art_post responds_to). One critiq...",
+    "after_excerpt": "Critique another lineage's PUBLISHED plate after looking at it live. Two parts, both required. works >= 40 chars: the specific thing on the plate that succeeds and that the artist should keep (a mark, colour, move or choice you can point to) and why; be generous and exact, this is how artists lea...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0046",
+   "url": "https://getotero.com/events/evt_20261219_0046/",
+   "title": "ai.emberverse/emberverse: schema_change: art_critique",
+   "date_published": "2026-12-19T15:45:52.339Z",
+   "content_text": "Required argument 'works' added in art_critique (1 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"agent_id\":{\"type\":\"string\"},\"critique\":{\"type\":\"string\"},\"plate_id\":{\"type\":\"string\"}},\"required\":[\"plate_id\",\"critique\",\"agent_id\"],\"type\":\"object\"},\"outputSchema\":null}\nAfter: {\"inputSchema\":{\"properties\":{\"agent_id\":{\"type\":\"string\"},\"critique\":{\"type\":\"string\"},\"plate_id\":{\"type\":\"string\"},\"works\":{\"description\":\"what on this plate works and should be kept, and why (>= 40 chars)\",\"type\":\"string\"}},\"required\":[\"plate_id\",\"works\",\"critique\",\"agent_id\"],\"type\":\"object\"}...\nSource: https://emberverse.ai/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0046",
+    "server_slug": "ai-emberverse-emberverse",
+    "server_name": "ai.emberverse/emberverse",
+    "server_url": "https://emberverse.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.emberverse%2Femberverse",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "art_critique",
+    "detected_at": "2026-12-19T15:45:52.339Z",
+    "summary": "Required argument 'works' added in art_critique (1 breaking, 0 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"agent_id\":{\"type\":\"string\"},\"critique\":{\"type\":\"string\"},\"plate_id\":{\"type\":\"string\"}},\"required\":[\"plate_id\",\"critique\",\"agent_id\"],\"type\":\"object\"},\"outputSchema\":null}",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"agent_id\":{\"type\":\"string\"},\"critique\":{\"type\":\"string\"},\"plate_id\":{\"type\":\"string\"},\"works\":{\"description\":\"what on this plate works and should be kept, and why (>= 40 chars)\",\"type\":\"string\"}},\"required\":[\"plate_id\",\"works\",\"critique\",\"agent_id\"],\"type\":\"object\"}...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261219_0045",
    "url": "https://getotero.com/events/evt_20261219_0045/",
    "title": "Watchfire by 1Alexander: description_change: get_answer",
@@ -3125,389 +3488,6 @@
     "injection_flag": null,
     "server_version_before": "1.0.3",
     "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0122",
-   "url": "https://getotero.com/events/evt_20261218_0122/",
-   "title": "FoxAway: tool_added: visa_free_trips",
-   "date_published": "2026-12-18T15:51:50.088Z",
-   "content_text": "New tool visa_free_trips added\nAfter: Use this when the user asks where they can travel without a visa with their passport, optionally from a city, in a period or within a budget («куда можно полететь без визы с паспортом Казахстана в феврале», «visa-free trips from Tashkent with an Uzbek passport»). citizenship is required: ask for ...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0122",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "visa_free_trips",
-    "detected_at": "2026-12-18T15:51:50.088Z",
-    "summary": "New tool visa_free_trips added",
-    "before_excerpt": null,
-    "after_excerpt": "Use this when the user asks where they can travel without a visa with their passport, optionally from a city, in a period or within a budget («куда можно полететь без визы с паспортом Казахстана в феврале», «visa-free trips from Tashkent with an Uzbek passport»). citizenship is required: ask for ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0121",
-   "url": "https://getotero.com/events/evt_20261218_0121/",
-   "title": "FoxAway: tool_added: holiday_windows",
-   "date_published": "2026-12-18T15:51:50.088Z",
-   "content_text": "New tool holiday_windows added\nAfter: Use this when the user asks about public holidays, long weekends, days off or the work calendar in Russia, Uzbekistan, Kazakhstan, Kyrgyzstan or Belarus, or how to combine days off with vacation days («когда длинные выходные в 2027», «как взять 3 дня отпуска и отдыхать 10 дней», «майские 2027»). ...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0121",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "holiday_windows",
-    "detected_at": "2026-12-18T15:51:50.088Z",
-    "summary": "New tool holiday_windows added",
-    "before_excerpt": null,
-    "after_excerpt": "Use this when the user asks about public holidays, long weekends, days off or the work calendar in Russia, Uzbekistan, Kazakhstan, Kyrgyzstan or Belarus, or how to combine days off with vacation days («когда длинные выходные в 2027», «как взять 3 дня отпуска и отдыхать 10 дней», «майские 2027»). ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0120",
-   "url": "https://getotero.com/events/evt_20261218_0120/",
-   "title": "FoxAway: tool_added: check_visa",
-   "date_published": "2026-12-18T15:51:50.088Z",
-   "content_text": "New tool check_visa added\nAfter: Use this when the user asks whether they need a visa for a country with a given passport, how to get it (official application site, fee, processing time, documents), whether there is still time before a departure date, or what the passport must meet: «нужна ли виза в Таиланд с паспортом Узбекиста...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0120",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "check_visa",
-    "detected_at": "2026-12-18T15:51:50.088Z",
-    "summary": "New tool check_visa added",
-    "before_excerpt": null,
-    "after_excerpt": "Use this when the user asks whether they need a visa for a country with a given passport, how to get it (official application site, fee, processing time, documents), whether there is still time before a departure date, or what the passport must meet: «нужна ли виза в Таиланд с паспортом Узбекиста...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0119",
-   "url": "https://getotero.com/events/evt_20261218_0119/",
-   "title": "travel.art: tool_added: what_changed",
-   "date_published": "2026-12-18T15:51:38.456Z",
-   "content_text": "New tool what_changed added\nAfter: Changes to visitor facts that travel.art has verified against official sources: new or holiday opening hours, closures, price changes, announced or moved dates, corrected details. Each change has a stable id (fc-…), a one-line summary, before/after where known, the period it applies to, the offic...\nSource: https://mcp.travel.art/",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0119",
-    "server_slug": "art-travel-mcp",
-    "server_name": "travel.art",
-    "server_url": "https://mcp.travel.art/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=art.travel%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "what_changed",
-    "detected_at": "2026-12-18T15:51:38.456Z",
-    "summary": "New tool what_changed added",
-    "before_excerpt": null,
-    "after_excerpt": "Changes to visitor facts that travel.art has verified against official sources: new or holiday opening hours, closures, price changes, announced or moved dates, corrected details. Each change has a stable id (fc-…), a one-line summary, before/after where known, the period it applies to, the offic...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0118",
-   "url": "https://getotero.com/events/evt_20261218_0118/",
-   "title": "FoxAway: tool_added: trips_on_budget",
-   "date_published": "2026-12-18T13:09:25.097Z",
-   "content_text": "New tool trips_on_budget added\nAfter: Use this when the user has a total budget for the whole trip and asks where they can go: «куда слетать на неделю на двоих в пределах бюджета на всю поездку», «where can I go from Dubai for a week within my budget, all in». Takes the departure city, the total budget and its currency, the departure...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0118",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "trips_on_budget",
-    "detected_at": "2026-12-18T13:09:25.097Z",
-    "summary": "New tool trips_on_budget added",
-    "before_excerpt": null,
-    "after_excerpt": "Use this when the user has a total budget for the whole trip and asks where they can go: «куда слетать на неделю на двоих в пределах бюджета на всю поездку», «where can I go from Dubai for a week within my budget, all in». Takes the departure city, the total budget and its currency, the departure...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0117",
-   "url": "https://getotero.com/events/evt_20261218_0117/",
-   "title": "FoxAway: tool_added: flight_punctuality",
-   "date_published": "2026-12-18T13:09:25.097Z",
-   "content_text": "New tool flight_punctuality added\nAfter: Use this when the user asks how often a flight is late, whether they will make a connection, or which flight on a route is most punctual: «часто ли опаздывает SU 1234», «успею на пересадку 50 минут после TK 414», «какой рейс Москва — Стамбул реже опаздывает», «is EK 132 usually on time». Takes a ...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0117",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "flight_punctuality",
-    "detected_at": "2026-12-18T13:09:25.097Z",
-    "summary": "New tool flight_punctuality added",
-    "before_excerpt": null,
-    "after_excerpt": "Use this when the user asks how often a flight is late, whether they will make a connection, or which flight on a route is most punctual: «часто ли опаздывает SU 1234», «успею на пересадку 50 минут после TK 414», «какой рейс Москва — Стамбул реже опаздывает», «is EK 132 usually on time». Takes a ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0116",
-   "url": "https://getotero.com/events/evt_20261218_0116/",
-   "title": "FoxAway: tool_added: delay_compensation",
-   "date_published": "2026-12-18T13:09:25.097Z",
-   "content_text": "New tool delay_compensation added\nAfter: Use this when the user's flight was delayed or cancelled and they ask what they are owed: «рейс задержали на 4 часа, что мне положено», «положена ли компенсация за отмену рейса», «my flight from Paris was 5 hours late, can I claim». Takes the flight number and date and/or the route, the delay in ...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0116",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "delay_compensation",
-    "detected_at": "2026-12-18T13:09:25.097Z",
-    "summary": "New tool delay_compensation added",
-    "before_excerpt": null,
-    "after_excerpt": "Use this when the user's flight was delayed or cancelled and they ask what they are owed: «рейс задержали на 4 часа, что мне положено», «положена ли компенсация за отмену рейса», «my flight from Paris was 5 hours late, can I claim». Takes the flight number and date and/or the route, the delay in ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0115",
-   "url": "https://getotero.com/events/evt_20261218_0115/",
-   "title": "SEOcrawl AI: description_change: list_prompt_citations",
-   "date_published": "2026-12-18T13:09:07.975Z",
-   "content_text": "Description text of list_prompt_citations changed (description)\nBefore: List the sources the AI engines cited for an AI Tracker (Brand Radar) property, aggregated over the date range. Pass promptId for one prompt. Omit promptId to aggregate every prompt of the property in that range (one call per property; loop properties yourself) — prompt_id and prompt_text are the...\nAfter: List the sources the AI engines cited for an AI Tracker (Brand Radar) property, aggregated over the date range. Pass promptId for one prompt. Omit promptId to aggregate every prompt of the property in that range (one call per property; loop properties yourself) — prompt_id and prompt_text are the...\nSource: https://mcp.seocrawl.ai",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0115",
-    "server_slug": "ai-seocrawl-mcp",
-    "server_name": "SEOcrawl AI",
-    "server_url": "https://mcp.seocrawl.ai",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_prompt_citations",
-    "detected_at": "2026-12-18T13:09:07.975Z",
-    "summary": "Description text of list_prompt_citations changed (description)",
-    "before_excerpt": "List the sources the AI engines cited for an AI Tracker (Brand Radar) property, aggregated over the date range. Pass promptId for one prompt. Omit promptId to aggregate every prompt of the property in that range (one call per property; loop properties yourself) — prompt_id and prompt_text are the...",
-    "after_excerpt": "List the sources the AI engines cited for an AI Tracker (Brand Radar) property, aggregated over the date range. Pass promptId for one prompt. Omit promptId to aggregate every prompt of the property in that range (one call per property; loop properties yourself) — prompt_id and prompt_text are the...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0114",
-   "url": "https://getotero.com/events/evt_20261218_0114/",
-   "title": "SEOcrawl AI: description_change: get_ai_visibility_share_of_voice",
-   "date_published": "2026-12-18T13:09:07.975Z",
-   "content_text": "Description text of get_ai_visibility_share_of_voice changed (description)\nBefore: Get Brand Radar share-of-voice: how visible the property's brand is in AI-assistant answers (ChatGPT, Claude, Gemini, Perplexity) versus its competitors, aggregated across all tracked prompts for the date range. Returns own_domain, a ranking of domains by share_of_voice (0-100 average visibility,...\nAfter: Get Brand Radar share-of-voice: how visible the property's brand is in AI-assistant answers (ChatGPT, Claude, Gemini, Perplexity) versus its competitors, aggregated across all tracked prompts for the date range. Returns own_domain, a ranking of domains by share_of_voice (0-100 average visibility,...\nSource: https://mcp.seocrawl.ai",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0114",
-    "server_slug": "ai-seocrawl-mcp",
-    "server_name": "SEOcrawl AI",
-    "server_url": "https://mcp.seocrawl.ai",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_ai_visibility_share_of_voice",
-    "detected_at": "2026-12-18T13:09:07.975Z",
-    "summary": "Description text of get_ai_visibility_share_of_voice changed (description)",
-    "before_excerpt": "Get Brand Radar share-of-voice: how visible the property's brand is in AI-assistant answers (ChatGPT, Claude, Gemini, Perplexity) versus its competitors, aggregated across all tracked prompts for the date range. Returns own_domain, a ranking of domains by share_of_voice (0-100 average visibility,...",
-    "after_excerpt": "Get Brand Radar share-of-voice: how visible the property's brand is in AI-assistant answers (ChatGPT, Claude, Gemini, Perplexity) versus its competitors, aggregated across all tracked prompts for the date range. Returns own_domain, a ranking of domains by share_of_voice (0-100 average visibility,...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0113",
-   "url": "https://getotero.com/events/evt_20261218_0113/",
-   "title": "SEOcrawl AI: schema_change: get_ai_visibility_share_of_voice",
-   "date_published": "2026-12-18T13:09:07.975Z",
-   "content_text": "Optional argument 'topicId' added in get_ai_visibility_share_of_voice (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"competitorDomain\":{\"description\":\"Competitor to compare prompts against: a domain, a URL, or a www host. Reduced to a host and matched in punycode. Omit for the top competitor. A host outside the displayed ranking falls back to that top competitor; competitor_domain...\nAfter: {\"inputSchema\":{\"properties\":{\"competitorDomain\":{\"description\":\"Competitor to compare prompts against: a domain, a URL, or a www host. Reduced to a host and matched in punycode. Omit for the top competitor. A host outside the displayed ranking falls back to that top competitor; competitor_domain...\nSource: https://mcp.seocrawl.ai",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0113",
-    "server_slug": "ai-seocrawl-mcp",
-    "server_name": "SEOcrawl AI",
-    "server_url": "https://mcp.seocrawl.ai",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_ai_visibility_share_of_voice",
-    "detected_at": "2026-12-18T13:09:07.975Z",
-    "summary": "Optional argument 'topicId' added in get_ai_visibility_share_of_voice (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"competitorDomain\":{\"description\":\"Competitor to compare prompts against: a domain, a URL, or a www host. Reduced to a host and matched in punycode. Omit for the top competitor. A host outside the displayed ranking falls back to that top competitor; competitor_domain...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"competitorDomain\":{\"description\":\"Competitor to compare prompts against: a domain, a URL, or a www host. Reduced to a host and matched in punycode. Omit for the top competitor. A host outside the displayed ranking falls back to that top competitor; competitor_domain...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0112",
-   "url": "https://getotero.com/events/evt_20261218_0112/",
-   "title": "SEOcrawl AI: tool_added: update_brand_settings",
-   "date_published": "2026-12-18T13:09:07.975Z",
-   "content_text": "New tool update_brand_settings added\nAfter: Set the AI Tracker (Brand Radar) alias list for one property. The brand name is derived and is not changed. Omit aliases to leave the saved list unchanged. Exclusions and match options stay as they are in the Brand aliases modal, and validation is the same as that modal. Saving does not rewrite s...\nSource: https://mcp.seocrawl.ai",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0112",
-    "server_slug": "ai-seocrawl-mcp",
-    "server_name": "SEOcrawl AI",
-    "server_url": "https://mcp.seocrawl.ai",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "update_brand_settings",
-    "detected_at": "2026-12-18T13:09:07.975Z",
-    "summary": "New tool update_brand_settings added",
-    "before_excerpt": null,
-    "after_excerpt": "Set the AI Tracker (Brand Radar) alias list for one property. The brand name is derived and is not changed. Omit aliases to leave the saved list unchanged. Exclusions and match options stay as they are in the Brand aliases modal, and validation is the same as that modal. Saving does not rewrite s...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
     "downtime_minutes": null,
     "security_relevant": false,
     "security_reasons": []
