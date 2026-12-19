@@ -52,14 +52,62 @@
 </header>
 <main id="content">
 <h1>Voxell Forge (Cited Answers, Contradiction X-Ray &amp; Embeddings) tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-19T07:04:17.986Z">2026-12-19 07:04:17 UTC</time>. Tools: 4.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-19T09:50:33.191Z">2026-12-19 09:50:33 UTC</time>. Tools: 4.</p>
 <p>Source: <a href="https://api.voxell.ai/mcp/try" rel="nofollow noopener" data-ga="outbound_source_click">https://api.voxell.ai/mcp/try</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fforge" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 1. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>forge_bakeoff_compare</code></li><li><code>forge_xray_audit</code></li><li><code>query_verified_docs</code></li><li><code>resolve_library_id</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261216_0108" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<section id="evt_20261219_0041" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0041/">Description text of resolve_library_id changed (input.query.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T09:50:33.191Z" title="2026-12-19T09:50:33.191Z">2026-12-19 09:50:33 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Natural language library, framework, SDK, or compliance standard name to resolve (for example &#39;nextjs&#39;, &#39;tailwind&#39;, &#39;cloudflare workers&#39;, &#39;stripe&#39;, &#39;google adk&#39;, &#39;hipaa&#39;, &#39;nist&#39;, &#39;eu ai act&#39;, &#39;voxell&#39;).</pre>
+<h4>After</h4><pre>Natural language primary-source corpus, compliance standard, or framework name to resolve (for example &#39;sec edgar&#39;, &#39;uspto patents&#39;, &#39;nasa&#39;, &#39;arxiv&#39;, &#39;hipaa&#39;, &#39;nist&#39;, &#39;eu ai act&#39;, &#39;soc2&#39;, &#39;voxell&#39;).</pre>
+
+</section><section id="evt_20261219_0040" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0040/">Constraints of input changed in resolve_library_id (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T09:50:33.191Z" title="2026-12-19T09:50:33.191Z">2026-12-19 09:50:33 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;libraryName&quot;:{&quot;description&quot;:&quot;Optional alias for query (Context7 client compatibility).&quot;,&quot;type&quot;:&quot;string&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;Natural language library, framework, SDK, or compliance standard name to resolve (for example &#39;nextjs&#39;, &#39;tailwind&#39;, &#39;cloudflare workers&#39;,...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;libraryName&quot;:{&quot;description&quot;:&quot;Optional alias for query (Context7 client compatibility).&quot;,&quot;type&quot;:&quot;string&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;Natural language primary-source corpus, compliance standard, or framework name to resolve (for example &#39;sec ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0039" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0039/">Description text of query_verified_docs changed (description, input.library_id.description, input.query.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T09:50:33.191Z" title="2026-12-19T09:50:33.191Z">2026-12-19 09:50:33 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Zero-auth cited retrieval and grounded answer generation over any public Voxell Forge Atlas Space resolved by resolve_library_id (CP-5A Pro 2560d + 0.8849 Max rerank + Coherence cross-page conflict check).</pre>
+<h4>After</h4><pre>Zero-auth cited retrieval and grounded answer generation over any public Voxell Forge Atlas Space resolved by resolve_library_id (calibrated hybrid recall + in-house neural reranking + Coherence cross-page conflict check).</pre>
+
+</section><section id="evt_20261219_0038" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0038/">Constraints of input changed in query_verified_docs (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T09:50:33.191Z" title="2026-12-19T09:50:33.191Z">2026-12-19 09:50:33 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;library_id&quot;:{&quot;description&quot;:&quot;Public Space slug returned by resolve_library_id (for example &#39;nextjs-docs&#39;, &#39;tailwind-css&#39;, &#39;cloudflare-workers&#39;, &#39;hipaa-security-rule&#39;, or &#39;voxell_forge_docs&#39;).&quot;,&quot;type&quot;:&quot;string&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;Specific API symbol, configuratio...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;library_id&quot;:{&quot;description&quot;:&quot;Public Space slug returned by resolve_library_id (for example &#39;sec_edgar_filings&#39;, &#39;uspto_patents&#39;, &#39;nasa_technical_reports&#39;, &#39;hipaa-security-rule&#39;, or &#39;voxell_forge_docs&#39;).&quot;,&quot;type&quot;:&quot;string&quot;},&quot;query&quot;:{&quot;descrip...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0037" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0037/">Description text of forge_xray_audit changed (input.documents.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T09:50:33.191Z" title="2026-12-19T09:50:33.191Z">2026-12-19 09:50:33 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Up to 10 documents ({title, content}, {name, text}, or public HTTPS {url}) to index ephemerally and audit.</pre>
+<h4>After</h4><pre>1 to 10 documents ({title, content}, {name, text}, or public HTTPS {url}) to index ephemerally and audit.</pre>
+
+</section><section id="evt_20261219_0036" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0036/">Constraints of &#39;documents[]&#39; changed; constraints of &#39;documents&#39; changed; constraints of input changed in forge_xray_audit (0 breaking, 3 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T09:50:33.191Z" title="2026-12-19T09:50:33.191Z">2026-12-19 09:50:33 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;corpus_name&quot;:{&quot;description&quot;:&quot;Optional display slug for generated /llms.txt preview.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;documents&quot;:{&quot;description&quot;:&quot;Up to 10 documents ({title, content}, {name, text}, or public HTTPS {url}) to index ephemerally and audit.&quot;,&quot;items&quot;:{&quot;properties&quot;:{&quot;cont...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;corpus_name&quot;:{&quot;description&quot;:&quot;Optional display slug for generated /llms.txt preview.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;documents&quot;:{&quot;description&quot;:&quot;1 to 10 documents ({title, content}, {name, text}, or public HTTPS {url}) to index ephemerally and audit.&quot;,...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0108" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
 <h3><a href="/events/evt_20261216_0108/">Description text of forge_bakeoff_compare changed (description)</a></h3>
 <p class="event-meta"><time datetime="2026-12-16T13:33:29.513Z" title="2026-12-16T13:33:29.513Z">2026-12-16 13:33:29 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
 

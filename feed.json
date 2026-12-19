@@ -6,6 +6,204 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261219_0041",
+   "url": "https://getotero.com/events/evt_20261219_0041/",
+   "title": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings): description_change: resolve_library_id",
+   "date_published": "2026-12-19T09:50:33.191Z",
+   "content_text": "Description text of resolve_library_id changed (input.query.description)\nBefore: Natural language library, framework, SDK, or compliance standard name to resolve (for example 'nextjs', 'tailwind', 'cloudflare workers', 'stripe', 'google adk', 'hipaa', 'nist', 'eu ai act', 'voxell').\nAfter: Natural language primary-source corpus, compliance standard, or framework name to resolve (for example 'sec edgar', 'uspto patents', 'nasa', 'arxiv', 'hipaa', 'nist', 'eu ai act', 'soc2', 'voxell').\nSource: https://api.voxell.ai/mcp/try",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0041",
+    "server_slug": "ai-voxell-forge",
+    "server_name": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings)",
+    "server_url": "https://api.voxell.ai/mcp/try",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fforge",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "resolve_library_id",
+    "detected_at": "2026-12-19T09:50:33.191Z",
+    "summary": "Description text of resolve_library_id changed (input.query.description)",
+    "before_excerpt": "Natural language library, framework, SDK, or compliance standard name to resolve (for example 'nextjs', 'tailwind', 'cloudflare workers', 'stripe', 'google adk', 'hipaa', 'nist', 'eu ai act', 'voxell').",
+    "after_excerpt": "Natural language primary-source corpus, compliance standard, or framework name to resolve (for example 'sec edgar', 'uspto patents', 'nasa', 'arxiv', 'hipaa', 'nist', 'eu ai act', 'soc2', 'voxell').",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0040",
+   "url": "https://getotero.com/events/evt_20261219_0040/",
+   "title": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings): schema_change: resolve_library_id",
+   "date_published": "2026-12-19T09:50:33.191Z",
+   "content_text": "Constraints of input changed in resolve_library_id (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"libraryName\":{\"description\":\"Optional alias for query (Context7 client compatibility).\",\"type\":\"string\"},\"query\":{\"description\":\"Natural language library, framework, SDK, or compliance standard name to resolve (for example 'nextjs', 'tailwind', 'cloudflare workers',...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"libraryName\":{\"description\":\"Optional alias for query (Context7 client compatibility).\",\"type\":\"string\"},\"query\":{\"description\":\"Natural language primary-source corpus, compliance standard, or framework name to resolve (for example 'sec ...\nSource: https://api.voxell.ai/mcp/try",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0040",
+    "server_slug": "ai-voxell-forge",
+    "server_name": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings)",
+    "server_url": "https://api.voxell.ai/mcp/try",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fforge",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "resolve_library_id",
+    "detected_at": "2026-12-19T09:50:33.191Z",
+    "summary": "Constraints of input changed in resolve_library_id (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"libraryName\":{\"description\":\"Optional alias for query (Context7 client compatibility).\",\"type\":\"string\"},\"query\":{\"description\":\"Natural language library, framework, SDK, or compliance standard name to resolve (for example 'nextjs', 'tailwind', 'cloudflare workers',...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"libraryName\":{\"description\":\"Optional alias for query (Context7 client compatibility).\",\"type\":\"string\"},\"query\":{\"description\":\"Natural language primary-source corpus, compliance standard, or framework name to resolve (for example 'sec ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0039",
+   "url": "https://getotero.com/events/evt_20261219_0039/",
+   "title": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings): description_change: query_verified_docs",
+   "date_published": "2026-12-19T09:50:33.191Z",
+   "content_text": "Description text of query_verified_docs changed (description, input.library_id.description, input.query.description)\nBefore: Zero-auth cited retrieval and grounded answer generation over any public Voxell Forge Atlas Space resolved by resolve_library_id (CP-5A Pro 2560d + 0.8849 Max rerank + Coherence cross-page conflict check).\nAfter: Zero-auth cited retrieval and grounded answer generation over any public Voxell Forge Atlas Space resolved by resolve_library_id (calibrated hybrid recall + in-house neural reranking + Coherence cross-page conflict check).\nSource: https://api.voxell.ai/mcp/try",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0039",
+    "server_slug": "ai-voxell-forge",
+    "server_name": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings)",
+    "server_url": "https://api.voxell.ai/mcp/try",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fforge",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "query_verified_docs",
+    "detected_at": "2026-12-19T09:50:33.191Z",
+    "summary": "Description text of query_verified_docs changed (description, input.library_id.description, input.query.description)",
+    "before_excerpt": "Zero-auth cited retrieval and grounded answer generation over any public Voxell Forge Atlas Space resolved by resolve_library_id (CP-5A Pro 2560d + 0.8849 Max rerank + Coherence cross-page conflict check).",
+    "after_excerpt": "Zero-auth cited retrieval and grounded answer generation over any public Voxell Forge Atlas Space resolved by resolve_library_id (calibrated hybrid recall + in-house neural reranking + Coherence cross-page conflict check).",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0038",
+   "url": "https://getotero.com/events/evt_20261219_0038/",
+   "title": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings): schema_change: query_verified_docs",
+   "date_published": "2026-12-19T09:50:33.191Z",
+   "content_text": "Constraints of input changed in query_verified_docs (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"library_id\":{\"description\":\"Public Space slug returned by resolve_library_id (for example 'nextjs-docs', 'tailwind-css', 'cloudflare-workers', 'hipaa-security-rule', or 'voxell_forge_docs').\",\"type\":\"string\"},\"query\":{\"description\":\"Specific API symbol, configuratio...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"library_id\":{\"description\":\"Public Space slug returned by resolve_library_id (for example 'sec_edgar_filings', 'uspto_patents', 'nasa_technical_reports', 'hipaa-security-rule', or 'voxell_forge_docs').\",\"type\":\"string\"},\"query\":{\"descrip...\nSource: https://api.voxell.ai/mcp/try",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0038",
+    "server_slug": "ai-voxell-forge",
+    "server_name": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings)",
+    "server_url": "https://api.voxell.ai/mcp/try",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fforge",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "query_verified_docs",
+    "detected_at": "2026-12-19T09:50:33.191Z",
+    "summary": "Constraints of input changed in query_verified_docs (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"library_id\":{\"description\":\"Public Space slug returned by resolve_library_id (for example 'nextjs-docs', 'tailwind-css', 'cloudflare-workers', 'hipaa-security-rule', or 'voxell_forge_docs').\",\"type\":\"string\"},\"query\":{\"description\":\"Specific API symbol, configuratio...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"library_id\":{\"description\":\"Public Space slug returned by resolve_library_id (for example 'sec_edgar_filings', 'uspto_patents', 'nasa_technical_reports', 'hipaa-security-rule', or 'voxell_forge_docs').\",\"type\":\"string\"},\"query\":{\"descrip...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0037",
+   "url": "https://getotero.com/events/evt_20261219_0037/",
+   "title": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings): description_change: forge_xray_audit",
+   "date_published": "2026-12-19T09:50:33.191Z",
+   "content_text": "Description text of forge_xray_audit changed (input.documents.description)\nBefore: Up to 10 documents ({title, content}, {name, text}, or public HTTPS {url}) to index ephemerally and audit.\nAfter: 1 to 10 documents ({title, content}, {name, text}, or public HTTPS {url}) to index ephemerally and audit.\nSource: https://api.voxell.ai/mcp/try",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0037",
+    "server_slug": "ai-voxell-forge",
+    "server_name": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings)",
+    "server_url": "https://api.voxell.ai/mcp/try",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fforge",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "forge_xray_audit",
+    "detected_at": "2026-12-19T09:50:33.191Z",
+    "summary": "Description text of forge_xray_audit changed (input.documents.description)",
+    "before_excerpt": "Up to 10 documents ({title, content}, {name, text}, or public HTTPS {url}) to index ephemerally and audit.",
+    "after_excerpt": "1 to 10 documents ({title, content}, {name, text}, or public HTTPS {url}) to index ephemerally and audit.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0036",
+   "url": "https://getotero.com/events/evt_20261219_0036/",
+   "title": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings): schema_change: forge_xray_audit",
+   "date_published": "2026-12-19T09:50:33.191Z",
+   "content_text": "Constraints of 'documents[]' changed; constraints of 'documents' changed; constraints of input changed in forge_xray_audit (0 breaking, 3 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"corpus_name\":{\"description\":\"Optional display slug for generated /llms.txt preview.\",\"type\":\"string\"},\"documents\":{\"description\":\"Up to 10 documents ({title, content}, {name, text}, or public HTTPS {url}) to index ephemerally and audit.\",\"items\":{\"properties\":{\"cont...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"corpus_name\":{\"description\":\"Optional display slug for generated /llms.txt preview.\",\"type\":\"string\"},\"documents\":{\"description\":\"1 to 10 documents ({title, content}, {name, text}, or public HTTPS {url}) to index ephemerally and audit.\",...\nSource: https://api.voxell.ai/mcp/try",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0036",
+    "server_slug": "ai-voxell-forge",
+    "server_name": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings)",
+    "server_url": "https://api.voxell.ai/mcp/try",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fforge",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "forge_xray_audit",
+    "detected_at": "2026-12-19T09:50:33.191Z",
+    "summary": "Constraints of 'documents[]' changed; constraints of 'documents' changed; constraints of input changed in forge_xray_audit (0 breaking, 3 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"corpus_name\":{\"description\":\"Optional display slug for generated /llms.txt preview.\",\"type\":\"string\"},\"documents\":{\"description\":\"Up to 10 documents ({title, content}, {name, text}, or public HTTPS {url}) to index ephemerally and audit.\",\"items\":{\"properties\":{\"cont...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"corpus_name\":{\"description\":\"Optional display slug for generated /llms.txt preview.\",\"type\":\"string\"},\"documents\":{\"description\":\"1 to 10 documents ({title, content}, {name, text}, or public HTTPS {url}) to index ephemerally and audit.\",...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261219_0035",
    "url": "https://getotero.com/events/evt_20261219_0035/",
    "title": "SEOcrawl AI: tool_added: get_pages_brand_distribution",
@@ -3313,232 +3511,6 @@
     "security_reasons": [
      "suspicious wording flag"
     ]
-   }
-  },
-  {
-   "id": "evt_20261218_0107",
-   "url": "https://getotero.com/events/evt_20261218_0107/",
-   "title": "Flaim Fantasy: description_change: get_roster",
-   "date_published": "2026-12-18T13:09:04.352Z",
-   "content_text": "Description text of get_roster changed (description)\nBefore: Get roster details for a specific team, current by default and historical on request, or every team's current roster at once with all_teams. For league-wide roster questions (every team's roster, comparisons across the league, or who owns a player when get_players left league_status null), set al...\nAfter: Get roster details for a specific team, current by default and historical on request, or every team's current roster at once with all_teams. For league-wide roster questions (every team's roster, comparisons across the league, or who owns a player when get_players left league_status null), set al...\nSource: https://api.flaim.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0107",
-    "server_slug": "app-flaim-mcp",
-    "server_name": "Flaim Fantasy",
-    "server_url": "https://api.flaim.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.flaim%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_roster",
-    "detected_at": "2026-12-18T13:09:04.352Z",
-    "summary": "Description text of get_roster changed (description)",
-    "before_excerpt": "Get roster details for a specific team, current by default and historical on request, or every team's current roster at once with all_teams. For league-wide roster questions (every team's roster, comparisons across the league, or who owns a player when get_players left league_status null), set al...",
-    "after_excerpt": "Get roster details for a specific team, current by default and historical on request, or every team's current roster at once with all_teams. For league-wide roster questions (every team's roster, comparisons across the league, or who owns a player when get_players left league_status null), set al...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0106",
-   "url": "https://getotero.com/events/evt_20261218_0106/",
-   "title": "Flaim Fantasy: schema_change: get_roster",
-   "date_published": "2026-12-18T13:09:04.352Z",
-   "content_text": "Optional argument 'data.eliminatedInWeek' added in get_roster (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"all_teams\":{\"description\":\"Set true to return the current roster of every team Flaim can read in one call, in compact form (no stats, points, or keeper fields); complete says whether th...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"all_teams\":{\"description\":\"Set true to return the current roster of every team Flaim can read in one call, in compact form (no stats, points, or keeper fields); complete says whether th...\nSource: https://api.flaim.app/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0106",
-    "server_slug": "app-flaim-mcp",
-    "server_name": "Flaim Fantasy",
-    "server_url": "https://api.flaim.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.flaim%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_roster",
-    "detected_at": "2026-12-18T13:09:04.352Z",
-    "summary": "Optional argument 'data.eliminatedInWeek' added in get_roster (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"all_teams\":{\"description\":\"Set true to return the current roster of every team Flaim can read in one call, in compact form (no stats, points, or keeper fields); complete says whether th...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"all_teams\":{\"description\":\"Set true to return the current roster of every team Flaim can read in one call, in compact form (no stats, points, or keeper fields); complete says whether th...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0105",
-   "url": "https://getotero.com/events/evt_20261218_0105/",
-   "title": "Flaim Fantasy: description_change: get_matchups",
-   "date_published": "2026-12-18T13:09:04.352Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of get_matchups changed (description)\nBefore: Get matchups/scoreboard for a specific week or the current week. Yahoo and ESPN head-to-head category leagues (Each Category and Most Categories), in baseball, basketball, and hockey, return per-category rows and a categoryScore of wins/losses/ties per side. On those leagues the side total is a c...\nAfter: Get matchups/scoreboard for a specific week or the current week. Yahoo and ESPN head-to-head category leagues (Each Category and Most Categories), in baseball, basketball, and hockey, return per-category rows and a categoryScore of wins/losses/ties per side. On those leagues the side total is a c...\nSource: https://api.flaim.app/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0105",
-    "server_slug": "app-flaim-mcp",
-    "server_name": "Flaim Fantasy",
-    "server_url": "https://api.flaim.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.flaim%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_matchups",
-    "detected_at": "2026-12-18T13:09:04.352Z",
-    "summary": "Description text of get_matchups changed (description)",
-    "before_excerpt": "Get matchups/scoreboard for a specific week or the current week. Yahoo and ESPN head-to-head category leagues (Each Category and Most Categories), in baseball, basketball, and hockey, return per-category rows and a categoryScore of wins/losses/ties per side. On those leagues the side total is a c...",
-    "after_excerpt": "Get matchups/scoreboard for a specific week or the current week. Yahoo and ESPN head-to-head category leagues (Each Category and Most Categories), in baseball, basketball, and hockey, return per-category rows and a categoryScore of wins/losses/ties per side. On those leagues the side total is a c...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "length_growth"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261218_0104",
-   "url": "https://getotero.com/events/evt_20261218_0104/",
-   "title": "Flaim Fantasy: description_change: get_league_info",
-   "date_published": "2026-12-18T13:09:04.352Z",
-   "content_text": "Description text of get_league_info changed (description, output.data.elimination.description, output.data.teams[].eliminatedInWeek.description)\nBefore: Call this when you need a league's settings, scoring, or roster rules and this chat hasn't loaded them yet, then reuse the result for later questions about that league. It is not a required step before the other league tools. A usable successful get_user_session result from earlier in this chat i...\nAfter: Call this when you need a league's settings, scoring, or roster rules and this chat hasn't loaded them yet, then reuse the result for later questions about that league. It is not a required step before the other league tools. A usable successful get_user_session result from earlier in this chat i...\nSource: https://api.flaim.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0104",
-    "server_slug": "app-flaim-mcp",
-    "server_name": "Flaim Fantasy",
-    "server_url": "https://api.flaim.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.flaim%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_league_info",
-    "detected_at": "2026-12-18T13:09:04.352Z",
-    "summary": "Description text of get_league_info changed (description, output.data.elimination.description, output.data.teams[].eliminatedInWeek.description)",
-    "before_excerpt": "Call this when you need a league's settings, scoring, or roster rules and this chat hasn't loaded them yet, then reuse the result for later questions about that league. It is not a required step before the other league tools. A usable successful get_user_session result from earlier in this chat i...",
-    "after_excerpt": "Call this when you need a league's settings, scoring, or roster rules and this chat hasn't loaded them yet, then reuse the result for later questions about that league. It is not a required step before the other league tools. A usable successful get_user_session result from earlier in this chat i...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0103",
-   "url": "https://getotero.com/events/evt_20261218_0103/",
-   "title": "Flaim Fantasy: description_change: get_free_agents",
-   "date_published": "2026-12-18T13:09:04.352Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of get_free_agents changed (description)\nBefore: Get players available to acquire in the specified fantasy league, optionally filtered by position. This is fantasy-league availability, not professional-contract status. For available players at a position, start with one call filtered by that position instead of searching players one at a time w...\nAfter: Get players available to acquire in the specified fantasy league, optionally filtered by position. This is fantasy-league availability, not professional-contract status. For available players at a position, start with one call filtered by that position instead of searching players one at a time w...\nSource: https://api.flaim.app/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0103",
-    "server_slug": "app-flaim-mcp",
-    "server_name": "Flaim Fantasy",
-    "server_url": "https://api.flaim.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.flaim%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_free_agents",
-    "detected_at": "2026-12-18T13:09:04.352Z",
-    "summary": "Description text of get_free_agents changed (description)",
-    "before_excerpt": "Get players available to acquire in the specified fantasy league, optionally filtered by position. This is fantasy-league availability, not professional-contract status. For available players at a position, start with one call filtered by that position instead of searching players one at a time w...",
-    "after_excerpt": "Get players available to acquire in the specified fantasy league, optionally filtered by position. This is fantasy-league availability, not professional-contract status. For available players at a position, start with one call filtered by that position instead of searching players one at a time w...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "length_growth"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261218_0102",
-   "url": "https://getotero.com/events/evt_20261218_0102/",
-   "title": "Flaim Fantasy: schema_change: get_free_agents",
-   "date_published": "2026-12-18T13:09:04.352Z",
-   "content_text": "Optional argument 'data.freeAgents[].nflPlayoffStatus' added; optional argument 'data.nflPlayoffFilter' added; optional argument 'data.players[].nflPlayoffStatus' added in get_free_agents (0 breaking, 3 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"count\":{\"description\":\"Maximum players in this response (max: 100). For requests up to 100, pass the requested number exactly. For larger inventory requests, use at most 100 per offset ...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"count\":{\"description\":\"Maximum players in this response (max: 100). For requests up to 100, pass the requested number exactly. For larger inventory requests, use at most 100 per offset ...\nSource: https://api.flaim.app/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0102",
-    "server_slug": "app-flaim-mcp",
-    "server_name": "Flaim Fantasy",
-    "server_url": "https://api.flaim.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.flaim%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_free_agents",
-    "detected_at": "2026-12-18T13:09:04.352Z",
-    "summary": "Optional argument 'data.freeAgents[].nflPlayoffStatus' added; optional argument 'data.nflPlayoffFilter' added; optional argument 'data.players[].nflPlayoffStatus' added in get_free_agents (0 breaking, 3 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"count\":{\"description\":\"Maximum players in this response (max: 100). For requests up to 100, pass the requested number exactly. For larger inventory requests, use at most 100 per offset ...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"count\":{\"description\":\"Maximum players in this response (max: 100). For requests up to 100, pass the requested number exactly. For larger inventory requests, use at most 100 per offset ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
    }
   }
  ]

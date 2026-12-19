@@ -64,7 +64,37 @@
 <p class="filter-status" data-filter-status aria-live="polite">Showing all on this page.</p>
 </div>
 
-<ul class="events" role="list"><li class="event sev-info" id="evt_20261216_0202" data-type="tool_added" data-severity="info" data-security-relevant="true">
+<ul class="events" role="list"><li class="event sev-non_breaking" id="evt_20261216_0208" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<p class="event-summary"><a href="/events/evt_20261216_0208/">Optional argument &#39;port&#39; added; optional argument &#39;priority&#39; added; optional argument &#39;weight&#39; added in manage_dns (0 breaking, 3 non-breaking)</a></p>
+<p class="event-meta"><span class="name">BorealHost</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-16T14:05:34.462Z" title="2026-12-16T14:05:34.462Z">2026-12-16 14:05:34 UTC</time></p>
+
+
+</li><li class="event sev-notice" id="evt_20261216_0207" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<p class="event-summary"><a href="/events/evt_20261216_0207/">Description text of add_subdomain changed (description)</a></p>
+<p class="event-meta"><span class="name">BorealHost</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-16T14:05:34.462Z" title="2026-12-16T14:05:34.462Z">2026-12-16 14:05:34 UTC</time></p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: secret_path.</p>
+</li><li class="event sev-notice" id="evt_20261216_0206" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<p class="event-summary"><a href="/events/evt_20261216_0206/">Description text of add_domain_dns changed (description)</a></p>
+<p class="event-meta"><span class="name">BorealHost</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-16T14:05:34.462Z" title="2026-12-16T14:05:34.462Z">2026-12-16 14:05:34 UTC</time></p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: secret_path.</p>
+</li><li class="event sev-non_breaking" id="evt_20261216_0205" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<p class="event-summary"><a href="/events/evt_20261216_0205/">Optional argument &#39;port&#39; added; optional argument &#39;weight&#39; added in add_domain_dns (0 breaking, 2 non-breaking)</a></p>
+<p class="event-meta"><span class="name">BorealHost</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-16T14:05:34.462Z" title="2026-12-16T14:05:34.462Z">2026-12-16 14:05:34 UTC</time></p>
+
+
+</li><li class="event sev-info" id="evt_20261216_0204" data-type="tool_added" data-severity="info" data-security-relevant="true">
+<p class="event-summary"><a href="/events/evt_20261216_0204/">New tool preview_disk_change added</a></p>
+<p class="event-meta"><span class="name">BorealHost</span> · <span class="type">tool_added</span> · <span class="sev">info</span> · <time datetime="2026-12-16T14:05:34.462Z" title="2026-12-16T14:05:34.462Z">2026-12-16 14:05:34 UTC</time></p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: secret_path.</p>
+</li><li class="event sev-info" id="evt_20261216_0203" data-type="tool_added" data-severity="info" data-security-relevant="true">
+<p class="event-summary"><a href="/events/evt_20261216_0203/">New tool get_disk added</a></p>
+<p class="event-meta"><span class="name">BorealHost</span> · <span class="type">tool_added</span> · <span class="sev">info</span> · <time datetime="2026-12-16T14:05:34.462Z" title="2026-12-16T14:05:34.462Z">2026-12-16 14:05:34 UTC</time></p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: secret_path.</p>
+</li><li class="event sev-info" id="evt_20261216_0202" data-type="tool_added" data-severity="info" data-security-relevant="true">
 <p class="event-summary"><a href="/events/evt_20261216_0202/">New tool change_disk added</a></p>
 <p class="event-meta"><span class="name">BorealHost</span> · <span class="type">tool_added</span> · <span class="sev">info</span> · <time datetime="2026-12-16T14:05:34.462Z" title="2026-12-16T14:05:34.462Z">2026-12-16 14:05:34 UTC</time></p>
 <p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
@@ -282,36 +312,6 @@
 </li><li class="event sev-non_breaking" id="evt_20261216_0159" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
 <p class="event-summary"><a href="/events/evt_20261216_0159/">Optional argument &#39;plans[].gpuCount&#39; added; optional argument &#39;plans[].gpuMemoryGb&#39; added; optional argument &#39;plans[].gpuModel&#39; added; optional argument &#39;plans[].maxLifeHours&#39; added; and 5 more in compute_plans (0 breaking, 9 non-breaking)</a></p>
 <p class="event-meta"><span class="name">Agentgates Compute</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-16T13:52:12.680Z" title="2026-12-16T13:52:12.680Z">2026-12-16 13:52:12 UTC</time></p>
-
-
-</li><li class="event sev-notice" id="evt_20261216_0158" data-type="description_change" data-severity="notice" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261216_0158/">Description text of muovi_search_professionals changed (description, input.neighborhood.description)</a></p>
-<p class="event-meta"><span class="name">ar.com.muovi/mcp-server</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-16T13:50:33.593Z" title="2026-12-16T13:50:33.593Z">2026-12-16 13:50:33 UTC</time></p>
-
-
-</li><li class="event sev-non_breaking" id="evt_20261216_0157" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261216_0157/">Argument &#39;neighborhood&#39; no longer required; optional argument &#39;place&#39; added in muovi_search_professionals (0 breaking, 2 non-breaking)</a></p>
-<p class="event-meta"><span class="name">ar.com.muovi/mcp-server</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-16T13:50:33.593Z" title="2026-12-16T13:50:33.593Z">2026-12-16 13:50:33 UTC</time></p>
-
-
-</li><li class="event sev-notice" id="evt_20261216_0156" data-type="description_change" data-severity="notice" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261216_0156/">Description text of muovi_list_services changed (description)</a></p>
-<p class="event-meta"><span class="name">ar.com.muovi/mcp-server</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-16T13:50:33.593Z" title="2026-12-16T13:50:33.593Z">2026-12-16 13:50:33 UTC</time></p>
-
-
-</li><li class="event sev-notice" id="evt_20261216_0155" data-type="description_change" data-severity="notice" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261216_0155/">Description text of muovi_list_cities changed (description)</a></p>
-<p class="event-meta"><span class="name">ar.com.muovi/mcp-server</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-16T13:50:33.593Z" title="2026-12-16T13:50:33.593Z">2026-12-16 13:50:33 UTC</time></p>
-
-
-</li><li class="event sev-notice" id="evt_20261216_0154" data-type="description_change" data-severity="notice" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261216_0154/">Description text of muovi_create_task_draft changed (description)</a></p>
-<p class="event-meta"><span class="name">ar.com.muovi/mcp-server</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-16T13:50:33.593Z" title="2026-12-16T13:50:33.593Z">2026-12-16 13:50:33 UTC</time></p>
-
-
-</li><li class="event sev-notice" id="evt_20261216_0153" data-type="description_change" data-severity="notice" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261216_0153/">Description text of get_skill changed (description)</a></p>
-<p class="event-meta"><span class="name">CookiesForAI</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-16T13:44:31.960Z" title="2026-12-16T13:44:31.960Z">2026-12-16 13:44:31 UTC</time></p>
 
 
 </li></ul>
