@@ -6,6 +6,41 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261219_0035",
+   "url": "https://getotero.com/events/evt_20261219_0035/",
+   "title": "SEOcrawl AI: tool_added: get_pages_brand_distribution",
+   "date_published": "2026-12-19T07:04:08.084Z",
+   "content_text": "New tool get_pages_brand_distribution added\nAfter: List each page's branded and non-branded clicks for a property — the same rows as Pages → Brand Distribution. Branded plus non-branded clicks are only the queries Google returns, so they add up to less than clicks by the anonymized queries GSC hides (unattributed_clicks); the percents are shares ...\nSource: https://mcp.seocrawl.ai",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0035",
+    "server_slug": "ai-seocrawl-mcp",
+    "server_name": "SEOcrawl AI",
+    "server_url": "https://mcp.seocrawl.ai",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "get_pages_brand_distribution",
+    "detected_at": "2026-12-19T07:04:08.084Z",
+    "summary": "New tool get_pages_brand_distribution added",
+    "before_excerpt": null,
+    "after_excerpt": "List each page's branded and non-branded clicks for a property — the same rows as Pages → Brand Distribution. Branded plus non-branded clicks are only the queries Google returns, so they add up to less than clicks by the anonymized queries GSC hides (unattributed_clicks); the percents are shares ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261219_0034",
    "url": "https://getotero.com/events/evt_20261219_0034/",
    "title": "Dreamlit: schema_change: upload_image",
@@ -3504,49 +3539,6 @@
     "downtime_minutes": null,
     "security_relevant": false,
     "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0101",
-   "url": "https://getotero.com/events/evt_20261218_0101/",
-   "title": "Modellix Docs Search: description_change: query_docs_filesystem_modellix",
-   "date_published": "2026-12-18T09:59:20.525Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of query_docs_filesystem_modellix changed (description)\nBefore: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...\nAfter: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...\nSource: https://docs.modellix.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0101",
-    "server_slug": "ai-modellix-docs-search",
-    "server_name": "Modellix Docs Search",
-    "server_url": "https://docs.modellix.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.modellix%2Fdocs-search",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "query_docs_filesystem_modellix",
-    "detected_at": "2026-12-18T09:59:20.525Z",
-    "summary": "Description text of query_docs_filesystem_modellix changed (description)",
-    "before_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
-    "after_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
    }
   }
  ]

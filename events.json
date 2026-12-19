@@ -1,7 +1,29 @@
 {
- "generated_at": "2026-12-19T03:55:48.262Z",
- "count": 701,
+ "generated_at": "2026-12-19T07:04:41.855Z",
+ "count": 702,
  "events": [
+  {
+   "id": "evt_20261219_0035",
+   "server_slug": "ai-seocrawl-mcp",
+   "server_name": "SEOcrawl AI",
+   "server_url": "https://mcp.seocrawl.ai",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "get_pages_brand_distribution",
+   "detected_at": "2026-12-19T07:04:08.084Z",
+   "summary": "New tool get_pages_brand_distribution added",
+   "before_excerpt": null,
+   "after_excerpt": "List each page's branded and non-branded clicks for a property — the same rows as Pages → Brand Distribution. Branded plus non-branded clicks are only the queries Google returns, so they add up to less than clicks by the anonymized queries GSC hides (unattributed_clicks); the percents are shares ...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.0.0",
+   "server_version_after": "1.0.0",
+   "downtime_minutes": null
+  },
   {
    "id": "evt_20261219_0034",
    "server_slug": "ai-dreamlit-mcp",
