@@ -52,14 +52,286 @@
 </header>
 <main id="content">
 <h1>Dreamlit tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-19T01:16:21.869Z">2026-12-19 01:16:21 UTC</time>. Tools: 32.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time>. Tools: 33.</p>
 <p>Source: <a href="https://mcp.dreamlit.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://mcp.dreamlit.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.dreamlit%2Fmcp" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 0. Added 2026-12-12.</p>
 <h2>Current tools</h2>
-<ul class="tools"><li><code>check_compatibility</code></li><li><code>configure_sender_domain</code></li><li><code>confirm_publish</code></li><li><code>connect_database</code></li><li><code>create_or_update_workflow</code></li><li><code>delete_workflow</code></li><li><code>edit_workflow_steps</code></li><li><code>get_analytics</code></li><li><code>get_app_context_request</code></li><li><code>get_database_role_setup</code></li><li><code>get_lifecycle_report</code></li><li><code>get_recommendations</code></li><li><code>get_setup_status</code></li><li><code>get_status</code></li><li><code>get_workflow_and_preview_url</code></li><li><code>get_workflow_runs</code></li><li><code>list_brand_styles</code></li><li><code>list_projects</code></li><li><code>list_suppressions</code></li><li><code>list_workflows</code></li><li><code>manage_held_emails</code></li><li><code>manage_settings</code></li><li><code>manage_suppressions</code></li><li><code>manage_unsubscribe_topics</code></li><li><code>move_workflow_to_folder</code></li><li><code>prepare_publish</code></li><li><code>rename_workflow</code></li><li><code>send_workflow_test</code></li><li><code>share_app_context</code></li><li><code>unpublish_workflow</code></li><li><code>update_project</code></li><li><code>upload_image</code></li></ul>
+<ul class="tools"><li><code>check_compatibility</code></li><li><code>configure_sender_domain</code></li><li><code>confirm_publish</code></li><li><code>connect_database</code></li><li><code>create_or_update_workflow</code></li><li><code>delete_workflow</code></li><li><code>edit_workflow_steps</code></li><li><code>get_analytics</code></li><li><code>get_app_context_request</code></li><li><code>get_database_role_setup</code></li><li><code>get_lifecycle_report</code></li><li><code>get_recommendations</code></li><li><code>get_setup_status</code></li><li><code>get_status</code></li><li><code>get_workflow_and_preview_url</code></li><li><code>get_workflow_runs</code></li><li><code>list_brand_styles</code></li><li><code>list_projects</code></li><li><code>list_suppressions</code></li><li><code>list_workflows</code></li><li><code>manage_held_emails</code></li><li><code>manage_settings</code></li><li><code>manage_suppressions</code></li><li><code>manage_unsubscribe_topics</code></li><li><code>move_workflow_to_folder</code></li><li><code>prepare_checks</code></li><li><code>prepare_publish</code></li><li><code>rename_workflow</code></li><li><code>send_workflow_test</code></li><li><code>share_app_context</code></li><li><code>unpublish_workflow</code></li><li><code>update_project</code></li><li><code>upload_image</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261217_0077" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<section id="evt_20261219_0034" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0034/">Constraints of &#39;result&#39; changed in upload_image (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;projectId&quot;:{&quot;description&quot;:&quot;Optional project id. Omit it when the workspace has one project.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|000...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;projectId&quot;:{&quot;description&quot;:&quot;Optional project id. Omit it when the workspace has one project.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|000...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0033" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0033/">Constraints of &#39;result&#39; changed in update_project (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;brief&quot;:{&quot;description&quot;:&quot;Answer from the repo, schema and your other tools first; a good guess with evidence is better than a question. Ask the person only what you can&#39;t find, in one message. Never send secrets, cus...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;brief&quot;:{&quot;description&quot;:&quot;Answer from the repo, schema and your other tools first; a good guess with evidence is better than a question. Ask the person only what you can&#39;t find, in one message. Never send secrets, cus...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0032" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0032/">Constraints of &#39;result&#39; changed in unpublish_workflow (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;inProgressRuns&quot;:{&quot;description&quot;:&quot;What happens to runs already in progress, including runs waiting at a wait step. \&quot;stop\&quot; stops them so they send nothing more; \&quot;let_finish\&quot; lets them keep going and send. Required...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;inProgressRuns&quot;:{&quot;description&quot;:&quot;What happens to runs already in progress, including runs waiting at a wait step. \&quot;stop\&quot; stops them so they send nothing more; \&quot;let_finish\&quot; lets them keep going and send. Required...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0031" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0031/">Constraints of &#39;result&#39; changed in share_app_context (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;counts&quot;:{&quot;description&quot;:&quot;Optional. Run SELECT count(*) queries yourself and send only the numbers. Never send rows, connection strings, email addresses or other personal data. Counts only.&quot;,&quot;properties&quot;:{&quot;reachedSte...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;counts&quot;:{&quot;description&quot;:&quot;Optional. Run SELECT count(*) queries yourself and send only the numbers. Never send rows, connection strings, email addresses or other personal data. Counts only.&quot;,&quot;properties&quot;:{&quot;reachedSte...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0030" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0030/">Constraints of &#39;result&#39; changed in send_workflow_test (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;confirmSend&quot;:{&quot;description&quot;:&quot;Set to true only after the user explicitly confirms sending this selected test message. If omitted or false, Dreamlit returns confirmation_required and does not send.&quot;,&quot;type&quot;:&quot;boolean&quot;}...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;confirmSend&quot;:{&quot;description&quot;:&quot;Set to true only after the user explicitly confirms sending this selected test message. If omitted or false, Dreamlit returns confirmation_required and does not send.&quot;,&quot;type&quot;:&quot;boolean&quot;}...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0029" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0029/">Constraints of &#39;result&#39; changed in rename_workflow (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;description&quot;:{&quot;description&quot;:&quot;New workflow description: one or two sentences on what the workflow does. list_workflows searches it. Dreamlit rewrites it after AI edits, so set it after edit_workflow_steps changes wh...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;description&quot;:{&quot;description&quot;:&quot;New workflow description: one or two sentences on what the workflow does. list_workflows searches it. Dreamlit rewrites it after AI edits, so set it after edit_workflow_steps changes wh...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0028" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0028/">Description text of prepare_publish changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Read-only validation step before publishing. Use after the user asks to publish and after inspecting the workflow if needed. Returns validation status, publish mode, preview URL, sender domain state and shared address allowance, and a confirmation payload with version/timestamp safety checks for ...</pre>
+<h4>After</h4><pre>Read-only validation step before publishing. Use after the user asks to publish and after inspecting the workflow if needed. Returns validation status, publish mode, preview URL, sender domain state and shared address allowance, where the workflow&#39;s pre-publish checks stand (confirmation.checks, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0027" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0027/">Constraints of &#39;result&#39; changed in prepare_publish (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;workflowId&quot;:{&quot;description&quot;:&quot;Workflow id to validate and prepare for explicit publish approval.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;workflowId&quot;:{&quot;description&quot;:&quot;Workflow id to validate and prepare for explicit publish approval.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0026" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0026/">Constraints of &#39;result&#39; changed in move_workflow_to_folder (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;folder&quot;:{&quot;anyOf&quot;:[{&quot;type&quot;:&quot;string&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;description&quot;:&quot;Folder name, up to 64 characters. Matching ignores case and leading or trailing spaces; Dreamlit creates the folder if it doesn&#39;t exist yet. Pass ...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;folder&quot;:{&quot;anyOf&quot;:[{&quot;type&quot;:&quot;string&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;description&quot;:&quot;Folder name, up to 64 characters. Matching ignores case and leading or trailing spaces; Dreamlit creates the folder if it doesn&#39;t exist yet. Pass ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0025" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0025/">Constraints of &#39;result&#39; changed in manage_unsubscribe_topics (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;action&quot;:{&quot;description&quot;:&quot;create adds a topic. rename changes its name. archive hides it from new emails and keeps its history. delete removes a topic that was never used.&quot;,&quot;enum&quot;:[&quot;create&quot;,&quot;rename&quot;,&quot;archive&quot;,&quot;delete...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;action&quot;:{&quot;description&quot;:&quot;create adds a topic. rename changes its name. archive hides it from new emails and keeps its history. delete removes a topic that was never used.&quot;,&quot;enum&quot;:[&quot;create&quot;,&quot;rename&quot;,&quot;archive&quot;,&quot;delete...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0024" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0024/">Constraints of &#39;result&#39; changed in manage_suppressions (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;action&quot;:{&quot;description&quot;:&quot;add stops all email to the addresses. remove lets manually added addresses receive email again.&quot;,&quot;enum&quot;:[&quot;add&quot;,&quot;remove&quot;],&quot;type&quot;:&quot;string&quot;},&quot;confirm&quot;:{&quot;description&quot;:&quot;Remove only. Set to true o...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;action&quot;:{&quot;description&quot;:&quot;add stops all email to the addresses. remove lets manually added addresses receive email again.&quot;,&quot;enum&quot;:[&quot;add&quot;,&quot;remove&quot;],&quot;type&quot;:&quot;string&quot;},&quot;confirm&quot;:{&quot;description&quot;:&quot;Remove only. Set to true o...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0023" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0023/">Constraints of &#39;result&#39; changed in manage_settings (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;action&quot;:{&quot;description&quot;:&quot;open is the default for database, email_domain, slack and billing. For members: list (the default), invite with emails, or remove with email.&quot;,&quot;enum&quot;:[&quot;open&quot;,&quot;list&quot;,&quot;invite&quot;,&quot;remove&quot;],&quot;type&quot;...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;action&quot;:{&quot;description&quot;:&quot;open is the default for database, email_domain, slack and billing. For members: list (the default), invite with emails, or remove with email.&quot;,&quot;enum&quot;:[&quot;open&quot;,&quot;list&quot;,&quot;invite&quot;,&quot;remove&quot;],&quot;type&quot;...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0022" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0022/">Constraints of &#39;result&#39; changed in manage_held_emails (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;action&quot;:{&quot;description&quot;:&quot;release sends the held emails to their real recipients. cancel discards them so they never send.&quot;,&quot;enum&quot;:[&quot;release&quot;,&quot;cancel&quot;],&quot;type&quot;:&quot;string&quot;},&quot;approvalToken&quot;:{&quot;description&quot;:&quot;Returned in eve...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;action&quot;:{&quot;description&quot;:&quot;release sends the held emails to their real recipients. cancel discards them so they never send.&quot;,&quot;enum&quot;:[&quot;release&quot;,&quot;cancel&quot;],&quot;type&quot;:&quot;string&quot;},&quot;approvalToken&quot;:{&quot;description&quot;:&quot;Returned in eve...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0021" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0021/">Constraints of &#39;result&#39; changed in list_workflows (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:80,&quot;description&quot;:&quot;Maximum number of workflows to return for this page.&quot;,&quot;maximum&quot;:100,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;offset&quot;:{&quot;default&quot;:0,&quot;description&quot;:&quot;Zero-based workflow offset for pagination. ...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:80,&quot;description&quot;:&quot;Maximum number of workflows to return for this page.&quot;,&quot;maximum&quot;:100,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;offset&quot;:{&quot;default&quot;:0,&quot;description&quot;:&quot;Zero-based workflow offset for pagination. ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0020" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0020/">Constraints of &#39;result&#39; changed in list_suppressions (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:25,&quot;description&quot;:&quot;Maximum suppressions to return for this page.&quot;,&quot;maximum&quot;:100,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;page&quot;:{&quot;default&quot;:1,&quot;description&quot;:&quot;One-based page number. Use nextPage from the previou...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:25,&quot;description&quot;:&quot;Maximum suppressions to return for this page.&quot;,&quot;maximum&quot;:100,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;page&quot;:{&quot;default&quot;:1,&quot;description&quot;:&quot;One-based page number. Use nextPage from the previou...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0019" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0019/">Constraints of &#39;result&#39; changed in list_projects (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:25,&quot;description&quot;:&quot;Maximum number of projects to return.&quot;,&quot;maximum&quot;:100,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;search&quot;:{&quot;description&quot;:&quot;Optional project name search string.&quot;,&quot;maxLength&quot;:200,&quot;type&quot;:&quot;string&quot;}...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:25,&quot;description&quot;:&quot;Maximum number of projects to return.&quot;,&quot;maximum&quot;:100,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;search&quot;:{&quot;description&quot;:&quot;Optional project name search string.&quot;,&quot;maxLength&quot;:200,&quot;type&quot;:&quot;string&quot;}...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0018" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0018/">Constraints of &#39;result&#39; changed in list_brand_styles (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:50,&quot;description&quot;:&quot;Maximum number of brand styles to return for this page.&quot;,&quot;maximum&quot;:100,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;offset&quot;:{&quot;default&quot;:0,&quot;description&quot;:&quot;Zero-based brand style offset for pagina...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:50,&quot;description&quot;:&quot;Maximum number of brand styles to return for this page.&quot;,&quot;maximum&quot;:100,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;offset&quot;:{&quot;default&quot;:0,&quot;description&quot;:&quot;Zero-based brand style offset for pagina...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0017" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0017/">Constraints of &#39;result&#39; changed in get_workflow_runs (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;cursor&quot;:{&quot;description&quot;:&quot;Opaque pagination cursor from a previous get_workflow_runs response.&quot;,&quot;maxLength&quot;:2048,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;limit&quot;:{&quot;description&quot;:&quot;Maximum runs to return. Defaults to 25 and is ca...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;cursor&quot;:{&quot;description&quot;:&quot;Opaque pagination cursor from a previous get_workflow_runs response.&quot;,&quot;maxLength&quot;:2048,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;limit&quot;:{&quot;description&quot;:&quot;Maximum runs to return. Defaults to 25 and is ca...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0016" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0016/">Constraints of &#39;result&#39; changed in get_workflow_and_preview_url (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;includeEmailHtml&quot;:{&quot;description&quot;:&quot;Also return each email step&#39;s full HTML body as emailTemplate.html. Off by default because bodies are large; turn on before editing email HTML with edit_workflow_steps.&quot;,&quot;type&quot;:&quot;bo...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;includeEmailHtml&quot;:{&quot;description&quot;:&quot;Also return each email step&#39;s full HTML body as emailTemplate.html. Off by default because bodies are large; turn on before editing email HTML with edit_workflow_steps.&quot;,&quot;type&quot;:&quot;bo...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0015" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0015/">Constraints of &#39;result&#39; changed in get_status (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;projectId&quot;:{&quot;description&quot;:&quot;Optional project id. Include it to return project setup, schema hints, and authoring context.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;projectId&quot;:{&quot;description&quot;:&quot;Optional project id. Include it to return project setup, schema hints, and authoring context.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0014" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0014/">Constraints of &#39;result&#39; changed in get_setup_status (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;projectId&quot;:{&quot;description&quot;:&quot;Optional project id. Omit it when the workspace has one project.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|000...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;projectId&quot;:{&quot;description&quot;:&quot;Optional project id. Omit it when the workspace has one project.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|000...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0013" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0013/">Constraints of &#39;result&#39; changed in get_recommendations (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;projectId&quot;:{&quot;description&quot;:&quot;Project id. Optional when a personal token pins the project or exactly one project is available in the approved workspace.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;projectId&quot;:{&quot;description&quot;:&quot;Project id. Optional when a personal token pins the project or exactly one project is available in the approved workspace.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0012" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0012/">Constraints of &#39;result&#39; changed in get_lifecycle_report (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;projectId&quot;:{&quot;description&quot;:&quot;Project id. Optional when a personal token pins the project or exactly one project is available in the approved workspace.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;projectId&quot;:{&quot;description&quot;:&quot;Project id. Optional when a personal token pins the project or exactly one project is available in the approved workspace.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0011" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0011/">Constraints of &#39;result&#39; changed in get_database_role_setup (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;databaseName&quot;:{&quot;description&quot;:&quot;The database name only, never a connection string.&quot;,&quot;maxLength&quot;:63,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;projectId&quot;:{&quot;description&quot;:&quot;Optional project id. Omit it when the workspace has one pr...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;databaseName&quot;:{&quot;description&quot;:&quot;The database name only, never a connection string.&quot;,&quot;maxLength&quot;:63,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;projectId&quot;:{&quot;description&quot;:&quot;Optional project id. Omit it when the workspace has one pr...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0010" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0010/">Constraints of &#39;result&#39; changed in get_app_context_request (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;projectId&quot;:{&quot;description&quot;:&quot;Optional project id. Omit it when the workspace has one project.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|000...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;projectId&quot;:{&quot;description&quot;:&quot;Optional project id. Omit it when the workspace has one project.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|000...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0009" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0009/">Constraints of &#39;result&#39; changed in get_analytics (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;channel&quot;:{&quot;description&quot;:&quot;Notification channel for overview and notification analytics. Defaults to email. Recipient analytics are email-only.&quot;,&quot;enum&quot;:[&quot;email&quot;,&quot;slack&quot;],&quot;type&quot;:&quot;string&quot;},&quot;cursor&quot;:{&quot;description&quot;:&quot;Opaq...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;channel&quot;:{&quot;description&quot;:&quot;Notification channel for overview and notification analytics. Defaults to email. Recipient analytics are email-only.&quot;,&quot;enum&quot;:[&quot;email&quot;,&quot;slack&quot;],&quot;type&quot;:&quot;string&quot;},&quot;cursor&quot;:{&quot;description&quot;:&quot;Opaq...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0008" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0008/">Constraints of &#39;result&#39; changed in edit_workflow_steps (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;edits&quot;:{&quot;description&quot;:&quot;Up to 5 edits, each to a different existing step. Fields must match the step type: email* fields for email steps, slackTemplate for Slack, queryText for queries, wait for waits.&quot;,&quot;items&quot;:{&quot;ad...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;edits&quot;:{&quot;description&quot;:&quot;Up to 5 edits, each to a different existing step. Fields must match the step type: email* fields for email steps, slackTemplate for Slack, queryText for queries, wait for waits.&quot;,&quot;items&quot;:{&quot;ad...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0007" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0007/">Constraints of &#39;result&#39; changed in delete_workflow (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;archive&quot;:{&quot;description&quot;:&quot;Archive instead of delete. Only for a broadcast in the Sent list (sent, cancelled or failed): it stays there as the record of what was sent even if deleted, so delete_workflow refuses it. A...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;archive&quot;:{&quot;description&quot;:&quot;Archive instead of delete. Only for a broadcast in the Sent list (sent, cancelled or failed): it stays there as the record of what was sent even if deleted, so delete_workflow refuses it. A...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0006" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0006/">Constraints of &#39;result&#39; changed in create_or_update_workflow (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;duplicateFromWorkflowId&quot;:{&quot;description&quot;:&quot;Workflow id to copy into a new unpublished draft in the same project. Only valid when creating. Without prompt the copy is instant and uses no AI; with prompt, Dreamlit copi...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;duplicateFromWorkflowId&quot;:{&quot;description&quot;:&quot;Workflow id to copy into a new unpublished draft in the same project. Only valid when creating. Without prompt the copy is instant and uses no AI; with prompt, Dreamlit copi...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0005" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0005/">Constraints of &#39;result&#39; changed in connect_database (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;database&quot;:{&quot;description&quot;:&quot;The database name only.&quot;,&quot;maxLength&quot;:63,&quot;minLength&quot;:1,&quot;pattern&quot;:&quot;^[A-Za-z0-9_$.-]+$&quot;,&quot;type&quot;:&quot;string&quot;},&quot;host&quot;:{&quot;description&quot;:&quot;The database host only, for example db.example.com.&quot;,&quot;maxLength...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;database&quot;:{&quot;description&quot;:&quot;The database name only.&quot;,&quot;maxLength&quot;:63,&quot;minLength&quot;:1,&quot;pattern&quot;:&quot;^[A-Za-z0-9_$.-]+$&quot;,&quot;type&quot;:&quot;string&quot;},&quot;host&quot;:{&quot;description&quot;:&quot;The database host only, for example db.example.com.&quot;,&quot;maxLength...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0004" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0004/">Constraints of &#39;result&#39; changed in confirm_publish (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;expectedEditableVersionId&quot;:{&quot;anyOf&quot;:[{&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ff...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;expectedEditableVersionId&quot;:{&quot;anyOf&quot;:[{&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ff...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0003" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0003/">Constraints of &#39;result&#39; changed in configure_sender_domain (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;domain&quot;:{&quot;description&quot;:&quot;The domain emails should come from, for example acme.com.&quot;,&quot;maxLength&quot;:253,&quot;minLength&quot;:3,&quot;type&quot;:&quot;string&quot;},&quot;projectId&quot;:{&quot;description&quot;:&quot;Optional project id. Omit it when the workspace has one ...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;domain&quot;:{&quot;description&quot;:&quot;The domain emails should come from, for example acme.com.&quot;,&quot;maxLength&quot;:253,&quot;minLength&quot;:3,&quot;type&quot;:&quot;string&quot;},&quot;projectId&quot;:{&quot;description&quot;:&quot;Optional project id. Omit it when the workspace has one ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0002" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0002/">Constraints of &#39;result&#39; changed in check_compatibility (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;contactEmail&quot;:{&quot;description&quot;:&quot;Only when the answer is not_yet and the user asked to hear when it works: their email. Ask the user; don&#39;t guess it.&quot;,&quot;format&quot;:&quot;email&quot;,&quot;maxLength&quot;:254,&quot;pattern&quot;:&quot;^(?!\\.)(?!.*\\.\\.)([...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;contactEmail&quot;:{&quot;description&quot;:&quot;Only when the answer is not_yet and the user asked to hear when it works: their email. Ask the user; don&#39;t guess it.&quot;,&quot;format&quot;:&quot;email&quot;,&quot;maxLength&quot;:254,&quot;pattern&quot;:&quot;^(?!\\.)(?!.*\\.\\.)([...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0001" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0001/">New tool prepare_checks added</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> Flags: version_unchanged.</p>
+
+
+
+<h4>After</h4><pre>Preview a workflow draft before it is published, and save pre-publish checks the user goes through in Dreamlit. Use once a draft is ready, or when prepare_publish says no checks were prepared or they may be outdated and the user wants them. First read the draft with get_workflow_and_preview_url a...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261217_0077" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
 <h3><a href="/events/evt_20261217_0077/">Constraints of &#39;result&#39; changed in upload_image (0 breaking, 1 non-breaking)</a></h3>
 <p class="event-meta"><time datetime="2026-12-17T21:52:50.750Z" title="2026-12-17T21:52:50.750Z">2026-12-17 21:52:50 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
 
