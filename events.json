@@ -1,7 +1,100 @@
 {
- "generated_at": "2026-12-19T09:51:00.243Z",
- "count": 708,
+ "generated_at": "2026-12-19T13:00:06.384Z",
+ "count": 712,
  "events": [
+  {
+   "id": "evt_20261219_0045",
+   "server_slug": "ai-1alexander-ai-visibility-tracker",
+   "server_name": "Watchfire by 1Alexander",
+   "server_url": "https://1alexander.ai/watchfire/api/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "get_answer",
+   "detected_at": "2026-12-19T12:59:49.511Z",
+   "summary": "Description text of get_answer changed (description)",
+   "before_excerpt": "Read one eligible saved answer with an optional short excerpt.",
+   "after_excerpt": "Read one eligible saved answer with an optional short excerpt and captured provider evidence (markdown, pages read, organic search results, People Also Ask, ads, shopping, places, provenance).",
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "length_growth"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.0.2",
+   "server_version_after": "1.0.2",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261219_0044",
+   "server_slug": "ai-1alexander-ai-visibility-tracker",
+   "server_name": "Watchfire by 1Alexander",
+   "server_url": "https://1alexander.ai/watchfire/api/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+   "type": "schema_change",
+   "severity": "non_breaking",
+   "tool": "get_answer",
+   "detected_at": "2026-12-19T12:59:49.511Z",
+   "summary": "Optional argument 'include_evidence' added in get_answer (0 breaking, 1 non-breaking)",
+   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"answer_id\":{\"description\":\"Answer ID from list_answers.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ff...",
+   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"answer_id\":{\"description\":\"Answer ID from list_answers.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ff...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.0.2",
+   "server_version_after": "1.0.2",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261219_0043",
+   "server_slug": "ai-galon-galon",
+   "server_name": "Galon Cloud",
+   "server_url": "https://api.galon.ai/v1/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.galon%2Fgalon",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "start_upload",
+   "detected_at": "2026-12-19T12:59:30.272Z",
+   "summary": "Description text of start_upload changed (description)",
+   "before_excerpt": "Reserve a file in a Galon Storage bucket and get a one-time upload address. Use when you store a file from a place that can send an HTTP PUT. Then PUT the exact bytes to the address and call commit_upload. Do not use it without a bucket: list buckets with galon_call list_buckets, or create one wi...",
+   "after_excerpt": "Reserve a file in a Galon Storage bucket and get a one-time upload address. Use when you store a file from a place that can send an HTTP PUT. Then PUT the exact bytes to the address and call commit_upload. Do not use it without a bucket: list buckets with galon_call list_buckets, or create one wi...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.0.7",
+   "server_version_after": "1.0.7",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261219_0042",
+   "server_slug": "ai-galon-galon",
+   "server_name": "Galon Cloud",
+   "server_url": "https://api.galon.ai/v1/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.galon%2Fgalon",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "deploy_archive",
+   "detected_at": "2026-12-19T12:59:30.272Z",
+   "summary": "Description text of deploy_archive changed (description)",
+   "before_excerpt": "Deploy a static site or a server app (Python, Node.js, Go, PHP, Dockerfile) to a private preview from files or an archive. Use when you have the built files and no connected Git repository. Do not use it to publish to production: production is a promotion that a person approves with request_appro...",
+   "after_excerpt": "Deploy a static site or a server app (Python, Node.js, Go, PHP, Dockerfile) to a private preview from files or an archive. Use when you have the built files and no connected Git repository. Do not use it to publish to production: production is a promotion that a person approves with request_appro...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.0.7",
+   "server_version_after": "1.0.7",
+   "downtime_minutes": null
+  },
   {
    "id": "evt_20261219_0041",
    "server_slug": "ai-voxell-forge",

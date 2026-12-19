@@ -56,7 +56,7 @@
 <div class="hero-copy">
 <h1>MCP server tool changes and downtime</h1>
 <p class="lede">A public change and outage feed for the MCP servers your agents depend on, checked every 3 hours.</p>
-<p class="stats">Servers watched: <strong>200</strong>. Last poll: <time datetime="2026-12-19T09:51:00.003Z" title="2026-12-19T09:51:00.003Z">2026-12-19 09:51:00 UTC</time>.</p>
+<p class="stats">Servers watched: <strong>200</strong>. Last poll: <time datetime="2026-12-19T13:00:06.183Z" title="2026-12-19T13:00:06.183Z">2026-12-19 13:00:06 UTC</time>.</p>
 <div class="cta">
 <a class="btn btn-primary" href="#pricing" data-ga="hero_plans_click">Founding pre-order from $9/mo</a>
 <a class="cta-link" href="/feed/" data-ga="hero_feed_click">Browse the public feed</a>
@@ -65,7 +65,7 @@
 <section class="drift-week tag-card tag-raised">
 <span class="hole" aria-hidden="true"></span>
 <h2>Drift this week</h2>
-<p>From Otero's own checks since <time datetime="2026-12-12T09:51:00.243Z">2026-12-12 09:51:00 UTC</time>: <strong>708</strong> events, <strong>310</strong> description edits, <strong>0</strong> outages, <strong>76</strong> labeled security-relevant.</p>
+<p>From Otero's own checks since <time datetime="2026-12-12T13:00:06.384Z">2026-12-12 13:00:06 UTC</time>: <strong>712</strong> events, <strong>313</strong> description edits, <strong>0</strong> outages, <strong>77</strong> labeled security-relevant.</p>
 </section>
 </div>
 </div>
@@ -73,7 +73,27 @@
 <h2 id="newest-h">Newest changes</h2>
 <p><a href="/feed/">All changes</a> or <a href="/feed/security/">security-relevant only</a>.</p>
 
-<ul class="events" role="list"><li class="event sev-notice" id="evt_20261219_0041" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<ul class="events" role="list"><li class="event sev-notice" id="evt_20261219_0045" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<p class="event-summary"><a href="/events/evt_20261219_0045/">Description text of get_answer changed (description)</a></p>
+<p class="event-meta"><span class="name">Watchfire by 1Alexander</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-19T12:59:49.511Z" title="2026-12-19T12:59:49.511Z">2026-12-19 12:59:49 UTC</time></p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: length_growth.</p>
+</li><li class="event sev-non_breaking" id="evt_20261219_0044" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<p class="event-summary"><a href="/events/evt_20261219_0044/">Optional argument &#39;include_evidence&#39; added in get_answer (0 breaking, 1 non-breaking)</a></p>
+<p class="event-meta"><span class="name">Watchfire by 1Alexander</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-19T12:59:49.511Z" title="2026-12-19T12:59:49.511Z">2026-12-19 12:59:49 UTC</time></p>
+
+
+</li><li class="event sev-notice" id="evt_20261219_0043" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<p class="event-summary"><a href="/events/evt_20261219_0043/">Description text of start_upload changed (description)</a></p>
+<p class="event-meta"><span class="name">Galon Cloud</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-19T12:59:30.272Z" title="2026-12-19T12:59:30.272Z">2026-12-19 12:59:30 UTC</time></p>
+
+
+</li><li class="event sev-notice" id="evt_20261219_0042" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<p class="event-summary"><a href="/events/evt_20261219_0042/">Description text of deploy_archive changed (description)</a></p>
+<p class="event-meta"><span class="name">Galon Cloud</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-19T12:59:30.272Z" title="2026-12-19T12:59:30.272Z">2026-12-19 12:59:30 UTC</time></p>
+
+
+</li><li class="event sev-notice" id="evt_20261219_0041" data-type="description_change" data-severity="notice" data-security-relevant="false">
 <p class="event-summary"><a href="/events/evt_20261219_0041/">Description text of resolve_library_id changed (input.query.description)</a></p>
 <p class="event-meta"><span class="name">Voxell Forge (Cited Answers, Contradiction X-Ray &amp; Embeddings)</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-19T09:50:33.191Z" title="2026-12-19T09:50:33.191Z">2026-12-19 09:50:33 UTC</time></p>
 
@@ -150,26 +170,6 @@
 
 </li><li class="event sev-non_breaking" id="evt_20261219_0026" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
 <p class="event-summary"><a href="/events/evt_20261219_0026/">Constraints of &#39;result&#39; changed in move_workflow_to_folder (0 breaking, 1 non-breaking)</a></p>
-<p class="event-meta"><span class="name">Dreamlit</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time></p>
-
-
-</li><li class="event sev-non_breaking" id="evt_20261219_0025" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261219_0025/">Constraints of &#39;result&#39; changed in manage_unsubscribe_topics (0 breaking, 1 non-breaking)</a></p>
-<p class="event-meta"><span class="name">Dreamlit</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time></p>
-
-
-</li><li class="event sev-non_breaking" id="evt_20261219_0024" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261219_0024/">Constraints of &#39;result&#39; changed in manage_suppressions (0 breaking, 1 non-breaking)</a></p>
-<p class="event-meta"><span class="name">Dreamlit</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time></p>
-
-
-</li><li class="event sev-non_breaking" id="evt_20261219_0023" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261219_0023/">Constraints of &#39;result&#39; changed in manage_settings (0 breaking, 1 non-breaking)</a></p>
-<p class="event-meta"><span class="name">Dreamlit</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time></p>
-
-
-</li><li class="event sev-non_breaking" id="evt_20261219_0022" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261219_0022/">Constraints of &#39;result&#39; changed in manage_held_emails (0 breaking, 1 non-breaking)</a></p>
 <p class="event-meta"><span class="name">Dreamlit</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-19T03:55:39.514Z" title="2026-12-19T03:55:39.514Z">2026-12-19 03:55:39 UTC</time></p>
 
 

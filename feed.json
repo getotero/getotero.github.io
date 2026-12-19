@@ -6,6 +6,154 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261219_0045",
+   "url": "https://getotero.com/events/evt_20261219_0045/",
+   "title": "Watchfire by 1Alexander: description_change: get_answer",
+   "date_published": "2026-12-19T12:59:49.511Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of get_answer changed (description)\nBefore: Read one eligible saved answer with an optional short excerpt.\nAfter: Read one eligible saved answer with an optional short excerpt and captured provider evidence (markdown, pages read, organic search results, People Also Ask, ads, shopping, places, provenance).\nSource: https://1alexander.ai/watchfire/api/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0045",
+    "server_slug": "ai-1alexander-ai-visibility-tracker",
+    "server_name": "Watchfire by 1Alexander",
+    "server_url": "https://1alexander.ai/watchfire/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_answer",
+    "detected_at": "2026-12-19T12:59:49.511Z",
+    "summary": "Description text of get_answer changed (description)",
+    "before_excerpt": "Read one eligible saved answer with an optional short excerpt.",
+    "after_excerpt": "Read one eligible saved answer with an optional short excerpt and captured provider evidence (markdown, pages read, organic search results, People Also Ask, ads, shopping, places, provenance).",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "length_growth"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.0.2",
+    "server_version_after": "1.0.2",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261219_0044",
+   "url": "https://getotero.com/events/evt_20261219_0044/",
+   "title": "Watchfire by 1Alexander: schema_change: get_answer",
+   "date_published": "2026-12-19T12:59:49.511Z",
+   "content_text": "Optional argument 'include_evidence' added in get_answer (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"answer_id\":{\"description\":\"Answer ID from list_answers.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ff...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"answer_id\":{\"description\":\"Answer ID from list_answers.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ff...\nSource: https://1alexander.ai/watchfire/api/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0044",
+    "server_slug": "ai-1alexander-ai-visibility-tracker",
+    "server_name": "Watchfire by 1Alexander",
+    "server_url": "https://1alexander.ai/watchfire/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "get_answer",
+    "detected_at": "2026-12-19T12:59:49.511Z",
+    "summary": "Optional argument 'include_evidence' added in get_answer (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"answer_id\":{\"description\":\"Answer ID from list_answers.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ff...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"answer_id\":{\"description\":\"Answer ID from list_answers.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ff...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.2",
+    "server_version_after": "1.0.2",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0043",
+   "url": "https://getotero.com/events/evt_20261219_0043/",
+   "title": "Galon Cloud: description_change: start_upload",
+   "date_published": "2026-12-19T12:59:30.272Z",
+   "content_text": "Description text of start_upload changed (description)\nBefore: Reserve a file in a Galon Storage bucket and get a one-time upload address. Use when you store a file from a place that can send an HTTP PUT. Then PUT the exact bytes to the address and call commit_upload. Do not use it without a bucket: list buckets with galon_call list_buckets, or create one wi...\nAfter: Reserve a file in a Galon Storage bucket and get a one-time upload address. Use when you store a file from a place that can send an HTTP PUT. Then PUT the exact bytes to the address and call commit_upload. Do not use it without a bucket: list buckets with galon_call list_buckets, or create one wi...\nSource: https://api.galon.ai/v1/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0043",
+    "server_slug": "ai-galon-galon",
+    "server_name": "Galon Cloud",
+    "server_url": "https://api.galon.ai/v1/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.galon%2Fgalon",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "start_upload",
+    "detected_at": "2026-12-19T12:59:30.272Z",
+    "summary": "Description text of start_upload changed (description)",
+    "before_excerpt": "Reserve a file in a Galon Storage bucket and get a one-time upload address. Use when you store a file from a place that can send an HTTP PUT. Then PUT the exact bytes to the address and call commit_upload. Do not use it without a bucket: list buckets with galon_call list_buckets, or create one wi...",
+    "after_excerpt": "Reserve a file in a Galon Storage bucket and get a one-time upload address. Use when you store a file from a place that can send an HTTP PUT. Then PUT the exact bytes to the address and call commit_upload. Do not use it without a bucket: list buckets with galon_call list_buckets, or create one wi...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.7",
+    "server_version_after": "1.0.7",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0042",
+   "url": "https://getotero.com/events/evt_20261219_0042/",
+   "title": "Galon Cloud: description_change: deploy_archive",
+   "date_published": "2026-12-19T12:59:30.272Z",
+   "content_text": "Description text of deploy_archive changed (description)\nBefore: Deploy a static site or a server app (Python, Node.js, Go, PHP, Dockerfile) to a private preview from files or an archive. Use when you have the built files and no connected Git repository. Do not use it to publish to production: production is a promotion that a person approves with request_appro...\nAfter: Deploy a static site or a server app (Python, Node.js, Go, PHP, Dockerfile) to a private preview from files or an archive. Use when you have the built files and no connected Git repository. Do not use it to publish to production: production is a promotion that a person approves with request_appro...\nSource: https://api.galon.ai/v1/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0042",
+    "server_slug": "ai-galon-galon",
+    "server_name": "Galon Cloud",
+    "server_url": "https://api.galon.ai/v1/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.galon%2Fgalon",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "deploy_archive",
+    "detected_at": "2026-12-19T12:59:30.272Z",
+    "summary": "Description text of deploy_archive changed (description)",
+    "before_excerpt": "Deploy a static site or a server app (Python, Node.js, Go, PHP, Dockerfile) to a private preview from files or an archive. Use when you have the built files and no connected Git repository. Do not use it to publish to production: production is a promotion that a person approves with request_appro...",
+    "after_excerpt": "Deploy a static site or a server app (Python, Node.js, Go, PHP, Dockerfile) to a private preview from files or an archive. Use when you have the built files and no connected Git repository. Do not use it to publish to production: production is a promotion that a person approves with request_appro...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.7",
+    "server_version_after": "1.0.7",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261219_0041",
    "url": "https://getotero.com/events/evt_20261219_0041/",
    "title": "Voxell Forge (Cited Answers, Contradiction X-Ray & Embeddings): description_change: resolve_library_id",
@@ -3363,154 +3511,6 @@
     "downtime_minutes": null,
     "security_relevant": false,
     "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0111",
-   "url": "https://getotero.com/events/evt_20261218_0111/",
-   "title": "SEOcrawl AI: tool_added: get_brand_settings",
-   "date_published": "2026-12-18T13:09:07.975Z",
-   "content_text": "New tool get_brand_settings added\nAfter: Read the AI Tracker (Brand Radar) brand settings of one property: the derived brand name, the domain, and the aliases the Brand aliases modal shows. The brand name is derived from the project title, or from the domain label when the title is a URL or sc-domain property, and this tool cannot chang...\nSource: https://mcp.seocrawl.ai",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0111",
-    "server_slug": "ai-seocrawl-mcp",
-    "server_name": "SEOcrawl AI",
-    "server_url": "https://mcp.seocrawl.ai",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "get_brand_settings",
-    "detected_at": "2026-12-18T13:09:07.975Z",
-    "summary": "New tool get_brand_settings added",
-    "before_excerpt": null,
-    "after_excerpt": "Read the AI Tracker (Brand Radar) brand settings of one property: the derived brand name, the domain, and the aliases the Brand aliases modal shows. The brand name is derived from the project title, or from the domain label when the title is a URL or sc-domain property, and this tool cannot chang...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0110",
-   "url": "https://getotero.com/events/evt_20261218_0110/",
-   "title": "SEOcrawl AI: tool_added: get_ai_visibility_counts",
-   "date_published": "2026-12-18T13:09:07.975Z",
-   "content_text": "New tool get_ai_visibility_counts added\nAfter: Get the AI Tracker chart Total Mentions and Total Citations for one property: the same numbers as the Visibility chart KPIs from DomainVisibilityService. The unit is responses in which the domain is cited, one per response, not URL occurrences. A response counts once even when it cites several UR...\nSource: https://mcp.seocrawl.ai",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0110",
-    "server_slug": "ai-seocrawl-mcp",
-    "server_name": "SEOcrawl AI",
-    "server_url": "https://mcp.seocrawl.ai",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "get_ai_visibility_counts",
-    "detected_at": "2026-12-18T13:09:07.975Z",
-    "summary": "New tool get_ai_visibility_counts added",
-    "before_excerpt": null,
-    "after_excerpt": "Get the AI Tracker chart Total Mentions and Total Citations for one property: the same numbers as the Visibility chart KPIs from DomainVisibilityService. The unit is responses in which the domain is cited, one per response, not URL occurrences. A response counts once even when it cites several UR...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0109",
-   "url": "https://getotero.com/events/evt_20261218_0109/",
-   "title": "SEOcrawl AI: tool_added: get_ai_visibility_by_topic",
-   "date_published": "2026-12-18T13:09:07.975Z",
-   "content_text": "New tool get_ai_visibility_by_topic added\nAfter: Get per-topic AI Tracker visibility for one property, the same numbers as the Topics tab. Each topic has topic_id, topic_title, visibility (current, 0-100), visibility_change (percent vs the previous period, null when the previous window has no baseline), prompt_count and a daily series. The seri...\nSource: https://mcp.seocrawl.ai",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0109",
-    "server_slug": "ai-seocrawl-mcp",
-    "server_name": "SEOcrawl AI",
-    "server_url": "https://mcp.seocrawl.ai",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "get_ai_visibility_by_topic",
-    "detected_at": "2026-12-18T13:09:07.975Z",
-    "summary": "New tool get_ai_visibility_by_topic added",
-    "before_excerpt": null,
-    "after_excerpt": "Get per-topic AI Tracker visibility for one property, the same numbers as the Topics tab. Each topic has topic_id, topic_title, visibility (current, 0-100), visibility_change (percent vs the previous period, null when the previous window has no baseline), prompt_count and a daily series. The seri...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0108",
-   "url": "https://getotero.com/events/evt_20261218_0108/",
-   "title": "Flaim Fantasy: description_change: get_standings",
-   "date_published": "2026-12-18T13:09:04.352Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of get_standings changed (description, output.data.elimination.description, output.data.standings[].eliminatedInWeek.description)\nBefore: Get season standings and outcome snapshot; includes verified season-outcome fields when available. Returns team records, rankings, and points summaries. The rank field is a standings position (1 = best): on ESPN it follows ESPN's playoffSeed order when every team has a unique valid seed. In an ES...\nAfter: Get season standings and outcome snapshot; includes verified season-outcome fields when available. Returns team records, rankings, and points summaries. The rank field is a standings position (1 = best): on ESPN it follows ESPN's playoffSeed order when every team has a unique valid seed. In an ES...\nSource: https://api.flaim.app/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0108",
-    "server_slug": "app-flaim-mcp",
-    "server_name": "Flaim Fantasy",
-    "server_url": "https://api.flaim.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.flaim%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_standings",
-    "detected_at": "2026-12-18T13:09:04.352Z",
-    "summary": "Description text of get_standings changed (description, output.data.elimination.description, output.data.standings[].eliminatedInWeek.description)",
-    "before_excerpt": "Get season standings and outcome snapshot; includes verified season-outcome fields when available. Returns team records, rankings, and points summaries. The rank field is a standings position (1 = best): on ESPN it follows ESPN's playoffSeed order when every team has a unique valid seed. In an ES...",
-    "after_excerpt": "Get season standings and outcome snapshot; includes verified season-outcome fields when available. Returns team records, rankings, and points summaries. The rank field is a standings position (1 = best): on ESPN it follows ESPN's playoffSeed order when every team has a unique valid seed. In an ES...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "length_growth"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
    }
   }
  ]

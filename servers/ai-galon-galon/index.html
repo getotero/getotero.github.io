@@ -52,14 +52,30 @@
 </header>
 <main id="content">
 <h1>Galon Cloud tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-19T09:50:20.387Z">2026-12-19 09:50:20 UTC</time>. Tools: 19.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-19T12:59:30.272Z">2026-12-19 12:59:30 UTC</time>. Tools: 19.</p>
 <p>Source: <a href="https://api.galon.ai/v1/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://api.galon.ai/v1/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.galon%2Fgalon" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 4. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>check_domain</code></li><li><code>commit_upload</code></li><li><code>create_chat_completion</code></li><li><code>create_database</code></li><li><code>deploy_archive</code></li><li><code>galon_actions</code></li><li><code>galon_call</code></li><li><code>get_approval</code></li><li><code>get_billing</code></li><li><code>get_job</code></li><li><code>get_status</code></li><li><code>list_deploys</code></li><li><code>manage_compute_instance</code></li><li><code>query_search_index</code></li><li><code>quote_domain</code></li><li><code>read_web_page</code></li><li><code>request_approval</code></li><li><code>send_email</code></li><li><code>start_upload</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261216_0048" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<section id="evt_20261219_0043" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0043/">Description text of start_upload changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T12:59:30.272Z" title="2026-12-19T12:59:30.272Z">2026-12-19 12:59:30 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Reserve a file in a Galon Storage bucket and get a one-time upload address. Use when you store a file from a place that can send an HTTP PUT. Then PUT the exact bytes to the address and call commit_upload. Do not use it without a bucket: list buckets with galon_call list_buckets, or create one wi...</pre>
+<h4>After</h4><pre>Reserve a file in a Galon Storage bucket and get a one-time upload address. Use when you store a file from a place that can send an HTTP PUT. Then PUT the exact bytes to the address and call commit_upload. Do not use it without a bucket: list buckets with galon_call list_buckets, or create one wi...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0042" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261219_0042/">Description text of deploy_archive changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-19T12:59:30.272Z" title="2026-12-19T12:59:30.272Z">2026-12-19 12:59:30 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Deploy a static site or a server app (Python, Node.js, Go, PHP, Dockerfile) to a private preview from files or an archive. Use when you have the built files and no connected Git repository. Do not use it to publish to production: production is a promotion that a person approves with request_appro...</pre>
+<h4>After</h4><pre>Deploy a static site or a server app (Python, Node.js, Go, PHP, Dockerfile) to a private preview from files or an archive. Use when you have the built files and no connected Git repository. Do not use it to publish to production: production is a promotion that a person approves with request_appro...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0048" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
 <h3><a href="/events/evt_20261216_0048/">Description text of start_upload changed (description, annotations)</a></h3>
 <p class="event-meta"><time datetime="2026-12-16T13:02:54.913Z" title="2026-12-16T13:02:54.913Z">2026-12-16 13:02:54 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged, annotations_changed.</p>
 <p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: annotations changed.</p>
