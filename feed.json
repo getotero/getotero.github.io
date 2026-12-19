@@ -6,6 +6,138 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261219_0071",
+   "url": "https://getotero.com/events/evt_20261219_0071/",
+   "title": "Liquid Agent: description_change: liquid_guide",
+   "date_published": "2026-12-19T21:45:14.427Z",
+   "content_text": "Description text of liquid_guide changed (description)\nBefore: Free. Overview of every Liquid Agent service for agents, security first: Website Watcher URL check and malware scanner, then bridge, stocks, signals, gas sponsor, prices and where the full docs are.\nAfter: Free. Overview of every Liquid Agent service for agents, gas in USDC and the Polymarket price to beat first, then Website Watcher URL check and malware scanner, bridge, stocks, signals, prices and where the full docs are.\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0071",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "liquid_guide",
+    "detected_at": "2026-12-19T21:45:14.427Z",
+    "summary": "Description text of liquid_guide changed (description)",
+    "before_excerpt": "Free. Overview of every Liquid Agent service for agents, security first: Website Watcher URL check and malware scanner, then bridge, stocks, signals, gas sponsor, prices and where the full docs are.",
+    "after_excerpt": "Free. Overview of every Liquid Agent service for agents, gas in USDC and the Polymarket price to beat first, then Website Watcher URL check and malware scanner, bridge, stocks, signals, prices and where the full docs are.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "1.13.0",
+    "server_version_after": "1.14.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0070",
+   "url": "https://getotero.com/events/evt_20261219_0070/",
+   "title": "Liquid Agent: description_change: bridge_prepare_payment",
+   "date_published": "2026-12-19T21:45:14.427Z",
+   "content_text": "Description text of bridge_prepare_payment changed (description)\nBefore: Returns the exact x402 payment request for a bridge (network, asset, payTo contract, amount, EIP-712 domain) and the URL to call. Pay it with your own x402 client: sign one EIP-3009 authorization and repeat the GET with the PAYMENT-SIGNATURE header. You receive exactly `amount` at your own addres...\nAfter: Free to call; the bridge itself costs 1% plus Circle's network fee, all in the quote. Returns the exact x402 payment request for a bridge (network, asset, payTo contract, amount, EIP-712 domain) and the URL to call. Pay it with your own x402 client: sign one EIP-3009 authorization and repeat the ...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0070",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "bridge_prepare_payment",
+    "detected_at": "2026-12-19T21:45:14.427Z",
+    "summary": "Description text of bridge_prepare_payment changed (description)",
+    "before_excerpt": "Returns the exact x402 payment request for a bridge (network, asset, payTo contract, amount, EIP-712 domain) and the URL to call. Pay it with your own x402 client: sign one EIP-3009 authorization and repeat the GET with the PAYMENT-SIGNATURE header. You receive exactly `amount` at your own addres...",
+    "after_excerpt": "Free to call; the bridge itself costs 1% plus Circle's network fee, all in the quote. Returns the exact x402 payment request for a bridge (network, asset, payTo contract, amount, EIP-712 domain) and the URL to call. Pay it with your own x402 client: sign one EIP-3009 authorization and repeat the ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "1.13.0",
+    "server_version_after": "1.14.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0069",
+   "url": "https://getotero.com/events/evt_20261219_0069/",
+   "title": "CallMCP — Phone Call MCP Server: description_change: get_balance",
+   "date_published": "2026-12-19T21:44:43.245Z",
+   "content_text": "Description text of get_balance changed (output.businesses[].call_credit_cents.description, output.businesses[].call_credit_minutes.description)\nBefore: Prepaid call credit left, in cents. Pays for calls Kai places when no plan covers them. Null when it could not be read.\nAfter: Prepaid call credit left, in cents. Pays for calls Kai answers or places when no plan covers them. Null when it could not be read.\nSource: https://callmcp.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0069",
+    "server_slug": "ai-callmcp-server",
+    "server_name": "CallMCP — Phone Call MCP Server",
+    "server_url": "https://callmcp.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_balance",
+    "detected_at": "2026-12-19T21:44:43.245Z",
+    "summary": "Description text of get_balance changed (output.businesses[].call_credit_cents.description, output.businesses[].call_credit_minutes.description)",
+    "before_excerpt": "Prepaid call credit left, in cents. Pays for calls Kai places when no plan covers them. Null when it could not be read.",
+    "after_excerpt": "Prepaid call credit left, in cents. Pays for calls Kai answers or places when no plan covers them. Null when it could not be read.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261219_0068",
+   "url": "https://getotero.com/events/evt_20261219_0068/",
+   "title": "CallMCP — Phone Call MCP Server: schema_change: get_balance",
+   "date_published": "2026-12-19T21:44:43.245Z",
+   "content_text": "Required argument 'businesses[].shared_call_credit_cents' added; required argument 'businesses[].shared_call_credit_minutes' added in get_balance (2 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{},\"type\":\"object\"},\"outputSchema\":{\"additionalProperties\":true,\"properties\":{\"businesses\":{\"items\":{\"properties\":{\"allowance_model\":{\"enum\":[\"minutes\",\"answered_calls\"],\"type\":\"string\"},\"answered_calls_allowance\":{\"type\":[\"number\",\"null\"]},\"answered_calls_raw\":{\"desc...\nAfter: {\"inputSchema\":{\"properties\":{},\"type\":\"object\"},\"outputSchema\":{\"additionalProperties\":true,\"properties\":{\"businesses\":{\"items\":{\"properties\":{\"allowance_model\":{\"enum\":[\"minutes\",\"answered_calls\"],\"type\":\"string\"},\"answered_calls_allowance\":{\"type\":[\"number\",\"null\"]},\"answered_calls_raw\":{\"desc...\nSource: https://callmcp.ai/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261219_0068",
+    "server_slug": "ai-callmcp-server",
+    "server_name": "CallMCP — Phone Call MCP Server",
+    "server_url": "https://callmcp.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "get_balance",
+    "detected_at": "2026-12-19T21:44:43.245Z",
+    "summary": "Required argument 'businesses[].shared_call_credit_cents' added; required argument 'businesses[].shared_call_credit_minutes' added in get_balance (2 breaking, 0 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{},\"type\":\"object\"},\"outputSchema\":{\"additionalProperties\":true,\"properties\":{\"businesses\":{\"items\":{\"properties\":{\"allowance_model\":{\"enum\":[\"minutes\",\"answered_calls\"],\"type\":\"string\"},\"answered_calls_allowance\":{\"type\":[\"number\",\"null\"]},\"answered_calls_raw\":{\"desc...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{},\"type\":\"object\"},\"outputSchema\":{\"additionalProperties\":true,\"properties\":{\"businesses\":{\"items\":{\"properties\":{\"allowance_model\":{\"enum\":[\"minutes\",\"answered_calls\"],\"type\":\"string\"},\"answered_calls_allowance\":{\"type\":[\"number\",\"null\"]},\"answered_calls_raw\":{\"desc...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261219_0067",
    "url": "https://getotero.com/events/evt_20261219_0067/",
    "title": "Liquid Agent: description_change: malware_scan_repo",
@@ -3351,146 +3483,6 @@
     "summary": "Optional argument 'country' added; argument 'depart' no longer required; optional argument 'depart_from' added; optional argument 'depart_to' added; and 7 more in trips_on_budget (0 breaking, 11 non-breaking)",
     "before_excerpt": "{\"inputSchema\":{\"properties\":{\"adults\":{\"description\":\"Adults. Default 1.\",\"maximum\":9,\"minimum\":1,\"type\":\"integer\"},\"budget\":{\"description\":\"Total trip budget for everyone (flights, stay, transfer).\",\"minimum\":1,\"type\":\"number\"},\"children\":{\"description\":\"Children. Default 0.\",\"maximum\":8,\"minim...",
     "after_excerpt": "{\"inputSchema\":{\"properties\":{\"adults\":{\"description\":\"Adults. Default 1.\",\"maximum\":9,\"minimum\":1,\"type\":\"integer\"},\"budget\":{\"description\":\"Total trip budget for everyone (flights, stay, transfer).\",\"minimum\":1,\"type\":\"number\"},\"children\":{\"description\":\"Children. Default 0.\",\"maximum\":8,\"minim...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0137",
-   "url": "https://getotero.com/events/evt_20261218_0137/",
-   "title": "FoxAway: description_change: flight_status",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Description text of flight_status changed (description)\nBefore: Use this for one flight: delay, cancellation, check-in opening and link, terminal, gate, boarding, landing, baggage belt, codeshare, connection risk («HY601 задерживается?», «из какого терминала мой вылет?», «когда откроется регистрация», «пора выезжать встречать жену?», «успею на пересадку 50 ми...\nAfter: Use for one flight, including when to meet someone. Match the flight, airport and local date; if several flights match, ask which one. A list of flights: airport_board. Delay, cancellation, check-in, terminal, gate, boarding, landing, belt, codeshare, connection risk («HY601 задерживается?», «из ...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0137",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "flight_status",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Description text of flight_status changed (description)",
-    "before_excerpt": "Use this for one flight: delay, cancellation, check-in opening and link, terminal, gate, boarding, landing, baggage belt, codeshare, connection risk («HY601 задерживается?», «из какого терминала мой вылет?», «когда откроется регистрация», «пора выезжать встречать жену?», «успею на пересадку 50 ми...",
-    "after_excerpt": "Use for one flight, including when to meet someone. Match the flight, airport and local date; if several flights match, ask which one. A list of flights: airport_board. Delay, cancellation, check-in, terminal, gate, boarding, landing, belt, codeshare, connection risk («HY601 задерживается?», «из ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0136",
-   "url": "https://getotero.com/events/evt_20261218_0136/",
-   "title": "FoxAway: schema_change: flight_status",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Optional argument 'tickets' added in flight_status (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"connection_flight\":{\"description\":\"The next flight number for a connection check. Optional.\",\"maxLength\":12,\"type\":\"string\"},\"connection_min\":{\"description\":\"Connection time in minutes after this flight lands. Optional.\",\"maximum\":1440,\"minimum\":1,\"type\":\"integer\"},...\nAfter: {\"inputSchema\":{\"properties\":{\"connection_flight\":{\"description\":\"The next flight number for a connection check. Optional.\",\"maxLength\":12,\"type\":\"string\"},\"connection_min\":{\"description\":\"Connection time in minutes after this flight lands. Optional.\",\"maximum\":1440,\"minimum\":1,\"type\":\"integer\"},...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0136",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "flight_status",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Optional argument 'tickets' added in flight_status (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"connection_flight\":{\"description\":\"The next flight number for a connection check. Optional.\",\"maxLength\":12,\"type\":\"string\"},\"connection_min\":{\"description\":\"Connection time in minutes after this flight lands. Optional.\",\"maximum\":1440,\"minimum\":1,\"type\":\"integer\"},...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"connection_flight\":{\"description\":\"The next flight number for a connection check. Optional.\",\"maxLength\":12,\"type\":\"string\"},\"connection_min\":{\"description\":\"Connection time in minutes after this flight lands. Optional.\",\"maximum\":1440,\"minimum\":1,\"type\":\"integer\"},...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0135",
-   "url": "https://getotero.com/events/evt_20261218_0135/",
-   "title": "FoxAway: description_change: flight_punctuality",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Description text of flight_punctuality changed (description)\nBefore: Use this when the user asks how often a flight is late, whether they will make a connection, or which flight on a route is most punctual: «часто ли опаздывает SU 1234», «успею на пересадку 50 минут после TK 414», «какой рейс Москва — Стамбул реже опаздывает», «is EK 132 usually on time». Takes a ...\nAfter: Use for a flight's past punctuality or a planned connection before the trip: «часто ли опаздывает SU 1234», «какой рейс Москва — Стамбул реже опаздывает», «Екатеринбург — Стамбул — Рим, 1 ч 40 мин между рейсами, билеты отдельные, что проверить?». Takes a flight number or a route; for a connection...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0135",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "flight_punctuality",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Description text of flight_punctuality changed (description)",
-    "before_excerpt": "Use this when the user asks how often a flight is late, whether they will make a connection, or which flight on a route is most punctual: «часто ли опаздывает SU 1234», «успею на пересадку 50 минут после TK 414», «какой рейс Москва — Стамбул реже опаздывает», «is EK 132 usually on time». Takes a ...",
-    "after_excerpt": "Use for a flight's past punctuality or a planned connection before the trip: «часто ли опаздывает SU 1234», «какой рейс Москва — Стамбул реже опаздывает», «Екатеринбург — Стамбул — Рим, 1 ч 40 мин между рейсами, билеты отдельные, что проверить?». Takes a flight number or a route; for a connection...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0134",
-   "url": "https://getotero.com/events/evt_20261218_0134/",
-   "title": "FoxAway: schema_change: flight_punctuality",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Optional argument 'arrival_delay_min' added; optional argument 'date' added; optional argument 'next_date' added; optional argument 'passport' added; and 1 more in flight_punctuality (0 breaking, 5 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"connection_min\":{\"description\":\"Minutes between this flight's scheduled arrival and the next flight's departure.\",\"maximum\":1440,\"minimum\":10,\"type\":\"integer\"},\"destination\":{\"description\":\"Arrival city or airport code — for the most punctual flights of a route.\",\"m...\nAfter: {\"inputSchema\":{\"properties\":{\"arrival_delay_min\":{\"description\":\"Expected arrival delay of the first flight in minutes, for a «what if it is late» estimate. Optional.\",\"maximum\":1440,\"minimum\":0,\"type\":\"integer\"},\"connection_min\":{\"description\":\"Minutes between this flight's scheduled arrival an...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0134",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "flight_punctuality",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Optional argument 'arrival_delay_min' added; optional argument 'date' added; optional argument 'next_date' added; optional argument 'passport' added; and 1 more in flight_punctuality (0 breaking, 5 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"connection_min\":{\"description\":\"Minutes between this flight's scheduled arrival and the next flight's departure.\",\"maximum\":1440,\"minimum\":10,\"type\":\"integer\"},\"destination\":{\"description\":\"Arrival city or airport code — for the most punctual flights of a route.\",\"m...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"arrival_delay_min\":{\"description\":\"Expected arrival delay of the first flight in minutes, for a «what if it is late» estimate. Optional.\",\"maximum\":1440,\"minimum\":0,\"type\":\"integer\"},\"connection_min\":{\"description\":\"Minutes between this flight's scheduled arrival an...",
     "excerpt_truncated": true,
     "flags": [
      "version_unchanged"
