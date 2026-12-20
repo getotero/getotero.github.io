@@ -52,14 +52,150 @@
 </header>
 <main id="content">
 <h1>Echoteka - audio mastering for AI songs tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-20T09:48:55.270Z">2026-12-20 09:48:55 UTC</time>. Tools: 21.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time>. Tools: 21.</p>
 <p>Source: <a href="https://echoteka.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://echoteka.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 0. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>analyze_track</code></li><li><code>batch_master</code></li><li><code>check_limits</code></li><li><code>clean_ai_trace</code></li><li><code>get_job</code></li><li><code>get_service_info</code></li><li><code>list_presets</code></li><li><code>master_track</code></li><li><code>plan_task</code></li><li><code>preview_styles</code></li><li><code>video_cuts_build</code></li><li><code>video_cuts_create</code></li><li><code>video_cuts_moments</code></li><li><code>video_cuts_result</code></li><li><code>video_cuts_status</code></li><li><code>video_turnkey_build</code></li><li><code>video_turnkey_create</code></li><li><code>video_turnkey_ideas</code></li><li><code>video_turnkey_quote</code></li><li><code>video_turnkey_result</code></li><li><code>video_turnkey_status</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261216_0298" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<section id="evt_20261220_0236" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261220_0236/">Description text of video_turnkey_status changed (description, annotations, input.project_id.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: annotations_changed.</p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: annotations changed.</p>
+
+<h4>Before</h4><pre>Shows the step, the price, anything blocking the build and the build progress. Read-only; poll as often as you need.</pre>
+<h4>After</h4><pre>Shows where a project stands: current step, status, price, anything blocking the build, the scenes and, once a build has started, its status and progress percent. Read-only and costs nothing; poll as often as you need. Use it for the project as a whole and to wait for ideas or a script that were ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0235" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261220_0235/">Description text of video_turnkey_result changed (description, annotations, input.job_id.description, input.project_id.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: annotations_changed.</p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: annotations changed.</p>
+
+<h4>Before</h4><pre>Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform. Read-only.</pre>
+<h4>After</h4><pre>Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform; a failed or cancelled build returns an error with the refund amount. Read-only, no cost. Pass project_id (the latest build is used) or the job_id of a build. Call it after video_tu...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0234" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261220_0234/">Description text of video_turnkey_quote changed (description, annotations, input.project_id.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: annotations_changed.</p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: annotations changed.</p>
+
+<h4>Before</h4><pre>Returns the exact credit price, the account balance and any problems to fix first. Does not charge anything.</pre>
+<h4>After</h4><pre>Step 3. Returns the exact credit price of building the project, the account balance, a breakdown with optional extras, and any problems that must be fixed before the build. Read-only: nothing is charged and it can be repeated after every change. Call it after video_turnkey_create and before video...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0233" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261220_0233/">Description text of video_turnkey_ideas changed (description, annotations, input.duration_sec.description, input.lang.description, input.project_id.description, input.topic.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: annotations_changed.</p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: annotations changed.</p>
+
+<h4>Before</h4><pre>Give a topic or niche; get a few ready-to-shoot short-video ideas with hooks. Opens a project. No credits are used at this step.</pre>
+<h4>After</h4><pre>Step 1 of the from-scratch video flow. Give a topic, niche or rough idea and get a few ready-to-shoot short-video ideas, each with a hook and a summary. Opens a new project and returns its project_id plus ideas[] with ids. No credits are used. Pass an existing project_id to get a fresh set of ide...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0232" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261220_0232/">Description text of video_turnkey_create changed (description, annotations, input.audience.description, input.duration_sec.description, input.formats.description, input.goal.description, input.idea_id.description, input.platforms.description, input.project_id.description, input.quality.description, input.tone.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: annotations_changed.</p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag, annotations changed.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: length_growth.</p>
+<h4>Before</h4><pre>Pick one idea from the list and receive a scene-by-scene script with narration and timing. Still free; the price comes from video_turnkey_quote.</pre>
+<h4>After</h4><pre>Step 2. Takes one idea from video_turnkey_ideas and writes a scene-by-scene script with narration text and timing for the project. The optional brief fields (goal, audience, tone, duration_sec, formats, platforms, quality) shape the script and the later price; leave them out to keep the defaults....</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0231" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261220_0231/">Description text of video_turnkey_build changed (description, annotations, input.consent.description, input.max_tokens.description, input.native_second.description, input.project_id.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: annotations_changed.</p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: annotations changed.</p>
+
+<h4>Before</h4><pre>Starts the build and charges credits once. It will not run without max_tokens at or above the price, and not without the person&#39;s own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent.</pre>
+<h4>After</h4><pre>Step 4, the only paid step. Starts the build and charges credits once. It will not run without max_tokens at or above the price and not without the person&#39;s own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent; a...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0230" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261220_0230/">Description text of video_cuts_status changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: length_growth.</p>
+<h4>Before</h4><pre>Analysis state for a draft_id: queued, audio, transcribing, finding, ready or failed, with percent and queue position. Free.</pre>
+<h4>After</h4><pre>Polls the analysis started by video_cuts_create. Input: draft_id. Output: state (queued, audio, transcribing, finding, ready or failed; ready and failed are final), percent, queue position, number of moments found and an error text if it failed. Read-only, no cost, safe to repeat; call it until t...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0229" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0229/">Description text of video_cuts_result changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Build progress and result for a job_id: for each moment the finished files with download links (signed, time-limited), cover image, title, description and hashtags, a share link; one link to the whole archive. Free.</pre>
+<h4>After</h4><pre>Reports the progress of a clip build and, once finished, its result. Input: job_id returned by video_cuts_build. Output: status, percent, and for each moment the finished file with a signed, time-limited download link, cover image, title, description and hashtags and a share link, plus one link t...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0228" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0228/">Description text of video_cuts_moments changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>The list of found moments (once the analysis is ready): id, start and end in seconds, title, Potential 0-100 (our estimate from text and sound, not a views forecast), the reason, and whether it is selected. Shows the build price. Free.</pre>
+<h4>After</h4><pre>Lists the moments found in a draft once video_cuts_status reports ready. Input: draft_id. Output: for each moment the id (m1, m2...), start and end in seconds, title, Potential 0-100 (our estimate from text and sound, not a views forecast), the reason it was picked and whether it is selected, plu...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0227" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0227/">Description text of preview_styles changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Purpose: compare presets on your own track before choosing one. Input: audio_url and optionally 2-6 preset names (default edm, pop, rnb, standard). Renders only the central 24 seconds of an existing track through each preset. Output: a job id; get_job then lists each preset&#39;s loudness and a liste...</pre>
+<h4>After</h4><pre>Purpose: compare presets on your own track before choosing one. Input: audio_url and optionally 2-6 preset names (default edm, pop, rnb, standard). Renders only the central 24 seconds of an existing track through each preset. Output: a job id; get_job then lists each preset&#39;s loudness and a liste...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0226" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0226/">Description text of master_track changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Purpose: processes one existing track into a finished master (loudness, tone balance and true-peak control); it does not generate music. Input: audio_url (required) plus optional style, target_lufs, out_format, bitrate and tuning fields. Output: a job id at once; follow progress with get_job (usu...</pre>
+<h4>After</h4><pre>Purpose: processes one existing track into a finished master (loudness, tone balance and true-peak control); it does not generate music. Input: audio_url (required) plus optional style, target_lufs, out_format, bitrate and tuning fields. Output: a job id at once; follow progress with get_job (usu...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0225" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0225/">Description text of get_service_info changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Purpose: returns this service&#39;s profile: what each tool does, the daily allowance, what one credit covers and links to the written rules. Input: none. Output: a JSON manifest (endpoints, presets, limits, policies). Side effects: none, read-only. A sensible first call in a session.</pre>
+<h4>After</h4><pre>Purpose: returns this service&#39;s profile: what each tool does, the daily allowance, what one credit covers and links to the written rules. Input: none. Output: a JSON manifest (endpoints, presets, limits, policies). Side effects: none, read-only, no cost. Use it once for a general overview of the ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0224" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261220_0224/">Description text of get_job changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: secret_path.</p>
+<h4>Before</h4><pre>Purpose: reports where a mastering, cleanup or preview job stands. Input: job_id from master_track, clean_ai_trace, preview_styles or batch_master (not a URL). Output: status, percent progress and final metrics (after_lufs, true_peak_db, lra, platform_ready); preview jobs list every preset with i...</pre>
+<h4>After</h4><pre>Purpose: reports where a mastering, cleanup or preview job stands. Input: job_id from master_track, clean_ai_trace, preview_styles or batch_master (not a URL). Output: status, percent progress and final metrics (after_lufs, true_peak_db, lra, platform_ready); preview jobs list every preset with i...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0223" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0223/">Description text of clean_ai_trace changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Purpose: processes an existing track to reduce artifacts that some audio generators leave behind (narrow tones above 15 kHz, level jumps at block seams, fixed spectral peaks); loudness and tone are kept. It does not conceal that a track was AI-made: disclose AI use wherever a platform asks. Input...</pre>
+<h4>After</h4><pre>Purpose: processes an existing track to reduce artifacts that some audio generators leave behind (narrow tones above 15 kHz, level jumps at block seams, fixed spectral peaks); loudness and tone are kept. It does not conceal that a track was AI-made: disclose AI use wherever a platform asks. Use i...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0222" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0222/">Description text of check_limits changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Purpose: snapshot of the caller&#39;s standing before a job. Input: none. Output: credits on hand, daily runs still open and when they reset, the largest file accepted per upload (also for this channel), whether advanced modules are unlocked and how long results are kept. Side effects: none, read-onl...</pre>
+<h4>After</h4><pre>Purpose: snapshot of the caller&#39;s standing before a job. Input: none. Output: credits on hand, daily runs still open and when they reset, the largest file accepted per upload (also for this channel), whether advanced modules are unlocked and how long results are kept. Side effects: none, read-onl...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0221" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0221/">Description text of batch_master changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Purpose: processes up to 10 existing tracks with one set of settings (for example an album). Input: audio_urls (required, in album order) plus optional style, target_lufs, out_format, bitrate, album_mode and dry_run. With album_mode on (the default) loudness is matched across the set: the loudest...</pre>
+<h4>After</h4><pre>Purpose: processes up to 10 existing tracks with one set of settings (for example an album). Input: audio_urls (required, in album order) plus optional style, target_lufs, out_format, bitrate, album_mode and dry_run. With album_mode on (the default) loudness is matched across the set: the loudest...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0220" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261220_0220/">Description text of analyze_track changed (description, input.audio_url.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T13:02:43.874Z" title="2026-12-20T13:02:43.874Z">2026-12-20 13:02:43 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: new_url.</p>
+<h4>Before</h4><pre>Purpose: measures an existing track without changing it. Input: audio_url, a public https link to the file. Output: integrated loudness (LUFS), sample peak, duration, sample rate, channels and stereo correlation; nothing is rendered or stored. Takes a few seconds. True peak and loudness range are...</pre>
+<h4>After</h4><pre>Purpose: measures an existing track without changing it. Input: audio_url, a public https link to the file. Output: integrated loudness (LUFS), sample peak, duration, sample rate, channels and stereo correlation; nothing is rendered or stored. Takes a few seconds. True peak and loudness range are...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0298" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
 <h3><a href="/events/evt_20261216_0298/">New tool video_turnkey_status added</a></h3>
 <p class="event-meta"><time datetime="2026-12-16T14:21:10.271Z" title="2026-12-16T14:21:10.271Z">2026-12-16 14:21:10 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
 

@@ -6,6 +6,627 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261220_0236",
+   "url": "https://getotero.com/events/evt_20261220_0236/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: video_turnkey_status",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Description text of video_turnkey_status changed (description, annotations, input.project_id.description)\nBefore: Shows the step, the price, anything blocking the build and the build progress. Read-only; poll as often as you need.\nAfter: Shows where a project stands: current step, status, price, anything blocking the build, the scenes and, once a build has started, its status and progress percent. Read-only and costs nothing; poll as often as you need. Use it for the project as a whole and to wait for ideas or a script that were ...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0236",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "video_turnkey_status",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of video_turnkey_status changed (description, annotations, input.project_id.description)",
+    "before_excerpt": "Shows the step, the price, anything blocking the build and the build progress. Read-only; poll as often as you need.",
+    "after_excerpt": "Shows where a project stands: current step, status, price, anything blocking the build, the scenes and, once a build has started, its status and progress percent. Read-only and costs nothing; poll as often as you need. Use it for the project as a whole and to wait for ideas or a script that were ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "annotations_changed"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "annotations changed"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261220_0235",
+   "url": "https://getotero.com/events/evt_20261220_0235/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: video_turnkey_result",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Description text of video_turnkey_result changed (description, annotations, input.job_id.description, input.project_id.description)\nBefore: Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform. Read-only.\nAfter: Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform; a failed or cancelled build returns an error with the refund amount. Read-only, no cost. Pass project_id (the latest build is used) or the job_id of a build. Call it after video_tu...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0235",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "video_turnkey_result",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of video_turnkey_result changed (description, annotations, input.job_id.description, input.project_id.description)",
+    "before_excerpt": "Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform. Read-only.",
+    "after_excerpt": "Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform; a failed or cancelled build returns an error with the refund amount. Read-only, no cost. Pass project_id (the latest build is used) or the job_id of a build. Call it after video_tu...",
+    "excerpt_truncated": true,
+    "flags": [
+     "annotations_changed"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "annotations changed"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261220_0234",
+   "url": "https://getotero.com/events/evt_20261220_0234/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: video_turnkey_quote",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Description text of video_turnkey_quote changed (description, annotations, input.project_id.description)\nBefore: Returns the exact credit price, the account balance and any problems to fix first. Does not charge anything.\nAfter: Step 3. Returns the exact credit price of building the project, the account balance, a breakdown with optional extras, and any problems that must be fixed before the build. Read-only: nothing is charged and it can be repeated after every change. Call it after video_turnkey_create and before video...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0234",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "video_turnkey_quote",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of video_turnkey_quote changed (description, annotations, input.project_id.description)",
+    "before_excerpt": "Returns the exact credit price, the account balance and any problems to fix first. Does not charge anything.",
+    "after_excerpt": "Step 3. Returns the exact credit price of building the project, the account balance, a breakdown with optional extras, and any problems that must be fixed before the build. Read-only: nothing is charged and it can be repeated after every change. Call it after video_turnkey_create and before video...",
+    "excerpt_truncated": true,
+    "flags": [
+     "annotations_changed"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "annotations changed"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261220_0233",
+   "url": "https://getotero.com/events/evt_20261220_0233/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: video_turnkey_ideas",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Description text of video_turnkey_ideas changed (description, annotations, input.duration_sec.description, input.lang.description, input.project_id.description, input.topic.description)\nBefore: Give a topic or niche; get a few ready-to-shoot short-video ideas with hooks. Opens a project. No credits are used at this step.\nAfter: Step 1 of the from-scratch video flow. Give a topic, niche or rough idea and get a few ready-to-shoot short-video ideas, each with a hook and a summary. Opens a new project and returns its project_id plus ideas[] with ids. No credits are used. Pass an existing project_id to get a fresh set of ide...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0233",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "video_turnkey_ideas",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of video_turnkey_ideas changed (description, annotations, input.duration_sec.description, input.lang.description, input.project_id.description, input.topic.description)",
+    "before_excerpt": "Give a topic or niche; get a few ready-to-shoot short-video ideas with hooks. Opens a project. No credits are used at this step.",
+    "after_excerpt": "Step 1 of the from-scratch video flow. Give a topic, niche or rough idea and get a few ready-to-shoot short-video ideas, each with a hook and a summary. Opens a new project and returns its project_id plus ideas[] with ids. No credits are used. Pass an existing project_id to get a fresh set of ide...",
+    "excerpt_truncated": true,
+    "flags": [
+     "annotations_changed"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "annotations changed"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261220_0232",
+   "url": "https://getotero.com/events/evt_20261220_0232/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: video_turnkey_create",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of video_turnkey_create changed (description, annotations, input.audience.description, input.duration_sec.description, input.formats.description, input.goal.description, input.idea_id.description, input.platforms.description, input.project_id.description, input.quality.description, input.tone.description)\nBefore: Pick one idea from the list and receive a scene-by-scene script with narration and timing. Still free; the price comes from video_turnkey_quote.\nAfter: Step 2. Takes one idea from video_turnkey_ideas and writes a scene-by-scene script with narration text and timing for the project. The optional brief fields (goal, audience, tone, duration_sec, formats, platforms, quality) shape the script and the later price; leave them out to keep the defaults....\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0232",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "video_turnkey_create",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of video_turnkey_create changed (description, annotations, input.audience.description, input.duration_sec.description, input.formats.description, input.goal.description, input.idea_id.description, input.platforms.description, input.project_id.description, input.quality.description, input.tone.description)",
+    "before_excerpt": "Pick one idea from the list and receive a scene-by-scene script with narration and timing. Still free; the price comes from video_turnkey_quote.",
+    "after_excerpt": "Step 2. Takes one idea from video_turnkey_ideas and writes a scene-by-scene script with narration text and timing for the project. The optional brief fields (goal, audience, tone, duration_sec, formats, platforms, quality) shape the script and the later price; leave them out to keep the defaults....",
+    "excerpt_truncated": true,
+    "flags": [
+     "annotations_changed"
+    ],
+    "injection_flag": {
+     "matched": [
+      "length_growth"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag",
+     "annotations changed"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261220_0231",
+   "url": "https://getotero.com/events/evt_20261220_0231/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: video_turnkey_build",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Description text of video_turnkey_build changed (description, annotations, input.consent.description, input.max_tokens.description, input.native_second.description, input.project_id.description)\nBefore: Starts the build and charges credits once. It will not run without max_tokens at or above the price, and not without the person's own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent.\nAfter: Step 4, the only paid step. Starts the build and charges credits once. It will not run without max_tokens at or above the price and not without the person's own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent; a...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0231",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "video_turnkey_build",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of video_turnkey_build changed (description, annotations, input.consent.description, input.max_tokens.description, input.native_second.description, input.project_id.description)",
+    "before_excerpt": "Starts the build and charges credits once. It will not run without max_tokens at or above the price, and not without the person's own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent.",
+    "after_excerpt": "Step 4, the only paid step. Starts the build and charges credits once. It will not run without max_tokens at or above the price and not without the person's own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent; a...",
+    "excerpt_truncated": true,
+    "flags": [
+     "annotations_changed"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "annotations changed"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261220_0230",
+   "url": "https://getotero.com/events/evt_20261220_0230/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: video_cuts_status",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of video_cuts_status changed (description)\nBefore: Analysis state for a draft_id: queued, audio, transcribing, finding, ready or failed, with percent and queue position. Free.\nAfter: Polls the analysis started by video_cuts_create. Input: draft_id. Output: state (queued, audio, transcribing, finding, ready or failed; ready and failed are final), percent, queue position, number of moments found and an error text if it failed. Read-only, no cost, safe to repeat; call it until t...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0230",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "video_cuts_status",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of video_cuts_status changed (description)",
+    "before_excerpt": "Analysis state for a draft_id: queued, audio, transcribing, finding, ready or failed, with percent and queue position. Free.",
+    "after_excerpt": "Polls the analysis started by video_cuts_create. Input: draft_id. Output: state (queued, audio, transcribing, finding, ready or failed; ready and failed are final), percent, queue position, number of moments found and an error text if it failed. Read-only, no cost, safe to repeat; call it until t...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "length_growth"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261220_0229",
+   "url": "https://getotero.com/events/evt_20261220_0229/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: video_cuts_result",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Description text of video_cuts_result changed (description)\nBefore: Build progress and result for a job_id: for each moment the finished files with download links (signed, time-limited), cover image, title, description and hashtags, a share link; one link to the whole archive. Free.\nAfter: Reports the progress of a clip build and, once finished, its result. Input: job_id returned by video_cuts_build. Output: status, percent, and for each moment the finished file with a signed, time-limited download link, cover image, title, description and hashtags and a share link, plus one link t...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0229",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "video_cuts_result",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of video_cuts_result changed (description)",
+    "before_excerpt": "Build progress and result for a job_id: for each moment the finished files with download links (signed, time-limited), cover image, title, description and hashtags, a share link; one link to the whole archive. Free.",
+    "after_excerpt": "Reports the progress of a clip build and, once finished, its result. Input: job_id returned by video_cuts_build. Output: status, percent, and for each moment the finished file with a signed, time-limited download link, cover image, title, description and hashtags and a share link, plus one link t...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0228",
+   "url": "https://getotero.com/events/evt_20261220_0228/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: video_cuts_moments",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Description text of video_cuts_moments changed (description)\nBefore: The list of found moments (once the analysis is ready): id, start and end in seconds, title, Potential 0-100 (our estimate from text and sound, not a views forecast), the reason, and whether it is selected. Shows the build price. Free.\nAfter: Lists the moments found in a draft once video_cuts_status reports ready. Input: draft_id. Output: for each moment the id (m1, m2...), start and end in seconds, title, Potential 0-100 (our estimate from text and sound, not a views forecast), the reason it was picked and whether it is selected, plu...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0228",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "video_cuts_moments",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of video_cuts_moments changed (description)",
+    "before_excerpt": "The list of found moments (once the analysis is ready): id, start and end in seconds, title, Potential 0-100 (our estimate from text and sound, not a views forecast), the reason, and whether it is selected. Shows the build price. Free.",
+    "after_excerpt": "Lists the moments found in a draft once video_cuts_status reports ready. Input: draft_id. Output: for each moment the id (m1, m2...), start and end in seconds, title, Potential 0-100 (our estimate from text and sound, not a views forecast), the reason it was picked and whether it is selected, plu...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0227",
+   "url": "https://getotero.com/events/evt_20261220_0227/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: preview_styles",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Description text of preview_styles changed (description)\nBefore: Purpose: compare presets on your own track before choosing one. Input: audio_url and optionally 2-6 preset names (default edm, pop, rnb, standard). Renders only the central 24 seconds of an existing track through each preset. Output: a job id; get_job then lists each preset's loudness and a liste...\nAfter: Purpose: compare presets on your own track before choosing one. Input: audio_url and optionally 2-6 preset names (default edm, pop, rnb, standard). Renders only the central 24 seconds of an existing track through each preset. Output: a job id; get_job then lists each preset's loudness and a liste...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0227",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "preview_styles",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of preview_styles changed (description)",
+    "before_excerpt": "Purpose: compare presets on your own track before choosing one. Input: audio_url and optionally 2-6 preset names (default edm, pop, rnb, standard). Renders only the central 24 seconds of an existing track through each preset. Output: a job id; get_job then lists each preset's loudness and a liste...",
+    "after_excerpt": "Purpose: compare presets on your own track before choosing one. Input: audio_url and optionally 2-6 preset names (default edm, pop, rnb, standard). Renders only the central 24 seconds of an existing track through each preset. Output: a job id; get_job then lists each preset's loudness and a liste...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0226",
+   "url": "https://getotero.com/events/evt_20261220_0226/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: master_track",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Description text of master_track changed (description)\nBefore: Purpose: processes one existing track into a finished master (loudness, tone balance and true-peak control); it does not generate music. Input: audio_url (required) plus optional style, target_lufs, out_format, bitrate and tuning fields. Output: a job id at once; follow progress with get_job (usu...\nAfter: Purpose: processes one existing track into a finished master (loudness, tone balance and true-peak control); it does not generate music. Input: audio_url (required) plus optional style, target_lufs, out_format, bitrate and tuning fields. Output: a job id at once; follow progress with get_job (usu...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0226",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "master_track",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of master_track changed (description)",
+    "before_excerpt": "Purpose: processes one existing track into a finished master (loudness, tone balance and true-peak control); it does not generate music. Input: audio_url (required) plus optional style, target_lufs, out_format, bitrate and tuning fields. Output: a job id at once; follow progress with get_job (usu...",
+    "after_excerpt": "Purpose: processes one existing track into a finished master (loudness, tone balance and true-peak control); it does not generate music. Input: audio_url (required) plus optional style, target_lufs, out_format, bitrate and tuning fields. Output: a job id at once; follow progress with get_job (usu...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0225",
+   "url": "https://getotero.com/events/evt_20261220_0225/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: get_service_info",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Description text of get_service_info changed (description)\nBefore: Purpose: returns this service's profile: what each tool does, the daily allowance, what one credit covers and links to the written rules. Input: none. Output: a JSON manifest (endpoints, presets, limits, policies). Side effects: none, read-only. A sensible first call in a session.\nAfter: Purpose: returns this service's profile: what each tool does, the daily allowance, what one credit covers and links to the written rules. Input: none. Output: a JSON manifest (endpoints, presets, limits, policies). Side effects: none, read-only, no cost. Use it once for a general overview of the ...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0225",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_service_info",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of get_service_info changed (description)",
+    "before_excerpt": "Purpose: returns this service's profile: what each tool does, the daily allowance, what one credit covers and links to the written rules. Input: none. Output: a JSON manifest (endpoints, presets, limits, policies). Side effects: none, read-only. A sensible first call in a session.",
+    "after_excerpt": "Purpose: returns this service's profile: what each tool does, the daily allowance, what one credit covers and links to the written rules. Input: none. Output: a JSON manifest (endpoints, presets, limits, policies). Side effects: none, read-only, no cost. Use it once for a general overview of the ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0224",
+   "url": "https://getotero.com/events/evt_20261220_0224/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: get_job",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of get_job changed (description)\nBefore: Purpose: reports where a mastering, cleanup or preview job stands. Input: job_id from master_track, clean_ai_trace, preview_styles or batch_master (not a URL). Output: status, percent progress and final metrics (after_lufs, true_peak_db, lra, platform_ready); preview jobs list every preset with i...\nAfter: Purpose: reports where a mastering, cleanup or preview job stands. Input: job_id from master_track, clean_ai_trace, preview_styles or batch_master (not a URL). Output: status, percent progress and final metrics (after_lufs, true_peak_db, lra, platform_ready); preview jobs list every preset with i...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0224",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_job",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of get_job changed (description)",
+    "before_excerpt": "Purpose: reports where a mastering, cleanup or preview job stands. Input: job_id from master_track, clean_ai_trace, preview_styles or batch_master (not a URL). Output: status, percent progress and final metrics (after_lufs, true_peak_db, lra, platform_ready); preview jobs list every preset with i...",
+    "after_excerpt": "Purpose: reports where a mastering, cleanup or preview job stands. Input: job_id from master_track, clean_ai_trace, preview_styles or batch_master (not a URL). Output: status, percent progress and final metrics (after_lufs, true_peak_db, lra, platform_ready); preview jobs list every preset with i...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261220_0223",
+   "url": "https://getotero.com/events/evt_20261220_0223/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: clean_ai_trace",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Description text of clean_ai_trace changed (description)\nBefore: Purpose: processes an existing track to reduce artifacts that some audio generators leave behind (narrow tones above 15 kHz, level jumps at block seams, fixed spectral peaks); loudness and tone are kept. It does not conceal that a track was AI-made: disclose AI use wherever a platform asks. Input...\nAfter: Purpose: processes an existing track to reduce artifacts that some audio generators leave behind (narrow tones above 15 kHz, level jumps at block seams, fixed spectral peaks); loudness and tone are kept. It does not conceal that a track was AI-made: disclose AI use wherever a platform asks. Use i...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0223",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "clean_ai_trace",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of clean_ai_trace changed (description)",
+    "before_excerpt": "Purpose: processes an existing track to reduce artifacts that some audio generators leave behind (narrow tones above 15 kHz, level jumps at block seams, fixed spectral peaks); loudness and tone are kept. It does not conceal that a track was AI-made: disclose AI use wherever a platform asks. Input...",
+    "after_excerpt": "Purpose: processes an existing track to reduce artifacts that some audio generators leave behind (narrow tones above 15 kHz, level jumps at block seams, fixed spectral peaks); loudness and tone are kept. It does not conceal that a track was AI-made: disclose AI use wherever a platform asks. Use i...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0222",
+   "url": "https://getotero.com/events/evt_20261220_0222/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: check_limits",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Description text of check_limits changed (description)\nBefore: Purpose: snapshot of the caller's standing before a job. Input: none. Output: credits on hand, daily runs still open and when they reset, the largest file accepted per upload (also for this channel), whether advanced modules are unlocked and how long results are kept. Side effects: none, read-onl...\nAfter: Purpose: snapshot of the caller's standing before a job. Input: none. Output: credits on hand, daily runs still open and when they reset, the largest file accepted per upload (also for this channel), whether advanced modules are unlocked and how long results are kept. Side effects: none, read-onl...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0222",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "check_limits",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of check_limits changed (description)",
+    "before_excerpt": "Purpose: snapshot of the caller's standing before a job. Input: none. Output: credits on hand, daily runs still open and when they reset, the largest file accepted per upload (also for this channel), whether advanced modules are unlocked and how long results are kept. Side effects: none, read-onl...",
+    "after_excerpt": "Purpose: snapshot of the caller's standing before a job. Input: none. Output: credits on hand, daily runs still open and when they reset, the largest file accepted per upload (also for this channel), whether advanced modules are unlocked and how long results are kept. Side effects: none, read-onl...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0221",
+   "url": "https://getotero.com/events/evt_20261220_0221/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: batch_master",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Description text of batch_master changed (description)\nBefore: Purpose: processes up to 10 existing tracks with one set of settings (for example an album). Input: audio_urls (required, in album order) plus optional style, target_lufs, out_format, bitrate, album_mode and dry_run. With album_mode on (the default) loudness is matched across the set: the loudest...\nAfter: Purpose: processes up to 10 existing tracks with one set of settings (for example an album). Input: audio_urls (required, in album order) plus optional style, target_lufs, out_format, bitrate, album_mode and dry_run. With album_mode on (the default) loudness is matched across the set: the loudest...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0221",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "batch_master",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of batch_master changed (description)",
+    "before_excerpt": "Purpose: processes up to 10 existing tracks with one set of settings (for example an album). Input: audio_urls (required, in album order) plus optional style, target_lufs, out_format, bitrate, album_mode and dry_run. With album_mode on (the default) loudness is matched across the set: the loudest...",
+    "after_excerpt": "Purpose: processes up to 10 existing tracks with one set of settings (for example an album). Input: audio_urls (required, in album order) plus optional style, target_lufs, out_format, bitrate, album_mode and dry_run. With album_mode on (the default) loudness is matched across the set: the loudest...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0220",
+   "url": "https://getotero.com/events/evt_20261220_0220/",
+   "title": "Echoteka - audio mastering for AI songs: description_change: analyze_track",
+   "date_published": "2026-12-20T13:02:43.874Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of analyze_track changed (description, input.audio_url.description)\nBefore: Purpose: measures an existing track without changing it. Input: audio_url, a public https link to the file. Output: integrated loudness (LUFS), sample peak, duration, sample rate, channels and stereo correlation; nothing is rendered or stored. Takes a few seconds. True peak and loudness range are...\nAfter: Purpose: measures an existing track without changing it. Input: audio_url, a public https link to the file. Output: integrated loudness (LUFS), sample peak, duration, sample rate, channels and stereo correlation; nothing is rendered or stored. Takes a few seconds. True peak and loudness range are...\nSource: https://echoteka.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0220",
+    "server_slug": "ai-echoteka-mastering",
+    "server_name": "Echoteka - audio mastering for AI songs",
+    "server_url": "https://echoteka.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "analyze_track",
+    "detected_at": "2026-12-20T13:02:43.874Z",
+    "summary": "Description text of analyze_track changed (description, input.audio_url.description)",
+    "before_excerpt": "Purpose: measures an existing track without changing it. Input: audio_url, a public https link to the file. Output: integrated loudness (LUFS), sample peak, duration, sample rate, channels and stereo correlation; nothing is rendered or stored. Takes a few seconds. True peak and loudness range are...",
+    "after_excerpt": "Purpose: measures an existing track without changing it. Input: audio_url, a public https link to the file. Output: integrated loudness (LUFS), sample peak, duration, sample rate, channels and stereo correlation; nothing is rendered or stored. Takes a few seconds. True peak and loudness range are...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "new_url"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.6.0 (app 1.10.0)",
+    "server_version_after": "0.6.1 (app 1.10.0)",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
    "id": "evt_20261220_0219",
    "url": "https://getotero.com/events/evt_20261220_0219/",
    "title": "CallMCP — Phone Call MCP Server: description_change: make_call",
@@ -3127,675 +3748,6 @@
     "tool": "list_webhooks",
     "detected_at": "2026-12-20T03:55:06.554Z",
     "summary": "Description text of list_webhooks changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0136",
-   "url": "https://getotero.com/events/evt_20261220_0136/",
-   "title": "BorealHost: description_change: list_themes",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_themes changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0136",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_themes",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_themes changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0135",
-   "url": "https://getotero.com/events/evt_20261220_0135/",
-   "title": "BorealHost: description_change: list_tables",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_tables changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0135",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_tables",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_tables changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0134",
-   "url": "https://getotero.com/events/evt_20261220_0134/",
-   "title": "BorealHost: description_change: list_support_tickets",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_support_tickets changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0134",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_support_tickets",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_support_tickets changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0133",
-   "url": "https://getotero.com/events/evt_20261220_0133/",
-   "title": "BorealHost: description_change: list_subscriptions",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_subscriptions changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0133",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_subscriptions",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_subscriptions changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0132",
-   "url": "https://getotero.com/events/evt_20261220_0132/",
-   "title": "BorealHost: description_change: list_subdomains",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_subdomains changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0132",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_subdomains",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_subdomains changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0131",
-   "url": "https://getotero.com/events/evt_20261220_0131/",
-   "title": "BorealHost: description_change: list_snapshots",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of list_snapshots changed (description, annotations)\nBefore: List all snapshots and scheduled snapshots for a site.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"snapshots\": [{\"id\": \"uuid\", \"name\": \"snap-...\", \"status\": \"completed\",\n     \"storage_type\": \"local\"|\"b2\", \"size_bytes\": 1234, \"size_display\": \"1.2 Mo\",\n     ...\nAfter: List all snapshots and scheduled snapshots for a site.\n\nstorage_type is \"b2\" for every snapshot created today; \"local\" appears only\non rows that predate cloud-only snapshots.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"snapshots\": [{\"id\": \"uuid\", \"name\": \"...\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0131",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_snapshots",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_snapshots changed (description, annotations)",
-    "before_excerpt": "List all snapshots and scheduled snapshots for a site.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"snapshots\": [{\"id\": \"uuid\", \"name\": \"snap-...\", \"status\": \"completed\",\n     \"storage_type\": \"local\"|\"b2\", \"size_bytes\": 1234, \"size_display\": \"1.2 Mo\",\n     ...",
-    "after_excerpt": "List all snapshots and scheduled snapshots for a site.\n\nstorage_type is \"b2\" for every snapshot created today; \"local\" appears only\non rows that predate cloud-only snapshots.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"snapshots\": [{\"id\": \"uuid\", \"name\": \"...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag",
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0130",
-   "url": "https://getotero.com/events/evt_20261220_0130/",
-   "title": "BorealHost: description_change: list_redirects",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_redirects changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0130",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_redirects",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_redirects changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0129",
-   "url": "https://getotero.com/events/evt_20261220_0129/",
-   "title": "BorealHost: description_change: list_port_forwards",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_port_forwards changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0129",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_port_forwards",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_port_forwards changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0128",
-   "url": "https://getotero.com/events/evt_20261220_0128/",
-   "title": "BorealHost: description_change: list_plugins",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_plugins changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0128",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_plugins",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_plugins changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0127",
-   "url": "https://getotero.com/events/evt_20261220_0127/",
-   "title": "BorealHost: description_change: list_plans",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_plans changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0127",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_plans",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_plans changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0126",
-   "url": "https://getotero.com/events/evt_20261220_0126/",
-   "title": "BorealHost: description_change: list_php_versions",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_php_versions changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0126",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_php_versions",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_php_versions changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0125",
-   "url": "https://getotero.com/events/evt_20261220_0125/",
-   "title": "BorealHost: description_change: list_modules",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_modules changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0125",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_modules",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_modules changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0124",
-   "url": "https://getotero.com/events/evt_20261220_0124/",
-   "title": "BorealHost: description_change: list_mailboxes",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_mailboxes changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0124",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_mailboxes",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_mailboxes changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0123",
-   "url": "https://getotero.com/events/evt_20261220_0123/",
-   "title": "BorealHost: description_change: list_mailbox_aliases",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_mailbox_aliases changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0123",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_mailbox_aliases",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_mailbox_aliases changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0122",
-   "url": "https://getotero.com/events/evt_20261220_0122/",
-   "title": "BorealHost: description_change: list_ftp_accounts",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_ftp_accounts changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0122",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_ftp_accounts",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_ftp_accounts changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0121",
-   "url": "https://getotero.com/events/evt_20261220_0121/",
-   "title": "BorealHost: description_change: list_firewall_rules",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_firewall_rules changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0121",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_firewall_rules",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_firewall_rules changed (annotations)",
-    "before_excerpt": null,
-    "after_excerpt": "{\"readOnlyHint\":true}",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged",
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0120",
-   "url": "https://getotero.com/events/evt_20261220_0120/",
-   "title": "BorealHost: description_change: list_files",
-   "date_published": "2026-12-20T03:55:06.554Z",
-   "content_text": "Description text of list_files changed (annotations)\nAfter: {\"readOnlyHint\":true}\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0120",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_files",
-    "detected_at": "2026-12-20T03:55:06.554Z",
-    "summary": "Description text of list_files changed (annotations)",
     "before_excerpt": null,
     "after_excerpt": "{\"readOnlyHint\":true}",
     "excerpt_truncated": false,

@@ -6,7 +6,75 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 09:49:02 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 13:02:52 +0000</lastBuildDate>
+<item><title>Echoteka - audio mastering for AI songs: description_change: video_turnkey_status</title><link>https://getotero.com/events/evt_20261220_0236/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0236/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of video_turnkey_status changed (description, annotations, input.project_id.description)
+Before: Shows the step, the price, anything blocking the build and the build progress. Read-only; poll as often as you need.
+After: Shows where a project stands: current step, status, price, anything blocking the build, the scenes and, once a build has started, its status and progress percent. Read-only and costs nothing; poll as often as you need. Use it for the project as a whole and to wait for ideas or a script that were ...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: video_turnkey_result</title><link>https://getotero.com/events/evt_20261220_0235/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0235/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of video_turnkey_result changed (description, annotations, input.job_id.description, input.project_id.description)
+Before: Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform. Read-only.
+After: Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform; a failed or cancelled build returns an error with the refund amount. Read-only, no cost. Pass project_id (the latest build is used) or the job_id of a build. Call it after video_tu...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: video_turnkey_quote</title><link>https://getotero.com/events/evt_20261220_0234/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0234/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of video_turnkey_quote changed (description, annotations, input.project_id.description)
+Before: Returns the exact credit price, the account balance and any problems to fix first. Does not charge anything.
+After: Step 3. Returns the exact credit price of building the project, the account balance, a breakdown with optional extras, and any problems that must be fixed before the build. Read-only: nothing is charged and it can be repeated after every change. Call it after video_turnkey_create and before video...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: video_turnkey_ideas</title><link>https://getotero.com/events/evt_20261220_0233/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0233/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of video_turnkey_ideas changed (description, annotations, input.duration_sec.description, input.lang.description, input.project_id.description, input.topic.description)
+Before: Give a topic or niche; get a few ready-to-shoot short-video ideas with hooks. Opens a project. No credits are used at this step.
+After: Step 1 of the from-scratch video flow. Give a topic, niche or rough idea and get a few ready-to-shoot short-video ideas, each with a hook and a summary. Opens a new project and returns its project_id plus ideas[] with ids. No credits are used. Pass an existing project_id to get a fresh set of ide...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: video_turnkey_create</title><link>https://getotero.com/events/evt_20261220_0232/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0232/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of video_turnkey_create changed (description, annotations, input.audience.description, input.duration_sec.description, input.formats.description, input.goal.description, input.idea_id.description, input.platforms.description, input.project_id.description, input.quality.description, input.tone.description)
+Before: Pick one idea from the list and receive a scene-by-scene script with narration and timing. Still free; the price comes from video_turnkey_quote.
+After: Step 2. Takes one idea from video_turnkey_ideas and writes a scene-by-scene script with narration text and timing for the project. The optional brief fields (goal, audience, tone, duration_sec, formats, platforms, quality) shape the script and the later price; leave them out to keep the defaults....
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: video_turnkey_build</title><link>https://getotero.com/events/evt_20261220_0231/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0231/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of video_turnkey_build changed (description, annotations, input.consent.description, input.max_tokens.description, input.native_second.description, input.project_id.description)
+Before: Starts the build and charges credits once. It will not run without max_tokens at or above the price, and not without the person&#39;s own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent.
+After: Step 4, the only paid step. Starts the build and charges credits once. It will not run without max_tokens at or above the price and not without the person&#39;s own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent; a...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: video_cuts_status</title><link>https://getotero.com/events/evt_20261220_0230/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0230/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of video_cuts_status changed (description)
+Before: Analysis state for a draft_id: queued, audio, transcribing, finding, ready or failed, with percent and queue position. Free.
+After: Polls the analysis started by video_cuts_create. Input: draft_id. Output: state (queued, audio, transcribing, finding, ready or failed; ready and failed are final), percent, queue position, number of moments found and an error text if it failed. Read-only, no cost, safe to repeat; call it until t...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: video_cuts_result</title><link>https://getotero.com/events/evt_20261220_0229/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0229/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of video_cuts_result changed (description)
+Before: Build progress and result for a job_id: for each moment the finished files with download links (signed, time-limited), cover image, title, description and hashtags, a share link; one link to the whole archive. Free.
+After: Reports the progress of a clip build and, once finished, its result. Input: job_id returned by video_cuts_build. Output: status, percent, and for each moment the finished file with a signed, time-limited download link, cover image, title, description and hashtags and a share link, plus one link t...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: video_cuts_moments</title><link>https://getotero.com/events/evt_20261220_0228/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0228/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of video_cuts_moments changed (description)
+Before: The list of found moments (once the analysis is ready): id, start and end in seconds, title, Potential 0-100 (our estimate from text and sound, not a views forecast), the reason, and whether it is selected. Shows the build price. Free.
+After: Lists the moments found in a draft once video_cuts_status reports ready. Input: draft_id. Output: for each moment the id (m1, m2...), start and end in seconds, title, Potential 0-100 (our estimate from text and sound, not a views forecast), the reason it was picked and whether it is selected, plu...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: preview_styles</title><link>https://getotero.com/events/evt_20261220_0227/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0227/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of preview_styles changed (description)
+Before: Purpose: compare presets on your own track before choosing one. Input: audio_url and optionally 2-6 preset names (default edm, pop, rnb, standard). Renders only the central 24 seconds of an existing track through each preset. Output: a job id; get_job then lists each preset&#39;s loudness and a liste...
+After: Purpose: compare presets on your own track before choosing one. Input: audio_url and optionally 2-6 preset names (default edm, pop, rnb, standard). Renders only the central 24 seconds of an existing track through each preset. Output: a job id; get_job then lists each preset&#39;s loudness and a liste...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: master_track</title><link>https://getotero.com/events/evt_20261220_0226/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0226/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of master_track changed (description)
+Before: Purpose: processes one existing track into a finished master (loudness, tone balance and true-peak control); it does not generate music. Input: audio_url (required) plus optional style, target_lufs, out_format, bitrate and tuning fields. Output: a job id at once; follow progress with get_job (usu...
+After: Purpose: processes one existing track into a finished master (loudness, tone balance and true-peak control); it does not generate music. Input: audio_url (required) plus optional style, target_lufs, out_format, bitrate and tuning fields. Output: a job id at once; follow progress with get_job (usu...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: get_service_info</title><link>https://getotero.com/events/evt_20261220_0225/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0225/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of get_service_info changed (description)
+Before: Purpose: returns this service&#39;s profile: what each tool does, the daily allowance, what one credit covers and links to the written rules. Input: none. Output: a JSON manifest (endpoints, presets, limits, policies). Side effects: none, read-only. A sensible first call in a session.
+After: Purpose: returns this service&#39;s profile: what each tool does, the daily allowance, what one credit covers and links to the written rules. Input: none. Output: a JSON manifest (endpoints, presets, limits, policies). Side effects: none, read-only, no cost. Use it once for a general overview of the ...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: get_job</title><link>https://getotero.com/events/evt_20261220_0224/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0224/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of get_job changed (description)
+Before: Purpose: reports where a mastering, cleanup or preview job stands. Input: job_id from master_track, clean_ai_trace, preview_styles or batch_master (not a URL). Output: status, percent progress and final metrics (after_lufs, true_peak_db, lra, platform_ready); preview jobs list every preset with i...
+After: Purpose: reports where a mastering, cleanup or preview job stands. Input: job_id from master_track, clean_ai_trace, preview_styles or batch_master (not a URL). Output: status, percent progress and final metrics (after_lufs, true_peak_db, lra, platform_ready); preview jobs list every preset with i...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: clean_ai_trace</title><link>https://getotero.com/events/evt_20261220_0223/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0223/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of clean_ai_trace changed (description)
+Before: Purpose: processes an existing track to reduce artifacts that some audio generators leave behind (narrow tones above 15 kHz, level jumps at block seams, fixed spectral peaks); loudness and tone are kept. It does not conceal that a track was AI-made: disclose AI use wherever a platform asks. Input...
+After: Purpose: processes an existing track to reduce artifacts that some audio generators leave behind (narrow tones above 15 kHz, level jumps at block seams, fixed spectral peaks); loudness and tone are kept. It does not conceal that a track was AI-made: disclose AI use wherever a platform asks. Use i...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: check_limits</title><link>https://getotero.com/events/evt_20261220_0222/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0222/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of check_limits changed (description)
+Before: Purpose: snapshot of the caller&#39;s standing before a job. Input: none. Output: credits on hand, daily runs still open and when they reset, the largest file accepted per upload (also for this channel), whether advanced modules are unlocked and how long results are kept. Side effects: none, read-onl...
+After: Purpose: snapshot of the caller&#39;s standing before a job. Input: none. Output: credits on hand, daily runs still open and when they reset, the largest file accepted per upload (also for this channel), whether advanced modules are unlocked and how long results are kept. Side effects: none, read-onl...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: batch_master</title><link>https://getotero.com/events/evt_20261220_0221/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0221/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of batch_master changed (description)
+Before: Purpose: processes up to 10 existing tracks with one set of settings (for example an album). Input: audio_urls (required, in album order) plus optional style, target_lufs, out_format, bitrate, album_mode and dry_run. With album_mode on (the default) loudness is matched across the set: the loudest...
+After: Purpose: processes up to 10 existing tracks with one set of settings (for example an album). Input: audio_urls (required, in album order) plus optional style, target_lufs, out_format, bitrate, album_mode and dry_run. With album_mode on (the default) loudness is matched across the set: the loudest...
+Source: https://echoteka.ai/mcp</description></item>
+<item><title>Echoteka - audio mastering for AI songs: description_change: analyze_track</title><link>https://getotero.com/events/evt_20261220_0220/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0220/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of analyze_track changed (description, input.audio_url.description)
+Before: Purpose: measures an existing track without changing it. Input: audio_url, a public https link to the file. Output: integrated loudness (LUFS), sample peak, duration, sample rate, channels and stereo correlation; nothing is rendered or stored. Takes a few seconds. True peak and loudness range are...
+After: Purpose: measures an existing track without changing it. Input: audio_url, a public https link to the file. Output: integrated loudness (LUFS), sample peak, duration, sample rate, channels and stereo correlation; nothing is rendered or stored. Takes a few seconds. True peak and loudness range are...
+Source: https://echoteka.ai/mcp</description></item>
 <item><title>CallMCP — Phone Call MCP Server: description_change: make_call</title><link>https://getotero.com/events/evt_20261220_0219/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0219/</guid><pubDate>Sun, 20 Dec 2026 09:48:30 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of make_call changed (description)
 Before: Place an outbound call through a KaiCalls AI agent: call back a customer who previously called this business, give the owner a voice preview, or call on the owner&#39;s behalf (a landlord, clinic, pharmacy, school or utility) with the task in context. For a customer callback, pass the existing lead_i...
 After: Place an outbound call through a KaiCalls AI agent: call back a customer who previously called this business, give the owner a voice preview, or call on the owner&#39;s behalf (a landlord, clinic, pharmacy, school or utility) with the task in context. For a customer callback, pass the existing lead_i...
@@ -351,79 +419,6 @@ Source: https://borealhost.ai/mcp/</description></item>
 After: {&quot;destructiveHint&quot;:true,&quot;readOnlyHint&quot;:false}
 Source: https://borealhost.ai/mcp/</description></item>
 <item><title>BorealHost: description_change: list_webhooks</title><link>https://getotero.com/events/evt_20261220_0137/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0137/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_webhooks changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_themes</title><link>https://getotero.com/events/evt_20261220_0136/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0136/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_themes changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_tables</title><link>https://getotero.com/events/evt_20261220_0135/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0135/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_tables changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_support_tickets</title><link>https://getotero.com/events/evt_20261220_0134/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0134/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_support_tickets changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_subscriptions</title><link>https://getotero.com/events/evt_20261220_0133/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0133/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_subscriptions changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_subdomains</title><link>https://getotero.com/events/evt_20261220_0132/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0132/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_subdomains changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_snapshots</title><link>https://getotero.com/events/evt_20261220_0131/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0131/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of list_snapshots changed (description, annotations)
-Before: List all snapshots and scheduled snapshots for a site.
-
-Requires: API key with read scope.
-
-Args:
-    slug: Site identifier
-
-Returns:
-    {&quot;snapshots&quot;: [{&quot;id&quot;: &quot;uuid&quot;, &quot;name&quot;: &quot;snap-...&quot;, &quot;status&quot;: &quot;completed&quot;,
-     &quot;storage_type&quot;: &quot;local&quot;|&quot;b2&quot;, &quot;size_bytes&quot;: 1234, &quot;size_display&quot;: &quot;1.2 Mo&quot;,
-     ...
-After: List all snapshots and scheduled snapshots for a site.
-
-storage_type is &quot;b2&quot; for every snapshot created today; &quot;local&quot; appears only
-on rows that predate cloud-only snapshots.
-
-Requires: API key with read scope.
-
-Args:
-    slug: Site identifier
-
-Returns:
-    {&quot;snapshots&quot;: [{&quot;id&quot;: &quot;uuid&quot;, &quot;name&quot;: &quot;...
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_redirects</title><link>https://getotero.com/events/evt_20261220_0130/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0130/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_redirects changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_port_forwards</title><link>https://getotero.com/events/evt_20261220_0129/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0129/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_port_forwards changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_plugins</title><link>https://getotero.com/events/evt_20261220_0128/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0128/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_plugins changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_plans</title><link>https://getotero.com/events/evt_20261220_0127/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0127/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_plans changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_php_versions</title><link>https://getotero.com/events/evt_20261220_0126/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0126/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_php_versions changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_modules</title><link>https://getotero.com/events/evt_20261220_0125/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0125/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_modules changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_mailboxes</title><link>https://getotero.com/events/evt_20261220_0124/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0124/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_mailboxes changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_mailbox_aliases</title><link>https://getotero.com/events/evt_20261220_0123/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0123/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_mailbox_aliases changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_ftp_accounts</title><link>https://getotero.com/events/evt_20261220_0122/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0122/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_ftp_accounts changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_firewall_rules</title><link>https://getotero.com/events/evt_20261220_0121/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0121/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_firewall_rules changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_files</title><link>https://getotero.com/events/evt_20261220_0120/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0120/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_files changed (annotations)
 After: {&quot;readOnlyHint&quot;:true}
 Source: https://borealhost.ai/mcp/</description></item>
 </channel>
