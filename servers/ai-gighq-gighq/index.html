@@ -52,62 +52,14 @@
 </header>
 <main id="content">
 <h1>GigHQ.ai tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-20T21:58:15.764Z">2026-12-20 21:58:15 UTC</time>. Tools: 53.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time>. Tools: 53.</p>
 <p>Source: <a href="https://mcp.gighq.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://mcp.gighq.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 0. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>add_career_entry</code></li><li><code>add_certification</code></li><li><code>add_contact_interaction</code></li><li><code>add_education</code></li><li><code>add_experience</code></li><li><code>add_job_application_note</code></li><li><code>add_profile_section_item</code></li><li><code>check_stale_applications</code></li><li><code>create_job_application</code></li><li><code>delete_career_entry</code></li><li><code>delete_certification</code></li><li><code>delete_education</code></li><li><code>delete_experience</code></li><li><code>delete_job_application_note</code></li><li><code>delete_profile_section_item</code></li><li><code>export_career_backup</code></li><li><code>find_job_application</code></li><li><code>generate_career_compass</code></li><li><code>get_career_compass</code></li><li><code>get_career_entry</code></li><li><code>get_career_journal_prompts</code></li><li><code>get_company_details</code></li><li><code>get_contact</code></li><li><code>get_job_application</code></li><li><code>get_job_details</code></li><li><code>get_job_fit_evidence</code></li><li><code>get_profile</code></li><li><code>get_recent_applications</code></li><li><code>get_started</code></li><li><code>list_career_entries</code></li><li><code>list_certifications</code></li><li><code>list_education</code></li><li><code>list_experiences</code></li><li><code>list_job_application_notes</code></li><li><code>lookup_h1b_sponsorship</code></li><li><code>prepare_for_interview</code></li><li><code>save_career_compass</code></li><li><code>search_companies</code></li><li><code>search_contacts</code></li><li><code>search_job_applications</code></li><li><code>toggle_job_application_interest</code></li><li><code>update_career_entry</code></li><li><code>update_certification</code></li><li><code>update_contact_status</code></li><li><code>update_education</code></li><li><code>update_experience</code></li><li><code>update_job_application</code></li><li><code>update_job_application_note</code></li><li><code>update_job_application_status</code></li><li><code>update_profile</code></li><li><code>update_profile_section</code></li><li><code>update_profile_section_item</code></li><li><code>weekly_job_search_summary</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261220_0313" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
-<h3><a href="/events/evt_20261220_0313/">Description text of update_profile changed (description)</a></h3>
-<p class="event-meta"><time datetime="2026-12-20T21:58:15.764Z" title="2026-12-20T21:58:15.764Z">2026-12-20 21:58:15 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
-<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
-<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: secret_path.</p>
-<h4>Before</h4><pre>Updates selected fields on the user&#39;s GigHQ profile. This is a partial, field-level update: omitted fields are left unchanged and are never wiped.
-
-CRITICAL: Confirm the exact edits with the user before calling this tool. Do not invent or guess values for fields the user did not provide.
-
-You can...</pre>
-<h4>After</h4><pre>Updates selected fields on the user&#39;s GigHQ profile. This is a partial, field-level update: omitted fields are left unchanged and are never wiped.
-
-CRITICAL: Confirm the exact edits with the user before calling this tool. Do not invent or guess values for fields the user did not provide.
-
-Updatab...</pre>
-<p>Excerpt. Full text is not published.</p>
-</section><section id="evt_20261220_0312" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
-<h3><a href="/events/evt_20261220_0312/">Argument &#39;country_code&#39; removed; argument &#39;disability&#39; removed; argument &#39;email_signature&#39; removed; argument &#39;gender&#39; removed; and 9 more in update_profile (12 breaking, 1 non-breaking)</a></h3>
-<p class="event-meta"><time datetime="2026-12-20T21:58:15.764Z" title="2026-12-20T21:58:15.764Z">2026-12-20 21:58:15 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> Flags: version_unchanged.</p>
-
-
-<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;career_journal_reminder_frequency&quot;:{&quot;enum&quot;:[&quot;monthly&quot;,&quot;quarterly&quot;,&quot;off&quot;],&quot;type&quot;:&quot;string&quot;},&quot;career_stage&quot;:{&quot;anyOf&quot;:[{&quot;enum&quot;:[&quot;starter&quot;,&quot;advancer&quot;,&quot;switcher&quot;],&quot;type&quot;:&quot;string&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;description&quot;:&quot;Car...</pre>
-<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;career_journal_reminder_frequency&quot;:{&quot;enum&quot;:[&quot;monthly&quot;,&quot;quarterly&quot;,&quot;off&quot;],&quot;type&quot;:&quot;string&quot;},&quot;career_stage&quot;:{&quot;anyOf&quot;:[{&quot;enum&quot;:[&quot;starter&quot;,&quot;advancer&quot;,&quot;switcher&quot;],&quot;type&quot;:&quot;string&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;description&quot;:&quot;Car...</pre>
-<p>Excerpt. Full text is not published.</p>
-</section><section id="evt_20261220_0311" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
-<h3><a href="/events/evt_20261220_0311/">Argument &#39;account_snapshot.profile.has_resume&#39; removed in get_started (1 breaking, 0 non-breaking)</a></h3>
-<p class="event-meta"><time datetime="2026-12-20T21:58:15.764Z" title="2026-12-20T21:58:15.764Z">2026-12-20 21:58:15 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> Flags: version_unchanged.</p>
-
-
-<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
-<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
-<p>Excerpt. Full text is not published.</p>
-</section><section id="evt_20261220_0310" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
-<h3><a href="/events/evt_20261220_0310/">Description text of get_profile changed (description)</a></h3>
-<p class="event-meta"><time datetime="2026-12-20T21:58:15.764Z" title="2026-12-20T21:58:15.764Z">2026-12-20 21:58:15 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
-<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
-<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: secret_path.</p>
-<h4>Before</h4><pre>Returns the user&#39;s GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, AI-...</pre>
-<h4>After</h4><pre>Returns the user&#39;s GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, and...</pre>
-<p>Excerpt. Full text is not published.</p>
-</section><section id="evt_20261220_0309" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
-<h3><a href="/events/evt_20261220_0309/">Argument &#39;profile.has_resume&#39; removed; argument &#39;profile.resume_file&#39; removed in get_profile (2 breaking, 0 non-breaking)</a></h3>
-<p class="event-meta"><time datetime="2026-12-20T21:58:15.764Z" title="2026-12-20T21:58:15.764Z">2026-12-20 21:58:15 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> Flags: version_unchanged.</p>
-
-
-<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
-<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
-<p>Excerpt. Full text is not published.</p>
-</section><section id="evt_20261220_0305" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<section id="evt_20261220_0305" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
 <h3><a href="/events/evt_20261220_0305/">Constraints of output changed in weekly_job_search_summary (0 breaking, 1 non-breaking)</a></h3>
 <p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
 
