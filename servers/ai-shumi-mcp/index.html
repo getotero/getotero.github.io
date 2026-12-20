@@ -52,14 +52,126 @@
 </header>
 <main id="content">
 <h1>ai.shumi/mcp tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-20T01:13:31.842Z">2026-12-20 01:13:31 UTC</time>. Tools: 41.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time>. Tools: 41.</p>
 <p>Source: <a href="https://mcp.shumi.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://mcp.shumi.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 2. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>ask_shumi</code></li><li><code>get_basket</code></li><li><code>get_btc_kalman50</code></li><li><code>get_category</code></li><li><code>get_category_performance</code></li><li><code>get_coin_historical</code></li><li><code>get_coin_onchain</code></li><li><code>get_coin_quote_trends</code></li><li><code>get_coin_risk</code></li><li><code>get_coin_sentiment</code></li><li><code>get_coinbase_premium</code></li><li><code>get_fast_moves</code></li><li><code>get_funding_alerts</code></li><li><code>get_funding_momentum</code></li><li><code>get_futures_signals</code></li><li><code>get_global_market</code></li><li><code>get_holders</code></li><li><code>get_market_crossing</code></li><li><code>get_market_health</code></li><li><code>get_market_sentiment</code></li><li><code>get_narrative</code></li><li><code>get_pair_suggestions</code></li><li><code>get_prices</code></li><li><code>get_recent_tweets</code></li><li><code>get_regime</code></li><li><code>get_rwa_asset</code></li><li><code>get_rwa_screener</code></li><li><code>get_signal</code></li><li><code>get_signal_quality</code></li><li><code>get_transcripts</code></li><li><code>get_unlock_calendar</code></li><li><code>get_unlocks</code></li><li><code>get_wallets</code></li><li><code>list_categories</code></li><li><code>list_narratives</code></li><li><code>list_rwa_assets</code></li><li><code>lookup_coin</code></li><li><code>resolve_coin</code></li><li><code>scan_coins</code></li><li><code>scan_trends</code></li><li><code>search_web</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261216_0063" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<section id="evt_20261220_0218" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0218/">Type of &#39;data.count&#39; changed; constraints of &#39;data.count&#39; changed; type of &#39;data.query&#39; changed; constraints of &#39;data.query&#39; changed in resolve_coin (2 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;limit&quot;:{&quot;description&quot;:&quot;Max candidates to return.&quot;,&quot;exclusiveMinimum&quot;:0,&quot;maximum&quot;:50,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;Symbol, name, or contract to resolve.&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;limit&quot;:{&quot;description&quot;:&quot;Max candidates to return.&quot;,&quot;exclusiveMinimum&quot;:0,&quot;maximum&quot;:50,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;Symbol, name, or contract to resolve.&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0217" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0217/">Type of &#39;data.average_streak&#39; changed; constraints of &#39;data.average_streak&#39; changed; constraints of &#39;data.currentTrend&#39; changed; constraints of &#39;data.currentTrendWeekly&#39; changed in lookup_coin (1 breaking, 3 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;by&quot;:{&quot;default&quot;:&quot;symbol&quot;,&quot;description&quot;:&quot;How `identifier` is interpreted.&quot;,&quot;enum&quot;:[&quot;symbol&quot;,&quot;name&quot;,&quot;id&quot;,&quot;contract&quot;],&quot;type&quot;:&quot;string&quot;},&quot;chain&quot;:{&quot;description&quot;:&quot;Chain for contract lookups (ethereum, bsc, solana, bas...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;by&quot;:{&quot;default&quot;:&quot;symbol&quot;,&quot;description&quot;:&quot;How `identifier` is interpreted.&quot;,&quot;enum&quot;:[&quot;symbol&quot;,&quot;name&quot;,&quot;id&quot;,&quot;contract&quot;],&quot;type&quot;:&quot;string&quot;},&quot;chain&quot;:{&quot;description&quot;:&quot;Chain for contract lookups (ethereum, bsc, solana, bas...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0216" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0216/">Type of &#39;data.analysis_type&#39; changed; constraints of &#39;data.analysis_type&#39; changed; type of &#39;data.interval&#39; changed; constraints of &#39;data.interval&#39; changed; and 6 more in list_narratives (5 breaking, 5 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;fields&quot;:{&quot;description&quot;:&quot;Token-saving: comma-separated top-level fields to keep.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;top&quot;:{&quot;description&quot;:&quot;Keep only the first N items (default 50). Raise for more, lower to save tokens.&quot;,&quot;exclusi...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;fields&quot;:{&quot;description&quot;:&quot;Token-saving: comma-separated top-level fields to keep.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;top&quot;:{&quot;description&quot;:&quot;Keep only the first N items (default 50). Raise for more, lower to save tokens.&quot;,&quot;exclusi...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0215" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0215/">Type of &#39;data.as_of&#39; changed; constraints of &#39;data.as_of&#39; changed; type of &#39;data.confidence&#39; changed; constraints of &#39;data.confidence&#39; changed; and 6 more in get_signal (5 breaking, 5 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;symbol&quot;:{&quot;description&quot;:&quot;Coin symbol, e.g. SOL.&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;symbol&quot;],&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProper...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;symbol&quot;:{&quot;description&quot;:&quot;Coin symbol, e.g. SOL.&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;symbol&quot;],&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProper...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0214" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0214/">Description text of get_prices changed (description, input.symbols.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Bulk live prices, optionally with 4h/24h/7d baseline overlays. Omit symbols for the full tracked set.</pre>
+<h4>After</h4><pre>Live prices for the symbols you name, optionally with 4h/24h/7d baseline overlays. For a ranked list of coins use scan_coins.</pre>
+
+</section><section id="evt_20261220_0213" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0213/">Type of &#39;data.algorithm&#39; changed; constraints of &#39;data.algorithm&#39; changed; type of &#39;data.disclaimer&#39; changed; constraints of &#39;data.disclaimer&#39; changed; and 4 more in get_pair_suggestions (4 breaking, 4 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;dex_only&quot;:{&quot;description&quot;:&quot;DEX exchanges only (delta-neutral).&quot;,&quot;type&quot;:&quot;boolean&quot;},&quot;exchange&quot;:{&quot;description&quot;:&quot;Filter by exchange (delta-neutral).&quot;,&quot;type&quot;:&quot;string&quot;},&quot;fields&quot;:{&quot;description&quot;:&quot;Token-saving: comma-se...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;dex_only&quot;:{&quot;description&quot;:&quot;DEX exchanges only (delta-neutral).&quot;,&quot;type&quot;:&quot;boolean&quot;},&quot;exchange&quot;:{&quot;description&quot;:&quot;Filter by exchange (delta-neutral).&quot;,&quot;type&quot;:&quot;string&quot;},&quot;fields&quot;:{&quot;description&quot;:&quot;Token-saving: comma-se...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0212" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0212/">Type of &#39;data.success&#39; changed; constraints of &#39;data.success&#39; changed in get_market_sentiment (1 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;fields&quot;:{&quot;description&quot;:&quot;Token-saving: comma-separated top-level fields to keep.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;top&quot;:{&quot;description&quot;:&quot;Keep only the first N items (default 50). Raise for more, lower to save tokens.&quot;,&quot;exclusi...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;fields&quot;:{&quot;description&quot;:&quot;Token-saving: comma-separated top-level fields to keep.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;top&quot;:{&quot;description&quot;:&quot;Keep only the first N items (default 50). Raise for more, lower to save tokens.&quot;,&quot;exclusi...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0211" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0211/">Type of &#39;data.date&#39; changed; constraints of &#39;data.date&#39; changed; type of &#39;data.hasExtremes&#39; changed; constraints of &#39;data.hasExtremes&#39; changed in get_market_health (2 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;Include the full market-context bundle (breadth velocity, regime age, leadership).&quot;,&quot;type&quot;:&quot;boolean&quot;}},&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;Include the full market-context bundle (breadth velocity, regime age, leadership).&quot;,&quot;type&quot;:&quot;boolean&quot;}},&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0210" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0210/">Type of &#39;data.message&#39; changed; constraints of &#39;data.message&#39; changed in get_market_crossing (1 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{},&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;data&quot;:{&quot;additionalProperties&quot;:{},&quot;properties&quot;:{&quot;crossings&quot;:{&quot;anyOf&quot;:[{&quot;ite...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{},&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;data&quot;:{&quot;additionalProperties&quot;:{},&quot;properties&quot;:{&quot;crossings&quot;:{&quot;anyOf&quot;:[{&quot;ite...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0209" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0209/">Type of &#39;data.timestamp&#39; changed; constraints of &#39;data.timestamp&#39; changed in get_funding_momentum (1 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;symbol&quot;:{&quot;description&quot;:&quot;Restrict to one symbol, e.g. BTC. Omit for the market-wide view.&quot;,&quot;type&quot;:&quot;string&quot;}},&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additional...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;symbol&quot;:{&quot;description&quot;:&quot;Restrict to one symbol, e.g. BTC. Omit for the market-wide view.&quot;,&quot;type&quot;:&quot;string&quot;}},&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additional...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0208" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0208/">Type of &#39;data.success&#39; changed; constraints of &#39;data.success&#39; changed; type of &#39;data.symbol&#39; changed; constraints of &#39;data.symbol&#39; changed in get_coin_sentiment (2 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;symbol&quot;:{&quot;description&quot;:&quot;Coin symbol, e.g. BTC.&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;symbol&quot;],&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProper...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;symbol&quot;:{&quot;description&quot;:&quot;Coin symbol, e.g. BTC.&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;symbol&quot;],&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProper...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0207" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0207/">Constraints of &#39;data&#39; changed in get_coin_risk (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;symbols&quot;:{&quot;anyOf&quot;:[{&quot;items&quot;:{&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;type&quot;:&quot;array&quot;},{&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;}],&quot;description&quot;:&quot;Symbols as an array [\&quot;BTC\&quot;,\&quot;ETH\&quot;,\&quot;SOL\&quot;] or a comma-separated string \&quot;BTC,ETH,S...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;symbols&quot;:{&quot;anyOf&quot;:[{&quot;items&quot;:{&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;type&quot;:&quot;array&quot;},{&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;}],&quot;description&quot;:&quot;Symbols as an array [\&quot;BTC\&quot;,\&quot;ETH\&quot;,\&quot;SOL\&quot;] or a comma-separated string \&quot;BTC,ETH,S...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0206" class="event sev-breaking" data-type="schema_change" data-severity="breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0206/">Type of &#39;data.fundingRate&#39; changed; constraints of &#39;data.fundingRate&#39; changed; type of &#39;data.futuresVolume24h&#39; changed; constraints of &#39;data.futuresVolume24h&#39; changed; and 4 more in get_coin_historical (4 breaking, 4 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;amount&quot;:{&quot;description&quot;:&quot;How far back to look, in units of `interval`. Omit for the most recent snapshot.&quot;,&quot;maximum&quot;:9007199254740991,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;interval&quot;:{&quot;description&quot;:&quot;Unit for `amount`: ...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;amount&quot;:{&quot;description&quot;:&quot;How far back to look, in units of `interval`. Omit for the most recent snapshot.&quot;,&quot;maximum&quot;:9007199254740991,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;interval&quot;:{&quot;description&quot;:&quot;Unit for `amount`: ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0205" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0205/">Constraints of &#39;days&#39; changed in get_category_performance (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:32.233Z" title="2026-12-20T07:06:32.233Z">2026-12-20 07:06:32 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;days&quot;:{&quot;anyOf&quot;:[{&quot;const&quot;:7,&quot;type&quot;:&quot;number&quot;},{&quot;const&quot;:14,&quot;type&quot;:&quot;number&quot;},{&quot;const&quot;:30,&quot;type&quot;:&quot;number&quot;}],&quot;default&quot;:7,&quot;description&quot;:&quot;Look-back window in days: 7, 14 or 30.&quot;},&quot;fields&quot;:{&quot;description&quot;:&quot;Token-saving:...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;days&quot;:{&quot;anyOf&quot;:[{&quot;const&quot;:7,&quot;type&quot;:&quot;number&quot;},{&quot;const&quot;:14,&quot;type&quot;:&quot;number&quot;},{&quot;const&quot;:30,&quot;type&quot;:&quot;number&quot;},{&quot;enum&quot;:[&quot;7&quot;,&quot;14&quot;,&quot;30&quot;],&quot;type&quot;:&quot;string&quot;}],&quot;description&quot;:&quot;Look-back window in days: 7, 14 or 30.&quot;},&quot;fields&quot;:...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0063" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
 <h3><a href="/events/evt_20261216_0063/">Description text of get_rwa_screener changed (description)</a></h3>
 <p class="event-meta"><time datetime="2026-12-16T13:10:04.044Z" title="2026-12-16T13:10:04.044Z">2026-12-16 13:10:04 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
 

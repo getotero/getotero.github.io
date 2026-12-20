@@ -52,14 +52,54 @@
 </header>
 <main id="content">
 <h1>SkillTotal tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-20T01:13:24.519Z">2026-12-20 01:13:24 UTC</time>. Tools: 2.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-20T07:06:26.891Z">2026-12-20 07:06:26 UTC</time>. Tools: 7.</p>
 <p>Source: <a href="https://mcp.skilltotal.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://mcp.skilltotal.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.skilltotal%2Fskilltotal" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 16. Added 2026-12-12.</p>
 <h2>Current tools</h2>
-<ul class="tools"><li><code>check_component</code></li><li><code>check_components</code></li></ul>
+<ul class="tools"><li><code>check_component</code></li><li><code>check_components</code></li><li><code>check_known_malware</code></li><li><code>detection_coverage</code></li><li><code>get_threat</code></li><li><code>safe_use_advice</code></li><li><code>search_threats</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261216_0005" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<section id="evt_20261220_0204" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0204/">New tool search_threats added</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:26.891Z" title="2026-12-20T07:06:26.891Z">2026-12-20 07:06:26 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
+
+
+
+<h4>After</h4><pre>Lists threats to AI components (agent skills, MCP servers, plugins, packages, agent configuration) from SkillTotal Threat Radar, newest first. With no arguments it returns the latest ones. Each item has an id, a severity and whether the released SkillTotal engine detects the technique.</pre>
+
+</section><section id="evt_20261220_0203" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0203/">New tool safe_use_advice added</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:26.891Z" title="2026-12-20T07:06:26.891Z">2026-12-20 07:06:26 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
+
+
+
+<h4>After</h4><pre>Returns protection advice for one ecosystem, taken from the threats documented for it, the most severe first, each with the record it comes from.</pre>
+
+</section><section id="evt_20261220_0202" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0202/">New tool get_threat added</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:26.891Z" title="2026-12-20T07:06:26.891Z">2026-12-20 07:06:26 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
+
+
+
+<h4>After</h4><pre>Returns one Threat Radar record: how the technique works, its impact, what to look for in a component&#39;s files, how to protect against it, the tested detection coverage and links to the primary sources.</pre>
+
+</section><section id="evt_20261220_0201" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0201/">New tool detection_coverage added</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:26.891Z" title="2026-12-20T07:06:26.891Z">2026-12-20 07:06:26 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
+
+
+
+<h4>After</h4><pre>Lists attack techniques with the detection status of the released SkillTotal engine. detected means every sanitized sample of the technique in the public test corpus is flagged; researching means there is no tested detection yet.</pre>
+
+</section><section id="evt_20261220_0200" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0200/">New tool check_known_malware added</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T07:06:26.891Z" title="2026-12-20T07:06:26.891Z">2026-12-20 07:06:26 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
+
+
+
+<h4>After</h4><pre>Looks an npm or PyPI package up in OSV, the public database of reported malicious packages, and returns the advisory ids. not_listed means nobody has reported it there, which is not the same as safe: the list says nothing about the code. The package name and version are sent to api.osv.dev.</pre>
+
+</section><section id="evt_20261216_0005" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
 <h3><a href="/events/evt_20261216_0005/">Description text of check_components changed (description)</a></h3>
 <p class="event-meta"><time datetime="2026-12-16T12:53:41.941Z" title="2026-12-16T12:53:41.941Z">2026-12-16 12:53:41 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
 
