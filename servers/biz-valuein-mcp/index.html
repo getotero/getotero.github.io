@@ -52,14 +52,70 @@
 </header>
 <main id="content">
 <h1>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-20T13:02:15.664Z">2026-12-20 13:02:15 UTC</time>. Tools: 57.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-20T15:49:37.190Z">2026-12-20 15:49:37 UTC</time>. Tools: 57.</p>
 <p>Source: <a href="https://mcp.valuein.biz/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://mcp.valuein.biz/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 5. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>audit_lookahead</code></li><li><code>compare_periods</code></li><li><code>compute_accretion_dilution</code></li><li><code>compute_dcf</code></li><li><code>compute_lbo</code></li><li><code>compute_price_multiples</code></li><li><code>describe_schema</code></li><li><code>explain_restatement</code></li><li><code>find_in_filing</code></li><li><code>forensic_audit</code></li><li><code>generate_comps_xlsx</code></li><li><code>generate_dcf_xlsx</code></li><li><code>generate_lbo_xlsx</code></li><li><code>generate_research_brief_docx</code></li><li><code>generate_three_statement_xlsx</code></li><li><code>get_blockholders</code></li><li><code>get_capital_allocation_profile</code></li><li><code>get_company_brief_pack</code></li><li><code>get_company_fundamentals</code></li><li><code>get_compute_ready_stream</code></li><li><code>get_earnings_signals</code></li><li><code>get_filing_review_pack</code></li><li><code>get_financial_ratios</code></li><li><code>get_insider_sentiment</code></li><li><code>get_insider_transactions</code></li><li><code>get_institutional_holdings</code></li><li><code>get_manager_portfolio</code></li><li><code>get_ownership_pack</code></li><li><code>get_peer_comparables</code></li><li><code>get_pit_universe</code></li><li><code>get_pit_valuation_ratios</code></li><li><code>get_report</code></li><li><code>get_report_version</code></li><li><code>get_sec_filing_links</code></li><li><code>get_smart_money_flow</code></li><li><code>get_sop</code></li><li><code>get_top_holders</code></li><li><code>get_valuation_metrics</code></li><li><code>latest_filings</code></li><li><code>list_filing_forms</code></li><li><code>list_filing_sections</code></li><li><code>list_report_versions</code></li><li><code>list_restatements</code></li><li><code>list_sops</code></li><li><code>match_derived</code></li><li><code>project_three_statement</code></li><li><code>read_filing_section</code></li><li><code>render_report</code></li><li><code>run_backtest</code></li><li><code>screen_universe</code></li><li><code>search_companies</code></li><li><code>search_reports</code></li><li><code>submit_artifact_feedback</code></li><li><code>submit_feedback</code></li><li><code>verify_fact_lineage</code></li><li><code>verify_facts</code></li><li><code>verify_filing_figures</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261219_0058" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<section id="evt_20261220_0243" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0243/">Description text of verify_filing_figures changed (description, input.items[].accession.description, input.items[].period_end.description, input.items[].source.description, input.items[].ticker.description, output.results[].where.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T15:49:37.190Z" title="2026-12-20T15:49:37.190Z">2026-12-20 15:49:37 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...</pre>
+<h4>After</h4><pre>Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0242" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0242/">Allowed values of &#39;items[].source&#39; widened in verify_filing_figures (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T15:49:37.190Z" title="2026-12-20T15:49:37.190Z">2026-12-20 15:49:37 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;items&quot;:{&quot;description&quot;:&quot;The figures to check, 1-50, of at most 5 companies.&quot;,&quot;items&quot;:{&quot;properties&quot;:{&quot;accession&quot;:{&quot;description&quot;:&quot;The filing. Required for text and insider; for holdin...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;items&quot;:{&quot;description&quot;:&quot;The figures to check, 1-50, of at most 5 companies.&quot;,&quot;items&quot;:{&quot;properties&quot;:{&quot;accession&quot;:{&quot;description&quot;:&quot;The filing. Required for text, insider, blockholder a...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0241" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0241/">Description text of verify_facts changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T15:49:37.190Z" title="2026-12-20T15:49:37.190Z">2026-12-20 15:49:37 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...</pre>
+<h4>After</h4><pre>Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0240" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0240/">Description text of verify_fact_lineage changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T15:49:37.190Z" title="2026-12-20T15:49:37.190Z">2026-12-20 15:49:37 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...</pre>
+<h4>After</h4><pre>Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0239" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0239/">Description text of match_derived changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T15:49:37.190Z" title="2026-12-20T15:49:37.190Z">2026-12-20 15:49:37 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...</pre>
+<h4>After</h4><pre>Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0238" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0238/">Optional argument &#39;rows[].metrics_display&#39; added in get_manager_portfolio (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T15:49:37.190Z" title="2026-12-20T15:49:37.190Z">2026-12-20 15:49:37 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;Point-in-time cutoff (YYYY-MM-DD): only 13F filings ACCEPTED by SEC on or before this date are considered, applied BEFORE the latest + prior periods (an...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;Point-in-time cutoff (YYYY-MM-DD): only 13F filings ACCEPTED by SEC on or before this date are considered, applied BEFORE the latest + prior periods (an...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0237" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0237/">Optional argument &#39;rows[].metrics_display&#39; added in get_blockholders (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T15:49:37.190Z" title="2026-12-20T15:49:37.190Z">2026-12-20 15:49:37 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;PIT filter on accepted_at — only filings on or before this date.&quot;,&quot;pattern&quot;:&quot;^\\d{4}-\\d{2}-\\d{2}$&quot;,&quot;type&quot;:&quot;string&quot;},&quot;collapse_groups&quot;:{&quot;default&quot;:false...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;PIT filter on accepted_at — only filings on or before this date.&quot;,&quot;pattern&quot;:&quot;^\\d{4}-\\d{2}-\\d{2}$&quot;,&quot;type&quot;:&quot;string&quot;},&quot;collapse_groups&quot;:{&quot;default&quot;:false...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261219_0058" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
 <h3><a href="/events/evt_20261219_0058/">Description text of list_restatements changed (description)</a></h3>
 <p class="event-meta"><time datetime="2026-12-19T18:54:16.290Z" title="2026-12-19T18:54:16.290Z">2026-12-19 18:54:16 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
 

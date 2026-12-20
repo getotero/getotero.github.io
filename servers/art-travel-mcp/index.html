@@ -52,14 +52,30 @@
 </header>
 <main id="content">
 <h1>travel.art tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-20T13:02:23.236Z">2026-12-20 13:02:23 UTC</time>. Tools: 9.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-20T15:49:41.993Z">2026-12-20 15:49:41 UTC</time>. Tools: 10.</p>
 <p>Source: <a href="https://mcp.travel.art/" rel="nofollow noopener" data-ga="outbound_source_click">https://mcp.travel.art/</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=art.travel%2Fmcp" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 2. Added 2026-12-12.</p>
 <h2>Current tools</h2>
-<ul class="tools"><li><code>check_museum_day</code></li><li><code>find_art_events</code></li><li><code>find_layover_itinerary</code></li><li><code>find_museum_guide</code></li><li><code>find_places</code></li><li><code>get_city_itinerary</code></li><li><code>get_event</code></li><li><code>recommend_art_trip</code></li><li><code>what_changed</code></li></ul>
+<ul class="tools"><li><code>check_museum_day</code></li><li><code>find_art_events</code></li><li><code>find_layover_itinerary</code></li><li><code>find_museum_guide</code></li><li><code>find_places</code></li><li><code>get_city_itinerary</code></li><li><code>get_event</code></li><li><code>recommend_art_trip</code></li><li><code>watch</code></li><li><code>what_changed</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261218_0119" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<section id="evt_20261220_0245" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0245/">Optional argument &#39;watch&#39; added in what_changed (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T15:49:41.993Z" title="2026-12-20T15:49:41.993Z">2026-12-20 15:49:41 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;about&quot;:{&quot;description&quot;:&quot;One museum, event or guide: name or id (e.g. &#39;louvre&#39;, &#39;Art Basel Paris 2027&#39;, &#39;milan-leonardo-layover&#39;). Optional.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;city&quot;:{&quot;description&quot;:&quot;City name (e.g. &#39;Paris&#39;, &#39;Milan&#39;). Optional.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;facet&quot;:{&quot;description&quot;:...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;about&quot;:{&quot;description&quot;:&quot;One museum, event or guide: name or id (e.g. &#39;louvre&#39;, &#39;Art Basel Paris 2027&#39;, &#39;milan-leonardo-layover&#39;). Optional.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;city&quot;:{&quot;description&quot;:&quot;City name (e.g. &#39;Paris&#39;, &#39;Milan&#39;). Optional.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;facet&quot;:{&quot;description&quot;:...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0244" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0244/">New tool watch added</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T15:49:41.993Z" title="2026-12-20T15:49:41.993Z">2026-12-20 15:49:41 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
+
+
+
+<h4>After</h4><pre>Creates a watch list of up to 20 art events, museums, travel.art guides and cities, for a trip or a saved answer. Nothing is stored and no account is needed: the returned key encodes the list. The answer has the key, the current state of each item (dates, status, opening hours, room closures, las...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0119" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
 <h3><a href="/events/evt_20261218_0119/">New tool what_changed added</a></h3>
 <p class="event-meta"><time datetime="2026-12-18T15:51:38.456Z" title="2026-12-18T15:51:38.456Z">2026-12-18 15:51:38 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
 
