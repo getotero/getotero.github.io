@@ -6,7 +6,11 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 07:07:09 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 09:49:02 +0000</lastBuildDate>
+<item><title>CallMCP — Phone Call MCP Server: description_change: make_call</title><link>https://getotero.com/events/evt_20261220_0219/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0219/</guid><pubDate>Sun, 20 Dec 2026 09:48:30 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of make_call changed (description)
+Before: Place an outbound call through a KaiCalls AI agent: call back a customer who previously called this business, give the owner a voice preview, or call on the owner&#39;s behalf (a landlord, clinic, pharmacy, school or utility) with the task in context. For a customer callback, pass the existing lead_i...
+After: Place an outbound call through a KaiCalls AI agent: call back a customer who previously called this business, give the owner a voice preview, or call on the owner&#39;s behalf (a landlord, clinic, pharmacy, school or utility) with the task in context. For a customer callback, pass the existing lead_i...
+Source: https://callmcp.ai/mcp</description></item>
 <item><title>ai.shumi/mcp: schema_change: resolve_coin</title><link>https://getotero.com/events/evt_20261220_0218/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0218/</guid><pubDate>Sun, 20 Dec 2026 07:06:32 +0000</pubDate><category>schema_change</category><category>breaking</category><description>Type of &#39;data.count&#39; changed; constraints of &#39;data.count&#39; changed; type of &#39;data.query&#39; changed; constraints of &#39;data.query&#39; changed in resolve_coin (2 breaking, 2 non-breaking)
 Before: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;limit&quot;:{&quot;description&quot;:&quot;Max candidates to return.&quot;,&quot;exclusiveMinimum&quot;:0,&quot;maximum&quot;:50,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;Symbol, name, or contract to resolve.&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[...
 After: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;limit&quot;:{&quot;description&quot;:&quot;Max candidates to return.&quot;,&quot;exclusiveMinimum&quot;:0,&quot;maximum&quot;:50,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;Symbol, name, or contract to resolve.&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[...
@@ -420,9 +424,6 @@ Source: https://borealhost.ai/mcp/</description></item>
 After: {&quot;readOnlyHint&quot;:true}
 Source: https://borealhost.ai/mcp/</description></item>
 <item><title>BorealHost: description_change: list_files</title><link>https://getotero.com/events/evt_20261220_0120/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0120/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_files changed (annotations)
-After: {&quot;readOnlyHint&quot;:true}
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_email_domains</title><link>https://getotero.com/events/evt_20261220_0119/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0119/</guid><pubDate>Sun, 20 Dec 2026 03:55:06 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of list_email_domains changed (annotations)
 After: {&quot;readOnlyHint&quot;:true}
 Source: https://borealhost.ai/mcp/</description></item>
 </channel>

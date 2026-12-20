@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T07:07:09.166Z",
+ "generated_at": "2026-12-20T09:49:02.386Z",
  "count": 200,
  "excluded_auth_count": 299,
  "shortfall": null,
@@ -682,7 +682,7 @@
    "rank": 68,
    "rank_basis": "repo stars: 1",
    "date_added": "2026-12-12",
-   "status": "active"
+   "status": "skipped_robots"
   },
   {
    "slug": "ai-example4-xmp4",
