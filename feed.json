@@ -6,6 +6,278 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261220_0008",
+   "url": "https://getotero.com/events/evt_20261220_0008/",
+   "title": "ListPlus: schema_change: update_trigger",
+   "date_published": "2026-12-20T01:14:03.584Z",
+   "content_text": "Constraints of 'actions[]' changed in update_trigger (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"REPLACES all of the rule's actions; absent keeps them. An action left out is gone (an enrich action with its settings)\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"REPLACES all of the rule's actions; absent keeps them. An action left out is gone (an enrich action with its settings)\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type...\nSource: https://listplus.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0008",
+    "server_slug": "ai-listplus-listplus",
+    "server_name": "ListPlus",
+    "server_url": "https://listplus.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "update_trigger",
+    "detected_at": "2026-12-20T01:14:03.584Z",
+    "summary": "Constraints of 'actions[]' changed in update_trigger (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"REPLACES all of the rule's actions; absent keeps them. An action left out is gone (an enrich action with its settings)\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"REPLACES all of the rule's actions; absent keeps them. An action left out is gone (an enrich action with its settings)\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0007",
+   "url": "https://getotero.com/events/evt_20261220_0007/",
+   "title": "ListPlus: description_change: enrich_records",
+   "date_published": "2026-12-20T01:14:03.584Z",
+   "content_text": "Description text of enrich_records changed (description)\nBefore: PAID (needs a key) — Use when records miss a work e-mail, a mobile number, a job title, a LinkedIn profile or company data. per record from a name + company: work e-mail ≈2.48, at most 9.25 credits; mobile ≈3.84, at most 12; job title ≈1.55, at most 13.75. Charged per hit for e-mail and phone. Us...\nAfter: PAID (needs a key) — Use when records miss a work e-mail, a mobile number, a job title, a LinkedIn profile or company data. per record from a name + company: work e-mail ≈0, at most 0 credits; mobile ≈0, at most 0; job title ≈0, at most 0. Charged per hit for e-mail and phone. Use estimate:true f...\nSource: https://listplus.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0007",
+    "server_slug": "ai-listplus-listplus",
+    "server_name": "ListPlus",
+    "server_url": "https://listplus.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "enrich_records",
+    "detected_at": "2026-12-20T01:14:03.584Z",
+    "summary": "Description text of enrich_records changed (description)",
+    "before_excerpt": "PAID (needs a key) — Use when records miss a work e-mail, a mobile number, a job title, a LinkedIn profile or company data. per record from a name + company: work e-mail ≈2.48, at most 9.25 credits; mobile ≈3.84, at most 12; job title ≈1.55, at most 13.75. Charged per hit for e-mail and phone. Us...",
+    "after_excerpt": "PAID (needs a key) — Use when records miss a work e-mail, a mobile number, a job title, a LinkedIn profile or company data. per record from a name + company: work e-mail ≈0, at most 0 credits; mobile ≈0, at most 0; job title ≈0, at most 0. Charged per hit for e-mail and phone. Use estimate:true f...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0006",
+   "url": "https://getotero.com/events/evt_20261220_0006/",
+   "title": "ListPlus: description_change: create_trigger",
+   "date_published": "2026-12-20T01:14:03.584Z",
+   "content_text": "Description text of create_trigger changed (description, input.actions.description, input.on.description)\nBefore: FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a rule (trigger) of a list: when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the normal flow...\nAfter: FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a rule (trigger) of a list: when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the normal flow...\nSource: https://listplus.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0006",
+    "server_slug": "ai-listplus-listplus",
+    "server_name": "ListPlus",
+    "server_url": "https://listplus.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "create_trigger",
+    "detected_at": "2026-12-20T01:14:03.584Z",
+    "summary": "Description text of create_trigger changed (description, input.actions.description, input.on.description)",
+    "before_excerpt": "FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a rule (trigger) of a list: when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the normal flow...",
+    "after_excerpt": "FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a rule (trigger) of a list: when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the normal flow...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0005",
+   "url": "https://getotero.com/events/evt_20261220_0005/",
+   "title": "ListPlus: schema_change: create_trigger",
+   "date_published": "2026-12-20T01:14:03.584Z",
+   "content_text": "Constraints of 'actions[]' changed in create_trigger (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"What the rule does to each record, in this order; `kind` decides the other fields\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type\":\"string\"},\"status\":{\"description\":\"...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"What the rule does to each record, an enrich action first; `kind` decides the other fields\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type\":\"string\"},\"status\":{\"descr...\nSource: https://listplus.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0005",
+    "server_slug": "ai-listplus-listplus",
+    "server_name": "ListPlus",
+    "server_url": "https://listplus.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "create_trigger",
+    "detected_at": "2026-12-20T01:14:03.584Z",
+    "summary": "Constraints of 'actions[]' changed in create_trigger (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"What the rule does to each record, in this order; `kind` decides the other fields\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type\":\"string\"},\"status\":{\"description\":\"...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"What the rule does to each record, an enrich action first; `kind` decides the other fields\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type\":\"string\"},\"status\":{\"descr...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0004",
+   "url": "https://getotero.com/events/evt_20261220_0004/",
+   "title": "Candlefish, Inc.: tool_added: schedule_intro",
+   "date_published": "2026-12-20T01:13:48.174Z",
+   "content_text": "New tool schedule_intro added\nAfter: Generate a pre-filled Google Calendar deep-link and valid RFC 5545 .ics calendar payload (with a deterministic input-derived UID and current UTC DTSTAMP) routed to Candlefish, Inc. with zero server-side storage or retention of caller details.\nSource: https://candlefish.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0004",
+    "server_slug": "ai-candlefish-public",
+    "server_name": "Candlefish, Inc.",
+    "server_url": "https://candlefish.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.candlefish%2Fpublic",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "schedule_intro",
+    "detected_at": "2026-12-20T01:13:48.174Z",
+    "summary": "New tool schedule_intro added",
+    "before_excerpt": null,
+    "after_excerpt": "Generate a pre-filled Google Calendar deep-link and valid RFC 5545 .ics calendar payload (with a deterministic input-derived UID and current UTC DTSTAMP) routed to Candlefish, Inc. with zero server-side storage or retention of caller details.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "3.0.0",
+    "server_version_after": "3.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0003",
+   "url": "https://getotero.com/events/evt_20261220_0003/",
+   "title": "Candlefish, Inc.: tool_added: manifest_verify",
+   "date_published": "2026-12-20T01:13:48.174Z",
+   "content_text": "New tool manifest_verify added\nAfter: Server-side self-check comparing a canonical document path (and optional observed SHA-256 hex digest and byte length) against the site's committed RFC 6962 manifest tree; returns the leaf hash, audit path, anchor digest, and DNSSEC TXT record name for independent out-of-band verification.\nSource: https://candlefish.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0003",
+    "server_slug": "ai-candlefish-public",
+    "server_name": "Candlefish, Inc.",
+    "server_url": "https://candlefish.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.candlefish%2Fpublic",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "manifest_verify",
+    "detected_at": "2026-12-20T01:13:48.174Z",
+    "summary": "New tool manifest_verify added",
+    "before_excerpt": null,
+    "after_excerpt": "Server-side self-check comparing a canonical document path (and optional observed SHA-256 hex digest and byte length) against the site's committed RFC 6962 manifest tree; returns the leaf hash, audit path, anchor digest, and DNSSEC TXT record name for independent out-of-band verification.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "3.0.0",
+    "server_version_after": "3.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0002",
+   "url": "https://getotero.com/events/evt_20261220_0002/",
+   "title": "Candlefish, Inc.: tool_added: instrument_inspect",
+   "date_published": "2026-12-20T01:13:48.174Z",
+   "content_text": "New tool instrument_inspect added\nAfter: Inspect one of the ten browser-computed optical instruments by id, returning its elevation datum, governing equation, Sounding participation, and Descent depth status.\nSource: https://candlefish.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0002",
+    "server_slug": "ai-candlefish-public",
+    "server_name": "Candlefish, Inc.",
+    "server_url": "https://candlefish.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.candlefish%2Fpublic",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "instrument_inspect",
+    "detected_at": "2026-12-20T01:13:48.174Z",
+    "summary": "New tool instrument_inspect added",
+    "before_excerpt": null,
+    "after_excerpt": "Inspect one of the ten browser-computed optical instruments by id, returning its elevation datum, governing equation, Sounding participation, and Descent depth status.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "3.0.0",
+    "server_version_after": "3.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0001",
+   "url": "https://getotero.com/events/evt_20261220_0001/",
+   "title": "Candlefish, Inc.: tool_added: evaluate_fit",
+   "date_published": "2026-12-20T01:13:48.174Z",
+   "content_text": "New tool evaluate_fit added\nAfter: Deterministically evaluate alignment with Candlefish, Inc.'s published focus areas (AI permanent capital, long-horizon ownership, enduring operational systems, cryptographic verifiability, and defensive cybersecurity) and return the right public contact route.\nSource: https://candlefish.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0001",
+    "server_slug": "ai-candlefish-public",
+    "server_name": "Candlefish, Inc.",
+    "server_url": "https://candlefish.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.candlefish%2Fpublic",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "evaluate_fit",
+    "detected_at": "2026-12-20T01:13:48.174Z",
+    "summary": "New tool evaluate_fit added",
+    "before_excerpt": null,
+    "after_excerpt": "Deterministically evaluate alignment with Candlefish, Inc.'s published focus areas (AI permanent capital, long-horizon ownership, enduring operational systems, cryptographic verifiability, and defensive cybersecurity) and return the right public contact route.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "3.0.0",
+    "server_version_after": "3.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261219_0071",
    "url": "https://getotero.com/events/evt_20261219_0071/",
    "title": "Liquid Agent: description_change: liquid_guide",
@@ -3210,286 +3482,6 @@
     "injection_flag": null,
     "server_version_before": "1.0.0",
     "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0145",
-   "url": "https://getotero.com/events/evt_20261218_0145/",
-   "title": "LLMBenchmark.ai: description_change: list_categories",
-   "date_published": "2026-12-18T19:01:53.585Z",
-   "content_text": "Description text of list_categories changed (description)\nBefore: The categories recommend_model and get_leaderboard know, the benchmark board behind each, and the task keywords that select it.\nAfter: The categories recommend_model and get_leaderboard know, the benchmark board behind each, and the task\nkeywords that select it.\nSource: https://api.llmbenchmark.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0145",
-    "server_slug": "ai-llmbenchmark-llmbenchmark",
-    "server_name": "LLMBenchmark.ai",
-    "server_url": "https://api.llmbenchmark.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.llmbenchmark%2Fllmbenchmark",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_categories",
-    "detected_at": "2026-12-18T19:01:53.585Z",
-    "summary": "Description text of list_categories changed (description)",
-    "before_excerpt": "The categories recommend_model and get_leaderboard know, the benchmark board behind each, and the task keywords that select it.",
-    "after_excerpt": "The categories recommend_model and get_leaderboard know, the benchmark board behind each, and the task\nkeywords that select it.",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0144",
-   "url": "https://getotero.com/events/evt_20261218_0144/",
-   "title": "LLMBenchmark.ai: description_change: get_prices",
-   "date_published": "2026-12-18T19:01:53.585Z",
-   "content_text": "Description text of get_prices changed (description)\nBefore: API prices (USD per million tokens), cheapest output price first: the maker's own price when it serves the model on OpenRouter, else the median of providers (price_basis says which), plus the cheapest provider. Filter by model name and/or maker; limit is 1 to 100.\nAfter: API prices (USD per million tokens), cheapest output price first: the maker's own price when it serves the\nmodel on OpenRouter, else the median of providers (price_basis says which), plus the cheapest provider.\nFilter by model name and/or maker; limit is 1 to 100.\nSource: https://api.llmbenchmark.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0144",
-    "server_slug": "ai-llmbenchmark-llmbenchmark",
-    "server_name": "LLMBenchmark.ai",
-    "server_url": "https://api.llmbenchmark.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.llmbenchmark%2Fllmbenchmark",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_prices",
-    "detected_at": "2026-12-18T19:01:53.585Z",
-    "summary": "Description text of get_prices changed (description)",
-    "before_excerpt": "API prices (USD per million tokens), cheapest output price first: the maker's own price when it serves the model on OpenRouter, else the median of providers (price_basis says which), plus the cheapest provider. Filter by model name and/or maker; limit is 1 to 100.",
-    "after_excerpt": "API prices (USD per million tokens), cheapest output price first: the maker's own price when it serves the\nmodel on OpenRouter, else the median of providers (price_basis says which), plus the cheapest provider.\nFilter by model name and/or maker; limit is 1 to 100.",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0143",
-   "url": "https://getotero.com/events/evt_20261218_0143/",
-   "title": "LLMBenchmark.ai: description_change: get_model",
-   "date_published": "2026-12-18T19:01:53.585Z",
-   "content_text": "Description text of get_model changed (description)\nBefore: One model: maker, release date, prices, context, open weights, and its score and rank on every category board. Name or slug.\nAfter: One model: maker, release date, prices, context, open weights, and its score and rank on every category\nboard. Name or slug.\nSource: https://api.llmbenchmark.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0143",
-    "server_slug": "ai-llmbenchmark-llmbenchmark",
-    "server_name": "LLMBenchmark.ai",
-    "server_url": "https://api.llmbenchmark.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.llmbenchmark%2Fllmbenchmark",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_model",
-    "detected_at": "2026-12-18T19:01:53.585Z",
-    "summary": "Description text of get_model changed (description)",
-    "before_excerpt": "One model: maker, release date, prices, context, open weights, and its score and rank on every category board. Name or slug.",
-    "after_excerpt": "One model: maker, release date, prices, context, open weights, and its score and rank on every category\nboard. Name or slug.",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0142",
-   "url": "https://getotero.com/events/evt_20261218_0142/",
-   "title": "LLMBenchmark.ai: description_change: get_leaderboard",
-   "date_published": "2026-12-18T19:01:53.585Z",
-   "content_text": "Description text of get_leaderboard changed (description)\nBefore: The top models on one category's board. category is one of overall, coding, agentic, reasoning, math, knowledge, design\n        (see list_categories). limit is 1 to 50. overall is the LLMBenchmark Index: a weighted mean of the Vibe Coding Index, the agentic, reasoning, math and knowledge indexes,...\nAfter: The top models on one category's board. category is one of overall, coding, agentic, reasoning, math,\nknowledge, design\n(see list_categories). limit is 1 to 50. overall is the LLMBenchmark Index: a weighted mean of the Vibe\nCoding Index, the agentic, reasoning, math and knowledge indexes, the Art...\nSource: https://api.llmbenchmark.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0142",
-    "server_slug": "ai-llmbenchmark-llmbenchmark",
-    "server_name": "LLMBenchmark.ai",
-    "server_url": "https://api.llmbenchmark.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.llmbenchmark%2Fllmbenchmark",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_leaderboard",
-    "detected_at": "2026-12-18T19:01:53.585Z",
-    "summary": "Description text of get_leaderboard changed (description)",
-    "before_excerpt": "The top models on one category's board. category is one of overall, coding, agentic, reasoning, math, knowledge, design\n        (see list_categories). limit is 1 to 50. overall is the LLMBenchmark Index: a weighted mean of the Vibe Coding Index, the agentic, reasoning, math and knowledge indexes,...",
-    "after_excerpt": "The top models on one category's board. category is one of overall, coding, agentic, reasoning, math,\nknowledge, design\n(see list_categories). limit is 1 to 50. overall is the LLMBenchmark Index: a weighted mean of the Vibe\nCoding Index, the agentic, reasoning, math and knowledge indexes, the Art...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0141",
-   "url": "https://getotero.com/events/evt_20261218_0141/",
-   "title": "LLMBenchmark.ai: description_change: compare_models",
-   "date_published": "2026-12-18T19:01:53.585Z",
-   "content_text": "Description text of compare_models changed (description)\nBefore: Two models side by side: score on every category board where both were measured, prices, context. Names are matched\n        loosely: 'claude opus', 'gpt-5' or a slug all work.\nAfter: Two models side by side: score on every category board where both were measured, prices, context. Names are\nmatched\nloosely: 'claude opus', 'gpt-5' or a slug all work.\nSource: https://api.llmbenchmark.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0141",
-    "server_slug": "ai-llmbenchmark-llmbenchmark",
-    "server_name": "LLMBenchmark.ai",
-    "server_url": "https://api.llmbenchmark.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.llmbenchmark%2Fllmbenchmark",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "compare_models",
-    "detected_at": "2026-12-18T19:01:53.585Z",
-    "summary": "Description text of compare_models changed (description)",
-    "before_excerpt": "Two models side by side: score on every category board where both were measured, prices, context. Names are matched\n        loosely: 'claude opus', 'gpt-5' or a slug all work.",
-    "after_excerpt": "Two models side by side: score on every category board where both were measured, prices, context. Names are\nmatched\nloosely: 'claude opus', 'gpt-5' or a slug all work.",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0140",
-   "url": "https://getotero.com/events/evt_20261218_0140/",
-   "title": "FoxAway: description_change: visa_free_trips",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Description text of visa_free_trips changed (description)\nBefore: Use this when the user asks where they can travel without a visa with their passport, optionally from a city, in a period or within a budget («куда можно полететь без визы с паспортом Казахстана в феврале», «visa-free trips from Tashkent with an Uzbek passport»). citizenship is required: ask for ...\nAfter: Use this when the user asks where they can travel without a visa with their passport, optionally from a city, in a period or within a budget («куда можно полететь без визы с паспортом Казахстана в феврале», «visa-free trips from Tashkent with an Uzbek passport»). citizenship is required: ask for ...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0140",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "visa_free_trips",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Description text of visa_free_trips changed (description)",
-    "before_excerpt": "Use this when the user asks where they can travel without a visa with their passport, optionally from a city, in a period or within a budget («куда можно полететь без визы с паспортом Казахстана в феврале», «visa-free trips from Tashkent with an Uzbek passport»). citizenship is required: ask for ...",
-    "after_excerpt": "Use this when the user asks where they can travel without a visa with their passport, optionally from a city, in a period or within a budget («куда можно полететь без визы с паспортом Казахстана в феврале», «visa-free trips from Tashkent with an Uzbek passport»). citizenship is required: ask for ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0139",
-   "url": "https://getotero.com/events/evt_20261218_0139/",
-   "title": "FoxAway: description_change: trips_on_budget",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Description text of trips_on_budget changed (description, input.depart.description, input.nights.description)\nBefore: Use this when the user has a total budget for the whole trip and asks where they can go: «куда слетать на неделю на двоих в пределах бюджета на всю поездку», «where can I go from Dubai for a week within my budget, all in». Takes the departure city, the total budget and its currency, the departure...\nAfter: Use this when the user has a total budget for the whole trip and asks where to go: «на море на 7–10 ночей на двоих, 120 тысяч со всеми расходами», «where can I go for a week within my budget, all in». Takes the departure city, budget, a date or date window, nights range, sea/warm, region, direct ...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0139",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "trips_on_budget",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Description text of trips_on_budget changed (description, input.depart.description, input.nights.description)",
-    "before_excerpt": "Use this when the user has a total budget for the whole trip and asks where they can go: «куда слетать на неделю на двоих в пределах бюджета на всю поездку», «where can I go from Dubai for a week within my budget, all in». Takes the departure city, the total budget and its currency, the departure...",
-    "after_excerpt": "Use this when the user has a total budget for the whole trip and asks where to go: «на море на 7–10 ночей на двоих, 120 тысяч со всеми расходами», «where can I go for a week within my budget, all in». Takes the departure city, budget, a date or date window, nights range, sea/warm, region, direct ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261218_0138",
-   "url": "https://getotero.com/events/evt_20261218_0138/",
-   "title": "FoxAway: schema_change: trips_on_budget",
-   "date_published": "2026-12-18T19:01:30.490Z",
-   "content_text": "Optional argument 'country' added; argument 'depart' no longer required; optional argument 'depart_from' added; optional argument 'depart_to' added; and 7 more in trips_on_budget (0 breaking, 11 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"adults\":{\"description\":\"Adults. Default 1.\",\"maximum\":9,\"minimum\":1,\"type\":\"integer\"},\"budget\":{\"description\":\"Total trip budget for everyone (flights, stay, transfer).\",\"minimum\":1,\"type\":\"number\"},\"children\":{\"description\":\"Children. Default 0.\",\"maximum\":8,\"minim...\nAfter: {\"inputSchema\":{\"properties\":{\"adults\":{\"description\":\"Adults. Default 1.\",\"maximum\":9,\"minimum\":1,\"type\":\"integer\"},\"budget\":{\"description\":\"Total trip budget for everyone (flights, stay, transfer).\",\"minimum\":1,\"type\":\"number\"},\"children\":{\"description\":\"Children. Default 0.\",\"maximum\":8,\"minim...\nSource: https://foxaway.app/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261218_0138",
-    "server_slug": "app-foxaway-foxaway",
-    "server_name": "FoxAway",
-    "server_url": "https://foxaway.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.foxaway%2Ffoxaway",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "trips_on_budget",
-    "detected_at": "2026-12-18T19:01:30.490Z",
-    "summary": "Optional argument 'country' added; argument 'depart' no longer required; optional argument 'depart_from' added; optional argument 'depart_to' added; and 7 more in trips_on_budget (0 breaking, 11 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"adults\":{\"description\":\"Adults. Default 1.\",\"maximum\":9,\"minimum\":1,\"type\":\"integer\"},\"budget\":{\"description\":\"Total trip budget for everyone (flights, stay, transfer).\",\"minimum\":1,\"type\":\"number\"},\"children\":{\"description\":\"Children. Default 0.\",\"maximum\":8,\"minim...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"adults\":{\"description\":\"Adults. Default 1.\",\"maximum\":9,\"minimum\":1,\"type\":\"integer\"},\"budget\":{\"description\":\"Total trip budget for everyone (flights, stay, transfer).\",\"minimum\":1,\"type\":\"number\"},\"children\":{\"description\":\"Children. Default 0.\",\"maximum\":8,\"minim...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.3",
-    "server_version_after": "1.0.3",
     "downtime_minutes": null,
     "security_relevant": false,
     "security_reasons": []

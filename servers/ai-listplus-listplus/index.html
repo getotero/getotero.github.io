@@ -52,14 +52,46 @@
 </header>
 <main id="content">
 <h1>ListPlus tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-19T21:45:13.799Z">2026-12-19 21:45:13 UTC</time>. Tools: 30.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-20T01:14:03.584Z">2026-12-20 01:14:03 UTC</time>. Tools: 30.</p>
 <p>Source: <a href="https://listplus.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://listplus.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 0. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>add_column</code></li><li><code>add_records</code></li><li><code>check_list</code></li><li><code>check_records</code></li><li><code>copy_records</code></li><li><code>count_companies</code></li><li><code>create_list</code></li><li><code>create_trigger</code></li><li><code>delivery_report</code></li><li><code>derive_column</code></li><li><code>describe_list</code></li><li><code>describe_setup</code></li><li><code>enrich_records</code></li><li><code>find_person</code></li><li><code>fix_list</code></li><li><code>get_job</code></li><li><code>load_companies</code></li><li><code>mark_records</code></li><li><code>match_records</code></li><li><code>query_records</code></li><li><code>remove_column</code></li><li><code>rename_list</code></li><li><code>save_note</code></li><li><code>search_options</code></li><li><code>search_people</code></li><li><code>send_to_pipeline</code></li><li><code>update_records</code></li><li><code>update_trigger</code></li><li><code>verify_email</code></li><li><code>what_can_you_do</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261217_0010" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<section id="evt_20261220_0008" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0008/">Constraints of &#39;actions[]&#39; changed in update_trigger (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T01:14:03.584Z" title="2026-12-20T01:14:03.584Z">2026-12-20 01:14:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;actions&quot;:{&quot;description&quot;:&quot;REPLACES all of the rule&#39;s actions; absent keeps them. An action left out is gone (an enrich action with its settings)&quot;,&quot;items&quot;:{&quot;oneOf&quot;:[{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;kind&quot;:{&quot;const&quot;:&quot;status&quot;,&quot;type...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;actions&quot;:{&quot;description&quot;:&quot;REPLACES all of the rule&#39;s actions; absent keeps them. An action left out is gone (an enrich action with its settings)&quot;,&quot;items&quot;:{&quot;oneOf&quot;:[{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;kind&quot;:{&quot;const&quot;:&quot;status&quot;,&quot;type...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0007" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0007/">Description text of enrich_records changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T01:14:03.584Z" title="2026-12-20T01:14:03.584Z">2026-12-20 01:14:03 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>PAID (needs a key) — Use when records miss a work e-mail, a mobile number, a job title, a LinkedIn profile or company data. per record from a name + company: work e-mail ≈2.48, at most 9.25 credits; mobile ≈3.84, at most 12; job title ≈1.55, at most 13.75. Charged per hit for e-mail and phone. Us...</pre>
+<h4>After</h4><pre>PAID (needs a key) — Use when records miss a work e-mail, a mobile number, a job title, a LinkedIn profile or company data. per record from a name + company: work e-mail ≈0, at most 0 credits; mobile ≈0, at most 0; job title ≈0, at most 0. Charged per hit for e-mail and phone. Use estimate:true f...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0006" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0006/">Description text of create_trigger changed (description, input.actions.description, input.on.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T01:14:03.584Z" title="2026-12-20T01:14:03.584Z">2026-12-20 01:14:03 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a rule (trigger) of a list: when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the normal flow...</pre>
+<h4>After</h4><pre>FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a rule (trigger) of a list: when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the normal flow...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0005" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0005/">Constraints of &#39;actions[]&#39; changed in create_trigger (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T01:14:03.584Z" title="2026-12-20T01:14:03.584Z">2026-12-20 01:14:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;actions&quot;:{&quot;description&quot;:&quot;What the rule does to each record, in this order; `kind` decides the other fields&quot;,&quot;items&quot;:{&quot;oneOf&quot;:[{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;kind&quot;:{&quot;const&quot;:&quot;status&quot;,&quot;type&quot;:&quot;string&quot;},&quot;status&quot;:{&quot;description&quot;:&quot;...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;actions&quot;:{&quot;description&quot;:&quot;What the rule does to each record, an enrich action first; `kind` decides the other fields&quot;,&quot;items&quot;:{&quot;oneOf&quot;:[{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;kind&quot;:{&quot;const&quot;:&quot;status&quot;,&quot;type&quot;:&quot;string&quot;},&quot;status&quot;:{&quot;descr...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261217_0010" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
 <h3><a href="/events/evt_20261217_0010/">Description text of verify_email changed (description)</a></h3>
 <p class="event-meta"><time datetime="2026-12-17T01:16:19.594Z" title="2026-12-17T01:16:19.594Z">2026-12-17 01:16:19 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
 
