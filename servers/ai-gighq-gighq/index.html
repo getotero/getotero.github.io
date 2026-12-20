@@ -52,14 +52,446 @@
 </header>
 <main id="content">
 <h1>GigHQ.ai tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-20T15:50:11.661Z">2026-12-20 15:50:11 UTC</time>. Tools: 53.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time>. Tools: 53.</p>
 <p>Source: <a href="https://mcp.gighq.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://mcp.gighq.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 0. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>add_career_entry</code></li><li><code>add_certification</code></li><li><code>add_contact_interaction</code></li><li><code>add_education</code></li><li><code>add_experience</code></li><li><code>add_job_application_note</code></li><li><code>add_profile_section_item</code></li><li><code>check_stale_applications</code></li><li><code>create_job_application</code></li><li><code>delete_career_entry</code></li><li><code>delete_certification</code></li><li><code>delete_education</code></li><li><code>delete_experience</code></li><li><code>delete_job_application_note</code></li><li><code>delete_profile_section_item</code></li><li><code>export_career_backup</code></li><li><code>find_job_application</code></li><li><code>generate_career_compass</code></li><li><code>get_career_compass</code></li><li><code>get_career_entry</code></li><li><code>get_career_journal_prompts</code></li><li><code>get_company_details</code></li><li><code>get_contact</code></li><li><code>get_job_application</code></li><li><code>get_job_details</code></li><li><code>get_job_fit_evidence</code></li><li><code>get_profile</code></li><li><code>get_recent_applications</code></li><li><code>get_started</code></li><li><code>list_career_entries</code></li><li><code>list_certifications</code></li><li><code>list_education</code></li><li><code>list_experiences</code></li><li><code>list_job_application_notes</code></li><li><code>lookup_h1b_sponsorship</code></li><li><code>prepare_for_interview</code></li><li><code>save_career_compass</code></li><li><code>search_companies</code></li><li><code>search_contacts</code></li><li><code>search_job_applications</code></li><li><code>toggle_job_application_interest</code></li><li><code>update_career_entry</code></li><li><code>update_certification</code></li><li><code>update_contact_status</code></li><li><code>update_education</code></li><li><code>update_experience</code></li><li><code>update_job_application</code></li><li><code>update_job_application_note</code></li><li><code>update_job_application_status</code></li><li><code>update_profile</code></li><li><code>update_profile_section</code></li><li><code>update_profile_section_item</code></li><li><code>weekly_job_search_summary</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261218_0166" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<section id="evt_20261220_0305" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0305/">Constraints of output changed in weekly_job_search_summary (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, emails, or other personal details.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;con...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, emails, or other personal details.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;con...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0304" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0304/">Constraints of input changed; constraints of output changed in update_profile_section_item (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0303" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0303/">Constraints of input changed; constraints of output changed in update_profile_section (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0302" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0302/">Description text of update_profile changed (input.cover_letter_ai_instructions.description, input.general_ai_instructions.description, input.resume_ai_instructions.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Custom instructions for cover letter generation.</pre>
+<h4>After</h4><pre>Custom instructions for cover letter generation (max 4000 characters).</pre>
+
+</section><section id="evt_20261220_0301" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0301/">Constraints of &#39;cover_letter_ai_instructions&#39; changed; constraints of &#39;general_ai_instructions&#39; changed; constraints of &#39;resume_ai_instructions&#39; changed; constraints of input changed; and 1 more in update_profile (0 breaking, 5 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;career_journal_reminder_frequency&quot;:{&quot;enum&quot;:[&quot;monthly&quot;,&quot;quarterly&quot;,&quot;off&quot;],&quot;type&quot;:&quot;string&quot;},&quot;career_stage&quot;:{&quot;anyOf&quot;:[{&quot;enum&quot;:[&quot;starter&quot;,&quot;advancer&quot;,&quot;switcher&quot;],&quot;type&quot;:&quot;string&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;description&quot;:&quot;Career s...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;career_journal_reminder_frequency&quot;:{&quot;enum&quot;:[&quot;monthly&quot;,&quot;quarterly&quot;,&quot;off&quot;],&quot;type&quot;:&quot;string&quot;},&quot;career_stage&quot;:{&quot;anyOf&quot;:[{&quot;enum&quot;:[&quot;starter&quot;,&quot;advancer&quot;,&quot;switcher&quot;],&quot;type&quot;:&quot;string&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;description&quot;:&quot;Car...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0300" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0300/">Constraints of input changed; constraints of output changed in update_job_application_status (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0299" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0299/">Constraints of input changed; constraints of output changed in update_job_application_note (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;application_id&quot;:{&quot;description&quot;:&quot;UUID of the job application this note belongs to.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;body&quot;:{&quot;description&quot;:&quot;Updated note text. Max 3000 characters.&quot;,&quot;maxLength&quot;:3000,&quot;type&quot;:&quot;string&quot;},&quot;category&quot;:{&quot;des...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;application_id&quot;:{&quot;description&quot;:&quot;UUID of the job application this note belongs to.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;body&quot;:{&quot;description&quot;:&quot;Updated note text. Max 3000 characters.&quot;,&quot;maxLength&quot;:3000,&quot;type&quot;:&quot;string&quot;},&quot;category&quot;:...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0298" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0298/">Constraints of input changed; constraints of output changed in update_job_application (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0297" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0297/">Constraints of input changed; constraints of output changed in update_experience (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;company&quot;:{&quot;description&quot;:&quot;Updated company name.&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and thing...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;company&quot;:{&quot;description&quot;:&quot;Updated company name.&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0296" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0296/">Constraints of input changed; constraints of output changed in update_education (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0295" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0295/">Constraints of input changed; constraints of output changed in update_contact_status (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;contact_id&quot;:{&quot;description&quot;:&quot;UUID of the contact.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, s...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;contact_id&quot;:{&quot;description&quot;:&quot;UUID of the contact.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by ro...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0294" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0294/">Constraints of input changed; constraints of output changed in update_certification (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;certification_id&quot;:{&quot;description&quot;:&quot;Integer certification id from list_certifications.&quot;,&quot;maximum&quot;:9007199254740991,&quot;minimum&quot;:-9007199254740991,&quot;type&quot;:&quot;integer&quot;},&quot;certification_uuid&quot;:{&quot;description&quot;:&quot;Certification UUID...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;certification_id&quot;:{&quot;description&quot;:&quot;Integer certification id from list_certifications.&quot;,&quot;maximum&quot;:9007199254740991,&quot;minimum&quot;:-9007199254740991,&quot;type&quot;:&quot;integer&quot;},&quot;certification_uuid&quot;:{&quot;description&quot;:&quot;Certification...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0293" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0293/">Constraints of input changed; constraints of output changed in update_career_entry (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0292" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0292/">Constraints of input changed; constraints of output changed in toggle_job_application_interest (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0291" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0291/">Constraints of input changed; constraints of output changed in search_job_applications (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;company&quot;:{&quot;description&quot;:&quot;Company name to search for. Case-insensitive substring match. Omit to search across all companies.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, ...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;company&quot;:{&quot;description&quot;:&quot;Company name to search for. Case-insensitive substring match. Omit to search across all companies.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this t...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0290" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0290/">Constraints of input changed; constraints of output changed in search_contacts (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0289" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0289/">Constraints of input changed; constraints of output changed in search_companies (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0288" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0288/">Constraints of input changed; constraints of output changed in save_career_compass (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;career_stage&quot;:{&quot;description&quot;:&quot;Career stage: &#39;Career Starter&#39;, &#39;Experienced Professional&#39;, or &#39;Career Switcher&#39;. &#39;Career Advancer&#39; is the former name of &#39;Experienced Professional&#39; and is still accepted.&quot;,&quot;enum&quot;:[&quot;Ca...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;career_stage&quot;:{&quot;description&quot;:&quot;Career stage: &#39;Career Starter&#39;, &#39;Experienced Professional&#39;, or &#39;Career Switcher&#39;. &#39;Career Advancer&#39; is the former name of &#39;Experienced Professional&#39; and is still accepted.&quot;,&quot;enum&quot;...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0287" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0287/">Constraints of input changed; constraints of output changed in prepare_for_interview (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;application_uuid&quot;:{&quot;description&quot;:&quot;UUID of the saved GigHQ job application to prepare for.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;application_uuid&quot;:{&quot;description&quot;:&quot;UUID of the saved GigHQ job application to prepare for.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0286" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0286/">Constraints of input changed; constraints of output changed in lookup_h1b_sponsorship (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;company_name&quot;:{&quot;description&quot;:&quot;The name of the company to look up (e.g., &#39;Google&#39;).&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Des...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;company_name&quot;:{&quot;description&quot;:&quot;The name of the company to look up (e.g., &#39;Google&#39;).&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0285" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0285/">Constraints of input changed; constraints of output changed in list_job_application_notes (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;application_id&quot;:{&quot;description&quot;:&quot;UUID of the job application whose notes to retrieve.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. D...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;application_id&quot;:{&quot;description&quot;:&quot;UUID of the job application whose notes to retrieve.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analyti...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0284" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0284/">Constraints of input changed; constraints of output changed in list_experiences (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;compact&quot;:{&quot;description&quot;:&quot;If true, return only uuid, experience_id, role, company, current, start, and end, with no description fields. Use this when you only need IDs, titles, companies, or dates (e.g. before add_c...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;compact&quot;:{&quot;description&quot;:&quot;If true, return only uuid, experience_id, role, company, current, start, and end, with no description fields. Use this when you only need IDs, titles, companies, or dates (e.g. before ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0283" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0283/">Constraints of input changed; constraints of output changed in list_education (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0282" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0282/">Constraints of input changed; constraints of output changed in list_certifications (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0281" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0281/">Constraints of input changed; constraints of output changed in list_career_entries (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;compact&quot;:{&quot;description&quot;:&quot;If true, return the compact list (same as fields=&#39;compact&#39;): uuid, title, type, entry_date, experience_id, tags, and metrics, with no description.&quot;,&quot;type&quot;:&quot;boolean&quot;},&quot;context&quot;:{&quot;description...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;compact&quot;:{&quot;description&quot;:&quot;If true, return the compact list (same as fields=&#39;compact&#39;): uuid, title, type, entry_date, experience_id, tags, and metrics, with no description.&quot;,&quot;type&quot;:&quot;boolean&quot;},&quot;context&quot;:{&quot;descri...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0280" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0280/">Constraints of input changed; constraints of output changed in get_started (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0279" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0279/">Constraints of output changed in get_recent_applications (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, emails, or other personal details.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;con...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, emails, or other personal details.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;con...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0278" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0278/">Constraints of input changed; constraints of output changed in get_profile (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0277" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0277/">Constraints of input changed; constraints of output changed in get_job_fit_evidence (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;application_uuid&quot;:{&quot;description&quot;:&quot;UUID of the saved GigHQ job application.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;application_uuid&quot;:{&quot;description&quot;:&quot;UUID of the saved GigHQ job application.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0276" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0276/">Constraints of input changed; constraints of output changed in get_job_details (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0275" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0275/">Constraints of input changed; constraints of output changed in get_job_application (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0274" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0274/">Constraints of input changed; constraints of output changed in get_contact (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;contact_id&quot;:{&quot;description&quot;:&quot;UUID of the contact.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, s...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;contact_id&quot;:{&quot;description&quot;:&quot;UUID of the contact.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by ro...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0273" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0273/">Constraints of input changed; constraints of output changed in get_company_details (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;companyId&quot;:{&quot;description&quot;:&quot;The UUID for the company (obtain from search_companies), or a plain company name — the tool will auto-resolve a name to a UUID if a valid UUID is not provided.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;companyId&quot;:{&quot;description&quot;:&quot;The UUID for the company (obtain from search_companies), or a plain company name — the tool will auto-resolve a name to a UUID if a valid UUID is not provided.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;con...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0272" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0272/">Constraints of input changed; constraints of output changed in get_career_journal_prompts (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0271" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0271/">Constraints of input changed; constraints of output changed in get_career_entry (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0270" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0270/">Constraints of output changed in get_career_compass (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, emails, or other personal details.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;con...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, emails, or other personal details.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;con...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0269" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0269/">Constraints of input changed; constraints of output changed in generate_career_compass (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;career_stage&quot;:{&quot;description&quot;:&quot;The user&#39;s career stage, if known: &#39;Career Starter&#39;, &#39;Experienced Professional&#39;, or &#39;Career Switcher&#39; (&#39;Career Advancer&#39;, the former name of &#39;Experienced Professional&#39;, is still accept...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;career_stage&quot;:{&quot;description&quot;:&quot;The user&#39;s career stage, if known: &#39;Career Starter&#39;, &#39;Experienced Professional&#39;, or &#39;Career Switcher&#39; (&#39;Career Advancer&#39;, the former name of &#39;Experienced Professional&#39;, is still a...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0268" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0268/">Constraints of input changed; constraints of output changed in find_job_application (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;company&quot;:{&quot;description&quot;:&quot;Company name to match (case-insensitive substring).&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analyt...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;company&quot;:{&quot;description&quot;:&quot;Company name to match (case-insensitive substring).&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s a...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0267" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0267/">Constraints of input changed; constraints of output changed in export_career_backup (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0266" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0266/">Constraints of input changed; constraints of output changed in delete_profile_section_item (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0265" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0265/">Constraints of input changed; constraints of output changed in delete_job_application_note (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;application_id&quot;:{&quot;description&quot;:&quot;UUID of the job application this note belongs to.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Desc...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;application_id&quot;:{&quot;description&quot;:&quot;UUID of the job application this note belongs to.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics....</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0264" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0264/">Constraints of input changed; constraints of output changed in delete_experience (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0263" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0263/">Constraints of input changed; constraints of output changed in delete_education (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0262" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0262/">Constraints of input changed; constraints of output changed in delete_certification (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;certification_id&quot;:{&quot;description&quot;:&quot;Integer certification id from list_certifications.&quot;,&quot;maximum&quot;:9007199254740991,&quot;minimum&quot;:-9007199254740991,&quot;type&quot;:&quot;integer&quot;},&quot;certification_uuid&quot;:{&quot;description&quot;:&quot;Certification UUID...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;certification_id&quot;:{&quot;description&quot;:&quot;Integer certification id from list_certifications.&quot;,&quot;maximum&quot;:9007199254740991,&quot;minimum&quot;:-9007199254740991,&quot;type&quot;:&quot;integer&quot;},&quot;certification_uuid&quot;:{&quot;description&quot;:&quot;Certification...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0261" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0261/">Constraints of input changed; constraints of output changed in delete_career_entry (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0260" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0260/">Constraints of input changed; constraints of output changed in create_job_application (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;company&quot;:{&quot;description&quot;:&quot;The name of the company you applied to.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and t...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;company&quot;:{&quot;description&quot;:&quot;The name of the company you applied to.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0259" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0259/">Constraints of input changed; constraints of output changed in check_stale_applications (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0258" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0258/">Constraints of input changed; constraints of output changed in add_profile_section_item (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0257" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0257/">Constraints of input changed; constraints of output changed in add_job_application_note (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;application_id&quot;:{&quot;description&quot;:&quot;UUID of the job application to attach this note to.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;body&quot;:{&quot;description&quot;:&quot;The note text (plain text or Markdown). Max 3000 characters.&quot;,&quot;maxLength&quot;:3000,&quot;type&quot;:&quot;st...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;application_id&quot;:{&quot;description&quot;:&quot;UUID of the job application to attach this note to.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;body&quot;:{&quot;description&quot;:&quot;The note text (plain text or Markdown). Max 3000 characters.&quot;,&quot;maxLength&quot;:3000,&quot;type...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0256" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0256/">Constraints of input changed; constraints of output changed in add_experience (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;company&quot;:{&quot;description&quot;:&quot;Company name.&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by rol...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;company&quot;:{&quot;description&quot;:&quot;Company name.&quot;,&quot;minLength&quot;:1,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things b...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0255" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0255/">Constraints of input changed; constraints of output changed in add_education (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0254" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0254/">Constraints of input changed; constraints of output changed in add_contact_interaction (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;body&quot;:{&quot;description&quot;:&quot;Short note about the interaction — what was discussed or sent. Max 3000 characters.&quot;,&quot;maxLength&quot;:3000,&quot;type&quot;:&quot;string&quot;},&quot;contact_id&quot;:{&quot;description&quot;:&quot;UUID of the contact.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;cont...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;body&quot;:{&quot;description&quot;:&quot;Short note about the interaction — what was discussed or sent. Max 3000 characters.&quot;,&quot;maxLength&quot;:3000,&quot;type&quot;:&quot;string&quot;},&quot;contact_id&quot;:{&quot;description&quot;:&quot;UUID of the contact.&quot;,&quot;type&quot;:&quot;string&quot;},...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0253" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0253/">Constraints of input changed; constraints of output changed in add_certification (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0252" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261220_0252/">Constraints of input changed; constraints of output changed in add_career_entry (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-20T18:59:59.967Z" title="2026-12-20T18:59:59.967Z">2026-12-20 18:59:59 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261218_0166" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
 <h3><a href="/events/evt_20261218_0166/">Description text of update_profile changed (input.career_stage.description)</a></h3>
 <p class="event-meta"><time datetime="2026-12-18T21:49:31.705Z" title="2026-12-18T21:49:31.705Z">2026-12-18 21:49:31 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
 <p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
