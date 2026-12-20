@@ -6,6 +6,296 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261220_0313",
+   "url": "https://getotero.com/events/evt_20261220_0313/",
+   "title": "GigHQ.ai: description_change: update_profile",
+   "date_published": "2026-12-20T21:58:15.764Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of update_profile changed (description)\nBefore: Updates selected fields on the user's GigHQ profile. This is a partial, field-level update: omitted fields are left unchanged and are never wiped.\n\nCRITICAL: Confirm the exact edits with the user before calling this tool. Do not invent or guess values for fields the user did not provide.\n\nYou can...\nAfter: Updates selected fields on the user's GigHQ profile. This is a partial, field-level update: omitted fields are left unchanged and are never wiped.\n\nCRITICAL: Confirm the exact edits with the user before calling this tool. Do not invent or guess values for fields the user did not provide.\n\nUpdatab...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0313",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "update_profile",
+    "detected_at": "2026-12-20T21:58:15.764Z",
+    "summary": "Description text of update_profile changed (description)",
+    "before_excerpt": "Updates selected fields on the user's GigHQ profile. This is a partial, field-level update: omitted fields are left unchanged and are never wiped.\n\nCRITICAL: Confirm the exact edits with the user before calling this tool. Do not invent or guess values for fields the user did not provide.\n\nYou can...",
+    "after_excerpt": "Updates selected fields on the user's GigHQ profile. This is a partial, field-level update: omitted fields are left unchanged and are never wiped.\n\nCRITICAL: Confirm the exact edits with the user before calling this tool. Do not invent or guess values for fields the user did not provide.\n\nUpdatab...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261220_0312",
+   "url": "https://getotero.com/events/evt_20261220_0312/",
+   "title": "GigHQ.ai: schema_change: update_profile",
+   "date_published": "2026-12-20T21:58:15.764Z",
+   "content_text": "Argument 'country_code' removed; argument 'disability' removed; argument 'email_signature' removed; argument 'gender' removed; and 9 more in update_profile (12 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0312",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "update_profile",
+    "detected_at": "2026-12-20T21:58:15.764Z",
+    "summary": "Argument 'country_code' removed; argument 'disability' removed; argument 'email_signature' removed; argument 'gender' removed; and 9 more in update_profile (12 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0311",
+   "url": "https://getotero.com/events/evt_20261220_0311/",
+   "title": "GigHQ.ai: schema_change: get_started",
+   "date_published": "2026-12-20T21:58:15.764Z",
+   "content_text": "Argument 'account_snapshot.profile.has_resume' removed in get_started (1 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0311",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "get_started",
+    "detected_at": "2026-12-20T21:58:15.764Z",
+    "summary": "Argument 'account_snapshot.profile.has_resume' removed in get_started (1 breaking, 0 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0310",
+   "url": "https://getotero.com/events/evt_20261220_0310/",
+   "title": "GigHQ.ai: description_change: get_profile",
+   "date_published": "2026-12-20T21:58:15.764Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of get_profile changed (description)\nBefore: Returns the user's GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, AI-...\nAfter: Returns the user's GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, and...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0310",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_profile",
+    "detected_at": "2026-12-20T21:58:15.764Z",
+    "summary": "Description text of get_profile changed (description)",
+    "before_excerpt": "Returns the user's GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, AI-...",
+    "after_excerpt": "Returns the user's GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, and...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261220_0309",
+   "url": "https://getotero.com/events/evt_20261220_0309/",
+   "title": "GigHQ.ai: schema_change: get_profile",
+   "date_published": "2026-12-20T21:58:15.764Z",
+   "content_text": "Argument 'profile.has_resume' removed; argument 'profile.resume_file' removed in get_profile (2 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0309",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "get_profile",
+    "detected_at": "2026-12-20T21:58:15.764Z",
+    "summary": "Argument 'profile.has_resume' removed; argument 'profile.resume_file' removed in get_profile (2 breaking, 0 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0308",
+   "url": "https://getotero.com/events/evt_20261220_0308/",
+   "title": "CarsJudge: used car checks: description_change: report_coverage",
+   "date_published": "2026-12-20T21:58:06.461Z",
+   "content_text": "Description text of report_coverage changed (description)\nBefore: What a CarsJudge vehicle history report contains for this car (United States, Canada, Europe), what it does not cover, and what it costs (EUR, USD, CAD, GBP or PLN). Useful when a person asks what a history report contains or costs.\nAfter: What a CarsJudge vehicle history report contains for this car (United States, Canada, Europe) and what it costs (EUR, USD, CAD, GBP or PLN). Useful when a person asks what a history report contains or costs.\nSource: https://carsjudge.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0308",
+    "server_slug": "ai-carsjudge-carsjudge",
+    "server_name": "CarsJudge: used car checks",
+    "server_url": "https://carsjudge.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.carsjudge%2Fcarsjudge",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "report_coverage",
+    "detected_at": "2026-12-20T21:58:06.461Z",
+    "summary": "Description text of report_coverage changed (description)",
+    "before_excerpt": "What a CarsJudge vehicle history report contains for this car (United States, Canada, Europe), what it does not cover, and what it costs (EUR, USD, CAD, GBP or PLN). Useful when a person asks what a history report contains or costs.",
+    "after_excerpt": "What a CarsJudge vehicle history report contains for this car (United States, Canada, Europe) and what it costs (EUR, USD, CAD, GBP or PLN). Useful when a person asks what a history report contains or costs.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0307",
+   "url": "https://getotero.com/events/evt_20261220_0307/",
+   "title": "CarsJudge: used car checks: description_change: buy_report_link",
+   "date_published": "2026-12-20T21:58:06.461Z",
+   "content_text": "Description text of buy_report_link changed (description)\nBefore: A link the person opens to buy and read the full history of this car (US and Canada: accidents, title problems, mileage, theft; Europe: service history with mileage, mileage rollback check, stolen check, market value). They pay on CarsJudge with Apple Pay, Google Pay or a card and read it there. ...\nAfter: A link the person opens to buy and read the full history of this car (US: accidents, title problems, mileage, theft; Canada: accidents, salvage, mileage; Europe: service history with mileage, mileage rollback check, stolen check, market value). They pay on CarsJudge with Apple Pay, Google Pay or ...\nSource: https://carsjudge.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0307",
+    "server_slug": "ai-carsjudge-carsjudge",
+    "server_name": "CarsJudge: used car checks",
+    "server_url": "https://carsjudge.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.carsjudge%2Fcarsjudge",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "buy_report_link",
+    "detected_at": "2026-12-20T21:58:06.461Z",
+    "summary": "Description text of buy_report_link changed (description)",
+    "before_excerpt": "A link the person opens to buy and read the full history of this car (US and Canada: accidents, title problems, mileage, theft; Europe: service history with mileage, mileage rollback check, stolen check, market value). They pay on CarsJudge with Apple Pay, Google Pay or a card and read it there. ...",
+    "after_excerpt": "A link the person opens to buy and read the full history of this car (US: accidents, title problems, mileage, theft; Canada: accidents, salvage, mileage; Europe: service history with mileage, mileage rollback check, stolen check, market value). They pay on CarsJudge with Apple Pay, Google Pay or ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0306",
+   "url": "https://getotero.com/events/evt_20261220_0306/",
+   "title": "Vaaya: description_change: llm",
+   "date_published": "2026-12-20T21:57:35.340Z",
+   "content_text": "Description text of llm changed (description)\nBefore: Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...\nAfter: Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...\nSource: https://vaaya.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0306",
+    "server_slug": "ai-vaaya-mcp",
+    "server_name": "Vaaya",
+    "server_url": "https://vaaya.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.vaaya%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "llm",
+    "detected_at": "2026-12-20T21:57:35.340Z",
+    "summary": "Description text of llm changed (description)",
+    "before_excerpt": "Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...",
+    "after_excerpt": "Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261220_0305",
    "url": "https://getotero.com/events/evt_20261220_0305/",
    "title": "GigHQ.ai: schema_change: weekly_job_search_summary",
@@ -3202,270 +3492,6 @@
     "before_excerpt": "Bulk live prices, optionally with 4h/24h/7d baseline overlays. Omit symbols for the full tracked set.",
     "after_excerpt": "Live prices for the symbols you name, optionally with 4h/24h/7d baseline overlays. For a ranked list of coins use scan_coins.",
     "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0213",
-   "url": "https://getotero.com/events/evt_20261220_0213/",
-   "title": "ai.shumi/mcp: schema_change: get_pair_suggestions",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.algorithm' changed; constraints of 'data.algorithm' changed; type of 'data.disclaimer' changed; constraints of 'data.disclaimer' changed; and 4 more in get_pair_suggestions (4 breaking, 4 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"dex_only\":{\"description\":\"DEX exchanges only (delta-neutral).\",\"type\":\"boolean\"},\"exchange\":{\"description\":\"Filter by exchange (delta-neutral).\",\"type\":\"string\"},\"fields\":{\"description\":\"Token-saving: comma-se...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"dex_only\":{\"description\":\"DEX exchanges only (delta-neutral).\",\"type\":\"boolean\"},\"exchange\":{\"description\":\"Filter by exchange (delta-neutral).\",\"type\":\"string\"},\"fields\":{\"description\":\"Token-saving: comma-se...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0213",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_pair_suggestions",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.algorithm' changed; constraints of 'data.algorithm' changed; type of 'data.disclaimer' changed; constraints of 'data.disclaimer' changed; and 4 more in get_pair_suggestions (4 breaking, 4 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"dex_only\":{\"description\":\"DEX exchanges only (delta-neutral).\",\"type\":\"boolean\"},\"exchange\":{\"description\":\"Filter by exchange (delta-neutral).\",\"type\":\"string\"},\"fields\":{\"description\":\"Token-saving: comma-se...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"dex_only\":{\"description\":\"DEX exchanges only (delta-neutral).\",\"type\":\"boolean\"},\"exchange\":{\"description\":\"Filter by exchange (delta-neutral).\",\"type\":\"string\"},\"fields\":{\"description\":\"Token-saving: comma-se...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0212",
-   "url": "https://getotero.com/events/evt_20261220_0212/",
-   "title": "ai.shumi/mcp: schema_change: get_market_sentiment",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.success' changed; constraints of 'data.success' changed in get_market_sentiment (1 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"fields\":{\"description\":\"Token-saving: comma-separated top-level fields to keep.\",\"type\":\"string\"},\"top\":{\"description\":\"Keep only the first N items (default 50). Raise for more, lower to save tokens.\",\"exclusi...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"fields\":{\"description\":\"Token-saving: comma-separated top-level fields to keep.\",\"type\":\"string\"},\"top\":{\"description\":\"Keep only the first N items (default 50). Raise for more, lower to save tokens.\",\"exclusi...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0212",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_market_sentiment",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.success' changed; constraints of 'data.success' changed in get_market_sentiment (1 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"fields\":{\"description\":\"Token-saving: comma-separated top-level fields to keep.\",\"type\":\"string\"},\"top\":{\"description\":\"Keep only the first N items (default 50). Raise for more, lower to save tokens.\",\"exclusi...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"fields\":{\"description\":\"Token-saving: comma-separated top-level fields to keep.\",\"type\":\"string\"},\"top\":{\"description\":\"Keep only the first N items (default 50). Raise for more, lower to save tokens.\",\"exclusi...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0211",
-   "url": "https://getotero.com/events/evt_20261220_0211/",
-   "title": "ai.shumi/mcp: schema_change: get_market_health",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.date' changed; constraints of 'data.date' changed; type of 'data.hasExtremes' changed; constraints of 'data.hasExtremes' changed in get_market_health (2 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"Include the full market-context bundle (breadth velocity, regime age, leadership).\",\"type\":\"boolean\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"Include the full market-context bundle (breadth velocity, regime age, leadership).\",\"type\":\"boolean\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0211",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_market_health",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.date' changed; constraints of 'data.date' changed; type of 'data.hasExtremes' changed; constraints of 'data.hasExtremes' changed in get_market_health (2 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"Include the full market-context bundle (breadth velocity, regime age, leadership).\",\"type\":\"boolean\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"Include the full market-context bundle (breadth velocity, regime age, leadership).\",\"type\":\"boolean\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0210",
-   "url": "https://getotero.com/events/evt_20261220_0210/",
-   "title": "ai.shumi/mcp: schema_change: get_market_crossing",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.message' changed; constraints of 'data.message' changed in get_market_crossing (1 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"data\":{\"additionalProperties\":{},\"properties\":{\"crossings\":{\"anyOf\":[{\"ite...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"data\":{\"additionalProperties\":{},\"properties\":{\"crossings\":{\"anyOf\":[{\"ite...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0210",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_market_crossing",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.message' changed; constraints of 'data.message' changed in get_market_crossing (1 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"data\":{\"additionalProperties\":{},\"properties\":{\"crossings\":{\"anyOf\":[{\"ite...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"data\":{\"additionalProperties\":{},\"properties\":{\"crossings\":{\"anyOf\":[{\"ite...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0209",
-   "url": "https://getotero.com/events/evt_20261220_0209/",
-   "title": "ai.shumi/mcp: schema_change: get_funding_momentum",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.timestamp' changed; constraints of 'data.timestamp' changed in get_funding_momentum (1 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Restrict to one symbol, e.g. BTC. Omit for the market-wide view.\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additional...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Restrict to one symbol, e.g. BTC. Omit for the market-wide view.\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additional...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0209",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_funding_momentum",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.timestamp' changed; constraints of 'data.timestamp' changed in get_funding_momentum (1 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Restrict to one symbol, e.g. BTC. Omit for the market-wide view.\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additional...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Restrict to one symbol, e.g. BTC. Omit for the market-wide view.\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additional...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0208",
-   "url": "https://getotero.com/events/evt_20261220_0208/",
-   "title": "ai.shumi/mcp: schema_change: get_coin_sentiment",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.success' changed; constraints of 'data.success' changed; type of 'data.symbol' changed; constraints of 'data.symbol' changed in get_coin_sentiment (2 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Coin symbol, e.g. BTC.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"symbol\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProper...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Coin symbol, e.g. BTC.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"symbol\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProper...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0208",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_coin_sentiment",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.success' changed; constraints of 'data.success' changed; type of 'data.symbol' changed; constraints of 'data.symbol' changed in get_coin_sentiment (2 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Coin symbol, e.g. BTC.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"symbol\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProper...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Coin symbol, e.g. BTC.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"symbol\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProper...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0207",
-   "url": "https://getotero.com/events/evt_20261220_0207/",
-   "title": "ai.shumi/mcp: schema_change: get_coin_risk",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Constraints of 'data' changed in get_coin_risk (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbols\":{\"anyOf\":[{\"items\":{\"minLength\":1,\"type\":\"string\"},\"type\":\"array\"},{\"minLength\":1,\"type\":\"string\"}],\"description\":\"Symbols as an array [\\\"BTC\\\",\\\"ETH\\\",\\\"SOL\\\"] or a comma-separated string \\\"BTC,ETH,S...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbols\":{\"anyOf\":[{\"items\":{\"minLength\":1,\"type\":\"string\"},\"type\":\"array\"},{\"minLength\":1,\"type\":\"string\"}],\"description\":\"Symbols as an array [\\\"BTC\\\",\\\"ETH\\\",\\\"SOL\\\"] or a comma-separated string \\\"BTC,ETH,S...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0207",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_coin_risk",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Constraints of 'data' changed in get_coin_risk (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbols\":{\"anyOf\":[{\"items\":{\"minLength\":1,\"type\":\"string\"},\"type\":\"array\"},{\"minLength\":1,\"type\":\"string\"}],\"description\":\"Symbols as an array [\\\"BTC\\\",\\\"ETH\\\",\\\"SOL\\\"] or a comma-separated string \\\"BTC,ETH,S...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbols\":{\"anyOf\":[{\"items\":{\"minLength\":1,\"type\":\"string\"},\"type\":\"array\"},{\"minLength\":1,\"type\":\"string\"}],\"description\":\"Symbols as an array [\\\"BTC\\\",\\\"ETH\\\",\\\"SOL\\\"] or a comma-separated string \\\"BTC,ETH,S...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0206",
-   "url": "https://getotero.com/events/evt_20261220_0206/",
-   "title": "ai.shumi/mcp: schema_change: get_coin_historical",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.fundingRate' changed; constraints of 'data.fundingRate' changed; type of 'data.futuresVolume24h' changed; constraints of 'data.futuresVolume24h' changed; and 4 more in get_coin_historical (4 breaking, 4 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"amount\":{\"description\":\"How far back to look, in units of `interval`. Omit for the most recent snapshot.\",\"maximum\":9007199254740991,\"minimum\":1,\"type\":\"integer\"},\"interval\":{\"description\":\"Unit for `amount`: ...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"amount\":{\"description\":\"How far back to look, in units of `interval`. Omit for the most recent snapshot.\",\"maximum\":9007199254740991,\"minimum\":1,\"type\":\"integer\"},\"interval\":{\"description\":\"Unit for `amount`: ...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0206",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_coin_historical",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.fundingRate' changed; constraints of 'data.fundingRate' changed; type of 'data.futuresVolume24h' changed; constraints of 'data.futuresVolume24h' changed; and 4 more in get_coin_historical (4 breaking, 4 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"amount\":{\"description\":\"How far back to look, in units of `interval`. Omit for the most recent snapshot.\",\"maximum\":9007199254740991,\"minimum\":1,\"type\":\"integer\"},\"interval\":{\"description\":\"Unit for `amount`: ...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"amount\":{\"description\":\"How far back to look, in units of `interval`. Omit for the most recent snapshot.\",\"maximum\":9007199254740991,\"minimum\":1,\"type\":\"integer\"},\"interval\":{\"description\":\"Unit for `amount`: ...",
-    "excerpt_truncated": true,
     "flags": [],
     "injection_flag": null,
     "server_version_before": "1.6.0",
