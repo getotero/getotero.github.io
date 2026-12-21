@@ -6,6 +6,39 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261221_0047",
+   "url": "https://getotero.com/events/evt_20261221_0047/",
+   "title": "ai.shumi/mcp: tool_added: get_coin_positioning",
+   "date_published": "2026-12-21T13:19:48.940Z",
+   "content_text": "New tool get_coin_positioning added\nAfter: Are longs or shorts crowded on a coin? Share of accounts long on Binance, Bybit and OKX perps, compared with where that coin usually sits over the past 30 days, plus Binance top traders by position size. Lead with the summary it returns. Most accounts are long on most coins most of the time, so a...\nSource: https://mcp.shumi.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0047",
+    "server_slug": "ai-shumi-mcp",
+    "server_name": "ai.shumi/mcp",
+    "server_url": "https://mcp.shumi.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "get_coin_positioning",
+    "detected_at": "2026-12-21T13:19:48.940Z",
+    "summary": "New tool get_coin_positioning added",
+    "before_excerpt": null,
+    "after_excerpt": "Are longs or shorts crowded on a coin? Share of accounts long on Binance, Bybit and OKX perps, compared with where that coin usually sits over the past 30 days, plus Binance top traders by position size. Lead with the summary it returns. Most accounts are long on most coins most of the time, so a...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "1.6.4",
+    "server_version_after": "1.7.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261221_0046",
    "url": "https://getotero.com/events/evt_20261221_0046/",
    "title": "CertScore.ai MCP Light: schema_change: certscore_scan_site",
@@ -3518,41 +3551,6 @@
     "summary": "Constraints of input changed; constraints of output changed in delete_career_entry (0 breaking, 2 non-breaking)",
     "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
     "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0260",
-   "url": "https://getotero.com/events/evt_20261220_0260/",
-   "title": "GigHQ.ai: schema_change: create_job_application",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in create_job_application (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company\":{\"description\":\"The name of the company you applied to.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and t...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"The name of the company you applied to.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0260",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "create_job_application",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in create_job_application (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company\":{\"description\":\"The name of the company you applied to.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and t...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"The name of the company you applied to.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people ...",
     "excerpt_truncated": true,
     "flags": [
      "version_unchanged"

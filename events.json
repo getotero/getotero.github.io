@@ -1,7 +1,27 @@
 {
- "generated_at": "2026-12-21T10:13:58.752Z",
+ "generated_at": "2026-12-21T13:20:21.570Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261221_0047",
+   "server_slug": "ai-shumi-mcp",
+   "server_name": "ai.shumi/mcp",
+   "server_url": "https://mcp.shumi.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "get_coin_positioning",
+   "detected_at": "2026-12-21T13:19:48.940Z",
+   "summary": "New tool get_coin_positioning added",
+   "before_excerpt": null,
+   "after_excerpt": "Are longs or shorts crowded on a coin? Share of accounts long on Binance, Bybit and OKX perps, compared with where that coin usually sits over the past 30 days, plus Binance top traders by position size. Lead with the summary it returns. Most accounts are long on most coins most of the time, so a...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": "1.6.4",
+   "server_version_after": "1.7.0",
+   "downtime_minutes": null
+  },
   {
    "id": "evt_20261221_0046",
    "server_slug": "ai-certscore-mcp-light",
@@ -21698,26 +21718,6 @@
    "flags": [
     "annotations_changed"
    ],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0098",
-   "server_slug": "ai-callmcp-server",
-   "server_name": "CallMCP — Phone Call MCP Server",
-   "server_url": "https://callmcp.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "set_up_business",
-   "detected_at": "2026-12-16T13:18:53.428Z",
-   "summary": "Optional argument 'owner_phone' added; optional argument 'line' added in set_up_business (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"business_id\":{\"description\":\"The account to set up. Optional when the token reaches one account.\",\"type\":\"string\"},\"business_name\":{\"description\":\"The business's real name.\",\"type\":\"string\"},\"website\":{\"description\":\"The business's websi...",
-   "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"business_id\":{\"description\":\"The account to set up. Optional when the token reaches one account.\",\"type\":\"string\"},\"business_name\":{\"description\":\"The business's real name.\",\"type\":\"string\"},\"owner_phone\":{\"description\":\"The owner's own ...",
-   "excerpt_truncated": true,
-   "flags": [],
    "injection_flag": null,
    "server_version_before": null,
    "server_version_after": null,
