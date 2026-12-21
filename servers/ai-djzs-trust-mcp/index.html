@@ -52,14 +52,22 @@
 </header>
 <main id="content">
 <h1>DJZS Trust MCP tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-21T19:02:29.450Z">2026-12-21 19:02:29 UTC</time>. Tools: 5.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-21T21:53:11.897Z">2026-12-21 21:53:11 UTC</time>. Tools: 5.</p>
 <p>Source: <a href="https://mcp.djzs.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://mcp.djzs.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.djzs%2Ftrust-mcp" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 3. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>check_thesis</code></li><li><code>query_agent_trust</code></li><li><code>query_pol_certificates</code></li><li><code>verify_perp_trade</code></li><li><code>verify_pm_trade</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261217_0015" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<section id="evt_20261221_0088" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0088/">Optional argument &#39;market_url&#39; added in check_thesis (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T21:53:11.897Z" title="2026-12-21T21:53:11.897Z">2026-12-21 21:53:11 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;kind&quot;:{&quot;description&quot;:&quot;prediction_market for a bet on a Kalshi or Polymarket style market; perp_or_spot for a perpetual or spot trade.&quot;,&quot;enum&quot;:[&quot;prediction_market&quot;,&quot;perp_or_spot&quot;],&quot;type&quot;:&quot;string&quot;},&quot;thesis&quot;:{&quot;descrip...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;kind&quot;:{&quot;description&quot;:&quot;prediction_market for a bet on a Kalshi or Polymarket style market; perp_or_spot for a perpetual or spot trade.&quot;,&quot;enum&quot;:[&quot;prediction_market&quot;,&quot;perp_or_spot&quot;],&quot;type&quot;:&quot;string&quot;},&quot;market_url&quot;:{&quot;des...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261217_0015" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
 <h3><a href="/events/evt_20261217_0015/">Optional argument &#39;settlement_check&#39; added in verify_pm_trade (0 breaking, 1 non-breaking)</a></h3>
 <p class="event-meta"><time datetime="2026-12-17T03:54:50.314Z" title="2026-12-17T03:54:50.314Z">2026-12-17 03:54:50 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
 
