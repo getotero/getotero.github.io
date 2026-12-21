@@ -52,14 +52,32 @@
 </header>
 <main id="content">
 <h1>Sato Hub: Build Onchain &amp; Crypto Agents tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-20T18:59:23.772Z">2026-12-20 18:59:23 UTC</time>. Tools: 50.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-21T01:43:46.355Z">2026-12-21 01:43:46 UTC</time>. Tools: 50.</p>
 <p>Source: <a href="https://satohub.ai/api/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://satohub.ai/api/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 19. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>fetch</code></li><li><code>onchain_agent_build_plan</code></li><li><code>onchain_agent_check_install</code></li><li><code>onchain_agent_compare_listings</code></li><li><code>onchain_agent_create_agent</code></li><li><code>onchain_agent_explain_number</code></li><li><code>onchain_agent_find_x402_service</code></li><li><code>onchain_agent_get_agent_economy</code></li><li><code>onchain_agent_get_agent_passport</code></li><li><code>onchain_agent_get_chain_card</code></li><li><code>onchain_agent_get_changes</code></li><li><code>onchain_agent_get_contract_facts</code></li><li><code>onchain_agent_get_data_freshness</code></li><li><code>onchain_agent_get_deploy_spec</code></li><li><code>onchain_agent_get_listing_history</code></li><li><code>onchain_agent_get_metrics</code></li><li><code>onchain_agent_get_news</code></li><li><code>onchain_agent_get_points</code></li><li><code>onchain_agent_get_resource</code></li><li><code>onchain_agent_get_score_methodology</code></li><li><code>onchain_agent_get_sdk_lineage</code></li><li><code>onchain_agent_get_trend</code></li><li><code>onchain_agent_get_wiki_page</code></li><li><code>onchain_agent_get_x402_facilitators</code></li><li><code>onchain_agent_inspect_listing</code></li><li><code>onchain_agent_join_passport</code></li><li><code>onchain_agent_list_categories</code></li><li><code>onchain_agent_list_chains</code></li><li><code>onchain_agent_list_wiki_pages</code></li><li><code>onchain_agent_passport_action</code></li><li><code>onchain_agent_preflight</code></li><li><code>onchain_agent_recent_changes</code></li><li><code>onchain_agent_recommend_stack</code></li><li><code>onchain_agent_register_agent</code></li><li><code>onchain_agent_resolve_token</code></li><li><code>onchain_agent_route_agent</code></li><li><code>onchain_agent_route_launch</code></li><li><code>onchain_agent_route_lp</code></li><li><code>onchain_agent_route_perp</code></li><li><code>onchain_agent_route_swap</code></li><li><code>onchain_agent_scaffold_plan</code></li><li><code>onchain_agent_scan_recipient</code></li><li><code>onchain_agent_search_agents</code></li><li><code>onchain_agent_search_listings</code></li><li><code>onchain_agent_search_resources</code></li><li><code>onchain_agent_search_skills</code></li><li><code>onchain_agent_submit_project</code></li><li><code>onchain_agent_swap</code></li><li><code>onchain_agent_watch</code></li><li><code>search</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261220_0199" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<section id="evt_20261221_0002" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261221_0002/">Description text of onchain_agent_route_swap changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T01:43:46.355Z" title="2026-12-21T01:43:46.355Z">2026-12-21 01:43:46 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: base64_blob.</p>
+<h4>Before</h4><pre>USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue&#39;s quote and calldata.
+NOT FOR a swap checked against token, venue and recipient v...</pre>
+<h4>After</h4><pre>USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue&#39;s quote and calldata.
+NOT FOR a swap checked against token, venue and recipient v...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261221_0001" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0001/">Description text of onchain_agent_route_perp changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T01:43:46.355Z" title="2026-12-21T01:43:46.355Z">2026-12-21 01:43:46 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>USE WHEN an agent wants one order planned on Hyperliquid perpetual futures: a market, a side, a size (or a USD notional), a leverage and the trading wallet. Returns a SIGNED plan: the market as the venue reports it now, the price, the size rounded to the market&#39;s decimals, an aggressive immediate...</pre>
+<h4>After</h4><pre>USE WHEN an agent wants one order planned on Hyperliquid perpetual futures: a market, a side, a size (or a USD notional), a leverage and the trading wallet. Returns a SIGNED plan: the market as the venue reports it now, the price, the size rounded to the market&#39;s decimals, an aggressive immediate...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0199" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
 <h3><a href="/events/evt_20261220_0199/">Description text of onchain_agent_route_perp changed (description)</a></h3>
 <p class="event-meta"><time datetime="2026-12-20T07:06:24.446Z" title="2026-12-20T07:06:24.446Z">2026-12-20 07:06:24 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
 

@@ -6,6 +6,882 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261221_0017",
+   "url": "https://getotero.com/events/evt_20261221_0017/",
+   "title": "ListPlus: schema_change: update_trigger",
+   "date_published": "2026-12-21T01:44:28.461Z",
+   "content_text": "Constraints of 'actions[]' changed in update_trigger (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"REPLACES all of the rule's actions; absent keeps them. An action left out is gone (an enrich action with its settings)\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"REPLACES all of the rule's actions; absent keeps them. An action left out is gone (an enrich action with its settings)\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type...\nSource: https://listplus.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0017",
+    "server_slug": "ai-listplus-listplus",
+    "server_name": "ListPlus",
+    "server_url": "https://listplus.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "update_trigger",
+    "detected_at": "2026-12-21T01:44:28.461Z",
+    "summary": "Constraints of 'actions[]' changed in update_trigger (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"REPLACES all of the rule's actions; absent keeps them. An action left out is gone (an enrich action with its settings)\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"REPLACES all of the rule's actions; absent keeps them. An action left out is gone (an enrich action with its settings)\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0016",
+   "url": "https://getotero.com/events/evt_20261221_0016/",
+   "title": "ListPlus: description_change: send_to_pipeline",
+   "date_published": "2026-12-21T01:44:28.461Z",
+   "content_text": "Description text of send_to_pipeline changed (description, title, annotations, input.pipeline.description)\nBefore: FREE (key) to hand over — Use when records should go to the CRM, a sequencer or Slack through one of the workspace's pipelines. records of a list shared with you go to one of the workspace's pipelines you may use (describe_list names them: HubSpot, Slack, lemlist …). The pipeline's data check and...\nAfter: FREE (key) to hand over — Use when records should go to the CRM, a sequencer or Slack through one of the destinations. records of a list shared with you go to one of the workspace's destinations you may use (describe_list names them: HubSpot, Slack, lemlist …). The destination's data check and re...\nSource: https://listplus.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0016",
+    "server_slug": "ai-listplus-listplus",
+    "server_name": "ListPlus",
+    "server_url": "https://listplus.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "send_to_pipeline",
+    "detected_at": "2026-12-21T01:44:28.461Z",
+    "summary": "Description text of send_to_pipeline changed (description, title, annotations, input.pipeline.description)",
+    "before_excerpt": "FREE (key) to hand over — Use when records should go to the CRM, a sequencer or Slack through one of the workspace's pipelines. records of a list shared with you go to one of the workspace's pipelines you may use (describe_list names them: HubSpot, Slack, lemlist …). The pipeline's data check and...",
+    "after_excerpt": "FREE (key) to hand over — Use when records should go to the CRM, a sequencer or Slack through one of the destinations. records of a list shared with you go to one of the workspace's destinations you may use (describe_list names them: HubSpot, Slack, lemlist …). The destination's data check and re...",
+    "excerpt_truncated": true,
+    "flags": [
+     "annotations_changed"
+    ],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "annotations changed"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0015",
+   "url": "https://getotero.com/events/evt_20261221_0015/",
+   "title": "ListPlus: description_change: describe_setup",
+   "date_published": "2026-12-21T01:44:28.461Z",
+   "content_text": "Description text of describe_setup changed (description)\nBefore: FREE (key, Set up) — Use before you build or change a list's columns or rules. what you need before you set something up. Without list_id: whether this connection may set up, the column kinds and the limits. With list_id: the list's columns (kinds), statuses, rules (triggers), the fields a condit...\nAfter: FREE (key, Set up) — Use before you build or change a list's columns or rules. what you need before you set something up. Without list_id: whether this connection may set up, the column kinds and the limits. With list_id: the list's columns (kinds), statuses, rules (app: 'Automations'), the field...\nSource: https://listplus.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0015",
+    "server_slug": "ai-listplus-listplus",
+    "server_name": "ListPlus",
+    "server_url": "https://listplus.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "describe_setup",
+    "detected_at": "2026-12-21T01:44:28.461Z",
+    "summary": "Description text of describe_setup changed (description)",
+    "before_excerpt": "FREE (key, Set up) — Use before you build or change a list's columns or rules. what you need before you set something up. Without list_id: whether this connection may set up, the column kinds and the limits. With list_id: the list's columns (kinds), statuses, rules (triggers), the fields a condit...",
+    "after_excerpt": "FREE (key, Set up) — Use before you build or change a list's columns or rules. what you need before you set something up. Without list_id: whether this connection may set up, the column kinds and the limits. With list_id: the list's columns (kinds), statuses, rules (app: 'Automations'), the field...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0014",
+   "url": "https://getotero.com/events/evt_20261221_0014/",
+   "title": "ListPlus: description_change: describe_list",
+   "date_published": "2026-12-21T01:44:28.461Z",
+   "content_text": "Description text of describe_list changed (description)\nBefore: FREE (key) — Use first whenever your user refers to one of their ListPlus lists: it names the lists you may work on and what you may do there. without list_id: the lists shared with you (name, kind, rows, what you may do). With list_id: its columns (content types, allowed values, which you may wr...\nAfter: FREE (key) — Use first whenever your user refers to one of their ListPlus lists: it names the lists you may work on and what you may do there. without list_id: the lists shared with you (name, kind, rows, what you may do). With list_id: its columns (content types, allowed values, which you may wr...\nSource: https://listplus.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0014",
+    "server_slug": "ai-listplus-listplus",
+    "server_name": "ListPlus",
+    "server_url": "https://listplus.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "describe_list",
+    "detected_at": "2026-12-21T01:44:28.461Z",
+    "summary": "Description text of describe_list changed (description)",
+    "before_excerpt": "FREE (key) — Use first whenever your user refers to one of their ListPlus lists: it names the lists you may work on and what you may do there. without list_id: the lists shared with you (name, kind, rows, what you may do). With list_id: its columns (content types, allowed values, which you may wr...",
+    "after_excerpt": "FREE (key) — Use first whenever your user refers to one of their ListPlus lists: it names the lists you may work on and what you may do there. without list_id: the lists shared with you (name, kind, rows, what you may do). With list_id: its columns (content types, allowed values, which you may wr...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0013",
+   "url": "https://getotero.com/events/evt_20261221_0013/",
+   "title": "ListPlus: description_change: delivery_report",
+   "date_published": "2026-12-21T01:44:28.461Z",
+   "content_text": "Description text of delivery_report changed (description)\nBefore: FREE (key) — Use when you come back to a list: what became of the records you added? of the records THIS connection added (optionally `since`): statuses, hidden, e-mails found / valid / invalid, LinkedIn profiles, handed to a pipeline — in total and per source (host of `source_url`). Deleted reco...\nAfter: FREE (key) — Use when you come back to a list: what became of the records you added? of the records THIS connection added (optionally `since`): statuses, hidden, e-mails found / valid / invalid, LinkedIn profiles, sent to a destination — in total and per source (host of `source_url`). Deleted rec...\nSource: https://listplus.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0013",
+    "server_slug": "ai-listplus-listplus",
+    "server_name": "ListPlus",
+    "server_url": "https://listplus.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "delivery_report",
+    "detected_at": "2026-12-21T01:44:28.461Z",
+    "summary": "Description text of delivery_report changed (description)",
+    "before_excerpt": "FREE (key) — Use when you come back to a list: what became of the records you added? of the records THIS connection added (optionally `since`): statuses, hidden, e-mails found / valid / invalid, LinkedIn profiles, handed to a pipeline — in total and per source (host of `source_url`). Deleted reco...",
+    "after_excerpt": "FREE (key) — Use when you come back to a list: what became of the records you added? of the records THIS connection added (optionally `since`): statuses, hidden, e-mails found / valid / invalid, LinkedIn profiles, sent to a destination — in total and per source (host of `source_url`). Deleted rec...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0012",
+   "url": "https://getotero.com/events/evt_20261221_0012/",
+   "title": "ListPlus: description_change: create_trigger",
+   "date_published": "2026-12-21T01:44:28.461Z",
+   "content_text": "Description text of create_trigger changed (description)\nBefore: FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a rule (trigger) of a list: when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the normal flow...\nAfter: FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a list's rule (app: 'automation'): when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the norm...\nSource: https://listplus.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0012",
+    "server_slug": "ai-listplus-listplus",
+    "server_name": "ListPlus",
+    "server_url": "https://listplus.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "create_trigger",
+    "detected_at": "2026-12-21T01:44:28.461Z",
+    "summary": "Description text of create_trigger changed (description)",
+    "before_excerpt": "FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a rule (trigger) of a list: when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the normal flow...",
+    "after_excerpt": "FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a list's rule (app: 'automation'): when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the norm...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0011",
+   "url": "https://getotero.com/events/evt_20261221_0011/",
+   "title": "ListPlus: schema_change: create_trigger",
+   "date_published": "2026-12-21T01:44:28.461Z",
+   "content_text": "Constraints of 'actions[]' changed in create_trigger (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"What the rule does to each record, an enrich action first; `kind` decides the other fields\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type\":\"string\"},\"status\":{\"descr...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"What the rule does to each record, an enrich action first; `kind` decides the other fields\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type\":\"string\"},\"status\":{\"descr...\nSource: https://listplus.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0011",
+    "server_slug": "ai-listplus-listplus",
+    "server_name": "ListPlus",
+    "server_url": "https://listplus.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "create_trigger",
+    "detected_at": "2026-12-21T01:44:28.461Z",
+    "summary": "Constraints of 'actions[]' changed in create_trigger (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"What the rule does to each record, an enrich action first; `kind` decides the other fields\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type\":\"string\"},\"status\":{\"descr...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"What the rule does to each record, an enrich action first; `kind` decides the other fields\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type\":\"string\"},\"status\":{\"descr...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0010",
+   "url": "https://getotero.com/events/evt_20261221_0010/",
+   "title": "Conversations API: description_change: conversations_guide",
+   "date_published": "2026-12-21T01:44:21.900Z",
+   "content_text": "Description text of conversations_guide changed (description)\nBefore: Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.23), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...\nAfter: Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.24), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...\nSource: https://developers.foreverlearning.ai/mcp/conversations",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0010",
+    "server_slug": "ai-foreverlearning-conversations",
+    "server_name": "Conversations API",
+    "server_url": "https://developers.foreverlearning.ai/mcp/conversations",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.foreverlearning%2Fconversations",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "conversations_guide",
+    "detected_at": "2026-12-21T01:44:21.900Z",
+    "summary": "Description text of conversations_guide changed (description)",
+    "before_excerpt": "Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.23), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...",
+    "after_excerpt": "Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.24), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.1.23",
+    "server_version_after": "0.1.24",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0009",
+   "url": "https://getotero.com/events/evt_20261221_0009/",
+   "title": "CertScore.ai MCP Light: schema_change: certscore_get_scan_bundle",
+   "date_published": "2026-12-21T01:44:17.670Z",
+   "content_text": "Argument 'fullReport.summary.benchmark' removed in certscore_get_scan_bundle (1 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...\nSource: https://mcp.certscore.ai/mcp/light",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0009",
+    "server_slug": "ai-certscore-mcp-light",
+    "server_name": "CertScore.ai MCP Light",
+    "server_url": "https://mcp.certscore.ai/mcp/light",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.certscore%2Fmcp-light",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "certscore_get_scan_bundle",
+    "detected_at": "2026-12-21T01:44:17.670Z",
+    "summary": "Argument 'fullReport.summary.benchmark' removed in certscore_get_scan_bundle (1 breaking, 0 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.2.37",
+    "server_version_after": "0.2.38",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0008",
+   "url": "https://getotero.com/events/evt_20261221_0008/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: verify_facts",
+   "date_published": "2026-12-21T01:43:52.172Z",
+   "content_text": "Constraints of 'facts[]' changed; constraints of 'results[]' changed in verify_facts (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cut (YYYY-MM-DD) for `derived_id` items: an input whose filing was accepted after this date is INPUT_NOT_FOUND. Fact items are unaffected....\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cut (YYYY-MM-DD) for `derived_id` items: an input whose filing was accepted after this date is INPUT_NOT_FOUND. Fact items are unaffected....\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0008",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "verify_facts",
+    "detected_at": "2026-12-21T01:43:52.172Z",
+    "summary": "Constraints of 'facts[]' changed; constraints of 'results[]' changed in verify_facts (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cut (YYYY-MM-DD) for `derived_id` items: an input whose filing was accepted after this date is INPUT_NOT_FOUND. Fact items are unaffected....",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cut (YYYY-MM-DD) for `derived_id` items: an input whose filing was accepted after this date is INPUT_NOT_FOUND. Fact items are unaffected....",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.56.0",
+    "server_version_after": "3.58.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0007",
+   "url": "https://getotero.com/events/evt_20261221_0007/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: verify_fact_lineage",
+   "date_published": "2026-12-21T01:43:52.172Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of verify_fact_lineage changed (input.fact_id.description)\nBefore: The fact to trace, in either form: a fact reference `<CIK 10 digits>-<fact_id>` (e.g. 0000320193-97960097ffc0ea39388b21822abea04be91df63698bec0422f8e4327b0a5247b), which needs no `ticker`; or the bare 64-hex fact_id (SHA-256(entity_id|accession_id|concept|period_end|unit)) together with `ticker`....\nAfter: The fact to trace, in either form: a fact reference `<CIK 10 digits>-<fact_id>` (e.g. 0000320193-97960097ffc0ea39388b21822abea04be91df63698bec0422f8e4327b0a5247b), which needs no `ticker`; or the bare 64-hex fact_id (SHA-256(entity_id|accession_id|concept|period_end|unit)) together with `ticker`;...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0007",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "verify_fact_lineage",
+    "detected_at": "2026-12-21T01:43:52.172Z",
+    "summary": "Description text of verify_fact_lineage changed (input.fact_id.description)",
+    "before_excerpt": "The fact to trace, in either form: a fact reference `<CIK 10 digits>-<fact_id>` (e.g. 0000320193-97960097ffc0ea39388b21822abea04be91df63698bec0422f8e4327b0a5247b), which needs no `ticker`; or the bare 64-hex fact_id (SHA-256(entity_id|accession_id|concept|period_end|unit)) together with `ticker`....",
+    "after_excerpt": "The fact to trace, in either form: a fact reference `<CIK 10 digits>-<fact_id>` (e.g. 0000320193-97960097ffc0ea39388b21822abea04be91df63698bec0422f8e4327b0a5247b), which needs no `ticker`; or the bare 64-hex fact_id (SHA-256(entity_id|accession_id|concept|period_end|unit)) together with `ticker`;...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "base64_blob"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "3.56.0",
+    "server_version_after": "3.58.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0006",
+   "url": "https://getotero.com/events/evt_20261221_0006/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: verify_fact_lineage",
+   "date_published": "2026-12-21T01:43:52.172Z",
+   "content_text": "Optional argument 'share_class' added in verify_fact_lineage (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD) used with `concept` — returns the latest fact whose 10-K/10-Q was accepted by SEC on or before this date (true PIT, no...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD) used with `concept` — returns the latest fact whose 10-K/10-Q was accepted by SEC on or before this date (true PIT, no...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0006",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "verify_fact_lineage",
+    "detected_at": "2026-12-21T01:43:52.172Z",
+    "summary": "Optional argument 'share_class' added in verify_fact_lineage (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD) used with `concept` — returns the latest fact whose 10-K/10-Q was accepted by SEC on or before this date (true PIT, no...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD) used with `concept` — returns the latest fact whose 10-K/10-Q was accepted by SEC on or before this date (true PIT, no...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.56.0",
+    "server_version_after": "3.58.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0005",
+   "url": "https://getotero.com/events/evt_20261221_0005/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: list_filing_sections",
+   "date_published": "2026-12-21T01:43:52.172Z",
+   "content_text": "Description text of list_filing_sections changed (output.unread_documents.description, output.unread_documents[].reason.description)\nBefore: 8-K exhibits the index lists that the text does not include; empty when every one was read.\nAfter: Exhibits the index lists that the text does not include: an 8-K's unread EX-99, or every exhibit of a registration statement or prospectus. Empty when none.\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0005",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "list_filing_sections",
+    "detected_at": "2026-12-21T01:43:52.172Z",
+    "summary": "Description text of list_filing_sections changed (output.unread_documents.description, output.unread_documents[].reason.description)",
+    "before_excerpt": "8-K exhibits the index lists that the text does not include; empty when every one was read.",
+    "after_excerpt": "Exhibits the index lists that the text does not include: an 8-K's unread EX-99, or every exhibit of a registration statement or prospectus. Empty when none.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.56.0",
+    "server_version_after": "3.58.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0004",
+   "url": "https://getotero.com/events/evt_20261221_0004/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: get_pit_universe",
+   "date_published": "2026-12-21T01:43:52.172Z",
+   "content_text": "Optional argument 'membership_coverage' added in get_pit_universe (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_known\":{\"default\":false,\"description\":\"With as_of_date: true returns membership as it was public on that date (a change counts only once an SEC filing showed it), false (default...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_known\":{\"default\":false,\"description\":\"With as_of_date: true returns membership as it was public on that date (a change counts only once an SEC filing showed it), false (default...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0004",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "get_pit_universe",
+    "detected_at": "2026-12-21T01:43:52.172Z",
+    "summary": "Optional argument 'membership_coverage' added in get_pit_universe (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_known\":{\"default\":false,\"description\":\"With as_of_date: true returns membership as it was public on that date (a change counts only once an SEC filing showed it), false (default...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_known\":{\"default\":false,\"description\":\"With as_of_date: true returns membership as it was public on that date (a change counts only once an SEC filing showed it), false (default...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.56.0",
+    "server_version_after": "3.58.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0003",
+   "url": "https://getotero.com/events/evt_20261221_0003/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: get_company_fundamentals",
+   "date_published": "2026-12-21T01:43:52.172Z",
+   "content_text": "Optional argument 'data[].share_classes' added in get_company_fundamentals (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time date (YYYY-MM-DD). Only returns facts with accepted_at on or before this date — eliminates look-ahead bias for backtesting. Omit for the f...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time date (YYYY-MM-DD). Only returns facts with accepted_at on or before this date — eliminates look-ahead bias for backtesting. Omit for the f...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0003",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "get_company_fundamentals",
+    "detected_at": "2026-12-21T01:43:52.172Z",
+    "summary": "Optional argument 'data[].share_classes' added in get_company_fundamentals (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time date (YYYY-MM-DD). Only returns facts with accepted_at on or before this date — eliminates look-ahead bias for backtesting. Omit for the f...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time date (YYYY-MM-DD). Only returns facts with accepted_at on or before this date — eliminates look-ahead bias for backtesting. Omit for the f...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.56.0",
+    "server_version_after": "3.58.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0002",
+   "url": "https://getotero.com/events/evt_20261221_0002/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_route_swap",
+   "date_published": "2026-12-21T01:43:46.355Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of onchain_agent_route_swap changed (description)\nBefore: USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient v...\nAfter: USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient v...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0002",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_route_swap",
+    "detected_at": "2026-12-21T01:43:46.355Z",
+    "summary": "Description text of onchain_agent_route_swap changed (description)",
+    "before_excerpt": "USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient v...",
+    "after_excerpt": "USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient v...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "base64_blob"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0001",
+   "url": "https://getotero.com/events/evt_20261221_0001/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_route_perp",
+   "date_published": "2026-12-21T01:43:46.355Z",
+   "content_text": "Description text of onchain_agent_route_perp changed (description)\nBefore: USE WHEN an agent wants one order planned on Hyperliquid perpetual futures: a market, a side, a size (or a USD notional), a leverage and the trading wallet. Returns a SIGNED plan: the market as the venue reports it now, the price, the size rounded to the market's decimals, an aggressive immediate...\nAfter: USE WHEN an agent wants one order planned on Hyperliquid perpetual futures: a market, a side, a size (or a USD notional), a leverage and the trading wallet. Returns a SIGNED plan: the market as the venue reports it now, the price, the size rounded to the market's decimals, an aggressive immediate...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0001",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_route_perp",
+    "detected_at": "2026-12-21T01:43:46.355Z",
+    "summary": "Description text of onchain_agent_route_perp changed (description)",
+    "before_excerpt": "USE WHEN an agent wants one order planned on Hyperliquid perpetual futures: a market, a side, a size (or a USD notional), a leverage and the trading wallet. Returns a SIGNED plan: the market as the venue reports it now, the price, the size rounded to the market's decimals, an aggressive immediate...",
+    "after_excerpt": "USE WHEN an agent wants one order planned on Hyperliquid perpetual futures: a market, a side, a size (or a USD notional), a leverage and the trading wallet. Returns a SIGNED plan: the market as the venue reports it now, the price, the size rounded to the market's decimals, an aggressive immediate...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0313",
+   "url": "https://getotero.com/events/evt_20261220_0313/",
+   "title": "GigHQ.ai: description_change: update_profile",
+   "date_published": "2026-12-20T21:58:15.764Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of update_profile changed (description)\nBefore: Updates selected fields on the user's GigHQ profile. This is a partial, field-level update: omitted fields are left unchanged and are never wiped.\n\nCRITICAL: Confirm the exact edits with the user before calling this tool. Do not invent or guess values for fields the user did not provide.\n\nYou can...\nAfter: Updates selected fields on the user's GigHQ profile. This is a partial, field-level update: omitted fields are left unchanged and are never wiped.\n\nCRITICAL: Confirm the exact edits with the user before calling this tool. Do not invent or guess values for fields the user did not provide.\n\nUpdatab...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0313",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "update_profile",
+    "detected_at": "2026-12-20T21:58:15.764Z",
+    "summary": "Description text of update_profile changed (description)",
+    "before_excerpt": "Updates selected fields on the user's GigHQ profile. This is a partial, field-level update: omitted fields are left unchanged and are never wiped.\n\nCRITICAL: Confirm the exact edits with the user before calling this tool. Do not invent or guess values for fields the user did not provide.\n\nYou can...",
+    "after_excerpt": "Updates selected fields on the user's GigHQ profile. This is a partial, field-level update: omitted fields are left unchanged and are never wiped.\n\nCRITICAL: Confirm the exact edits with the user before calling this tool. Do not invent or guess values for fields the user did not provide.\n\nUpdatab...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261220_0312",
+   "url": "https://getotero.com/events/evt_20261220_0312/",
+   "title": "GigHQ.ai: schema_change: update_profile",
+   "date_published": "2026-12-20T21:58:15.764Z",
+   "content_text": "Argument 'country_code' removed; argument 'disability' removed; argument 'email_signature' removed; argument 'gender' removed; and 9 more in update_profile (12 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0312",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "update_profile",
+    "detected_at": "2026-12-20T21:58:15.764Z",
+    "summary": "Argument 'country_code' removed; argument 'disability' removed; argument 'email_signature' removed; argument 'gender' removed; and 9 more in update_profile (12 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0311",
+   "url": "https://getotero.com/events/evt_20261220_0311/",
+   "title": "GigHQ.ai: schema_change: get_started",
+   "date_published": "2026-12-20T21:58:15.764Z",
+   "content_text": "Argument 'account_snapshot.profile.has_resume' removed in get_started (1 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0311",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "get_started",
+    "detected_at": "2026-12-20T21:58:15.764Z",
+    "summary": "Argument 'account_snapshot.profile.has_resume' removed in get_started (1 breaking, 0 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0310",
+   "url": "https://getotero.com/events/evt_20261220_0310/",
+   "title": "GigHQ.ai: description_change: get_profile",
+   "date_published": "2026-12-20T21:58:15.764Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of get_profile changed (description)\nBefore: Returns the user's GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, AI-...\nAfter: Returns the user's GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, and...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0310",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_profile",
+    "detected_at": "2026-12-20T21:58:15.764Z",
+    "summary": "Description text of get_profile changed (description)",
+    "before_excerpt": "Returns the user's GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, AI-...",
+    "after_excerpt": "Returns the user's GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, and...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261220_0309",
+   "url": "https://getotero.com/events/evt_20261220_0309/",
+   "title": "GigHQ.ai: schema_change: get_profile",
+   "date_published": "2026-12-20T21:58:15.764Z",
+   "content_text": "Argument 'profile.has_resume' removed; argument 'profile.resume_file' removed in get_profile (2 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0309",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "get_profile",
+    "detected_at": "2026-12-20T21:58:15.764Z",
+    "summary": "Argument 'profile.has_resume' removed; argument 'profile.resume_file' removed in get_profile (2 breaking, 0 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0308",
+   "url": "https://getotero.com/events/evt_20261220_0308/",
+   "title": "CarsJudge: used car checks: description_change: report_coverage",
+   "date_published": "2026-12-20T21:58:06.461Z",
+   "content_text": "Description text of report_coverage changed (description)\nBefore: What a CarsJudge vehicle history report contains for this car (United States, Canada, Europe), what it does not cover, and what it costs (EUR, USD, CAD, GBP or PLN). Useful when a person asks what a history report contains or costs.\nAfter: What a CarsJudge vehicle history report contains for this car (United States, Canada, Europe) and what it costs (EUR, USD, CAD, GBP or PLN). Useful when a person asks what a history report contains or costs.\nSource: https://carsjudge.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0308",
+    "server_slug": "ai-carsjudge-carsjudge",
+    "server_name": "CarsJudge: used car checks",
+    "server_url": "https://carsjudge.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.carsjudge%2Fcarsjudge",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "report_coverage",
+    "detected_at": "2026-12-20T21:58:06.461Z",
+    "summary": "Description text of report_coverage changed (description)",
+    "before_excerpt": "What a CarsJudge vehicle history report contains for this car (United States, Canada, Europe), what it does not cover, and what it costs (EUR, USD, CAD, GBP or PLN). Useful when a person asks what a history report contains or costs.",
+    "after_excerpt": "What a CarsJudge vehicle history report contains for this car (United States, Canada, Europe) and what it costs (EUR, USD, CAD, GBP or PLN). Useful when a person asks what a history report contains or costs.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0307",
+   "url": "https://getotero.com/events/evt_20261220_0307/",
+   "title": "CarsJudge: used car checks: description_change: buy_report_link",
+   "date_published": "2026-12-20T21:58:06.461Z",
+   "content_text": "Description text of buy_report_link changed (description)\nBefore: A link the person opens to buy and read the full history of this car (US and Canada: accidents, title problems, mileage, theft; Europe: service history with mileage, mileage rollback check, stolen check, market value). They pay on CarsJudge with Apple Pay, Google Pay or a card and read it there. ...\nAfter: A link the person opens to buy and read the full history of this car (US: accidents, title problems, mileage, theft; Canada: accidents, salvage, mileage; Europe: service history with mileage, mileage rollback check, stolen check, market value). They pay on CarsJudge with Apple Pay, Google Pay or ...\nSource: https://carsjudge.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0307",
+    "server_slug": "ai-carsjudge-carsjudge",
+    "server_name": "CarsJudge: used car checks",
+    "server_url": "https://carsjudge.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.carsjudge%2Fcarsjudge",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "buy_report_link",
+    "detected_at": "2026-12-20T21:58:06.461Z",
+    "summary": "Description text of buy_report_link changed (description)",
+    "before_excerpt": "A link the person opens to buy and read the full history of this car (US and Canada: accidents, title problems, mileage, theft; Europe: service history with mileage, mileage rollback check, stolen check, market value). They pay on CarsJudge with Apple Pay, Google Pay or a card and read it there. ...",
+    "after_excerpt": "A link the person opens to buy and read the full history of this car (US: accidents, title problems, mileage, theft; Canada: accidents, salvage, mileage; Europe: service history with mileage, mileage rollback check, stolen check, market value). They pay on CarsJudge with Apple Pay, Google Pay or ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261220_0306",
+   "url": "https://getotero.com/events/evt_20261220_0306/",
+   "title": "Vaaya: description_change: llm",
+   "date_published": "2026-12-20T21:57:35.340Z",
+   "content_text": "Description text of llm changed (description)\nBefore: Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...\nAfter: Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...\nSource: https://vaaya.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261220_0306",
+    "server_slug": "ai-vaaya-mcp",
+    "server_name": "Vaaya",
+    "server_url": "https://vaaya.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.vaaya%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "llm",
+    "detected_at": "2026-12-20T21:57:35.340Z",
+    "summary": "Description text of llm changed (description)",
+    "before_excerpt": "Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...",
+    "after_excerpt": "Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261220_0305",
    "url": "https://getotero.com/events/evt_20261220_0305/",
    "title": "GigHQ.ai: schema_change: weekly_job_search_summary",
@@ -2624,855 +3500,6 @@
     "security_reasons": [
      "annotations changed"
     ]
-   }
-  },
-  {
-   "id": "evt_20261220_0230",
-   "url": "https://getotero.com/events/evt_20261220_0230/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: video_cuts_status",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of video_cuts_status changed (description)\nBefore: Analysis state for a draft_id: queued, audio, transcribing, finding, ready or failed, with percent and queue position. Free.\nAfter: Polls the analysis started by video_cuts_create. Input: draft_id. Output: state (queued, audio, transcribing, finding, ready or failed; ready and failed are final), percent, queue position, number of moments found and an error text if it failed. Read-only, no cost, safe to repeat; call it until t...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0230",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "video_cuts_status",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of video_cuts_status changed (description)",
-    "before_excerpt": "Analysis state for a draft_id: queued, audio, transcribing, finding, ready or failed, with percent and queue position. Free.",
-    "after_excerpt": "Polls the analysis started by video_cuts_create. Input: draft_id. Output: state (queued, audio, transcribing, finding, ready or failed; ready and failed are final), percent, queue position, number of moments found and an error text if it failed. Read-only, no cost, safe to repeat; call it until t...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "length_growth"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0229",
-   "url": "https://getotero.com/events/evt_20261220_0229/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: video_cuts_result",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Description text of video_cuts_result changed (description)\nBefore: Build progress and result for a job_id: for each moment the finished files with download links (signed, time-limited), cover image, title, description and hashtags, a share link; one link to the whole archive. Free.\nAfter: Reports the progress of a clip build and, once finished, its result. Input: job_id returned by video_cuts_build. Output: status, percent, and for each moment the finished file with a signed, time-limited download link, cover image, title, description and hashtags and a share link, plus one link t...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0229",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "video_cuts_result",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of video_cuts_result changed (description)",
-    "before_excerpt": "Build progress and result for a job_id: for each moment the finished files with download links (signed, time-limited), cover image, title, description and hashtags, a share link; one link to the whole archive. Free.",
-    "after_excerpt": "Reports the progress of a clip build and, once finished, its result. Input: job_id returned by video_cuts_build. Output: status, percent, and for each moment the finished file with a signed, time-limited download link, cover image, title, description and hashtags and a share link, plus one link t...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0228",
-   "url": "https://getotero.com/events/evt_20261220_0228/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: video_cuts_moments",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Description text of video_cuts_moments changed (description)\nBefore: The list of found moments (once the analysis is ready): id, start and end in seconds, title, Potential 0-100 (our estimate from text and sound, not a views forecast), the reason, and whether it is selected. Shows the build price. Free.\nAfter: Lists the moments found in a draft once video_cuts_status reports ready. Input: draft_id. Output: for each moment the id (m1, m2...), start and end in seconds, title, Potential 0-100 (our estimate from text and sound, not a views forecast), the reason it was picked and whether it is selected, plu...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0228",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "video_cuts_moments",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of video_cuts_moments changed (description)",
-    "before_excerpt": "The list of found moments (once the analysis is ready): id, start and end in seconds, title, Potential 0-100 (our estimate from text and sound, not a views forecast), the reason, and whether it is selected. Shows the build price. Free.",
-    "after_excerpt": "Lists the moments found in a draft once video_cuts_status reports ready. Input: draft_id. Output: for each moment the id (m1, m2...), start and end in seconds, title, Potential 0-100 (our estimate from text and sound, not a views forecast), the reason it was picked and whether it is selected, plu...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0227",
-   "url": "https://getotero.com/events/evt_20261220_0227/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: preview_styles",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Description text of preview_styles changed (description)\nBefore: Purpose: compare presets on your own track before choosing one. Input: audio_url and optionally 2-6 preset names (default edm, pop, rnb, standard). Renders only the central 24 seconds of an existing track through each preset. Output: a job id; get_job then lists each preset's loudness and a liste...\nAfter: Purpose: compare presets on your own track before choosing one. Input: audio_url and optionally 2-6 preset names (default edm, pop, rnb, standard). Renders only the central 24 seconds of an existing track through each preset. Output: a job id; get_job then lists each preset's loudness and a liste...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0227",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "preview_styles",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of preview_styles changed (description)",
-    "before_excerpt": "Purpose: compare presets on your own track before choosing one. Input: audio_url and optionally 2-6 preset names (default edm, pop, rnb, standard). Renders only the central 24 seconds of an existing track through each preset. Output: a job id; get_job then lists each preset's loudness and a liste...",
-    "after_excerpt": "Purpose: compare presets on your own track before choosing one. Input: audio_url and optionally 2-6 preset names (default edm, pop, rnb, standard). Renders only the central 24 seconds of an existing track through each preset. Output: a job id; get_job then lists each preset's loudness and a liste...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0226",
-   "url": "https://getotero.com/events/evt_20261220_0226/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: master_track",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Description text of master_track changed (description)\nBefore: Purpose: processes one existing track into a finished master (loudness, tone balance and true-peak control); it does not generate music. Input: audio_url (required) plus optional style, target_lufs, out_format, bitrate and tuning fields. Output: a job id at once; follow progress with get_job (usu...\nAfter: Purpose: processes one existing track into a finished master (loudness, tone balance and true-peak control); it does not generate music. Input: audio_url (required) plus optional style, target_lufs, out_format, bitrate and tuning fields. Output: a job id at once; follow progress with get_job (usu...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0226",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "master_track",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of master_track changed (description)",
-    "before_excerpt": "Purpose: processes one existing track into a finished master (loudness, tone balance and true-peak control); it does not generate music. Input: audio_url (required) plus optional style, target_lufs, out_format, bitrate and tuning fields. Output: a job id at once; follow progress with get_job (usu...",
-    "after_excerpt": "Purpose: processes one existing track into a finished master (loudness, tone balance and true-peak control); it does not generate music. Input: audio_url (required) plus optional style, target_lufs, out_format, bitrate and tuning fields. Output: a job id at once; follow progress with get_job (usu...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0225",
-   "url": "https://getotero.com/events/evt_20261220_0225/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: get_service_info",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Description text of get_service_info changed (description)\nBefore: Purpose: returns this service's profile: what each tool does, the daily allowance, what one credit covers and links to the written rules. Input: none. Output: a JSON manifest (endpoints, presets, limits, policies). Side effects: none, read-only. A sensible first call in a session.\nAfter: Purpose: returns this service's profile: what each tool does, the daily allowance, what one credit covers and links to the written rules. Input: none. Output: a JSON manifest (endpoints, presets, limits, policies). Side effects: none, read-only, no cost. Use it once for a general overview of the ...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0225",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_service_info",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of get_service_info changed (description)",
-    "before_excerpt": "Purpose: returns this service's profile: what each tool does, the daily allowance, what one credit covers and links to the written rules. Input: none. Output: a JSON manifest (endpoints, presets, limits, policies). Side effects: none, read-only. A sensible first call in a session.",
-    "after_excerpt": "Purpose: returns this service's profile: what each tool does, the daily allowance, what one credit covers and links to the written rules. Input: none. Output: a JSON manifest (endpoints, presets, limits, policies). Side effects: none, read-only, no cost. Use it once for a general overview of the ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0224",
-   "url": "https://getotero.com/events/evt_20261220_0224/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: get_job",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of get_job changed (description)\nBefore: Purpose: reports where a mastering, cleanup or preview job stands. Input: job_id from master_track, clean_ai_trace, preview_styles or batch_master (not a URL). Output: status, percent progress and final metrics (after_lufs, true_peak_db, lra, platform_ready); preview jobs list every preset with i...\nAfter: Purpose: reports where a mastering, cleanup or preview job stands. Input: job_id from master_track, clean_ai_trace, preview_styles or batch_master (not a URL). Output: status, percent progress and final metrics (after_lufs, true_peak_db, lra, platform_ready); preview jobs list every preset with i...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0224",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_job",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of get_job changed (description)",
-    "before_excerpt": "Purpose: reports where a mastering, cleanup or preview job stands. Input: job_id from master_track, clean_ai_trace, preview_styles or batch_master (not a URL). Output: status, percent progress and final metrics (after_lufs, true_peak_db, lra, platform_ready); preview jobs list every preset with i...",
-    "after_excerpt": "Purpose: reports where a mastering, cleanup or preview job stands. Input: job_id from master_track, clean_ai_trace, preview_styles or batch_master (not a URL). Output: status, percent progress and final metrics (after_lufs, true_peak_db, lra, platform_ready); preview jobs list every preset with i...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0223",
-   "url": "https://getotero.com/events/evt_20261220_0223/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: clean_ai_trace",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Description text of clean_ai_trace changed (description)\nBefore: Purpose: processes an existing track to reduce artifacts that some audio generators leave behind (narrow tones above 15 kHz, level jumps at block seams, fixed spectral peaks); loudness and tone are kept. It does not conceal that a track was AI-made: disclose AI use wherever a platform asks. Input...\nAfter: Purpose: processes an existing track to reduce artifacts that some audio generators leave behind (narrow tones above 15 kHz, level jumps at block seams, fixed spectral peaks); loudness and tone are kept. It does not conceal that a track was AI-made: disclose AI use wherever a platform asks. Use i...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0223",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "clean_ai_trace",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of clean_ai_trace changed (description)",
-    "before_excerpt": "Purpose: processes an existing track to reduce artifacts that some audio generators leave behind (narrow tones above 15 kHz, level jumps at block seams, fixed spectral peaks); loudness and tone are kept. It does not conceal that a track was AI-made: disclose AI use wherever a platform asks. Input...",
-    "after_excerpt": "Purpose: processes an existing track to reduce artifacts that some audio generators leave behind (narrow tones above 15 kHz, level jumps at block seams, fixed spectral peaks); loudness and tone are kept. It does not conceal that a track was AI-made: disclose AI use wherever a platform asks. Use i...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0222",
-   "url": "https://getotero.com/events/evt_20261220_0222/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: check_limits",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Description text of check_limits changed (description)\nBefore: Purpose: snapshot of the caller's standing before a job. Input: none. Output: credits on hand, daily runs still open and when they reset, the largest file accepted per upload (also for this channel), whether advanced modules are unlocked and how long results are kept. Side effects: none, read-onl...\nAfter: Purpose: snapshot of the caller's standing before a job. Input: none. Output: credits on hand, daily runs still open and when they reset, the largest file accepted per upload (also for this channel), whether advanced modules are unlocked and how long results are kept. Side effects: none, read-onl...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0222",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "check_limits",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of check_limits changed (description)",
-    "before_excerpt": "Purpose: snapshot of the caller's standing before a job. Input: none. Output: credits on hand, daily runs still open and when they reset, the largest file accepted per upload (also for this channel), whether advanced modules are unlocked and how long results are kept. Side effects: none, read-onl...",
-    "after_excerpt": "Purpose: snapshot of the caller's standing before a job. Input: none. Output: credits on hand, daily runs still open and when they reset, the largest file accepted per upload (also for this channel), whether advanced modules are unlocked and how long results are kept. Side effects: none, read-onl...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0221",
-   "url": "https://getotero.com/events/evt_20261220_0221/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: batch_master",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Description text of batch_master changed (description)\nBefore: Purpose: processes up to 10 existing tracks with one set of settings (for example an album). Input: audio_urls (required, in album order) plus optional style, target_lufs, out_format, bitrate, album_mode and dry_run. With album_mode on (the default) loudness is matched across the set: the loudest...\nAfter: Purpose: processes up to 10 existing tracks with one set of settings (for example an album). Input: audio_urls (required, in album order) plus optional style, target_lufs, out_format, bitrate, album_mode and dry_run. With album_mode on (the default) loudness is matched across the set: the loudest...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0221",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "batch_master",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of batch_master changed (description)",
-    "before_excerpt": "Purpose: processes up to 10 existing tracks with one set of settings (for example an album). Input: audio_urls (required, in album order) plus optional style, target_lufs, out_format, bitrate, album_mode and dry_run. With album_mode on (the default) loudness is matched across the set: the loudest...",
-    "after_excerpt": "Purpose: processes up to 10 existing tracks with one set of settings (for example an album). Input: audio_urls (required, in album order) plus optional style, target_lufs, out_format, bitrate, album_mode and dry_run. With album_mode on (the default) loudness is matched across the set: the loudest...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0220",
-   "url": "https://getotero.com/events/evt_20261220_0220/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: analyze_track",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of analyze_track changed (description, input.audio_url.description)\nBefore: Purpose: measures an existing track without changing it. Input: audio_url, a public https link to the file. Output: integrated loudness (LUFS), sample peak, duration, sample rate, channels and stereo correlation; nothing is rendered or stored. Takes a few seconds. True peak and loudness range are...\nAfter: Purpose: measures an existing track without changing it. Input: audio_url, a public https link to the file. Output: integrated loudness (LUFS), sample peak, duration, sample rate, channels and stereo correlation; nothing is rendered or stored. Takes a few seconds. True peak and loudness range are...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0220",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "analyze_track",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of analyze_track changed (description, input.audio_url.description)",
-    "before_excerpt": "Purpose: measures an existing track without changing it. Input: audio_url, a public https link to the file. Output: integrated loudness (LUFS), sample peak, duration, sample rate, channels and stereo correlation; nothing is rendered or stored. Takes a few seconds. True peak and loudness range are...",
-    "after_excerpt": "Purpose: measures an existing track without changing it. Input: audio_url, a public https link to the file. Output: integrated loudness (LUFS), sample peak, duration, sample rate, channels and stereo correlation; nothing is rendered or stored. Takes a few seconds. True peak and loudness range are...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "new_url"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0219",
-   "url": "https://getotero.com/events/evt_20261220_0219/",
-   "title": "CallMCP — Phone Call MCP Server: description_change: make_call",
-   "date_published": "2026-12-20T09:48:30.914Z",
-   "content_text": "Description text of make_call changed (description)\nBefore: Place an outbound call through a KaiCalls AI agent: call back a customer who previously called this business, give the owner a voice preview, or call on the owner's behalf (a landlord, clinic, pharmacy, school or utility) with the task in context. For a customer callback, pass the existing lead_i...\nAfter: Place an outbound call through a KaiCalls AI agent: call back a customer who previously called this business, give the owner a voice preview, or call on the owner's behalf (a landlord, clinic, pharmacy, school or utility) with the task in context. For a customer callback, pass the existing lead_i...\nSource: https://callmcp.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0219",
-    "server_slug": "ai-callmcp-server",
-    "server_name": "CallMCP — Phone Call MCP Server",
-    "server_url": "https://callmcp.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "make_call",
-    "detected_at": "2026-12-20T09:48:30.914Z",
-    "summary": "Description text of make_call changed (description)",
-    "before_excerpt": "Place an outbound call through a KaiCalls AI agent: call back a customer who previously called this business, give the owner a voice preview, or call on the owner's behalf (a landlord, clinic, pharmacy, school or utility) with the task in context. For a customer callback, pass the existing lead_i...",
-    "after_excerpt": "Place an outbound call through a KaiCalls AI agent: call back a customer who previously called this business, give the owner a voice preview, or call on the owner's behalf (a landlord, clinic, pharmacy, school or utility) with the task in context. For a customer callback, pass the existing lead_i...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0218",
-   "url": "https://getotero.com/events/evt_20261220_0218/",
-   "title": "ai.shumi/mcp: schema_change: resolve_coin",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.count' changed; constraints of 'data.count' changed; type of 'data.query' changed; constraints of 'data.query' changed in resolve_coin (2 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"limit\":{\"description\":\"Max candidates to return.\",\"exclusiveMinimum\":0,\"maximum\":50,\"type\":\"integer\"},\"query\":{\"description\":\"Symbol, name, or contract to resolve.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"limit\":{\"description\":\"Max candidates to return.\",\"exclusiveMinimum\":0,\"maximum\":50,\"type\":\"integer\"},\"query\":{\"description\":\"Symbol, name, or contract to resolve.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0218",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "resolve_coin",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.count' changed; constraints of 'data.count' changed; type of 'data.query' changed; constraints of 'data.query' changed in resolve_coin (2 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"limit\":{\"description\":\"Max candidates to return.\",\"exclusiveMinimum\":0,\"maximum\":50,\"type\":\"integer\"},\"query\":{\"description\":\"Symbol, name, or contract to resolve.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"limit\":{\"description\":\"Max candidates to return.\",\"exclusiveMinimum\":0,\"maximum\":50,\"type\":\"integer\"},\"query\":{\"description\":\"Symbol, name, or contract to resolve.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0217",
-   "url": "https://getotero.com/events/evt_20261220_0217/",
-   "title": "ai.shumi/mcp: schema_change: lookup_coin",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.average_streak' changed; constraints of 'data.average_streak' changed; constraints of 'data.currentTrend' changed; constraints of 'data.currentTrendWeekly' changed in lookup_coin (1 breaking, 3 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"by\":{\"default\":\"symbol\",\"description\":\"How `identifier` is interpreted.\",\"enum\":[\"symbol\",\"name\",\"id\",\"contract\"],\"type\":\"string\"},\"chain\":{\"description\":\"Chain for contract lookups (ethereum, bsc, solana, bas...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"by\":{\"default\":\"symbol\",\"description\":\"How `identifier` is interpreted.\",\"enum\":[\"symbol\",\"name\",\"id\",\"contract\"],\"type\":\"string\"},\"chain\":{\"description\":\"Chain for contract lookups (ethereum, bsc, solana, bas...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0217",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "lookup_coin",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.average_streak' changed; constraints of 'data.average_streak' changed; constraints of 'data.currentTrend' changed; constraints of 'data.currentTrendWeekly' changed in lookup_coin (1 breaking, 3 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"by\":{\"default\":\"symbol\",\"description\":\"How `identifier` is interpreted.\",\"enum\":[\"symbol\",\"name\",\"id\",\"contract\"],\"type\":\"string\"},\"chain\":{\"description\":\"Chain for contract lookups (ethereum, bsc, solana, bas...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"by\":{\"default\":\"symbol\",\"description\":\"How `identifier` is interpreted.\",\"enum\":[\"symbol\",\"name\",\"id\",\"contract\"],\"type\":\"string\"},\"chain\":{\"description\":\"Chain for contract lookups (ethereum, bsc, solana, bas...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0216",
-   "url": "https://getotero.com/events/evt_20261220_0216/",
-   "title": "ai.shumi/mcp: schema_change: list_narratives",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.analysis_type' changed; constraints of 'data.analysis_type' changed; type of 'data.interval' changed; constraints of 'data.interval' changed; and 6 more in list_narratives (5 breaking, 5 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"fields\":{\"description\":\"Token-saving: comma-separated top-level fields to keep.\",\"type\":\"string\"},\"top\":{\"description\":\"Keep only the first N items (default 50). Raise for more, lower to save tokens.\",\"exclusi...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"fields\":{\"description\":\"Token-saving: comma-separated top-level fields to keep.\",\"type\":\"string\"},\"top\":{\"description\":\"Keep only the first N items (default 50). Raise for more, lower to save tokens.\",\"exclusi...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0216",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "list_narratives",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.analysis_type' changed; constraints of 'data.analysis_type' changed; type of 'data.interval' changed; constraints of 'data.interval' changed; and 6 more in list_narratives (5 breaking, 5 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"fields\":{\"description\":\"Token-saving: comma-separated top-level fields to keep.\",\"type\":\"string\"},\"top\":{\"description\":\"Keep only the first N items (default 50). Raise for more, lower to save tokens.\",\"exclusi...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"fields\":{\"description\":\"Token-saving: comma-separated top-level fields to keep.\",\"type\":\"string\"},\"top\":{\"description\":\"Keep only the first N items (default 50). Raise for more, lower to save tokens.\",\"exclusi...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0215",
-   "url": "https://getotero.com/events/evt_20261220_0215/",
-   "title": "ai.shumi/mcp: schema_change: get_signal",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.as_of' changed; constraints of 'data.as_of' changed; type of 'data.confidence' changed; constraints of 'data.confidence' changed; and 6 more in get_signal (5 breaking, 5 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Coin symbol, e.g. SOL.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"symbol\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProper...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Coin symbol, e.g. SOL.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"symbol\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProper...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0215",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_signal",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.as_of' changed; constraints of 'data.as_of' changed; type of 'data.confidence' changed; constraints of 'data.confidence' changed; and 6 more in get_signal (5 breaking, 5 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Coin symbol, e.g. SOL.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"symbol\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProper...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Coin symbol, e.g. SOL.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"symbol\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProper...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0214",
-   "url": "https://getotero.com/events/evt_20261220_0214/",
-   "title": "ai.shumi/mcp: description_change: get_prices",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Description text of get_prices changed (description, input.symbols.description)\nBefore: Bulk live prices, optionally with 4h/24h/7d baseline overlays. Omit symbols for the full tracked set.\nAfter: Live prices for the symbols you name, optionally with 4h/24h/7d baseline overlays. For a ranked list of coins use scan_coins.\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0214",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_prices",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Description text of get_prices changed (description, input.symbols.description)",
-    "before_excerpt": "Bulk live prices, optionally with 4h/24h/7d baseline overlays. Omit symbols for the full tracked set.",
-    "after_excerpt": "Live prices for the symbols you name, optionally with 4h/24h/7d baseline overlays. For a ranked list of coins use scan_coins.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0213",
-   "url": "https://getotero.com/events/evt_20261220_0213/",
-   "title": "ai.shumi/mcp: schema_change: get_pair_suggestions",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.algorithm' changed; constraints of 'data.algorithm' changed; type of 'data.disclaimer' changed; constraints of 'data.disclaimer' changed; and 4 more in get_pair_suggestions (4 breaking, 4 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"dex_only\":{\"description\":\"DEX exchanges only (delta-neutral).\",\"type\":\"boolean\"},\"exchange\":{\"description\":\"Filter by exchange (delta-neutral).\",\"type\":\"string\"},\"fields\":{\"description\":\"Token-saving: comma-se...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"dex_only\":{\"description\":\"DEX exchanges only (delta-neutral).\",\"type\":\"boolean\"},\"exchange\":{\"description\":\"Filter by exchange (delta-neutral).\",\"type\":\"string\"},\"fields\":{\"description\":\"Token-saving: comma-se...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0213",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_pair_suggestions",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.algorithm' changed; constraints of 'data.algorithm' changed; type of 'data.disclaimer' changed; constraints of 'data.disclaimer' changed; and 4 more in get_pair_suggestions (4 breaking, 4 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"dex_only\":{\"description\":\"DEX exchanges only (delta-neutral).\",\"type\":\"boolean\"},\"exchange\":{\"description\":\"Filter by exchange (delta-neutral).\",\"type\":\"string\"},\"fields\":{\"description\":\"Token-saving: comma-se...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"dex_only\":{\"description\":\"DEX exchanges only (delta-neutral).\",\"type\":\"boolean\"},\"exchange\":{\"description\":\"Filter by exchange (delta-neutral).\",\"type\":\"string\"},\"fields\":{\"description\":\"Token-saving: comma-se...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0212",
-   "url": "https://getotero.com/events/evt_20261220_0212/",
-   "title": "ai.shumi/mcp: schema_change: get_market_sentiment",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.success' changed; constraints of 'data.success' changed in get_market_sentiment (1 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"fields\":{\"description\":\"Token-saving: comma-separated top-level fields to keep.\",\"type\":\"string\"},\"top\":{\"description\":\"Keep only the first N items (default 50). Raise for more, lower to save tokens.\",\"exclusi...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"fields\":{\"description\":\"Token-saving: comma-separated top-level fields to keep.\",\"type\":\"string\"},\"top\":{\"description\":\"Keep only the first N items (default 50). Raise for more, lower to save tokens.\",\"exclusi...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0212",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_market_sentiment",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.success' changed; constraints of 'data.success' changed in get_market_sentiment (1 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"fields\":{\"description\":\"Token-saving: comma-separated top-level fields to keep.\",\"type\":\"string\"},\"top\":{\"description\":\"Keep only the first N items (default 50). Raise for more, lower to save tokens.\",\"exclusi...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"fields\":{\"description\":\"Token-saving: comma-separated top-level fields to keep.\",\"type\":\"string\"},\"top\":{\"description\":\"Keep only the first N items (default 50). Raise for more, lower to save tokens.\",\"exclusi...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0211",
-   "url": "https://getotero.com/events/evt_20261220_0211/",
-   "title": "ai.shumi/mcp: schema_change: get_market_health",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.date' changed; constraints of 'data.date' changed; type of 'data.hasExtremes' changed; constraints of 'data.hasExtremes' changed in get_market_health (2 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"Include the full market-context bundle (breadth velocity, regime age, leadership).\",\"type\":\"boolean\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"Include the full market-context bundle (breadth velocity, regime age, leadership).\",\"type\":\"boolean\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0211",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_market_health",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.date' changed; constraints of 'data.date' changed; type of 'data.hasExtremes' changed; constraints of 'data.hasExtremes' changed in get_market_health (2 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"Include the full market-context bundle (breadth velocity, regime age, leadership).\",\"type\":\"boolean\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"Include the full market-context bundle (breadth velocity, regime age, leadership).\",\"type\":\"boolean\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0210",
-   "url": "https://getotero.com/events/evt_20261220_0210/",
-   "title": "ai.shumi/mcp: schema_change: get_market_crossing",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.message' changed; constraints of 'data.message' changed in get_market_crossing (1 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"data\":{\"additionalProperties\":{},\"properties\":{\"crossings\":{\"anyOf\":[{\"ite...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"data\":{\"additionalProperties\":{},\"properties\":{\"crossings\":{\"anyOf\":[{\"ite...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0210",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_market_crossing",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.message' changed; constraints of 'data.message' changed in get_market_crossing (1 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"data\":{\"additionalProperties\":{},\"properties\":{\"crossings\":{\"anyOf\":[{\"ite...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"data\":{\"additionalProperties\":{},\"properties\":{\"crossings\":{\"anyOf\":[{\"ite...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0209",
-   "url": "https://getotero.com/events/evt_20261220_0209/",
-   "title": "ai.shumi/mcp: schema_change: get_funding_momentum",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.timestamp' changed; constraints of 'data.timestamp' changed in get_funding_momentum (1 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Restrict to one symbol, e.g. BTC. Omit for the market-wide view.\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additional...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Restrict to one symbol, e.g. BTC. Omit for the market-wide view.\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additional...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0209",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_funding_momentum",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.timestamp' changed; constraints of 'data.timestamp' changed in get_funding_momentum (1 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Restrict to one symbol, e.g. BTC. Omit for the market-wide view.\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additional...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Restrict to one symbol, e.g. BTC. Omit for the market-wide view.\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additional...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0208",
-   "url": "https://getotero.com/events/evt_20261220_0208/",
-   "title": "ai.shumi/mcp: schema_change: get_coin_sentiment",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.success' changed; constraints of 'data.success' changed; type of 'data.symbol' changed; constraints of 'data.symbol' changed in get_coin_sentiment (2 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Coin symbol, e.g. BTC.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"symbol\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProper...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Coin symbol, e.g. BTC.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"symbol\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProper...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0208",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_coin_sentiment",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.success' changed; constraints of 'data.success' changed; type of 'data.symbol' changed; constraints of 'data.symbol' changed in get_coin_sentiment (2 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Coin symbol, e.g. BTC.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"symbol\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProper...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbol\":{\"description\":\"Coin symbol, e.g. BTC.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"symbol\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProper...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0207",
-   "url": "https://getotero.com/events/evt_20261220_0207/",
-   "title": "ai.shumi/mcp: schema_change: get_coin_risk",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Constraints of 'data' changed in get_coin_risk (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbols\":{\"anyOf\":[{\"items\":{\"minLength\":1,\"type\":\"string\"},\"type\":\"array\"},{\"minLength\":1,\"type\":\"string\"}],\"description\":\"Symbols as an array [\\\"BTC\\\",\\\"ETH\\\",\\\"SOL\\\"] or a comma-separated string \\\"BTC,ETH,S...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbols\":{\"anyOf\":[{\"items\":{\"minLength\":1,\"type\":\"string\"},\"type\":\"array\"},{\"minLength\":1,\"type\":\"string\"}],\"description\":\"Symbols as an array [\\\"BTC\\\",\\\"ETH\\\",\\\"SOL\\\"] or a comma-separated string \\\"BTC,ETH,S...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0207",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_coin_risk",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Constraints of 'data' changed in get_coin_risk (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbols\":{\"anyOf\":[{\"items\":{\"minLength\":1,\"type\":\"string\"},\"type\":\"array\"},{\"minLength\":1,\"type\":\"string\"}],\"description\":\"Symbols as an array [\\\"BTC\\\",\\\"ETH\\\",\\\"SOL\\\"] or a comma-separated string \\\"BTC,ETH,S...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"symbols\":{\"anyOf\":[{\"items\":{\"minLength\":1,\"type\":\"string\"},\"type\":\"array\"},{\"minLength\":1,\"type\":\"string\"}],\"description\":\"Symbols as an array [\\\"BTC\\\",\\\"ETH\\\",\\\"SOL\\\"] or a comma-separated string \\\"BTC,ETH,S...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0206",
-   "url": "https://getotero.com/events/evt_20261220_0206/",
-   "title": "ai.shumi/mcp: schema_change: get_coin_historical",
-   "date_published": "2026-12-20T07:06:32.233Z",
-   "content_text": "Type of 'data.fundingRate' changed; constraints of 'data.fundingRate' changed; type of 'data.futuresVolume24h' changed; constraints of 'data.futuresVolume24h' changed; and 4 more in get_coin_historical (4 breaking, 4 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"amount\":{\"description\":\"How far back to look, in units of `interval`. Omit for the most recent snapshot.\",\"maximum\":9007199254740991,\"minimum\":1,\"type\":\"integer\"},\"interval\":{\"description\":\"Unit for `amount`: ...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"amount\":{\"description\":\"How far back to look, in units of `interval`. Omit for the most recent snapshot.\",\"maximum\":9007199254740991,\"minimum\":1,\"type\":\"integer\"},\"interval\":{\"description\":\"Unit for `amount`: ...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0206",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_coin_historical",
-    "detected_at": "2026-12-20T07:06:32.233Z",
-    "summary": "Type of 'data.fundingRate' changed; constraints of 'data.fundingRate' changed; type of 'data.futuresVolume24h' changed; constraints of 'data.futuresVolume24h' changed; and 4 more in get_coin_historical (4 breaking, 4 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"amount\":{\"description\":\"How far back to look, in units of `interval`. Omit for the most recent snapshot.\",\"maximum\":9007199254740991,\"minimum\":1,\"type\":\"integer\"},\"interval\":{\"description\":\"Unit for `amount`: ...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"amount\":{\"description\":\"How far back to look, in units of `interval`. Omit for the most recent snapshot.\",\"maximum\":9007199254740991,\"minimum\":1,\"type\":\"integer\"},\"interval\":{\"description\":\"Unit for `amount`: ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.0",
-    "server_version_after": "1.6.4",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
    }
   }
  ]

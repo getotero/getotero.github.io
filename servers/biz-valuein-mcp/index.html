@@ -52,14 +52,62 @@
 </header>
 <main id="content">
 <h1>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-20T18:59:28.292Z">2026-12-20 18:59:28 UTC</time>. Tools: 57.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-21T01:43:52.172Z">2026-12-21 01:43:52 UTC</time>. Tools: 57.</p>
 <p>Source: <a href="https://mcp.valuein.biz/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://mcp.valuein.biz/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 5. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>audit_lookahead</code></li><li><code>compare_periods</code></li><li><code>compute_accretion_dilution</code></li><li><code>compute_dcf</code></li><li><code>compute_lbo</code></li><li><code>compute_price_multiples</code></li><li><code>describe_schema</code></li><li><code>explain_restatement</code></li><li><code>find_in_filing</code></li><li><code>forensic_audit</code></li><li><code>generate_comps_xlsx</code></li><li><code>generate_dcf_xlsx</code></li><li><code>generate_lbo_xlsx</code></li><li><code>generate_research_brief_docx</code></li><li><code>generate_three_statement_xlsx</code></li><li><code>get_blockholders</code></li><li><code>get_capital_allocation_profile</code></li><li><code>get_company_brief_pack</code></li><li><code>get_company_fundamentals</code></li><li><code>get_compute_ready_stream</code></li><li><code>get_earnings_signals</code></li><li><code>get_filing_review_pack</code></li><li><code>get_financial_ratios</code></li><li><code>get_insider_sentiment</code></li><li><code>get_insider_transactions</code></li><li><code>get_institutional_holdings</code></li><li><code>get_manager_portfolio</code></li><li><code>get_ownership_pack</code></li><li><code>get_peer_comparables</code></li><li><code>get_pit_universe</code></li><li><code>get_pit_valuation_ratios</code></li><li><code>get_report</code></li><li><code>get_report_version</code></li><li><code>get_sec_filing_links</code></li><li><code>get_smart_money_flow</code></li><li><code>get_sop</code></li><li><code>get_top_holders</code></li><li><code>get_valuation_metrics</code></li><li><code>latest_filings</code></li><li><code>list_filing_forms</code></li><li><code>list_filing_sections</code></li><li><code>list_report_versions</code></li><li><code>list_restatements</code></li><li><code>list_sops</code></li><li><code>match_derived</code></li><li><code>project_three_statement</code></li><li><code>read_filing_section</code></li><li><code>render_report</code></li><li><code>run_backtest</code></li><li><code>screen_universe</code></li><li><code>search_companies</code></li><li><code>search_reports</code></li><li><code>submit_artifact_feedback</code></li><li><code>submit_feedback</code></li><li><code>verify_fact_lineage</code></li><li><code>verify_facts</code></li><li><code>verify_filing_figures</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261220_0243" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<section id="evt_20261221_0008" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0008/">Constraints of &#39;facts[]&#39; changed; constraints of &#39;results[]&#39; changed in verify_facts (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T01:43:52.172Z" title="2026-12-21T01:43:52.172Z">2026-12-21 01:43:52 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;Point-in-time cut (YYYY-MM-DD) for `derived_id` items: an input whose filing was accepted after this date is INPUT_NOT_FOUND. Fact items are unaffected....</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;Point-in-time cut (YYYY-MM-DD) for `derived_id` items: an input whose filing was accepted after this date is INPUT_NOT_FOUND. Fact items are unaffected....</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261221_0007" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261221_0007/">Description text of verify_fact_lineage changed (input.fact_id.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T01:43:52.172Z" title="2026-12-21T01:43:52.172Z">2026-12-21 01:43:52 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: base64_blob.</p>
+<h4>Before</h4><pre>The fact to trace, in either form: a fact reference `&lt;CIK 10 digits&gt;-&lt;fact_id&gt;` (e.g. 0000320193-97960097ffc0ea39388b21822abea04be91df63698bec0422f8e4327b0a5247b), which needs no `ticker`; or the bare 64-hex fact_id (SHA-256(entity_id|accession_id|concept|period_end|unit)) together with `ticker`....</pre>
+<h4>After</h4><pre>The fact to trace, in either form: a fact reference `&lt;CIK 10 digits&gt;-&lt;fact_id&gt;` (e.g. 0000320193-97960097ffc0ea39388b21822abea04be91df63698bec0422f8e4327b0a5247b), which needs no `ticker`; or the bare 64-hex fact_id (SHA-256(entity_id|accession_id|concept|period_end|unit)) together with `ticker`;...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261221_0006" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0006/">Optional argument &#39;share_class&#39; added in verify_fact_lineage (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T01:43:52.172Z" title="2026-12-21T01:43:52.172Z">2026-12-21 01:43:52 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;Point-in-time cutoff (YYYY-MM-DD) used with `concept` — returns the latest fact whose 10-K/10-Q was accepted by SEC on or before this date (true PIT, no...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;Point-in-time cutoff (YYYY-MM-DD) used with `concept` — returns the latest fact whose 10-K/10-Q was accepted by SEC on or before this date (true PIT, no...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261221_0005" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0005/">Description text of list_filing_sections changed (output.unread_documents.description, output.unread_documents[].reason.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T01:43:52.172Z" title="2026-12-21T01:43:52.172Z">2026-12-21 01:43:52 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>8-K exhibits the index lists that the text does not include; empty when every one was read.</pre>
+<h4>After</h4><pre>Exhibits the index lists that the text does not include: an 8-K&#39;s unread EX-99, or every exhibit of a registration statement or prospectus. Empty when none.</pre>
+
+</section><section id="evt_20261221_0004" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0004/">Optional argument &#39;membership_coverage&#39; added in get_pit_universe (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T01:43:52.172Z" title="2026-12-21T01:43:52.172Z">2026-12-21 01:43:52 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_known&quot;:{&quot;default&quot;:false,&quot;description&quot;:&quot;With as_of_date: true returns membership as it was public on that date (a change counts only once an SEC filing showed it), false (default...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_known&quot;:{&quot;default&quot;:false,&quot;description&quot;:&quot;With as_of_date: true returns membership as it was public on that date (a change counts only once an SEC filing showed it), false (default...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261221_0003" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0003/">Optional argument &#39;data[].share_classes&#39; added in get_company_fundamentals (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T01:43:52.172Z" title="2026-12-21T01:43:52.172Z">2026-12-21 01:43:52 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;Point-in-time date (YYYY-MM-DD). Only returns facts with accepted_at on or before this date — eliminates look-ahead bias for backtesting. Omit for the f...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;Point-in-time date (YYYY-MM-DD). Only returns facts with accepted_at on or before this date — eliminates look-ahead bias for backtesting. Omit for the f...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0243" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
 <h3><a href="/events/evt_20261220_0243/">Description text of verify_filing_figures changed (description, input.items[].accession.description, input.items[].period_end.description, input.items[].source.description, input.items[].ticker.description, output.results[].where.description)</a></h3>
 <p class="event-meta"><time datetime="2026-12-20T15:49:37.190Z" title="2026-12-20T15:49:37.190Z">2026-12-20 15:49:37 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
 
