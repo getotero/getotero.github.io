@@ -6,7 +6,7 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 01:44:35 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 04:08:30 +0000</lastBuildDate>
 <item><title>ListPlus: schema_change: update_trigger</title><link>https://getotero.com/events/evt_20261221_0017/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0017/</guid><pubDate>Mon, 21 Dec 2026 01:44:28 +0000</pubDate><category>schema_change</category><category>non_breaking</category><description>Constraints of &#39;actions[]&#39; changed in update_trigger (0 breaking, 1 non-breaking)
 Before: {&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;actions&quot;:{&quot;description&quot;:&quot;REPLACES all of the rule&#39;s actions; absent keeps them. An action left out is gone (an enrich action with its settings)&quot;,&quot;items&quot;:{&quot;oneOf&quot;:[{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;kind&quot;:{&quot;const&quot;:&quot;status&quot;,&quot;type...
 After: {&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;actions&quot;:{&quot;description&quot;:&quot;REPLACES all of the rule&#39;s actions; absent keeps them. An action left out is gone (an enrich action with its settings)&quot;,&quot;items&quot;:{&quot;oneOf&quot;:[{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;kind&quot;:{&quot;const&quot;:&quot;status&quot;,&quot;type...
