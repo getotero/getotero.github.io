@@ -6,6 +6,810 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261221_0038",
+   "url": "https://getotero.com/events/evt_20261221_0038/",
+   "title": "DeepSieve: description_change: set_monitoring",
+   "date_published": "2026-12-21T07:40:49.719Z",
+   "content_text": "Description text of set_monitoring changed (annotations)\nBefore: {\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Turn report monitoring on or off\"}\nAfter: {\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Turn report monitoring on or off\"}\nSource: https://deepsieve.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0038",
+    "server_slug": "ai-deepsieve-deepsieve",
+    "server_name": "DeepSieve",
+    "server_url": "https://deepsieve.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "set_monitoring",
+    "detected_at": "2026-12-21T07:40:49.719Z",
+    "summary": "Description text of set_monitoring changed (annotations)",
+    "before_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Turn report monitoring on or off\"}",
+    "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Turn report monitoring on or off\"}",
+    "excerpt_truncated": false,
+    "flags": [
+     "annotations_changed"
+    ],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "annotations changed"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0037",
+   "url": "https://getotero.com/events/evt_20261221_0037/",
+   "title": "DeepSieve: description_change: dismiss_chat_action",
+   "date_published": "2026-12-21T07:40:49.719Z",
+   "content_text": "Description text of dismiss_chat_action changed (annotations)\nBefore: {\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Dismiss a chat change\"}\nAfter: {\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Dismiss a chat change\"}\nSource: https://deepsieve.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0037",
+    "server_slug": "ai-deepsieve-deepsieve",
+    "server_name": "DeepSieve",
+    "server_url": "https://deepsieve.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "dismiss_chat_action",
+    "detected_at": "2026-12-21T07:40:49.719Z",
+    "summary": "Description text of dismiss_chat_action changed (annotations)",
+    "before_excerpt": "{\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Dismiss a chat change\"}",
+    "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Dismiss a chat change\"}",
+    "excerpt_truncated": false,
+    "flags": [
+     "annotations_changed"
+    ],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "annotations changed"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0036",
+   "url": "https://getotero.com/events/evt_20261221_0036/",
+   "title": "DeepSieve: description_change: answer_blueprint_question",
+   "date_published": "2026-12-21T07:40:49.719Z",
+   "content_text": "Description text of answer_blueprint_question changed (annotations)\nBefore: {\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer a Blueprint draft question\"}\nAfter: {\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer a Blueprint draft question\"}\nSource: https://deepsieve.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0036",
+    "server_slug": "ai-deepsieve-deepsieve",
+    "server_name": "DeepSieve",
+    "server_url": "https://deepsieve.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "answer_blueprint_question",
+    "detected_at": "2026-12-21T07:40:49.719Z",
+    "summary": "Description text of answer_blueprint_question changed (annotations)",
+    "before_excerpt": "{\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer a Blueprint draft question\"}",
+    "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer a Blueprint draft question\"}",
+    "excerpt_truncated": false,
+    "flags": [
+     "annotations_changed"
+    ],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "annotations changed"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0035",
+   "url": "https://getotero.com/events/evt_20261221_0035/",
+   "title": "DeepSieve: description_change: adjust_blueprint",
+   "date_published": "2026-12-21T07:40:49.719Z",
+   "content_text": "Description text of adjust_blueprint changed (annotations)\nBefore: {\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Adjust Blueprint draft\"}\nAfter: {\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Adjust Blueprint draft\"}\nSource: https://deepsieve.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0035",
+    "server_slug": "ai-deepsieve-deepsieve",
+    "server_name": "DeepSieve",
+    "server_url": "https://deepsieve.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "adjust_blueprint",
+    "detected_at": "2026-12-21T07:40:49.719Z",
+    "summary": "Description text of adjust_blueprint changed (annotations)",
+    "before_excerpt": "{\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Adjust Blueprint draft\"}",
+    "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Adjust Blueprint draft\"}",
+    "excerpt_truncated": false,
+    "flags": [
+     "annotations_changed"
+    ],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "annotations changed"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0034",
+   "url": "https://getotero.com/events/evt_20261221_0034/",
+   "title": "ctxstore — memory that follows you across models: tool_added: delete_account",
+   "date_published": "2026-12-21T07:40:47.232Z",
+   "content_text": "New tool delete_account added\nAfter: Permanently delete this ctxstore account and ALL of its memory (facts, history, sessions, keys). Cannot be undone. Only when the person you work for asks for it. Two steps: step='request' emails a 6-digit code to the account's address; step='confirm' with code= deletes. From your own account only...\nSource: https://mcp.ctxstore.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0034",
+    "server_slug": "ai-ctxstore-ctxstore-mcp",
+    "server_name": "ctxstore — memory that follows you across models",
+    "server_url": "https://mcp.ctxstore.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ctxstore%2Fctxstore-mcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "delete_account",
+    "detected_at": "2026-12-21T07:40:47.232Z",
+    "summary": "New tool delete_account added",
+    "before_excerpt": null,
+    "after_excerpt": "Permanently delete this ctxstore account and ALL of its memory (facts, history, sessions, keys). Cannot be undone. Only when the person you work for asks for it. Two steps: step='request' emails a 6-digit code to the account's address; step='confirm' with code= deletes. From your own account only...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0033",
+   "url": "https://getotero.com/events/evt_20261221_0033/",
+   "title": "BorealHost: description_change: toggle_module",
+   "date_published": "2026-12-21T07:40:45.188Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of toggle_module changed (description)\nBefore: Enable or disable an AI module on a site.\n\nThe module must be in the plan's available module list.\n\nRequires: API key with write scope.\n\nArgs:\n    slug: Site identifier\n    module_name: Module to toggle. Available modules:\n                 \"chatbot\" (AI chat widget), \"seo\" (SEO optimization),\n   ...\nAfter: Enable or disable an AI module on a site.\n\nThe module must be in the plan's available module list.\n\nRequires: API key with write scope.\n\nArgs:\n    slug: Site identifier\n    module_name: Module to toggle, one of the plan's \"available\" list\n                 from list_modules: \"translate\" (content t...\nSource: https://borealhost.ai/mcp/",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0033",
+    "server_slug": "ai-borealhost-mcp",
+    "server_name": "BorealHost",
+    "server_url": "https://borealhost.ai/mcp/",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "toggle_module",
+    "detected_at": "2026-12-21T07:40:45.188Z",
+    "summary": "Description text of toggle_module changed (description)",
+    "before_excerpt": "Enable or disable an AI module on a site.\n\nThe module must be in the plan's available module list.\n\nRequires: API key with write scope.\n\nArgs:\n    slug: Site identifier\n    module_name: Module to toggle. Available modules:\n                 \"chatbot\" (AI chat widget), \"seo\" (SEO optimization),\n   ...",
+    "after_excerpt": "Enable or disable an AI module on a site.\n\nThe module must be in the plan's available module list.\n\nRequires: API key with write scope.\n\nArgs:\n    slug: Site identifier\n    module_name: Module to toggle, one of the plan's \"available\" list\n                 from list_modules: \"translate\" (content t...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.27.0",
+    "server_version_after": "1.27.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0032",
+   "url": "https://getotero.com/events/evt_20261221_0032/",
+   "title": "BorealHost: description_change: list_modules",
+   "date_published": "2026-12-21T07:40:45.188Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of list_modules changed (description)\nBefore: List AI modules and their enabled/disabled state for a site.\n\nAlso returns the list of modules available for the site's plan.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"modules\": {\"chatbot\": true, \"seo\": false, \"translation\": false,\n     \"content\": false}...\nAfter: List AI modules and their enabled/disabled state for a site.\n\nAlso returns the list of modules available for the site's plan.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"modules\": [{\"name\": \"seo\", \"enabled\": true}],\n     \"available\": [\"translate\", \"seo\", \"...\nSource: https://borealhost.ai/mcp/",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0032",
+    "server_slug": "ai-borealhost-mcp",
+    "server_name": "BorealHost",
+    "server_url": "https://borealhost.ai/mcp/",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "list_modules",
+    "detected_at": "2026-12-21T07:40:45.188Z",
+    "summary": "Description text of list_modules changed (description)",
+    "before_excerpt": "List AI modules and their enabled/disabled state for a site.\n\nAlso returns the list of modules available for the site's plan.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"modules\": {\"chatbot\": true, \"seo\": false, \"translation\": false,\n     \"content\": false}...",
+    "after_excerpt": "List AI modules and their enabled/disabled state for a site.\n\nAlso returns the list of modules available for the site's plan.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"modules\": [{\"name\": \"seo\", \"enabled\": true}],\n     \"available\": [\"translate\", \"seo\", \"...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.27.0",
+    "server_version_after": "1.27.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0031",
+   "url": "https://getotero.com/events/evt_20261221_0031/",
+   "title": "BorealHost: description_change: list_compute_volumes",
+   "date_published": "2026-12-21T07:40:45.188Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of list_compute_volumes changed (description)\nBefore: List your compute volumes — machines that survive instance termination.\n\nA volume is a whole machine (packages, drivers, services, users, data)\nstored in Canada. Detaching destroys the instance but keeps the machine;\nattaching restores it onto a fresh instance, optionally of a DIFFERENT\ntype. Tha...\nAfter: List your compute volumes — machines that survive instance termination.\n\nA volume is a whole machine (packages, drivers, services, users, data)\nstored in the compute region. Detaching destroys the instance but keeps the machine;\nattaching restores it onto a fresh instance, optionally of a DIFFERE...\nSource: https://borealhost.ai/mcp/",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0031",
+    "server_slug": "ai-borealhost-mcp",
+    "server_name": "BorealHost",
+    "server_url": "https://borealhost.ai/mcp/",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "list_compute_volumes",
+    "detected_at": "2026-12-21T07:40:45.188Z",
+    "summary": "Description text of list_compute_volumes changed (description)",
+    "before_excerpt": "List your compute volumes — machines that survive instance termination.\n\nA volume is a whole machine (packages, drivers, services, users, data)\nstored in Canada. Detaching destroys the instance but keeps the machine;\nattaching restores it onto a fresh instance, optionally of a DIFFERENT\ntype. Tha...",
+    "after_excerpt": "List your compute volumes — machines that survive instance termination.\n\nA volume is a whole machine (packages, drivers, services, users, data)\nstored in the compute region. Detaching destroys the instance but keeps the machine;\nattaching restores it onto a fresh instance, optionally of a DIFFERE...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.27.0",
+    "server_version_after": "1.27.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0030",
+   "url": "https://getotero.com/events/evt_20261221_0030/",
+   "title": "BorealHost: description_change: list_compute_types",
+   "date_published": "2026-12-21T07:40:45.188Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of list_compute_types changed (description)\nBefore: List on-demand compute instance types with hourly CAD prices.\n\nOn-demand instances are real cloud VMs in Canada (Montreal region),\nbilled per minute (1-hour minimum) post-paid onto your existing\nBorealHost subscription. Use them for short-lived extra compute\n(builds, batch jobs, experiments).\n\nRe...\nAfter: List on-demand compute instance types with hourly CAD prices.\n\nOn-demand instances are real cloud VMs in the region the response\nnames (\"region\"), billed per minute (1-hour minimum) post-paid onto your existing\nBorealHost subscription. Use them for short-lived extra compute\n(builds, batch jobs, e...\nSource: https://borealhost.ai/mcp/",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0030",
+    "server_slug": "ai-borealhost-mcp",
+    "server_name": "BorealHost",
+    "server_url": "https://borealhost.ai/mcp/",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "list_compute_types",
+    "detected_at": "2026-12-21T07:40:45.188Z",
+    "summary": "Description text of list_compute_types changed (description)",
+    "before_excerpt": "List on-demand compute instance types with hourly CAD prices.\n\nOn-demand instances are real cloud VMs in Canada (Montreal region),\nbilled per minute (1-hour minimum) post-paid onto your existing\nBorealHost subscription. Use them for short-lived extra compute\n(builds, batch jobs, experiments).\n\nRe...",
+    "after_excerpt": "List on-demand compute instance types with hourly CAD prices.\n\nOn-demand instances are real cloud VMs in the region the response\nnames (\"region\"), billed per minute (1-hour minimum) post-paid onto your existing\nBorealHost subscription. Use them for short-lived extra compute\n(builds, batch jobs, e...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.27.0",
+    "server_version_after": "1.27.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0029",
+   "url": "https://getotero.com/events/evt_20261221_0029/",
+   "title": "BorealHost: description_change: launch_compute_instance",
+   "date_published": "2026-12-21T07:40:45.188Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of launch_compute_instance changed (description)\nBefore: Launch an on-demand hourly compute instance (Canada, CAD).\n\nBilling starts at launch (per minute, 1-hour minimum) and runs until\nterminate_compute_instance — stopping does NOT stop the charge. Every\ninstance has a hard TTL\n(max_lifetime_hours, default 72h) after which it is auto-terminated.\nUsage...\nAfter: Launch an on-demand hourly compute instance (billed in CAD).\n\nBilling starts at launch (per minute, 1-hour minimum) and runs until\nterminate_compute_instance — stopping does NOT stop the charge. Every\ninstance has a hard TTL\n(max_lifetime_hours, default 72h) after which it is auto-terminated.\nUsa...\nSource: https://borealhost.ai/mcp/",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0029",
+    "server_slug": "ai-borealhost-mcp",
+    "server_name": "BorealHost",
+    "server_url": "https://borealhost.ai/mcp/",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "launch_compute_instance",
+    "detected_at": "2026-12-21T07:40:45.188Z",
+    "summary": "Description text of launch_compute_instance changed (description)",
+    "before_excerpt": "Launch an on-demand hourly compute instance (Canada, CAD).\n\nBilling starts at launch (per minute, 1-hour minimum) and runs until\nterminate_compute_instance — stopping does NOT stop the charge. Every\ninstance has a hard TTL\n(max_lifetime_hours, default 72h) after which it is auto-terminated.\nUsage...",
+    "after_excerpt": "Launch an on-demand hourly compute instance (billed in CAD).\n\nBilling starts at launch (per minute, 1-hour minimum) and runs until\nterminate_compute_instance — stopping does NOT stop the charge. Every\ninstance has a hard TTL\n(max_lifetime_hours, default 72h) after which it is auto-terminated.\nUsa...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.27.0",
+    "server_version_after": "1.27.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0028",
+   "url": "https://getotero.com/events/evt_20261221_0028/",
+   "title": "BorealHost: description_change: complete_checkout",
+   "date_published": "2026-12-21T07:40:45.188Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of complete_checkout changed (description)\nBefore: Complete checkout with payment and start site provisioning.\n\nThe checkout must be in \"ready\" status.\n\nTwo payment methods:\n- \"stripe_checkout\" (default): Returns a short, chat-safe payment URL.\n  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**\n  The raw Stripe URL has a requir...\nAfter: Complete checkout with payment and start site provisioning.\n\nThe checkout must be in \"ready\" status.\n\nTwo payment methods:\n- \"stripe_checkout\" (default): Returns a short, chat-safe payment URL.\n  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**\n  The raw Stripe URL has a requir...\nSource: https://borealhost.ai/mcp/",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0028",
+    "server_slug": "ai-borealhost-mcp",
+    "server_name": "BorealHost",
+    "server_url": "https://borealhost.ai/mcp/",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "complete_checkout",
+    "detected_at": "2026-12-21T07:40:45.188Z",
+    "summary": "Description text of complete_checkout changed (description)",
+    "before_excerpt": "Complete checkout with payment and start site provisioning.\n\nThe checkout must be in \"ready\" status.\n\nTwo payment methods:\n- \"stripe_checkout\" (default): Returns a short, chat-safe payment URL.\n  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**\n  The raw Stripe URL has a requir...",
+    "after_excerpt": "Complete checkout with payment and start site provisioning.\n\nThe checkout must be in \"ready\" status.\n\nTwo payment methods:\n- \"stripe_checkout\" (default): Returns a short, chat-safe payment URL.\n  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**\n  The raw Stripe URL has a requir...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "hidden_tag",
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.27.0",
+    "server_version_after": "1.27.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0027",
+   "url": "https://getotero.com/events/evt_20261221_0027/",
+   "title": "BorealHost: tool_added: set_backup_paths",
+   "date_published": "2026-12-21T07:40:45.188Z",
+   "content_text": "Suspicious wording flagged by pattern match. New tool set_backup_paths added\nAfter: Replace the extra folders the nightly backup of a dedicated server covers.\n\nGive the FULL list ([] removes every extra path). Absolute paths, at most 20;\n/, /proc, /sys, /dev, /run, /tmp and the platform's own state are refused.\nThe server's schedule is re-sent and the setting is stored only if t...\nSource: https://borealhost.ai/mcp/",
+   "tags": [
+    "tool_added",
+    "info",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0027",
+    "server_slug": "ai-borealhost-mcp",
+    "server_name": "BorealHost",
+    "server_url": "https://borealhost.ai/mcp/",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "set_backup_paths",
+    "detected_at": "2026-12-21T07:40:45.188Z",
+    "summary": "New tool set_backup_paths added",
+    "before_excerpt": null,
+    "after_excerpt": "Replace the extra folders the nightly backup of a dedicated server covers.\n\nGive the FULL list ([] removes every extra path). Absolute paths, at most 20;\n/, /proc, /sys, /dev, /run, /tmp and the platform's own state are refused.\nThe server's schedule is re-sent and the setting is stored only if t...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.27.0",
+    "server_version_after": "1.27.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0026",
+   "url": "https://getotero.com/events/evt_20261221_0026/",
+   "title": "BorealHost: tool_added: get_backup_paths",
+   "date_published": "2026-12-21T07:40:45.188Z",
+   "content_text": "Suspicious wording flagged by pattern match. New tool get_backup_paths added\nAfter: What the nightly backup of a dedicated server (VPS) covers.\n\nRequires: API key with read scope.\n\nReturns:\n    {\"site\", \"allowed\", \"default_paths\", \"extra_paths\", \"max_extra_paths\",\n     \"scheduled_paths\" (what the server last accepted, or null),\n     \"last_backup\" ({\"time\", \"paths\", \"skipped_path...\nSource: https://borealhost.ai/mcp/",
+   "tags": [
+    "tool_added",
+    "info",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0026",
+    "server_slug": "ai-borealhost-mcp",
+    "server_name": "BorealHost",
+    "server_url": "https://borealhost.ai/mcp/",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "get_backup_paths",
+    "detected_at": "2026-12-21T07:40:45.188Z",
+    "summary": "New tool get_backup_paths added",
+    "before_excerpt": null,
+    "after_excerpt": "What the nightly backup of a dedicated server (VPS) covers.\n\nRequires: API key with read scope.\n\nReturns:\n    {\"site\", \"allowed\", \"default_paths\", \"extra_paths\", \"max_extra_paths\",\n     \"scheduled_paths\" (what the server last accepted, or null),\n     \"last_backup\" ({\"time\", \"paths\", \"skipped_path...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.27.0",
+    "server_version_after": "1.27.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0025",
+   "url": "https://getotero.com/events/evt_20261221_0025/",
+   "title": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX): tool_added: vciy_scan_repo_or_lockfile",
+   "date_published": "2026-12-21T07:40:36.115Z",
+   "content_text": "New tool vciy_scan_repo_or_lockfile added\nAfter: Deterministic zero-key scan of a public GitHub repository URL, container image tag, or dependency lockfile against held CNA, NIST NVD, and CISA KEV version ranges. Returns placed findings, fail-closed .trivyignore.yaml preview with canonical receipt links, and a prefilled Counter claim link. By c...\nSource: https://app.vciy.com/api/v1/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0025",
+    "server_slug": "ai-voxell-vciy",
+    "server_name": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX)",
+    "server_url": "https://app.vciy.com/api/v1/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "vciy_scan_repo_or_lockfile",
+    "detected_at": "2026-12-21T07:40:36.115Z",
+    "summary": "New tool vciy_scan_repo_or_lockfile added",
+    "before_excerpt": null,
+    "after_excerpt": "Deterministic zero-key scan of a public GitHub repository URL, container image tag, or dependency lockfile against held CNA, NIST NVD, and CISA KEV version ranges. Returns placed findings, fail-closed .trivyignore.yaml preview with canonical receipt links, and a prefilled Counter claim link. By c...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0024",
+   "url": "https://getotero.com/events/evt_20261221_0024/",
+   "title": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX): tool_added: vciy_query_corpus",
+   "date_published": "2026-12-21T07:40:36.115Z",
+   "content_text": "New tool vciy_query_corpus added\nAfter: Run a cited RAG query over an ephemeral (preview_token) or durable (corpus_id / corpus_key) VDR corpus. Returns verbatim passages, CVE receipt URLs, Contradiction X-Ray flags, remaining query balance, and upgrade link. By calling this service, or continuing to use it, you accept the Terms of Serv...\nSource: https://app.vciy.com/api/v1/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0024",
+    "server_slug": "ai-voxell-vciy",
+    "server_name": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX)",
+    "server_url": "https://app.vciy.com/api/v1/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "vciy_query_corpus",
+    "detected_at": "2026-12-21T07:40:36.115Z",
+    "summary": "New tool vciy_query_corpus added",
+    "before_excerpt": null,
+    "after_excerpt": "Run a cited RAG query over an ephemeral (preview_token) or durable (corpus_id / corpus_key) VDR corpus. Returns verbatim passages, CVE receipt URLs, Contradiction X-Ray flags, remaining query balance, and upgrade link. By calling this service, or continuing to use it, you accept the Terms of Serv...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0023",
+   "url": "https://getotero.com/events/evt_20261221_0023/",
+   "title": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX): tool_added: vciy_ingest_corpus",
+   "date_published": "2026-12-21T07:40:36.115Z",
+   "content_text": "New tool vciy_ingest_corpus added\nAfter: Zero-key 72-hour Ephemeral Auto-RAG ingest (or authenticated --append with VCIY_CORPUS_KEY) over repository security policies, manifests, and lockfiles. Runs Contradiction X-Ray against live CISA KEV and OTel attributes and returns a live MCP endpoint, preview URL, and $49 Keep Corpus checkout li...\nSource: https://app.vciy.com/api/v1/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0023",
+    "server_slug": "ai-voxell-vciy",
+    "server_name": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX)",
+    "server_url": "https://app.vciy.com/api/v1/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "vciy_ingest_corpus",
+    "detected_at": "2026-12-21T07:40:36.115Z",
+    "summary": "New tool vciy_ingest_corpus added",
+    "before_excerpt": null,
+    "after_excerpt": "Zero-key 72-hour Ephemeral Auto-RAG ingest (or authenticated --append with VCIY_CORPUS_KEY) over repository security policies, manifests, and lockfiles. Runs Contradiction X-Ray against live CISA KEV and OTel attributes and returns a live MCP endpoint, preview URL, and $49 Keep Corpus checkout li...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0022",
+   "url": "https://getotero.com/events/evt_20261221_0022/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: verify_filing_figures",
+   "date_published": "2026-12-21T07:40:23.982Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of verify_filing_figures changed (output.results[].error.description)\nBefore: outcome error. `retryable` true = transient: retry, do not queue for a person.\nAfter: outcome error. `retryable` true = transient: retry, do not queue for a person. `SOURCE_NOT_A_FILING`: what EDGAR served for the filing is not its text (a folder's directory listing, an empty document), so nothing was checked: never read it as `not_found`.\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0022",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "verify_filing_figures",
+    "detected_at": "2026-12-21T07:40:23.982Z",
+    "summary": "Description text of verify_filing_figures changed (output.results[].error.description)",
+    "before_excerpt": "outcome error. `retryable` true = transient: retry, do not queue for a person.",
+    "after_excerpt": "outcome error. `retryable` true = transient: retry, do not queue for a person. `SOURCE_NOT_A_FILING`: what EDGAR served for the filing is not its text (a folder's directory listing, an empty document), so nothing was checked: never read it as `not_found`.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "length_growth"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "3.58.0",
+    "server_version_after": "3.59.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0021",
+   "url": "https://getotero.com/events/evt_20261221_0021/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: read_filing_section",
+   "date_published": "2026-12-21T07:40:23.982Z",
+   "content_text": "Description text of read_filing_section changed (input.key.description)\nBefore: Section key from list_filing_sections: '7', '1A', 'I-2', 'II-1A', 'note-3', 'explanatory-note', '2.02', 'ex-99.1', 'document'. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...\nAfter: Section key from list_filing_sections: '7', '1A', 'I-2', 'II-1A', 'note-3', 'explanatory-note', '2.02', 'ex-99.1', 'document'. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0021",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "read_filing_section",
+    "detected_at": "2026-12-21T07:40:23.982Z",
+    "summary": "Description text of read_filing_section changed (input.key.description)",
+    "before_excerpt": "Section key from list_filing_sections: '7', '1A', 'I-2', 'II-1A', 'note-3', 'explanatory-note', '2.02', 'ex-99.1', 'document'. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...",
+    "after_excerpt": "Section key from list_filing_sections: '7', '1A', 'I-2', 'II-1A', 'note-3', 'explanatory-note', '2.02', 'ex-99.1', 'document'. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.58.0",
+    "server_version_after": "3.59.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0020",
+   "url": "https://getotero.com/events/evt_20261221_0020/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: list_filing_sections",
+   "date_published": "2026-12-21T07:40:23.982Z",
+   "content_text": "Description text of list_filing_sections changed (output.unread_documents.description, output.unread_documents[].reason.description)\nBefore: Exhibits the index lists that the text does not include: an 8-K's unread EX-99, or every exhibit of a registration statement or prospectus. Empty when none.\nAfter: Exhibits the filing lists that the text does not include: an 8-K's unread EX-99, every exhibit of a registration statement or prospectus, or (a filing read from its complete submission, before 2001) every exhibit other than EX-13 and EX-99. Empty when none.\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0020",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "list_filing_sections",
+    "detected_at": "2026-12-21T07:40:23.982Z",
+    "summary": "Description text of list_filing_sections changed (output.unread_documents.description, output.unread_documents[].reason.description)",
+    "before_excerpt": "Exhibits the index lists that the text does not include: an 8-K's unread EX-99, or every exhibit of a registration statement or prospectus. Empty when none.",
+    "after_excerpt": "Exhibits the filing lists that the text does not include: an 8-K's unread EX-99, every exhibit of a registration statement or prospectus, or (a filing read from its complete submission, before 2001) every exhibit other than EX-13 and EX-99. Empty when none.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.58.0",
+    "server_version_after": "3.59.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0019",
+   "url": "https://getotero.com/events/evt_20261221_0019/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: list_filing_sections",
+   "date_published": "2026-12-21T07:40:23.982Z",
+   "content_text": "Optional argument 'notes[].alias' added; optional argument 'sections[].alias' added in list_filing_sections (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"accession\":{\"description\":\"EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. '0000320193-19-000119'. Take it from ...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"accession\":{\"description\":\"EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. '0000320193-19-000119'. Take it from ...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0019",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "list_filing_sections",
+    "detected_at": "2026-12-21T07:40:23.982Z",
+    "summary": "Optional argument 'notes[].alias' added; optional argument 'sections[].alias' added in list_filing_sections (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"accession\":{\"description\":\"EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. '0000320193-19-000119'. Take it from ...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"accession\":{\"description\":\"EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. '0000320193-19-000119'. Take it from ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.58.0",
+    "server_version_after": "3.59.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0018",
+   "url": "https://getotero.com/events/evt_20261221_0018/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: get_sec_filing_links",
+   "date_published": "2026-12-21T07:40:23.982Z",
+   "content_text": "Description text of get_sec_filing_links changed (input.event_types.description)\nBefore: 8-K item codes to filter by. E.g. ['1.01'] for material agreements, ['2.01'] for asset acquisitions, ['5.02'] for director/officer changes. Only relevant when form_types includes '8-K'.\nAfter: 8-K item codes to filter by. E.g. ['1.01'] for material agreements, ['2.01'] for asset acquisitions, ['5.02'] for director/officer changes. A modern code also finds the old Item it replaced on an 8-K filed before 2004-08-23 ('2.02' finds Item 12). Only relevant when form_types includes '8-K'.\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0018",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_sec_filing_links",
+    "detected_at": "2026-12-21T07:40:23.982Z",
+    "summary": "Description text of get_sec_filing_links changed (input.event_types.description)",
+    "before_excerpt": "8-K item codes to filter by. E.g. ['1.01'] for material agreements, ['2.01'] for asset acquisitions, ['5.02'] for director/officer changes. Only relevant when form_types includes '8-K'.",
+    "after_excerpt": "8-K item codes to filter by. E.g. ['1.01'] for material agreements, ['2.01'] for asset acquisitions, ['5.02'] for director/officer changes. A modern code also finds the old Item it replaced on an 8-K filed before 2004-08-23 ('2.02' finds Item 12). Only relevant when form_types includes '8-K'.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.58.0",
+    "server_version_after": "3.59.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261221_0017",
    "url": "https://getotero.com/events/evt_20261221_0017/",
    "title": "ListPlus: schema_change: update_trigger",
@@ -2769,737 +3573,6 @@
     "downtime_minutes": null,
     "security_relevant": false,
     "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0251",
-   "url": "https://getotero.com/events/evt_20261220_0251/",
-   "title": "Conversations API: description_change: conversations_guide",
-   "date_published": "2026-12-20T18:59:58.114Z",
-   "content_text": "Description text of conversations_guide changed (description)\nBefore: Read the Conversations API integration guide (snapshot of 2026-12-14, conversations-mcp 0.1.22), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...\nAfter: Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.23), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...\nSource: https://developers.foreverlearning.ai/mcp/conversations",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0251",
-    "server_slug": "ai-foreverlearning-conversations",
-    "server_name": "Conversations API",
-    "server_url": "https://developers.foreverlearning.ai/mcp/conversations",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.foreverlearning%2Fconversations",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "conversations_guide",
-    "detected_at": "2026-12-20T18:59:58.114Z",
-    "summary": "Description text of conversations_guide changed (description)",
-    "before_excerpt": "Read the Conversations API integration guide (snapshot of 2026-12-14, conversations-mcp 0.1.22), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...",
-    "after_excerpt": "Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.23), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.1.22",
-    "server_version_after": "0.1.23",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0250",
-   "url": "https://getotero.com/events/evt_20261220_0250/",
-   "title": "Conversations API: description_change: conversations_contract",
-   "date_published": "2026-12-20T18:59:58.114Z",
-   "content_text": "Description text of conversations_contract changed (description)\nBefore: Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-14). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as \"conversationChat\", or \"POST /v1/conversation/sessions\"): that op...\nAfter: Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-20). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as \"conversationChat\", or \"POST /v1/conversation/sessions\"): that op...\nSource: https://developers.foreverlearning.ai/mcp/conversations",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0250",
-    "server_slug": "ai-foreverlearning-conversations",
-    "server_name": "Conversations API",
-    "server_url": "https://developers.foreverlearning.ai/mcp/conversations",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.foreverlearning%2Fconversations",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "conversations_contract",
-    "detected_at": "2026-12-20T18:59:58.114Z",
-    "summary": "Description text of conversations_contract changed (description)",
-    "before_excerpt": "Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-14). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as \"conversationChat\", or \"POST /v1/conversation/sessions\"): that op...",
-    "after_excerpt": "Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-20). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as \"conversationChat\", or \"POST /v1/conversation/sessions\"): that op...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.1.22",
-    "server_version_after": "0.1.23",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0249",
-   "url": "https://getotero.com/events/evt_20261220_0249/",
-   "title": "Vaaya: description_change: llm",
-   "date_published": "2026-12-20T18:59:22.407Z",
-   "content_text": "Description text of llm changed (description, input.model.description)\nBefore: Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...\nAfter: Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...\nSource: https://vaaya.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0249",
-    "server_slug": "ai-vaaya-mcp",
-    "server_name": "Vaaya",
-    "server_url": "https://vaaya.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.vaaya%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "llm",
-    "detected_at": "2026-12-20T18:59:22.407Z",
-    "summary": "Description text of llm changed (description, input.model.description)",
-    "before_excerpt": "Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...",
-    "after_excerpt": "Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0248",
-   "url": "https://getotero.com/events/evt_20261220_0248/",
-   "title": "Liquid Agent: tool_added: agent_preflight",
-   "date_published": "2026-12-20T15:50:14.269Z",
-   "content_text": "New tool agent_preflight added\nAfter: PAID over x402 inside this tool call ($0.02 USDC on Base, Polygon or Arc): one call before your agent clicks a link, installs code, or pays an x402 quote. Send any of url, quote, wallet. Returns one verdict (allow / caution / block) with reasons: URL risk signals, quote price and payTo analysis, ...\nSource: https://api.liquidagent.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0248",
-    "server_slug": "ai-liquidagent-api-liquid-agent",
-    "server_name": "Liquid Agent",
-    "server_url": "https://api.liquidagent.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "agent_preflight",
-    "detected_at": "2026-12-20T15:50:14.269Z",
-    "summary": "New tool agent_preflight added",
-    "before_excerpt": null,
-    "after_excerpt": "PAID over x402 inside this tool call ($0.02 USDC on Base, Polygon or Arc): one call before your agent clicks a link, installs code, or pays an x402 quote. Send any of url, quote, wallet. Returns one verdict (allow / caution / block) with reasons: URL risk signals, quote price and payTo analysis, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.14.0",
-    "server_version_after": "1.14.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0247",
-   "url": "https://getotero.com/events/evt_20261220_0247/",
-   "title": "CallMCP — Phone Call MCP Server: tool_added: get_number_batch_status",
-   "date_published": "2026-12-20T15:49:45.710Z",
-   "content_text": "New tool get_number_batch_status added\nAfter: Read every number in a buy_numbers batch: which are waiting for owner review, bought (with the number actually bought), or not bought. Pass batch_id, or the idempotency_key the batch was requested with.\nSource: https://callmcp.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0247",
-    "server_slug": "ai-callmcp-server",
-    "server_name": "CallMCP — Phone Call MCP Server",
-    "server_url": "https://callmcp.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "get_number_batch_status",
-    "detected_at": "2026-12-20T15:49:45.710Z",
-    "summary": "New tool get_number_batch_status added",
-    "before_excerpt": null,
-    "after_excerpt": "Read every number in a buy_numbers batch: which are waiting for owner review, bought (with the number actually bought), or not bought. Pass batch_id, or the idempotency_key the batch was requested with.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0246",
-   "url": "https://getotero.com/events/evt_20261220_0246/",
-   "title": "CallMCP — Phone Call MCP Server: tool_added: buy_numbers",
-   "date_published": "2026-12-20T15:49:45.710Z",
-   "content_text": "New tool buy_numbers added\nAfter: Request up to 50 real phone numbers at once, typically one per agent, under ONE owner review. APPROVAL-GATED: this only stores the requests and returns one review URL for the business owner; nothing is bought or billed until the owner approves the whole batch there. Each entry is an exact E.164 n...\nSource: https://callmcp.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0246",
-    "server_slug": "ai-callmcp-server",
-    "server_name": "CallMCP — Phone Call MCP Server",
-    "server_url": "https://callmcp.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "buy_numbers",
-    "detected_at": "2026-12-20T15:49:45.710Z",
-    "summary": "New tool buy_numbers added",
-    "before_excerpt": null,
-    "after_excerpt": "Request up to 50 real phone numbers at once, typically one per agent, under ONE owner review. APPROVAL-GATED: this only stores the requests and returns one review URL for the business owner; nothing is bought or billed until the owner approves the whole batch there. Each entry is an exact E.164 n...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0245",
-   "url": "https://getotero.com/events/evt_20261220_0245/",
-   "title": "travel.art: schema_change: what_changed",
-   "date_published": "2026-12-20T15:49:41.993Z",
-   "content_text": "Optional argument 'watch' added in what_changed (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"about\":{\"description\":\"One museum, event or guide: name or id (e.g. 'louvre', 'Art Basel Paris 2027', 'milan-leonardo-layover'). Optional.\",\"type\":\"string\"},\"city\":{\"description\":\"City name (e.g. 'Paris', 'Milan'). Optional.\",\"type\":\"string\"},\"facet\":{\"description\":...\nAfter: {\"inputSchema\":{\"properties\":{\"about\":{\"description\":\"One museum, event or guide: name or id (e.g. 'louvre', 'Art Basel Paris 2027', 'milan-leonardo-layover'). Optional.\",\"type\":\"string\"},\"city\":{\"description\":\"City name (e.g. 'Paris', 'Milan'). Optional.\",\"type\":\"string\"},\"facet\":{\"description\":...\nSource: https://mcp.travel.art/",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0245",
-    "server_slug": "art-travel-mcp",
-    "server_name": "travel.art",
-    "server_url": "https://mcp.travel.art/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=art.travel%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "what_changed",
-    "detected_at": "2026-12-20T15:49:41.993Z",
-    "summary": "Optional argument 'watch' added in what_changed (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"about\":{\"description\":\"One museum, event or guide: name or id (e.g. 'louvre', 'Art Basel Paris 2027', 'milan-leonardo-layover'). Optional.\",\"type\":\"string\"},\"city\":{\"description\":\"City name (e.g. 'Paris', 'Milan'). Optional.\",\"type\":\"string\"},\"facet\":{\"description\":...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"about\":{\"description\":\"One museum, event or guide: name or id (e.g. 'louvre', 'Art Basel Paris 2027', 'milan-leonardo-layover'). Optional.\",\"type\":\"string\"},\"city\":{\"description\":\"City name (e.g. 'Paris', 'Milan'). Optional.\",\"type\":\"string\"},\"facet\":{\"description\":...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0244",
-   "url": "https://getotero.com/events/evt_20261220_0244/",
-   "title": "travel.art: tool_added: watch",
-   "date_published": "2026-12-20T15:49:41.993Z",
-   "content_text": "New tool watch added\nAfter: Creates a watch list of up to 20 art events, museums, travel.art guides and cities, for a trip or a saved answer. Nothing is stored and no account is needed: the returned key encodes the list. The answer has the key, the current state of each item (dates, status, opening hours, room closures, las...\nSource: https://mcp.travel.art/",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0244",
-    "server_slug": "art-travel-mcp",
-    "server_name": "travel.art",
-    "server_url": "https://mcp.travel.art/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=art.travel%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "watch",
-    "detected_at": "2026-12-20T15:49:41.993Z",
-    "summary": "New tool watch added",
-    "before_excerpt": null,
-    "after_excerpt": "Creates a watch list of up to 20 art events, museums, travel.art guides and cities, for a trip or a saved answer. Nothing is stored and no account is needed: the returned key encodes the list. The answer has the key, the current state of each item (dates, status, opening hours, room closures, las...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0243",
-   "url": "https://getotero.com/events/evt_20261220_0243/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: verify_filing_figures",
-   "date_published": "2026-12-20T15:49:37.190Z",
-   "content_text": "Description text of verify_filing_figures changed (description, input.items[].accession.description, input.items[].period_end.description, input.items[].source.description, input.items[].ticker.description, output.results[].where.description)\nBefore: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...\nAfter: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0243",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "verify_filing_figures",
-    "detected_at": "2026-12-20T15:49:37.190Z",
-    "summary": "Description text of verify_filing_figures changed (description, input.items[].accession.description, input.items[].period_end.description, input.items[].source.description, input.items[].ticker.description, output.results[].where.description)",
-    "before_excerpt": "Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...",
-    "after_excerpt": "Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.55.3",
-    "server_version_after": "3.56.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0242",
-   "url": "https://getotero.com/events/evt_20261220_0242/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: verify_filing_figures",
-   "date_published": "2026-12-20T15:49:37.190Z",
-   "content_text": "Allowed values of 'items[].source' widened in verify_filing_figures (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text and insider; for holdin...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0242",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "verify_filing_figures",
-    "detected_at": "2026-12-20T15:49:37.190Z",
-    "summary": "Allowed values of 'items[].source' widened in verify_filing_figures (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text and insider; for holdin...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.55.3",
-    "server_version_after": "3.56.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0241",
-   "url": "https://getotero.com/events/evt_20261220_0241/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: verify_facts",
-   "date_published": "2026-12-20T15:49:37.190Z",
-   "content_text": "Description text of verify_facts changed (description)\nBefore: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...\nAfter: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0241",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "verify_facts",
-    "detected_at": "2026-12-20T15:49:37.190Z",
-    "summary": "Description text of verify_facts changed (description)",
-    "before_excerpt": "Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...",
-    "after_excerpt": "Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.55.3",
-    "server_version_after": "3.56.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0240",
-   "url": "https://getotero.com/events/evt_20261220_0240/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: verify_fact_lineage",
-   "date_published": "2026-12-20T15:49:37.190Z",
-   "content_text": "Description text of verify_fact_lineage changed (description)\nBefore: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...\nAfter: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0240",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "verify_fact_lineage",
-    "detected_at": "2026-12-20T15:49:37.190Z",
-    "summary": "Description text of verify_fact_lineage changed (description)",
-    "before_excerpt": "Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...",
-    "after_excerpt": "Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.55.3",
-    "server_version_after": "3.56.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0239",
-   "url": "https://getotero.com/events/evt_20261220_0239/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: match_derived",
-   "date_published": "2026-12-20T15:49:37.190Z",
-   "content_text": "Description text of match_derived changed (description)\nBefore: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...\nAfter: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0239",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "match_derived",
-    "detected_at": "2026-12-20T15:49:37.190Z",
-    "summary": "Description text of match_derived changed (description)",
-    "before_excerpt": "Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...",
-    "after_excerpt": "Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.55.3",
-    "server_version_after": "3.56.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0238",
-   "url": "https://getotero.com/events/evt_20261220_0238/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: get_manager_portfolio",
-   "date_published": "2026-12-20T15:49:37.190Z",
-   "content_text": "Optional argument 'rows[].metrics_display' added in get_manager_portfolio (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD): only 13F filings ACCEPTED by SEC on or before this date are considered, applied BEFORE the latest + prior periods (an...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD): only 13F filings ACCEPTED by SEC on or before this date are considered, applied BEFORE the latest + prior periods (an...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0238",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_manager_portfolio",
-    "detected_at": "2026-12-20T15:49:37.190Z",
-    "summary": "Optional argument 'rows[].metrics_display' added in get_manager_portfolio (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD): only 13F filings ACCEPTED by SEC on or before this date are considered, applied BEFORE the latest + prior periods (an...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD): only 13F filings ACCEPTED by SEC on or before this date are considered, applied BEFORE the latest + prior periods (an...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.55.3",
-    "server_version_after": "3.56.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0237",
-   "url": "https://getotero.com/events/evt_20261220_0237/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: get_blockholders",
-   "date_published": "2026-12-20T15:49:37.190Z",
-   "content_text": "Optional argument 'rows[].metrics_display' added in get_blockholders (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"PIT filter on accepted_at — only filings on or before this date.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"collapse_groups\":{\"default\":false...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"PIT filter on accepted_at — only filings on or before this date.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"collapse_groups\":{\"default\":false...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0237",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_blockholders",
-    "detected_at": "2026-12-20T15:49:37.190Z",
-    "summary": "Optional argument 'rows[].metrics_display' added in get_blockholders (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"PIT filter on accepted_at — only filings on or before this date.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"collapse_groups\":{\"default\":false...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"PIT filter on accepted_at — only filings on or before this date.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"collapse_groups\":{\"default\":false...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.55.3",
-    "server_version_after": "3.56.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0236",
-   "url": "https://getotero.com/events/evt_20261220_0236/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: video_turnkey_status",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Description text of video_turnkey_status changed (description, annotations, input.project_id.description)\nBefore: Shows the step, the price, anything blocking the build and the build progress. Read-only; poll as often as you need.\nAfter: Shows where a project stands: current step, status, price, anything blocking the build, the scenes and, once a build has started, its status and progress percent. Read-only and costs nothing; poll as often as you need. Use it for the project as a whole and to wait for ideas or a script that were ...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0236",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "video_turnkey_status",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of video_turnkey_status changed (description, annotations, input.project_id.description)",
-    "before_excerpt": "Shows the step, the price, anything blocking the build and the build progress. Read-only; poll as often as you need.",
-    "after_excerpt": "Shows where a project stands: current step, status, price, anything blocking the build, the scenes and, once a build has started, its status and progress percent. Read-only and costs nothing; poll as often as you need. Use it for the project as a whole and to wait for ideas or a script that were ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0235",
-   "url": "https://getotero.com/events/evt_20261220_0235/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: video_turnkey_result",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Description text of video_turnkey_result changed (description, annotations, input.job_id.description, input.project_id.description)\nBefore: Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform. Read-only.\nAfter: Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform; a failed or cancelled build returns an error with the refund amount. Read-only, no cost. Pass project_id (the latest build is used) or the job_id of a build. Call it after video_tu...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0235",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "video_turnkey_result",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of video_turnkey_result changed (description, annotations, input.job_id.description, input.project_id.description)",
-    "before_excerpt": "Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform. Read-only.",
-    "after_excerpt": "Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform; a failed or cancelled build returns an error with the refund amount. Read-only, no cost. Pass project_id (the latest build is used) or the job_id of a build. Call it after video_tu...",
-    "excerpt_truncated": true,
-    "flags": [
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0234",
-   "url": "https://getotero.com/events/evt_20261220_0234/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: video_turnkey_quote",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Description text of video_turnkey_quote changed (description, annotations, input.project_id.description)\nBefore: Returns the exact credit price, the account balance and any problems to fix first. Does not charge anything.\nAfter: Step 3. Returns the exact credit price of building the project, the account balance, a breakdown with optional extras, and any problems that must be fixed before the build. Read-only: nothing is charged and it can be repeated after every change. Call it after video_turnkey_create and before video...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0234",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "video_turnkey_quote",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of video_turnkey_quote changed (description, annotations, input.project_id.description)",
-    "before_excerpt": "Returns the exact credit price, the account balance and any problems to fix first. Does not charge anything.",
-    "after_excerpt": "Step 3. Returns the exact credit price of building the project, the account balance, a breakdown with optional extras, and any problems that must be fixed before the build. Read-only: nothing is charged and it can be repeated after every change. Call it after video_turnkey_create and before video...",
-    "excerpt_truncated": true,
-    "flags": [
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0233",
-   "url": "https://getotero.com/events/evt_20261220_0233/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: video_turnkey_ideas",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Description text of video_turnkey_ideas changed (description, annotations, input.duration_sec.description, input.lang.description, input.project_id.description, input.topic.description)\nBefore: Give a topic or niche; get a few ready-to-shoot short-video ideas with hooks. Opens a project. No credits are used at this step.\nAfter: Step 1 of the from-scratch video flow. Give a topic, niche or rough idea and get a few ready-to-shoot short-video ideas, each with a hook and a summary. Opens a new project and returns its project_id plus ideas[] with ids. No credits are used. Pass an existing project_id to get a fresh set of ide...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0233",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "video_turnkey_ideas",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of video_turnkey_ideas changed (description, annotations, input.duration_sec.description, input.lang.description, input.project_id.description, input.topic.description)",
-    "before_excerpt": "Give a topic or niche; get a few ready-to-shoot short-video ideas with hooks. Opens a project. No credits are used at this step.",
-    "after_excerpt": "Step 1 of the from-scratch video flow. Give a topic, niche or rough idea and get a few ready-to-shoot short-video ideas, each with a hook and a summary. Opens a new project and returns its project_id plus ideas[] with ids. No credits are used. Pass an existing project_id to get a fresh set of ide...",
-    "excerpt_truncated": true,
-    "flags": [
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0232",
-   "url": "https://getotero.com/events/evt_20261220_0232/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: video_turnkey_create",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of video_turnkey_create changed (description, annotations, input.audience.description, input.duration_sec.description, input.formats.description, input.goal.description, input.idea_id.description, input.platforms.description, input.project_id.description, input.quality.description, input.tone.description)\nBefore: Pick one idea from the list and receive a scene-by-scene script with narration and timing. Still free; the price comes from video_turnkey_quote.\nAfter: Step 2. Takes one idea from video_turnkey_ideas and writes a scene-by-scene script with narration text and timing for the project. The optional brief fields (goal, audience, tone, duration_sec, formats, platforms, quality) shape the script and the later price; leave them out to keep the defaults....\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0232",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "video_turnkey_create",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of video_turnkey_create changed (description, annotations, input.audience.description, input.duration_sec.description, input.formats.description, input.goal.description, input.idea_id.description, input.platforms.description, input.project_id.description, input.quality.description, input.tone.description)",
-    "before_excerpt": "Pick one idea from the list and receive a scene-by-scene script with narration and timing. Still free; the price comes from video_turnkey_quote.",
-    "after_excerpt": "Step 2. Takes one idea from video_turnkey_ideas and writes a scene-by-scene script with narration text and timing for the project. The optional brief fields (goal, audience, tone, duration_sec, formats, platforms, quality) shape the script and the later price; leave them out to keep the defaults....",
-    "excerpt_truncated": true,
-    "flags": [
-     "annotations_changed"
-    ],
-    "injection_flag": {
-     "matched": [
-      "length_growth"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag",
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0231",
-   "url": "https://getotero.com/events/evt_20261220_0231/",
-   "title": "Echoteka - audio mastering for AI songs: description_change: video_turnkey_build",
-   "date_published": "2026-12-20T13:02:43.874Z",
-   "content_text": "Description text of video_turnkey_build changed (description, annotations, input.consent.description, input.max_tokens.description, input.native_second.description, input.project_id.description)\nBefore: Starts the build and charges credits once. It will not run without max_tokens at or above the price, and not without the person's own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent.\nAfter: Step 4, the only paid step. Starts the build and charges credits once. It will not run without max_tokens at or above the price and not without the person's own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent; a...\nSource: https://echoteka.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0231",
-    "server_slug": "ai-echoteka-mastering",
-    "server_name": "Echoteka - audio mastering for AI songs",
-    "server_url": "https://echoteka.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "video_turnkey_build",
-    "detected_at": "2026-12-20T13:02:43.874Z",
-    "summary": "Description text of video_turnkey_build changed (description, annotations, input.consent.description, input.max_tokens.description, input.native_second.description, input.project_id.description)",
-    "before_excerpt": "Starts the build and charges credits once. It will not run without max_tokens at or above the price, and not without the person's own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent.",
-    "after_excerpt": "Step 4, the only paid step. Starts the build and charges credits once. It will not run without max_tokens at or above the price and not without the person's own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent; a...",
-    "excerpt_truncated": true,
-    "flags": [
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.6.0 (app 1.10.0)",
-    "server_version_after": "0.6.1 (app 1.10.0)",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
    }
   }
  ]

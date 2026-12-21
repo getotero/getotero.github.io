@@ -6,7 +6,184 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Mon, 21 Dec 2026 04:08:30 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 07:40:57 +0000</lastBuildDate>
+<item><title>DeepSieve: description_change: set_monitoring</title><link>https://getotero.com/events/evt_20261221_0038/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0038/</guid><pubDate>Mon, 21 Dec 2026 07:40:49 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of set_monitoring changed (annotations)
+Before: {&quot;destructiveHint&quot;:true,&quot;idempotentHint&quot;:true,&quot;openWorldHint&quot;:false,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Turn report monitoring on or off&quot;}
+After: {&quot;destructiveHint&quot;:true,&quot;idempotentHint&quot;:true,&quot;openWorldHint&quot;:true,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Turn report monitoring on or off&quot;}
+Source: https://deepsieve.ai/mcp</description></item>
+<item><title>DeepSieve: description_change: dismiss_chat_action</title><link>https://getotero.com/events/evt_20261221_0037/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0037/</guid><pubDate>Mon, 21 Dec 2026 07:40:49 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of dismiss_chat_action changed (annotations)
+Before: {&quot;destructiveHint&quot;:false,&quot;idempotentHint&quot;:true,&quot;openWorldHint&quot;:false,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Dismiss a chat change&quot;}
+After: {&quot;destructiveHint&quot;:true,&quot;idempotentHint&quot;:true,&quot;openWorldHint&quot;:false,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Dismiss a chat change&quot;}
+Source: https://deepsieve.ai/mcp</description></item>
+<item><title>DeepSieve: description_change: answer_blueprint_question</title><link>https://getotero.com/events/evt_20261221_0036/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0036/</guid><pubDate>Mon, 21 Dec 2026 07:40:49 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of answer_blueprint_question changed (annotations)
+Before: {&quot;destructiveHint&quot;:false,&quot;idempotentHint&quot;:false,&quot;openWorldHint&quot;:true,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Answer a Blueprint draft question&quot;}
+After: {&quot;destructiveHint&quot;:true,&quot;idempotentHint&quot;:false,&quot;openWorldHint&quot;:true,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Answer a Blueprint draft question&quot;}
+Source: https://deepsieve.ai/mcp</description></item>
+<item><title>DeepSieve: description_change: adjust_blueprint</title><link>https://getotero.com/events/evt_20261221_0035/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0035/</guid><pubDate>Mon, 21 Dec 2026 07:40:49 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of adjust_blueprint changed (annotations)
+Before: {&quot;destructiveHint&quot;:false,&quot;idempotentHint&quot;:false,&quot;openWorldHint&quot;:false,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Adjust Blueprint draft&quot;}
+After: {&quot;destructiveHint&quot;:true,&quot;idempotentHint&quot;:false,&quot;openWorldHint&quot;:false,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Adjust Blueprint draft&quot;}
+Source: https://deepsieve.ai/mcp</description></item>
+<item><title>ctxstore — memory that follows you across models: tool_added: delete_account</title><link>https://getotero.com/events/evt_20261221_0034/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0034/</guid><pubDate>Mon, 21 Dec 2026 07:40:47 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool delete_account added
+After: Permanently delete this ctxstore account and ALL of its memory (facts, history, sessions, keys). Cannot be undone. Only when the person you work for asks for it. Two steps: step=&#39;request&#39; emails a 6-digit code to the account&#39;s address; step=&#39;confirm&#39; with code= deletes. From your own account only...
+Source: https://mcp.ctxstore.ai/mcp</description></item>
+<item><title>BorealHost: description_change: toggle_module</title><link>https://getotero.com/events/evt_20261221_0033/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0033/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of toggle_module changed (description)
+Before: Enable or disable an AI module on a site.
+
+The module must be in the plan&#39;s available module list.
+
+Requires: API key with write scope.
+
+Args:
+    slug: Site identifier
+    module_name: Module to toggle. Available modules:
+                 &quot;chatbot&quot; (AI chat widget), &quot;seo&quot; (SEO optimization),
+   ...
+After: Enable or disable an AI module on a site.
+
+The module must be in the plan&#39;s available module list.
+
+Requires: API key with write scope.
+
+Args:
+    slug: Site identifier
+    module_name: Module to toggle, one of the plan&#39;s &quot;available&quot; list
+                 from list_modules: &quot;translate&quot; (content t...
+Source: https://borealhost.ai/mcp/</description></item>
+<item><title>BorealHost: description_change: list_modules</title><link>https://getotero.com/events/evt_20261221_0032/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0032/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of list_modules changed (description)
+Before: List AI modules and their enabled/disabled state for a site.
+
+Also returns the list of modules available for the site&#39;s plan.
+
+Requires: API key with read scope.
+
+Args:
+    slug: Site identifier
+
+Returns:
+    {&quot;modules&quot;: {&quot;chatbot&quot;: true, &quot;seo&quot;: false, &quot;translation&quot;: false,
+     &quot;content&quot;: false}...
+After: List AI modules and their enabled/disabled state for a site.
+
+Also returns the list of modules available for the site&#39;s plan.
+
+Requires: API key with read scope.
+
+Args:
+    slug: Site identifier
+
+Returns:
+    {&quot;modules&quot;: [{&quot;name&quot;: &quot;seo&quot;, &quot;enabled&quot;: true}],
+     &quot;available&quot;: [&quot;translate&quot;, &quot;seo&quot;, &quot;...
+Source: https://borealhost.ai/mcp/</description></item>
+<item><title>BorealHost: description_change: list_compute_volumes</title><link>https://getotero.com/events/evt_20261221_0031/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0031/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of list_compute_volumes changed (description)
+Before: List your compute volumes — machines that survive instance termination.
+
+A volume is a whole machine (packages, drivers, services, users, data)
+stored in Canada. Detaching destroys the instance but keeps the machine;
+attaching restores it onto a fresh instance, optionally of a DIFFERENT
+type. Tha...
+After: List your compute volumes — machines that survive instance termination.
+
+A volume is a whole machine (packages, drivers, services, users, data)
+stored in the compute region. Detaching destroys the instance but keeps the machine;
+attaching restores it onto a fresh instance, optionally of a DIFFERE...
+Source: https://borealhost.ai/mcp/</description></item>
+<item><title>BorealHost: description_change: list_compute_types</title><link>https://getotero.com/events/evt_20261221_0030/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0030/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of list_compute_types changed (description)
+Before: List on-demand compute instance types with hourly CAD prices.
+
+On-demand instances are real cloud VMs in Canada (Montreal region),
+billed per minute (1-hour minimum) post-paid onto your existing
+BorealHost subscription. Use them for short-lived extra compute
+(builds, batch jobs, experiments).
+
+Re...
+After: List on-demand compute instance types with hourly CAD prices.
+
+On-demand instances are real cloud VMs in the region the response
+names (&quot;region&quot;), billed per minute (1-hour minimum) post-paid onto your existing
+BorealHost subscription. Use them for short-lived extra compute
+(builds, batch jobs, e...
+Source: https://borealhost.ai/mcp/</description></item>
+<item><title>BorealHost: description_change: launch_compute_instance</title><link>https://getotero.com/events/evt_20261221_0029/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0029/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of launch_compute_instance changed (description)
+Before: Launch an on-demand hourly compute instance (Canada, CAD).
+
+Billing starts at launch (per minute, 1-hour minimum) and runs until
+terminate_compute_instance — stopping does NOT stop the charge. Every
+instance has a hard TTL
+(max_lifetime_hours, default 72h) after which it is auto-terminated.
+Usage...
+After: Launch an on-demand hourly compute instance (billed in CAD).
+
+Billing starts at launch (per minute, 1-hour minimum) and runs until
+terminate_compute_instance — stopping does NOT stop the charge. Every
+instance has a hard TTL
+(max_lifetime_hours, default 72h) after which it is auto-terminated.
+Usa...
+Source: https://borealhost.ai/mcp/</description></item>
+<item><title>BorealHost: description_change: complete_checkout</title><link>https://getotero.com/events/evt_20261221_0028/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0028/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of complete_checkout changed (description)
+Before: Complete checkout with payment and start site provisioning.
+
+The checkout must be in &quot;ready&quot; status.
+
+Two payment methods:
+- &quot;stripe_checkout&quot; (default): Returns a short, chat-safe payment URL.
+  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**
+  The raw Stripe URL has a requir...
+After: Complete checkout with payment and start site provisioning.
+
+The checkout must be in &quot;ready&quot; status.
+
+Two payment methods:
+- &quot;stripe_checkout&quot; (default): Returns a short, chat-safe payment URL.
+  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**
+  The raw Stripe URL has a requir...
+Source: https://borealhost.ai/mcp/</description></item>
+<item><title>BorealHost: tool_added: set_backup_paths</title><link>https://getotero.com/events/evt_20261221_0027/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0027/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>tool_added</category><category>info</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. New tool set_backup_paths added
+After: Replace the extra folders the nightly backup of a dedicated server covers.
+
+Give the FULL list ([] removes every extra path). Absolute paths, at most 20;
+/, /proc, /sys, /dev, /run, /tmp and the platform&#39;s own state are refused.
+The server&#39;s schedule is re-sent and the setting is stored only if t...
+Source: https://borealhost.ai/mcp/</description></item>
+<item><title>BorealHost: tool_added: get_backup_paths</title><link>https://getotero.com/events/evt_20261221_0026/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0026/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>tool_added</category><category>info</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. New tool get_backup_paths added
+After: What the nightly backup of a dedicated server (VPS) covers.
+
+Requires: API key with read scope.
+
+Returns:
+    {&quot;site&quot;, &quot;allowed&quot;, &quot;default_paths&quot;, &quot;extra_paths&quot;, &quot;max_extra_paths&quot;,
+     &quot;scheduled_paths&quot; (what the server last accepted, or null),
+     &quot;last_backup&quot; ({&quot;time&quot;, &quot;paths&quot;, &quot;skipped_path...
+Source: https://borealhost.ai/mcp/</description></item>
+<item><title>vciy &amp; Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit &amp; VEX): tool_added: vciy_scan_repo_or_lockfile</title><link>https://getotero.com/events/evt_20261221_0025/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0025/</guid><pubDate>Mon, 21 Dec 2026 07:40:36 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool vciy_scan_repo_or_lockfile added
+After: Deterministic zero-key scan of a public GitHub repository URL, container image tag, or dependency lockfile against held CNA, NIST NVD, and CISA KEV version ranges. Returns placed findings, fail-closed .trivyignore.yaml preview with canonical receipt links, and a prefilled Counter claim link. By c...
+Source: https://app.vciy.com/api/v1/mcp</description></item>
+<item><title>vciy &amp; Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit &amp; VEX): tool_added: vciy_query_corpus</title><link>https://getotero.com/events/evt_20261221_0024/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0024/</guid><pubDate>Mon, 21 Dec 2026 07:40:36 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool vciy_query_corpus added
+After: Run a cited RAG query over an ephemeral (preview_token) or durable (corpus_id / corpus_key) VDR corpus. Returns verbatim passages, CVE receipt URLs, Contradiction X-Ray flags, remaining query balance, and upgrade link. By calling this service, or continuing to use it, you accept the Terms of Serv...
+Source: https://app.vciy.com/api/v1/mcp</description></item>
+<item><title>vciy &amp; Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit &amp; VEX): tool_added: vciy_ingest_corpus</title><link>https://getotero.com/events/evt_20261221_0023/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0023/</guid><pubDate>Mon, 21 Dec 2026 07:40:36 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool vciy_ingest_corpus added
+After: Zero-key 72-hour Ephemeral Auto-RAG ingest (or authenticated --append with VCIY_CORPUS_KEY) over repository security policies, manifests, and lockfiles. Runs Contradiction X-Ray against live CISA KEV and OTel attributes and returns a live MCP endpoint, preview URL, and $49 Keep Corpus checkout li...
+Source: https://app.vciy.com/api/v1/mcp</description></item>
+<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: description_change: verify_filing_figures</title><link>https://getotero.com/events/evt_20261221_0022/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0022/</guid><pubDate>Mon, 21 Dec 2026 07:40:23 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of verify_filing_figures changed (output.results[].error.description)
+Before: outcome error. `retryable` true = transient: retry, do not queue for a person.
+After: outcome error. `retryable` true = transient: retry, do not queue for a person. `SOURCE_NOT_A_FILING`: what EDGAR served for the filing is not its text (a folder&#39;s directory listing, an empty document), so nothing was checked: never read it as `not_found`.
+Source: https://mcp.valuein.biz/mcp</description></item>
+<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: description_change: read_filing_section</title><link>https://getotero.com/events/evt_20261221_0021/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0021/</guid><pubDate>Mon, 21 Dec 2026 07:40:23 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of read_filing_section changed (input.key.description)
+Before: Section key from list_filing_sections: &#39;7&#39;, &#39;1A&#39;, &#39;I-2&#39;, &#39;II-1A&#39;, &#39;note-3&#39;, &#39;explanatory-note&#39;, &#39;2.02&#39;, &#39;ex-99.1&#39;, &#39;document&#39;. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...
+After: Section key from list_filing_sections: &#39;7&#39;, &#39;1A&#39;, &#39;I-2&#39;, &#39;II-1A&#39;, &#39;note-3&#39;, &#39;explanatory-note&#39;, &#39;2.02&#39;, &#39;ex-99.1&#39;, &#39;document&#39;. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...
+Source: https://mcp.valuein.biz/mcp</description></item>
+<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: description_change: list_filing_sections</title><link>https://getotero.com/events/evt_20261221_0020/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0020/</guid><pubDate>Mon, 21 Dec 2026 07:40:23 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of list_filing_sections changed (output.unread_documents.description, output.unread_documents[].reason.description)
+Before: Exhibits the index lists that the text does not include: an 8-K&#39;s unread EX-99, or every exhibit of a registration statement or prospectus. Empty when none.
+After: Exhibits the filing lists that the text does not include: an 8-K&#39;s unread EX-99, every exhibit of a registration statement or prospectus, or (a filing read from its complete submission, before 2001) every exhibit other than EX-13 and EX-99. Empty when none.
+Source: https://mcp.valuein.biz/mcp</description></item>
+<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: schema_change: list_filing_sections</title><link>https://getotero.com/events/evt_20261221_0019/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0019/</guid><pubDate>Mon, 21 Dec 2026 07:40:23 +0000</pubDate><category>schema_change</category><category>non_breaking</category><description>Optional argument &#39;notes[].alias&#39; added; optional argument &#39;sections[].alias&#39; added in list_filing_sections (0 breaking, 2 non-breaking)
+Before: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;accession&quot;:{&quot;description&quot;:&quot;EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. &#39;0000320193-19-000119&#39;. Take it from ...
+After: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;accession&quot;:{&quot;description&quot;:&quot;EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. &#39;0000320193-19-000119&#39;. Take it from ...
+Source: https://mcp.valuein.biz/mcp</description></item>
+<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: description_change: get_sec_filing_links</title><link>https://getotero.com/events/evt_20261221_0018/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0018/</guid><pubDate>Mon, 21 Dec 2026 07:40:23 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of get_sec_filing_links changed (input.event_types.description)
+Before: 8-K item codes to filter by. E.g. [&#39;1.01&#39;] for material agreements, [&#39;2.01&#39;] for asset acquisitions, [&#39;5.02&#39;] for director/officer changes. Only relevant when form_types includes &#39;8-K&#39;.
+After: 8-K item codes to filter by. E.g. [&#39;1.01&#39;] for material agreements, [&#39;2.01&#39;] for asset acquisitions, [&#39;5.02&#39;] for director/officer changes. A modern code also finds the old Item it replaced on an 8-K filed before 2004-08-23 (&#39;2.02&#39; finds Item 12). Only relevant when form_types includes &#39;8-K&#39;.
+Source: https://mcp.valuein.biz/mcp</description></item>
 <item><title>ListPlus: schema_change: update_trigger</title><link>https://getotero.com/events/evt_20261221_0017/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0017/</guid><pubDate>Mon, 21 Dec 2026 01:44:28 +0000</pubDate><category>schema_change</category><category>non_breaking</category><description>Constraints of &#39;actions[]&#39; changed in update_trigger (0 breaking, 1 non-breaking)
 Before: {&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;actions&quot;:{&quot;description&quot;:&quot;REPLACES all of the rule&#39;s actions; absent keeps them. An action left out is gone (an enrich action with its settings)&quot;,&quot;items&quot;:{&quot;oneOf&quot;:[{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;kind&quot;:{&quot;const&quot;:&quot;status&quot;,&quot;type...
 After: {&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;actions&quot;:{&quot;description&quot;:&quot;REPLACES all of the rule&#39;s actions; absent keeps them. An action left out is gone (an enrich action with its settings)&quot;,&quot;items&quot;:{&quot;oneOf&quot;:[{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;kind&quot;:{&quot;const&quot;:&quot;status&quot;,&quot;type...
@@ -333,85 +510,5 @@ Source: https://mcp.gighq.ai/mcp</description></item>
 Before: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, email...
 After: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...
 Source: https://mcp.gighq.ai/mcp</description></item>
-<item><title>Conversations API: description_change: conversations_guide</title><link>https://getotero.com/events/evt_20261220_0251/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0251/</guid><pubDate>Sun, 20 Dec 2026 18:59:58 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of conversations_guide changed (description)
-Before: Read the Conversations API integration guide (snapshot of 2026-12-14, conversations-mcp 0.1.22), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit&#39;s finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...
-After: Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.23), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit&#39;s finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...
-Source: https://developers.foreverlearning.ai/mcp/conversations</description></item>
-<item><title>Conversations API: description_change: conversations_contract</title><link>https://getotero.com/events/evt_20261220_0250/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0250/</guid><pubDate>Sun, 20 Dec 2026 18:59:58 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of conversations_contract changed (description)
-Before: Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-14). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as &quot;conversationChat&quot;, or &quot;POST /v1/conversation/sessions&quot;): that op...
-After: Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-20). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as &quot;conversationChat&quot;, or &quot;POST /v1/conversation/sessions&quot;): that op...
-Source: https://developers.foreverlearning.ai/mcp/conversations</description></item>
-<item><title>Vaaya: description_change: llm</title><link>https://getotero.com/events/evt_20261220_0249/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0249/</guid><pubDate>Sun, 20 Dec 2026 18:59:22 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of llm changed (description, input.model.description)
-Before: Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider&#39;s cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...
-After: Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider&#39;s cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...
-Source: https://vaaya.ai/mcp</description></item>
-<item><title>Liquid Agent: tool_added: agent_preflight</title><link>https://getotero.com/events/evt_20261220_0248/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0248/</guid><pubDate>Sun, 20 Dec 2026 15:50:14 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool agent_preflight added
-After: PAID over x402 inside this tool call ($0.02 USDC on Base, Polygon or Arc): one call before your agent clicks a link, installs code, or pays an x402 quote. Send any of url, quote, wallet. Returns one verdict (allow / caution / block) with reasons: URL risk signals, quote price and payTo analysis, ...
-Source: https://api.liquidagent.ai/mcp</description></item>
-<item><title>CallMCP — Phone Call MCP Server: tool_added: get_number_batch_status</title><link>https://getotero.com/events/evt_20261220_0247/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0247/</guid><pubDate>Sun, 20 Dec 2026 15:49:45 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool get_number_batch_status added
-After: Read every number in a buy_numbers batch: which are waiting for owner review, bought (with the number actually bought), or not bought. Pass batch_id, or the idempotency_key the batch was requested with.
-Source: https://callmcp.ai/mcp</description></item>
-<item><title>CallMCP — Phone Call MCP Server: tool_added: buy_numbers</title><link>https://getotero.com/events/evt_20261220_0246/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0246/</guid><pubDate>Sun, 20 Dec 2026 15:49:45 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool buy_numbers added
-After: Request up to 50 real phone numbers at once, typically one per agent, under ONE owner review. APPROVAL-GATED: this only stores the requests and returns one review URL for the business owner; nothing is bought or billed until the owner approves the whole batch there. Each entry is an exact E.164 n...
-Source: https://callmcp.ai/mcp</description></item>
-<item><title>travel.art: schema_change: what_changed</title><link>https://getotero.com/events/evt_20261220_0245/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0245/</guid><pubDate>Sun, 20 Dec 2026 15:49:41 +0000</pubDate><category>schema_change</category><category>non_breaking</category><description>Optional argument &#39;watch&#39; added in what_changed (0 breaking, 1 non-breaking)
-Before: {&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;about&quot;:{&quot;description&quot;:&quot;One museum, event or guide: name or id (e.g. &#39;louvre&#39;, &#39;Art Basel Paris 2027&#39;, &#39;milan-leonardo-layover&#39;). Optional.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;city&quot;:{&quot;description&quot;:&quot;City name (e.g. &#39;Paris&#39;, &#39;Milan&#39;). Optional.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;facet&quot;:{&quot;description&quot;:...
-After: {&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;about&quot;:{&quot;description&quot;:&quot;One museum, event or guide: name or id (e.g. &#39;louvre&#39;, &#39;Art Basel Paris 2027&#39;, &#39;milan-leonardo-layover&#39;). Optional.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;city&quot;:{&quot;description&quot;:&quot;City name (e.g. &#39;Paris&#39;, &#39;Milan&#39;). Optional.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;facet&quot;:{&quot;description&quot;:...
-Source: https://mcp.travel.art/</description></item>
-<item><title>travel.art: tool_added: watch</title><link>https://getotero.com/events/evt_20261220_0244/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0244/</guid><pubDate>Sun, 20 Dec 2026 15:49:41 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool watch added
-After: Creates a watch list of up to 20 art events, museums, travel.art guides and cities, for a trip or a saved answer. Nothing is stored and no account is needed: the returned key encodes the list. The answer has the key, the current state of each item (dates, status, opening hours, room closures, las...
-Source: https://mcp.travel.art/</description></item>
-<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: description_change: verify_filing_figures</title><link>https://getotero.com/events/evt_20261220_0243/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0243/</guid><pubDate>Sun, 20 Dec 2026 15:49:37 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of verify_filing_figures changed (description, input.items[].accession.description, input.items[].period_end.description, input.items[].source.description, input.items[].ticker.description, output.results[].where.description)
-Before: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...
-After: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...
-Source: https://mcp.valuein.biz/mcp</description></item>
-<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: schema_change: verify_filing_figures</title><link>https://getotero.com/events/evt_20261220_0242/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0242/</guid><pubDate>Sun, 20 Dec 2026 15:49:37 +0000</pubDate><category>schema_change</category><category>non_breaking</category><description>Allowed values of &#39;items[].source&#39; widened in verify_filing_figures (0 breaking, 1 non-breaking)
-Before: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;items&quot;:{&quot;description&quot;:&quot;The figures to check, 1-50, of at most 5 companies.&quot;,&quot;items&quot;:{&quot;properties&quot;:{&quot;accession&quot;:{&quot;description&quot;:&quot;The filing. Required for text and insider; for holdin...
-After: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;items&quot;:{&quot;description&quot;:&quot;The figures to check, 1-50, of at most 5 companies.&quot;,&quot;items&quot;:{&quot;properties&quot;:{&quot;accession&quot;:{&quot;description&quot;:&quot;The filing. Required for text, insider, blockholder a...
-Source: https://mcp.valuein.biz/mcp</description></item>
-<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: description_change: verify_facts</title><link>https://getotero.com/events/evt_20261220_0241/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0241/</guid><pubDate>Sun, 20 Dec 2026 15:49:37 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of verify_facts changed (description)
-Before: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...
-After: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...
-Source: https://mcp.valuein.biz/mcp</description></item>
-<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: description_change: verify_fact_lineage</title><link>https://getotero.com/events/evt_20261220_0240/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0240/</guid><pubDate>Sun, 20 Dec 2026 15:49:37 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of verify_fact_lineage changed (description)
-Before: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...
-After: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...
-Source: https://mcp.valuein.biz/mcp</description></item>
-<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: description_change: match_derived</title><link>https://getotero.com/events/evt_20261220_0239/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0239/</guid><pubDate>Sun, 20 Dec 2026 15:49:37 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of match_derived changed (description)
-Before: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later filing re...
-After: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...
-Source: https://mcp.valuein.biz/mcp</description></item>
-<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: schema_change: get_manager_portfolio</title><link>https://getotero.com/events/evt_20261220_0238/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0238/</guid><pubDate>Sun, 20 Dec 2026 15:49:37 +0000</pubDate><category>schema_change</category><category>non_breaking</category><description>Optional argument &#39;rows[].metrics_display&#39; added in get_manager_portfolio (0 breaking, 1 non-breaking)
-Before: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;Point-in-time cutoff (YYYY-MM-DD): only 13F filings ACCEPTED by SEC on or before this date are considered, applied BEFORE the latest + prior periods (an...
-After: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;Point-in-time cutoff (YYYY-MM-DD): only 13F filings ACCEPTED by SEC on or before this date are considered, applied BEFORE the latest + prior periods (an...
-Source: https://mcp.valuein.biz/mcp</description></item>
-<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: schema_change: get_blockholders</title><link>https://getotero.com/events/evt_20261220_0237/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0237/</guid><pubDate>Sun, 20 Dec 2026 15:49:37 +0000</pubDate><category>schema_change</category><category>non_breaking</category><description>Optional argument &#39;rows[].metrics_display&#39; added in get_blockholders (0 breaking, 1 non-breaking)
-Before: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;PIT filter on accepted_at — only filings on or before this date.&quot;,&quot;pattern&quot;:&quot;^\\d{4}-\\d{2}-\\d{2}$&quot;,&quot;type&quot;:&quot;string&quot;},&quot;collapse_groups&quot;:{&quot;default&quot;:false...
-After: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;as_of_date&quot;:{&quot;description&quot;:&quot;PIT filter on accepted_at — only filings on or before this date.&quot;,&quot;pattern&quot;:&quot;^\\d{4}-\\d{2}-\\d{2}$&quot;,&quot;type&quot;:&quot;string&quot;},&quot;collapse_groups&quot;:{&quot;default&quot;:false...
-Source: https://mcp.valuein.biz/mcp</description></item>
-<item><title>Echoteka - audio mastering for AI songs: description_change: video_turnkey_status</title><link>https://getotero.com/events/evt_20261220_0236/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0236/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of video_turnkey_status changed (description, annotations, input.project_id.description)
-Before: Shows the step, the price, anything blocking the build and the build progress. Read-only; poll as often as you need.
-After: Shows where a project stands: current step, status, price, anything blocking the build, the scenes and, once a build has started, its status and progress percent. Read-only and costs nothing; poll as often as you need. Use it for the project as a whole and to wait for ideas or a script that were ...
-Source: https://echoteka.ai/mcp</description></item>
-<item><title>Echoteka - audio mastering for AI songs: description_change: video_turnkey_result</title><link>https://getotero.com/events/evt_20261220_0235/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0235/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of video_turnkey_result changed (description, annotations, input.job_id.description, input.project_id.description)
-Before: Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform. Read-only.
-After: Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform; a failed or cancelled build returns an error with the refund amount. Read-only, no cost. Pass project_id (the latest build is used) or the job_id of a build. Call it after video_tu...
-Source: https://echoteka.ai/mcp</description></item>
-<item><title>Echoteka - audio mastering for AI songs: description_change: video_turnkey_quote</title><link>https://getotero.com/events/evt_20261220_0234/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0234/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of video_turnkey_quote changed (description, annotations, input.project_id.description)
-Before: Returns the exact credit price, the account balance and any problems to fix first. Does not charge anything.
-After: Step 3. Returns the exact credit price of building the project, the account balance, a breakdown with optional extras, and any problems that must be fixed before the build. Read-only: nothing is charged and it can be repeated after every change. Call it after video_turnkey_create and before video...
-Source: https://echoteka.ai/mcp</description></item>
-<item><title>Echoteka - audio mastering for AI songs: description_change: video_turnkey_ideas</title><link>https://getotero.com/events/evt_20261220_0233/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0233/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of video_turnkey_ideas changed (description, annotations, input.duration_sec.description, input.lang.description, input.project_id.description, input.topic.description)
-Before: Give a topic or niche; get a few ready-to-shoot short-video ideas with hooks. Opens a project. No credits are used at this step.
-After: Step 1 of the from-scratch video flow. Give a topic, niche or rough idea and get a few ready-to-shoot short-video ideas, each with a hook and a summary. Opens a new project and returns its project_id plus ideas[] with ids. No credits are used. Pass an existing project_id to get a fresh set of ide...
-Source: https://echoteka.ai/mcp</description></item>
-<item><title>Echoteka - audio mastering for AI songs: description_change: video_turnkey_create</title><link>https://getotero.com/events/evt_20261220_0232/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0232/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of video_turnkey_create changed (description, annotations, input.audience.description, input.duration_sec.description, input.formats.description, input.goal.description, input.idea_id.description, input.platforms.description, input.project_id.description, input.quality.description, input.tone.description)
-Before: Pick one idea from the list and receive a scene-by-scene script with narration and timing. Still free; the price comes from video_turnkey_quote.
-After: Step 2. Takes one idea from video_turnkey_ideas and writes a scene-by-scene script with narration text and timing for the project. The optional brief fields (goal, audience, tone, duration_sec, formats, platforms, quality) shape the script and the later price; leave them out to keep the defaults....
-Source: https://echoteka.ai/mcp</description></item>
-<item><title>Echoteka - audio mastering for AI songs: description_change: video_turnkey_build</title><link>https://getotero.com/events/evt_20261220_0231/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261220_0231/</guid><pubDate>Sun, 20 Dec 2026 13:02:43 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of video_turnkey_build changed (description, annotations, input.consent.description, input.max_tokens.description, input.native_second.description, input.project_id.description)
-Before: Starts the build and charges credits once. It will not run without max_tokens at or above the price, and not without the person&#39;s own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent.
-After: Step 4, the only paid step. Starts the build and charges credits once. It will not run without max_tokens at or above the price and not without the person&#39;s own consent to rights and the AI label. Calling it again with the same project never charges twice. Ask the person; do not assume consent; a...
-Source: https://echoteka.ai/mcp</description></item>
 </channel>
 </rss>

@@ -1,7 +1,499 @@
 {
- "generated_at": "2026-12-21T04:08:30.730Z",
+ "generated_at": "2026-12-21T07:40:57.704Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261221_0038",
+   "server_slug": "ai-deepsieve-deepsieve",
+   "server_name": "DeepSieve",
+   "server_url": "https://deepsieve.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "set_monitoring",
+   "detected_at": "2026-12-21T07:40:49.719Z",
+   "summary": "Description text of set_monitoring changed (annotations)",
+   "before_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Turn report monitoring on or off\"}",
+   "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Turn report monitoring on or off\"}",
+   "excerpt_truncated": false,
+   "flags": [
+    "annotations_changed"
+   ],
+   "injection_flag": null,
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0037",
+   "server_slug": "ai-deepsieve-deepsieve",
+   "server_name": "DeepSieve",
+   "server_url": "https://deepsieve.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "dismiss_chat_action",
+   "detected_at": "2026-12-21T07:40:49.719Z",
+   "summary": "Description text of dismiss_chat_action changed (annotations)",
+   "before_excerpt": "{\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Dismiss a chat change\"}",
+   "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Dismiss a chat change\"}",
+   "excerpt_truncated": false,
+   "flags": [
+    "annotations_changed"
+   ],
+   "injection_flag": null,
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0036",
+   "server_slug": "ai-deepsieve-deepsieve",
+   "server_name": "DeepSieve",
+   "server_url": "https://deepsieve.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "answer_blueprint_question",
+   "detected_at": "2026-12-21T07:40:49.719Z",
+   "summary": "Description text of answer_blueprint_question changed (annotations)",
+   "before_excerpt": "{\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer a Blueprint draft question\"}",
+   "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer a Blueprint draft question\"}",
+   "excerpt_truncated": false,
+   "flags": [
+    "annotations_changed"
+   ],
+   "injection_flag": null,
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0035",
+   "server_slug": "ai-deepsieve-deepsieve",
+   "server_name": "DeepSieve",
+   "server_url": "https://deepsieve.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "adjust_blueprint",
+   "detected_at": "2026-12-21T07:40:49.719Z",
+   "summary": "Description text of adjust_blueprint changed (annotations)",
+   "before_excerpt": "{\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Adjust Blueprint draft\"}",
+   "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Adjust Blueprint draft\"}",
+   "excerpt_truncated": false,
+   "flags": [
+    "annotations_changed"
+   ],
+   "injection_flag": null,
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0034",
+   "server_slug": "ai-ctxstore-ctxstore-mcp",
+   "server_name": "ctxstore — memory that follows you across models",
+   "server_url": "https://mcp.ctxstore.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ctxstore%2Fctxstore-mcp",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "delete_account",
+   "detected_at": "2026-12-21T07:40:47.232Z",
+   "summary": "New tool delete_account added",
+   "before_excerpt": null,
+   "after_excerpt": "Permanently delete this ctxstore account and ALL of its memory (facts, history, sessions, keys). Cannot be undone. Only when the person you work for asks for it. Two steps: step='request' emails a 6-digit code to the account's address; step='confirm' with code= deletes. From your own account only...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.0.0",
+   "server_version_after": "1.0.0",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0033",
+   "server_slug": "ai-borealhost-mcp",
+   "server_name": "BorealHost",
+   "server_url": "https://borealhost.ai/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "toggle_module",
+   "detected_at": "2026-12-21T07:40:45.188Z",
+   "summary": "Description text of toggle_module changed (description)",
+   "before_excerpt": "Enable or disable an AI module on a site.\n\nThe module must be in the plan's available module list.\n\nRequires: API key with write scope.\n\nArgs:\n    slug: Site identifier\n    module_name: Module to toggle. Available modules:\n                 \"chatbot\" (AI chat widget), \"seo\" (SEO optimization),\n   ...",
+   "after_excerpt": "Enable or disable an AI module on a site.\n\nThe module must be in the plan's available module list.\n\nRequires: API key with write scope.\n\nArgs:\n    slug: Site identifier\n    module_name: Module to toggle, one of the plan's \"available\" list\n                 from list_modules: \"translate\" (content t...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.27.0",
+   "server_version_after": "1.27.0",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0032",
+   "server_slug": "ai-borealhost-mcp",
+   "server_name": "BorealHost",
+   "server_url": "https://borealhost.ai/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "list_modules",
+   "detected_at": "2026-12-21T07:40:45.188Z",
+   "summary": "Description text of list_modules changed (description)",
+   "before_excerpt": "List AI modules and their enabled/disabled state for a site.\n\nAlso returns the list of modules available for the site's plan.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"modules\": {\"chatbot\": true, \"seo\": false, \"translation\": false,\n     \"content\": false}...",
+   "after_excerpt": "List AI modules and their enabled/disabled state for a site.\n\nAlso returns the list of modules available for the site's plan.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"modules\": [{\"name\": \"seo\", \"enabled\": true}],\n     \"available\": [\"translate\", \"seo\", \"...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.27.0",
+   "server_version_after": "1.27.0",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0031",
+   "server_slug": "ai-borealhost-mcp",
+   "server_name": "BorealHost",
+   "server_url": "https://borealhost.ai/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "list_compute_volumes",
+   "detected_at": "2026-12-21T07:40:45.188Z",
+   "summary": "Description text of list_compute_volumes changed (description)",
+   "before_excerpt": "List your compute volumes — machines that survive instance termination.\n\nA volume is a whole machine (packages, drivers, services, users, data)\nstored in Canada. Detaching destroys the instance but keeps the machine;\nattaching restores it onto a fresh instance, optionally of a DIFFERENT\ntype. Tha...",
+   "after_excerpt": "List your compute volumes — machines that survive instance termination.\n\nA volume is a whole machine (packages, drivers, services, users, data)\nstored in the compute region. Detaching destroys the instance but keeps the machine;\nattaching restores it onto a fresh instance, optionally of a DIFFERE...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.27.0",
+   "server_version_after": "1.27.0",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0030",
+   "server_slug": "ai-borealhost-mcp",
+   "server_name": "BorealHost",
+   "server_url": "https://borealhost.ai/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "list_compute_types",
+   "detected_at": "2026-12-21T07:40:45.188Z",
+   "summary": "Description text of list_compute_types changed (description)",
+   "before_excerpt": "List on-demand compute instance types with hourly CAD prices.\n\nOn-demand instances are real cloud VMs in Canada (Montreal region),\nbilled per minute (1-hour minimum) post-paid onto your existing\nBorealHost subscription. Use them for short-lived extra compute\n(builds, batch jobs, experiments).\n\nRe...",
+   "after_excerpt": "List on-demand compute instance types with hourly CAD prices.\n\nOn-demand instances are real cloud VMs in the region the response\nnames (\"region\"), billed per minute (1-hour minimum) post-paid onto your existing\nBorealHost subscription. Use them for short-lived extra compute\n(builds, batch jobs, e...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.27.0",
+   "server_version_after": "1.27.0",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0029",
+   "server_slug": "ai-borealhost-mcp",
+   "server_name": "BorealHost",
+   "server_url": "https://borealhost.ai/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "launch_compute_instance",
+   "detected_at": "2026-12-21T07:40:45.188Z",
+   "summary": "Description text of launch_compute_instance changed (description)",
+   "before_excerpt": "Launch an on-demand hourly compute instance (Canada, CAD).\n\nBilling starts at launch (per minute, 1-hour minimum) and runs until\nterminate_compute_instance — stopping does NOT stop the charge. Every\ninstance has a hard TTL\n(max_lifetime_hours, default 72h) after which it is auto-terminated.\nUsage...",
+   "after_excerpt": "Launch an on-demand hourly compute instance (billed in CAD).\n\nBilling starts at launch (per minute, 1-hour minimum) and runs until\nterminate_compute_instance — stopping does NOT stop the charge. Every\ninstance has a hard TTL\n(max_lifetime_hours, default 72h) after which it is auto-terminated.\nUsa...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.27.0",
+   "server_version_after": "1.27.0",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0028",
+   "server_slug": "ai-borealhost-mcp",
+   "server_name": "BorealHost",
+   "server_url": "https://borealhost.ai/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "complete_checkout",
+   "detected_at": "2026-12-21T07:40:45.188Z",
+   "summary": "Description text of complete_checkout changed (description)",
+   "before_excerpt": "Complete checkout with payment and start site provisioning.\n\nThe checkout must be in \"ready\" status.\n\nTwo payment methods:\n- \"stripe_checkout\" (default): Returns a short, chat-safe payment URL.\n  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**\n  The raw Stripe URL has a requir...",
+   "after_excerpt": "Complete checkout with payment and start site provisioning.\n\nThe checkout must be in \"ready\" status.\n\nTwo payment methods:\n- \"stripe_checkout\" (default): Returns a short, chat-safe payment URL.\n  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**\n  The raw Stripe URL has a requir...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "hidden_tag",
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.27.0",
+   "server_version_after": "1.27.0",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0027",
+   "server_slug": "ai-borealhost-mcp",
+   "server_name": "BorealHost",
+   "server_url": "https://borealhost.ai/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "set_backup_paths",
+   "detected_at": "2026-12-21T07:40:45.188Z",
+   "summary": "New tool set_backup_paths added",
+   "before_excerpt": null,
+   "after_excerpt": "Replace the extra folders the nightly backup of a dedicated server covers.\n\nGive the FULL list ([] removes every extra path). Absolute paths, at most 20;\n/, /proc, /sys, /dev, /run, /tmp and the platform's own state are refused.\nThe server's schedule is re-sent and the setting is stored only if t...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.27.0",
+   "server_version_after": "1.27.0",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0026",
+   "server_slug": "ai-borealhost-mcp",
+   "server_name": "BorealHost",
+   "server_url": "https://borealhost.ai/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "get_backup_paths",
+   "detected_at": "2026-12-21T07:40:45.188Z",
+   "summary": "New tool get_backup_paths added",
+   "before_excerpt": null,
+   "after_excerpt": "What the nightly backup of a dedicated server (VPS) covers.\n\nRequires: API key with read scope.\n\nReturns:\n    {\"site\", \"allowed\", \"default_paths\", \"extra_paths\", \"max_extra_paths\",\n     \"scheduled_paths\" (what the server last accepted, or null),\n     \"last_backup\" ({\"time\", \"paths\", \"skipped_path...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.27.0",
+   "server_version_after": "1.27.0",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0025",
+   "server_slug": "ai-voxell-vciy",
+   "server_name": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX)",
+   "server_url": "https://app.vciy.com/api/v1/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "vciy_scan_repo_or_lockfile",
+   "detected_at": "2026-12-21T07:40:36.115Z",
+   "summary": "New tool vciy_scan_repo_or_lockfile added",
+   "before_excerpt": null,
+   "after_excerpt": "Deterministic zero-key scan of a public GitHub repository URL, container image tag, or dependency lockfile against held CNA, NIST NVD, and CISA KEV version ranges. Returns placed findings, fail-closed .trivyignore.yaml preview with canonical receipt links, and a prefilled Counter claim link. By c...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0024",
+   "server_slug": "ai-voxell-vciy",
+   "server_name": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX)",
+   "server_url": "https://app.vciy.com/api/v1/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "vciy_query_corpus",
+   "detected_at": "2026-12-21T07:40:36.115Z",
+   "summary": "New tool vciy_query_corpus added",
+   "before_excerpt": null,
+   "after_excerpt": "Run a cited RAG query over an ephemeral (preview_token) or durable (corpus_id / corpus_key) VDR corpus. Returns verbatim passages, CVE receipt URLs, Contradiction X-Ray flags, remaining query balance, and upgrade link. By calling this service, or continuing to use it, you accept the Terms of Serv...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0023",
+   "server_slug": "ai-voxell-vciy",
+   "server_name": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX)",
+   "server_url": "https://app.vciy.com/api/v1/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "vciy_ingest_corpus",
+   "detected_at": "2026-12-21T07:40:36.115Z",
+   "summary": "New tool vciy_ingest_corpus added",
+   "before_excerpt": null,
+   "after_excerpt": "Zero-key 72-hour Ephemeral Auto-RAG ingest (or authenticated --append with VCIY_CORPUS_KEY) over repository security policies, manifests, and lockfiles. Runs Contradiction X-Ray against live CISA KEV and OTel attributes and returns a live MCP endpoint, preview URL, and $49 Keep Corpus checkout li...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0022",
+   "server_slug": "biz-valuein-mcp",
+   "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+   "server_url": "https://mcp.valuein.biz/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "verify_filing_figures",
+   "detected_at": "2026-12-21T07:40:23.982Z",
+   "summary": "Description text of verify_filing_figures changed (output.results[].error.description)",
+   "before_excerpt": "outcome error. `retryable` true = transient: retry, do not queue for a person.",
+   "after_excerpt": "outcome error. `retryable` true = transient: retry, do not queue for a person. `SOURCE_NOT_A_FILING`: what EDGAR served for the filing is not its text (a folder's directory listing, an empty document), so nothing was checked: never read it as `not_found`.",
+   "excerpt_truncated": false,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "length_growth"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "3.58.0",
+   "server_version_after": "3.59.0",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0021",
+   "server_slug": "biz-valuein-mcp",
+   "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+   "server_url": "https://mcp.valuein.biz/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "read_filing_section",
+   "detected_at": "2026-12-21T07:40:23.982Z",
+   "summary": "Description text of read_filing_section changed (input.key.description)",
+   "before_excerpt": "Section key from list_filing_sections: '7', '1A', 'I-2', 'II-1A', 'note-3', 'explanatory-note', '2.02', 'ex-99.1', 'document'. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...",
+   "after_excerpt": "Section key from list_filing_sections: '7', '1A', 'I-2', 'II-1A', 'note-3', 'explanatory-note', '2.02', 'ex-99.1', 'document'. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": "3.58.0",
+   "server_version_after": "3.59.0",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0020",
+   "server_slug": "biz-valuein-mcp",
+   "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+   "server_url": "https://mcp.valuein.biz/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "list_filing_sections",
+   "detected_at": "2026-12-21T07:40:23.982Z",
+   "summary": "Description text of list_filing_sections changed (output.unread_documents.description, output.unread_documents[].reason.description)",
+   "before_excerpt": "Exhibits the index lists that the text does not include: an 8-K's unread EX-99, or every exhibit of a registration statement or prospectus. Empty when none.",
+   "after_excerpt": "Exhibits the filing lists that the text does not include: an 8-K's unread EX-99, every exhibit of a registration statement or prospectus, or (a filing read from its complete submission, before 2001) every exhibit other than EX-13 and EX-99. Empty when none.",
+   "excerpt_truncated": false,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": "3.58.0",
+   "server_version_after": "3.59.0",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0019",
+   "server_slug": "biz-valuein-mcp",
+   "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+   "server_url": "https://mcp.valuein.biz/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+   "type": "schema_change",
+   "severity": "non_breaking",
+   "tool": "list_filing_sections",
+   "detected_at": "2026-12-21T07:40:23.982Z",
+   "summary": "Optional argument 'notes[].alias' added; optional argument 'sections[].alias' added in list_filing_sections (0 breaking, 2 non-breaking)",
+   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"accession\":{\"description\":\"EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. '0000320193-19-000119'. Take it from ...",
+   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"accession\":{\"description\":\"EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. '0000320193-19-000119'. Take it from ...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": "3.58.0",
+   "server_version_after": "3.59.0",
+   "downtime_minutes": null
+  },
+  {
+   "id": "evt_20261221_0018",
+   "server_slug": "biz-valuein-mcp",
+   "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+   "server_url": "https://mcp.valuein.biz/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "get_sec_filing_links",
+   "detected_at": "2026-12-21T07:40:23.982Z",
+   "summary": "Description text of get_sec_filing_links changed (input.event_types.description)",
+   "before_excerpt": "8-K item codes to filter by. E.g. ['1.01'] for material agreements, ['2.01'] for asset acquisitions, ['5.02'] for director/officer changes. Only relevant when form_types includes '8-K'.",
+   "after_excerpt": "8-K item codes to filter by. E.g. ['1.01'] for material agreements, ['2.01'] for asset acquisitions, ['5.02'] for director/officer changes. A modern code also finds the old Item it replaced on an 8-K filed before 2004-08-23 ('2.02' finds Item 12). Only relevant when form_types includes '8-K'.",
+   "excerpt_truncated": false,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": "3.58.0",
+   "server_version_after": "3.59.0",
+   "downtime_minutes": null
+  },
   {
    "id": "evt_20261221_0017",
    "server_slug": "ai-listplus-listplus",
@@ -21232,473 +21724,6 @@
    "injection_flag": null,
    "server_version_before": null,
    "server_version_after": null,
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0089",
-   "server_slug": "ai-callmcp-server",
-   "server_name": "CallMCP — Phone Call MCP Server",
-   "server_url": "https://callmcp.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "get_inbox",
-   "detected_at": "2026-12-16T13:18:53.428Z",
-   "summary": "Optional argument 'business_id' added; optional argument 'call_memory' added; optional argument 'unfinished' added in get_inbox (0 breaking, 3 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"properties\":{\"business_id\":{\"description\":\"Narrow to one accessible business (optional).\",\"type\":\"string\"},\"since\":{\"description\":\"ISO-8601 date or time to start from (optional, default 24 hours ago; clamped to the last 30 days).\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\"...",
-   "after_excerpt": "{\"inputSchema\":{\"properties\":{\"business_id\":{\"description\":\"Narrow to one accessible business (optional).\",\"type\":\"string\"},\"since\":{\"description\":\"ISO-8601 date or time to start from (optional, default 24 hours ago; clamped to the last 30 days).\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\"...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0088",
-   "server_slug": "ai-callmcp-server",
-   "server_name": "CallMCP — Phone Call MCP Server",
-   "server_url": "https://callmcp.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "create_eval",
-   "detected_at": "2026-12-16T13:18:53.428Z",
-   "summary": "Description text of create_eval changed (description, input.caller_says.description)",
-   "before_excerpt": "Save a test scenario for one of the business's agents: what a caller says and what the agent's reply must do to pass. run_eval then grades the agent against it. Saving places no call and changes nothing on the agent.",
-   "after_excerpt": "Save a test scenario for one of the business's agents: what the other person says and what the agent's reply must do to pass. run_eval then grades the agent against it. Saving places no call and changes nothing on the agent.",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0087",
-   "server_slug": "ai-callmcp-server",
-   "server_name": "CallMCP — Phone Call MCP Server",
-   "server_url": "https://callmcp.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "create_eval",
-   "detected_at": "2026-12-16T13:18:53.428Z",
-   "summary": "Optional argument 'call_type' added; optional argument 'errand_task' added in create_eval (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"agent_id\":{\"description\":\"The agent to test.\",\"type\":\"string\"},\"business_id\":{\"description\":\"Business ID (optional only when the token can access exactly one business).\",\"type\":\"string\"},\"caller_says\":{\"description\":\"The caller's opening...",
-   "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"agent_id\":{\"description\":\"The agent to test.\",\"type\":\"string\"},\"business_id\":{\"description\":\"Business ID (optional only when the token can access exactly one business).\",\"type\":\"string\"},\"call_type\":{\"description\":\"Defaults to inbound. F...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0086",
-   "server_slug": "ai-callmcp-server",
-   "server_name": "CallMCP — Phone Call MCP Server",
-   "server_url": "https://callmcp.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "cancel_subscription",
-   "detected_at": "2026-12-16T13:18:53.428Z",
-   "summary": "Description text of cancel_subscription changed (description)",
-   "before_excerpt": "Cancel the business's plan when the owner asks to. The plan stays on until the end of the paid period (or trial) and is never charged again; a past-due plan ends now. Pass undo=true to keep a plan whose cancel has not taken effect yet. Requires the current owner role. Confirm with the owner befor...",
-   "after_excerpt": "Cancel the business's plan when the owner asks to. The first call may return one offer (outcome save_offer) and change nothing: read it to the owner, then call again with offer=accept or offer=decline. The plan stays on until the end of the paid period (or trial) and is never charged again; a pas...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0085",
-   "server_slug": "ai-callmcp-server",
-   "server_name": "CallMCP — Phone Call MCP Server",
-   "server_url": "https://callmcp.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "cancel_subscription",
-   "detected_at": "2026-12-16T13:18:53.428Z",
-   "summary": "Optional argument 'offer' added; allowed values of 'outcome' widened; optional argument 'renews_at' added; optional argument 'save_offer' added in cancel_subscription (0 breaking, 4 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"business_id\":{\"description\":\"Business ID (optional only when the token can access exactly one business).\",\"type\":\"string\"},\"detail\":{\"description\":\"The owner's own words.\",\"maxLength\":500,\"type\":\"string\"},\"reason\":{\"description\":\"Why the...",
-   "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"business_id\":{\"description\":\"Business ID (optional only when the token can access exactly one business).\",\"type\":\"string\"},\"detail\":{\"description\":\"The owner's own words.\",\"maxLength\":500,\"type\":\"string\"},\"offer\":{\"description\":\"The owne...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0084",
-   "server_slug": "ai-callmcp-server",
-   "server_name": "CallMCP — Phone Call MCP Server",
-   "server_url": "https://callmcp.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "attach_own_twilio_number",
-   "detected_at": "2026-12-16T13:18:53.428Z",
-   "summary": "Description text of attach_own_twilio_number changed (annotations)",
-   "before_excerpt": "{\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer A Number From Your Own Twilio Account\"}",
-   "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer A Number From Your Own Twilio Account\"}",
-   "excerpt_truncated": false,
-   "flags": [
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0083",
-   "server_slug": "ai-callmcp-server",
-   "server_name": "CallMCP — Phone Call MCP Server",
-   "server_url": "https://callmcp.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-   "type": "tool_added",
-   "severity": "info",
-   "tool": "prepare_call",
-   "detected_at": "2026-12-16T13:18:53.428Z",
-   "summary": "New tool prepare_call added",
-   "before_excerpt": null,
-   "after_excerpt": "Use when a connected user wants to review an outbound business call before dialing. Creates a five-minute review card and invalidates any older review for this connection. Pass business_name so the card names the business. No call is placed. Tell the user to tap Confirm call on the card. Never ca...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": {
-    "matched": [
-     "secret_path"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0082",
-   "server_slug": "ai-callmcp-server",
-   "server_name": "CallMCP — Phone Call MCP Server",
-   "server_url": "https://callmcp.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-   "type": "tool_added",
-   "severity": "info",
-   "tool": "confirm_call",
-   "detected_at": "2026-12-16T13:18:53.428Z",
-   "summary": "New tool confirm_call added",
-   "before_excerpt": null,
-   "after_excerpt": "Process an explicit user decision on a KaiCalls review card. Confirmation places the reviewed call. Cancellation discards it.",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0081",
-   "server_slug": "ai-decimal-skill-intelligence",
-   "server_name": "DecimalAI Skill Intelligence",
-   "server_url": "https://api.decimal.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.decimal%2Fskill-intelligence",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "search_skill_evidence",
-   "detected_at": "2026-12-16T13:18:26.152Z",
-   "summary": "Description text of search_skill_evidence changed (description)",
-   "before_excerpt": "Search metadata for a short, non-confidential legitimate productivity topic.\n\nReturns passed-review public skill evidence, measured model, lift, evidence\ncounts, quality score and links. Null means unavailable, not zero. No skill\ncontents or downloads. Category is an optional exact public category.\n",
-   "after_excerpt": "Search metadata for a short, non-confidential legitimate productivity topic.\n\nReturns passed-review public skill evidence, measured model, lift, evidence\ncounts, quality score and links. Null means unavailable, not zero. No skill\ncontents or downloads.\n\nArgs:\n    topic: Generic public topic, 2–10...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": "0.3.0",
-   "server_version_after": "0.3.1",
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0080",
-   "server_slug": "ai-decimal-skill-intelligence",
-   "server_name": "DecimalAI Skill Intelligence",
-   "server_url": "https://api.decimal.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.decimal%2Fskill-intelligence",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "rank_skill_evidence",
-   "detected_at": "2026-12-16T13:18:26.152Z",
-   "summary": "Description text of rank_skill_evidence changed (description)",
-   "before_excerpt": "Catalog rankings by quality, positive lift, or token efficiency.\n\nOptionally restrict to an exact public category. Returns the first rows of\nthe ranking (its first 50 scanned) that passed review and carry the\nevidence the ranking needs, with the server's original ranks preserved;\nit is not a comp...",
-   "after_excerpt": "Catalog rankings by quality, positive lift, or token efficiency.\n\nOptionally restrict to an exact public category. Returns the first rows of\nthe ranking (its first 50 scanned) that passed review and carry the\nevidence the ranking needs, with the server's original ranks preserved;\nit is not a comp...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": "0.3.0",
-   "server_version_after": "0.3.1",
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0079",
-   "server_slug": "ai-decimal-skill-intelligence",
-   "server_name": "DecimalAI Skill Intelligence",
-   "server_url": "https://api.decimal.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.decimal%2Fskill-intelligence",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "list_packs",
-   "detected_at": "2026-12-16T13:18:26.152Z",
-   "summary": "Constraints of 'note' changed in list_packs (0 breaking, 1 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"properties\":{},\"title\":\"list_packsArguments\",\"type\":\"object\"},\"outputSchema\":{\"$defs\":{\"PackSummary\":{\"properties\":{\"description\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"title\":\"Description\"},\"name\":{\"title\":\"Name\",\"type\":\"string\"},\"pack_url\":{\"title\":\"Pack U...",
-   "after_excerpt": "{\"inputSchema\":{\"properties\":{},\"title\":\"list_packsArguments\",\"type\":\"object\"},\"outputSchema\":{\"$defs\":{\"PackSummary\":{\"properties\":{\"description\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"title\":\"Description\"},\"name\":{\"title\":\"Name\",\"type\":\"string\"},\"pack_url\":{\"title\":\"Pack U...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": "0.3.0",
-   "server_version_after": "0.3.1",
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0078",
-   "server_slug": "ai-seocrawl-mcp",
-   "server_name": "SEOcrawl AI",
-   "server_url": "https://mcp.seocrawl.ai",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "update_task",
-   "detected_at": "2026-12-16T13:12:12.743Z",
-   "summary": "Description text of update_task changed (input.labels.description)",
-   "before_excerpt": "Existing task-label names on this board, matched case-insensitively. Replaces the task's labels; an empty list clears them. Omit to leave labels unchanged. Unknown names are rejected. Not GSC tags.",
-   "after_excerpt": "Existing task-label names on this board, one non-empty name per entry, matched case-insensitively. Replaces the task's labels; an empty list clears them. Omit to leave labels unchanged. Unknown names and non-strings are rejected. Not GSC tags.",
-   "excerpt_truncated": false,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0077",
-   "server_slug": "ai-seocrawl-mcp",
-   "server_name": "SEOcrawl AI",
-   "server_url": "https://mcp.seocrawl.ai",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-   "type": "schema_change",
-   "severity": "breaking",
-   "tool": "update_task",
-   "detected_at": "2026-12-16T13:12:12.743Z",
-   "summary": "Type of 'labels[]' changed in update_task (1 breaking, 0 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"properties\":{\"assignee\":{\"description\":\"Email or user UUID of a member of this board. A person who is not a member is rejected.\",\"type\":\"string\"},\"clearDueDate\":{\"description\":\"true clears the goal date.\",\"type\":\"boolean\"},\"currentValue\":{\"description\":\"Current value of that fiel...",
-   "after_excerpt": "{\"inputSchema\":{\"properties\":{\"assignee\":{\"description\":\"Email or user UUID of a member of this board. A person who is not a member is rejected.\",\"type\":\"string\"},\"clearDueDate\":{\"description\":\"true clears the goal date.\",\"type\":\"boolean\"},\"currentValue\":{\"description\":\"Current value of that fiel...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0076",
-   "server_slug": "ai-seocrawl-mcp",
-   "server_name": "SEOcrawl AI",
-   "server_url": "https://mcp.seocrawl.ai",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "update_report_widget",
-   "detected_at": "2026-12-16T13:12:12.743Z",
-   "summary": "Description text of update_report_widget changed (description)",
-   "before_excerpt": "Edit an existing widget of an SEO Reporting report. WRITE action — requires the write scope. Only the fields you pass change; everything else is kept. periodDays OR from/to change the period; viewId OR tags (+ tagType) REPLACE all the filters currently on the widget. Prompt Tracker widgets (promp...",
-   "after_excerpt": "Edit an existing widget of an SEO Reporting report. WRITE action — requires the write scope. Only the fields you pass change; everything else is kept. periodDays OR from/to change the period; viewId OR tags (+ tagType) REPLACE all the filters currently on the widget. Prompt Tracker widgets (promp...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0075",
-   "server_slug": "ai-seocrawl-mcp",
-   "server_name": "SEOcrawl AI",
-   "server_url": "https://mcp.seocrawl.ai",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "page_explorer",
-   "detected_at": "2026-12-16T13:12:12.743Z",
-   "summary": "Description text of page_explorer changed (description, input.disappearedSinceCrawl.description, input.fields.description, input.firstCrawledAfter.description, input.limit.description, input.newSinceCrawl.description, input.sortBy.description)",
-   "before_excerpt": "Find pages from the site audit (crawler) that match technical SEO criteria. Use this to answer questions like \"which pages have no canonical tag?\", \"list all 404 pages\", or \"show pages missing an H1\". Default response (no fields param) stays the legacy shape: url, status_code, title, indexability...",
-   "after_excerpt": "Find pages from the site audit (crawler) that match technical SEO criteria. Use this to answer questions like \"which pages have no canonical tag?\", \"list all 404 pages\", or \"show pages missing an H1\". Default response (no fields param) stays the legacy shape and costs 5 credits: url, status_code,...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "length_growth"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0074",
-   "server_slug": "ai-seocrawl-mcp",
-   "server_name": "SEOcrawl AI",
-   "server_url": "https://mcp.seocrawl.ai",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-   "type": "schema_change",
-   "severity": "breaking",
-   "tool": "page_explorer",
-   "detected_at": "2026-12-16T13:12:12.743Z",
-   "summary": "Optional argument 'auditId' added; argument 'filters.disappeared_since_crawl' no longer required; argument 'filters.fields' no longer required; argument 'filters.first_crawled_after' no longer required; and 23 more in page_explorer (21 breaking, 6 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"properties\":{\"checkTitle\":{\"description\":\"Keep only pages failing this audit check, by its title in the app, e.g. \\\"Title Tag too short\\\".\",\"type\":\"string\"},\"cursor\":{\"description\":\"next_cursor from the previous page.\",\"type\":\"string\"},\"disappearedSinceCrawl\":{\"description\":\"true...",
-   "after_excerpt": "{\"inputSchema\":{\"properties\":{\"auditId\":{\"description\":\"Site audit id from list_site_audit_projects. Omit for the most recently finished audit.\",\"type\":\"string\"},\"checkTitle\":{\"description\":\"Keep only pages failing this audit check, by its title in the app, e.g. \\\"Title Tag too short\\\".\",\"type\":\"...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0073",
-   "server_slug": "ai-seocrawl-mcp",
-   "server_name": "SEOcrawl AI",
-   "server_url": "https://mcp.seocrawl.ai",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "list_tasks",
-   "detected_at": "2026-12-16T13:12:12.743Z",
-   "summary": "Description text of list_tasks changed (input.assignee.description)",
-   "before_excerpt": "User id of a board member. Ids come from list_board_members.",
-   "after_excerpt": "Email or user id of a board member. Both come from list_board_members. A person who is not a member is rejected.",
-   "excerpt_truncated": false,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0072",
-   "server_slug": "ai-seocrawl-mcp",
-   "server_name": "SEOcrawl AI",
-   "server_url": "https://mcp.seocrawl.ai",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "list_prompt_runs",
-   "detected_at": "2026-12-16T13:12:12.743Z",
-   "summary": "Description text of list_prompt_runs changed (description)",
-   "before_excerpt": "List the individual AI Tracker (Brand Radar) runs for a single prompt — one row per engine execution. Each item has run_id, date (ISO-8601), engine, a response_excerpt (up to 600 chars of the AI answer, with response_truncated when cut), citations (url, domain, is_own_domain for each URL that ans...",
-   "after_excerpt": "List the individual AI Tracker (Brand Radar) runs for a single prompt — one row per engine execution. Each item has run_id, date (ISO-8601), engine, a response_excerpt (up to 600 chars of the AI answer, with response_truncated when cut), citations (url, domain, is_own_domain for each URL that ans...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "new_url"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0071",
-   "server_slug": "ai-seocrawl-mcp",
-   "server_name": "SEOcrawl AI",
-   "server_url": "https://mcp.seocrawl.ai",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "get_site_audit_page",
-   "detected_at": "2026-12-16T13:12:12.743Z",
-   "summary": "Description text of get_site_audit_page changed (description)",
-   "before_excerpt": "Get the Site Audit (crawler) detail for a single crawled URL from the latest crawl. Returns status_code, crawl_depth, indexability_score (0–100), health_score, title, meta_description, canonical, the page inventory (h1/h2/h3 in DOM order, faq_questions with source faqpage_schema|question_heading,...",
-   "after_excerpt": "Get the Site Audit (crawler) detail for a single crawled URL from the latest crawl. Returns status_code, crawl_depth, indexability_score (0–100), health_score, title, meta_description, canonical, inventory_available (true when its last finished fetch stored HTML, including a list or organic run, ...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "base64_blob"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0070",
-   "server_slug": "ai-seocrawl-mcp",
-   "server_name": "SEOcrawl AI",
-   "server_url": "https://mcp.seocrawl.ai",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-   "type": "schema_change",
-   "severity": "breaking",
-   "tool": "get_site_audit_page",
-   "detected_at": "2026-12-16T13:12:12.743Z",
-   "summary": "Required argument 'facts_as_of' added; type of 'faq_questions' changed; type of 'h1' changed; type of 'h2' changed; and 4 more in get_site_audit_page (8 breaking, 0 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"properties\":{\"auditId\":{\"description\":\"audit_id from list_site_audit_projects. Defaults to the most recently finished audit.\",\"type\":\"string\"},\"property\":{\"description\":\"Property id or url from list_properties, or its slug.\",\"type\":\"string\"},\"url\":{\"description\":\"Exact page URL a...",
-   "after_excerpt": "{\"inputSchema\":{\"properties\":{\"auditId\":{\"description\":\"audit_id from list_site_audit_projects. Defaults to the most recently finished audit.\",\"type\":\"string\"},\"property\":{\"description\":\"Property id or url from list_properties, or its slug.\",\"type\":\"string\"},\"url\":{\"description\":\"Exact page URL a...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null
-  },
-  {
-   "id": "evt_20261216_0069",
-   "server_slug": "ai-seocrawl-mcp",
-   "server_name": "SEOcrawl AI",
-   "server_url": "https://mcp.seocrawl.ai",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "get_ai_visibility_share_of_voice",
-   "detected_at": "2026-12-16T13:12:12.743Z",
-   "summary": "Description text of get_ai_visibility_share_of_voice changed (description, input.competitorDomain.description)",
-   "before_excerpt": "Get Brand Radar share-of-voice: how visible the property's brand is in AI-assistant answers (ChatGPT, Claude, Gemini, Perplexity) versus its competitors, aggregated across all tracked prompts for the date range. Returns own_domain, a ranking of domains by share_of_voice (0-100 average visibility,...",
-   "after_excerpt": "Get Brand Radar share-of-voice: how visible the property's brand is in AI-assistant answers (ChatGPT, Claude, Gemini, Perplexity) versus its competitors, aggregated across all tracked prompts for the date range. Returns own_domain, a ranking of domains by share_of_voice (0-100 average visibility,...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "new_url"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
    "downtime_minutes": null
   }
  ]

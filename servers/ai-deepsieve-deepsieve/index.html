@@ -52,14 +52,46 @@
 </header>
 <main id="content">
 <h1>DeepSieve tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-21T04:08:22.562Z">2026-12-21 04:08:22 UTC</time>. Tools: 24.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-21T07:40:49.719Z">2026-12-21 07:40:49 UTC</time>. Tools: 24.</p>
 <p>Source: <a href="https://deepsieve.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://deepsieve.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 0. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>adjust_blueprint</code></li><li><code>answer_blueprint_question</code></li><li><code>approve_blueprint</code></li><li><code>ask_research_agent</code></li><li><code>cancel_run</code></li><li><code>confirm_chat_action</code></li><li><code>create_blueprint</code></li><li><code>dismiss_chat_action</code></li><li><code>estimate_research</code></li><li><code>export_dataset</code></li><li><code>get_account</code></li><li><code>get_blueprint</code></li><li><code>get_blueprint_draft</code></li><li><code>get_chat_thread</code></li><li><code>get_run_status</code></li><li><code>list_blueprints</code></li><li><code>list_runs</code></li><li><code>query_entities</code></li><li><code>retry_blueprint_draft</code></li><li><code>retry_run</code></li><li><code>revert_chat_action</code></li><li><code>set_monitoring</code></li><li><code>start_research</code></li><li><code>submit_content_review</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261218_0066" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
+<section id="evt_20261221_0038" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261221_0038/">Description text of set_monitoring changed (annotations)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T07:40:49.719Z" title="2026-12-21T07:40:49.719Z">2026-12-21 07:40:49 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: annotations_changed.</p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: annotations changed.</p>
+
+<h4>Before</h4><pre>{&quot;destructiveHint&quot;:true,&quot;idempotentHint&quot;:true,&quot;openWorldHint&quot;:false,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Turn report monitoring on or off&quot;}</pre>
+<h4>After</h4><pre>{&quot;destructiveHint&quot;:true,&quot;idempotentHint&quot;:true,&quot;openWorldHint&quot;:true,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Turn report monitoring on or off&quot;}</pre>
+
+</section><section id="evt_20261221_0037" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261221_0037/">Description text of dismiss_chat_action changed (annotations)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T07:40:49.719Z" title="2026-12-21T07:40:49.719Z">2026-12-21 07:40:49 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: annotations_changed.</p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: annotations changed.</p>
+
+<h4>Before</h4><pre>{&quot;destructiveHint&quot;:false,&quot;idempotentHint&quot;:true,&quot;openWorldHint&quot;:false,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Dismiss a chat change&quot;}</pre>
+<h4>After</h4><pre>{&quot;destructiveHint&quot;:true,&quot;idempotentHint&quot;:true,&quot;openWorldHint&quot;:false,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Dismiss a chat change&quot;}</pre>
+
+</section><section id="evt_20261221_0036" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261221_0036/">Description text of answer_blueprint_question changed (annotations)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T07:40:49.719Z" title="2026-12-21T07:40:49.719Z">2026-12-21 07:40:49 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: annotations_changed.</p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: annotations changed.</p>
+
+<h4>Before</h4><pre>{&quot;destructiveHint&quot;:false,&quot;idempotentHint&quot;:false,&quot;openWorldHint&quot;:true,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Answer a Blueprint draft question&quot;}</pre>
+<h4>After</h4><pre>{&quot;destructiveHint&quot;:true,&quot;idempotentHint&quot;:false,&quot;openWorldHint&quot;:true,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Answer a Blueprint draft question&quot;}</pre>
+
+</section><section id="evt_20261221_0035" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261221_0035/">Description text of adjust_blueprint changed (annotations)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T07:40:49.719Z" title="2026-12-21T07:40:49.719Z">2026-12-21 07:40:49 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: annotations_changed.</p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: annotations changed.</p>
+
+<h4>Before</h4><pre>{&quot;destructiveHint&quot;:false,&quot;idempotentHint&quot;:false,&quot;openWorldHint&quot;:false,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Adjust Blueprint draft&quot;}</pre>
+<h4>After</h4><pre>{&quot;destructiveHint&quot;:true,&quot;idempotentHint&quot;:false,&quot;openWorldHint&quot;:false,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Adjust Blueprint draft&quot;}</pre>
+
+</section><section id="evt_20261218_0066" class="event sev-breaking" data-type="tool_removed" data-severity="breaking" data-security-relevant="false">
 <h3><a href="/events/evt_20261218_0066/">Tool unsubscribe_listing removed</a></h3>
 <p class="event-meta"><time datetime="2026-12-18T01:14:56.110Z" title="2026-12-18T01:14:56.110Z">2026-12-18 01:14:56 UTC</time> · <span class="type">tool_removed</span> · <span class="sev">breaking</span> </p>
 

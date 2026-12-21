@@ -52,14 +52,54 @@
 </header>
 <main id="content">
 <h1>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-21T04:07:55.324Z">2026-12-21 04:07:55 UTC</time>. Tools: 57.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-21T07:40:23.982Z">2026-12-21 07:40:23 UTC</time>. Tools: 57.</p>
 <p>Source: <a href="https://mcp.valuein.biz/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://mcp.valuein.biz/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 5. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>audit_lookahead</code></li><li><code>compare_periods</code></li><li><code>compute_accretion_dilution</code></li><li><code>compute_dcf</code></li><li><code>compute_lbo</code></li><li><code>compute_price_multiples</code></li><li><code>describe_schema</code></li><li><code>explain_restatement</code></li><li><code>find_in_filing</code></li><li><code>forensic_audit</code></li><li><code>generate_comps_xlsx</code></li><li><code>generate_dcf_xlsx</code></li><li><code>generate_lbo_xlsx</code></li><li><code>generate_research_brief_docx</code></li><li><code>generate_three_statement_xlsx</code></li><li><code>get_blockholders</code></li><li><code>get_capital_allocation_profile</code></li><li><code>get_company_brief_pack</code></li><li><code>get_company_fundamentals</code></li><li><code>get_compute_ready_stream</code></li><li><code>get_earnings_signals</code></li><li><code>get_filing_review_pack</code></li><li><code>get_financial_ratios</code></li><li><code>get_insider_sentiment</code></li><li><code>get_insider_transactions</code></li><li><code>get_institutional_holdings</code></li><li><code>get_manager_portfolio</code></li><li><code>get_ownership_pack</code></li><li><code>get_peer_comparables</code></li><li><code>get_pit_universe</code></li><li><code>get_pit_valuation_ratios</code></li><li><code>get_report</code></li><li><code>get_report_version</code></li><li><code>get_sec_filing_links</code></li><li><code>get_smart_money_flow</code></li><li><code>get_sop</code></li><li><code>get_top_holders</code></li><li><code>get_valuation_metrics</code></li><li><code>latest_filings</code></li><li><code>list_filing_forms</code></li><li><code>list_filing_sections</code></li><li><code>list_report_versions</code></li><li><code>list_restatements</code></li><li><code>list_sops</code></li><li><code>match_derived</code></li><li><code>project_three_statement</code></li><li><code>read_filing_section</code></li><li><code>render_report</code></li><li><code>run_backtest</code></li><li><code>screen_universe</code></li><li><code>search_companies</code></li><li><code>search_reports</code></li><li><code>submit_artifact_feedback</code></li><li><code>submit_feedback</code></li><li><code>verify_fact_lineage</code></li><li><code>verify_facts</code></li><li><code>verify_filing_figures</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261221_0008" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<section id="evt_20261221_0022" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261221_0022/">Description text of verify_filing_figures changed (output.results[].error.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T07:40:23.982Z" title="2026-12-21T07:40:23.982Z">2026-12-21 07:40:23 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: length_growth.</p>
+<h4>Before</h4><pre>outcome error. `retryable` true = transient: retry, do not queue for a person.</pre>
+<h4>After</h4><pre>outcome error. `retryable` true = transient: retry, do not queue for a person. `SOURCE_NOT_A_FILING`: what EDGAR served for the filing is not its text (a folder&#39;s directory listing, an empty document), so nothing was checked: never read it as `not_found`.</pre>
+
+</section><section id="evt_20261221_0021" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0021/">Description text of read_filing_section changed (input.key.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T07:40:23.982Z" title="2026-12-21T07:40:23.982Z">2026-12-21 07:40:23 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Section key from list_filing_sections: &#39;7&#39;, &#39;1A&#39;, &#39;I-2&#39;, &#39;II-1A&#39;, &#39;note-3&#39;, &#39;explanatory-note&#39;, &#39;2.02&#39;, &#39;ex-99.1&#39;, &#39;document&#39;. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...</pre>
+<h4>After</h4><pre>Section key from list_filing_sections: &#39;7&#39;, &#39;1A&#39;, &#39;I-2&#39;, &#39;II-1A&#39;, &#39;note-3&#39;, &#39;explanatory-note&#39;, &#39;2.02&#39;, &#39;ex-99.1&#39;, &#39;document&#39;. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261221_0020" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0020/">Description text of list_filing_sections changed (output.unread_documents.description, output.unread_documents[].reason.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T07:40:23.982Z" title="2026-12-21T07:40:23.982Z">2026-12-21 07:40:23 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Exhibits the index lists that the text does not include: an 8-K&#39;s unread EX-99, or every exhibit of a registration statement or prospectus. Empty when none.</pre>
+<h4>After</h4><pre>Exhibits the filing lists that the text does not include: an 8-K&#39;s unread EX-99, every exhibit of a registration statement or prospectus, or (a filing read from its complete submission, before 2001) every exhibit other than EX-13 and EX-99. Empty when none.</pre>
+
+</section><section id="evt_20261221_0019" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0019/">Optional argument &#39;notes[].alias&#39; added; optional argument &#39;sections[].alias&#39; added in list_filing_sections (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T07:40:23.982Z" title="2026-12-21T07:40:23.982Z">2026-12-21 07:40:23 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;accession&quot;:{&quot;description&quot;:&quot;EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. &#39;0000320193-19-000119&#39;. Take it from ...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;accession&quot;:{&quot;description&quot;:&quot;EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. &#39;0000320193-19-000119&#39;. Take it from ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261221_0018" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0018/">Description text of get_sec_filing_links changed (input.event_types.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T07:40:23.982Z" title="2026-12-21T07:40:23.982Z">2026-12-21 07:40:23 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>8-K item codes to filter by. E.g. [&#39;1.01&#39;] for material agreements, [&#39;2.01&#39;] for asset acquisitions, [&#39;5.02&#39;] for director/officer changes. Only relevant when form_types includes &#39;8-K&#39;.</pre>
+<h4>After</h4><pre>8-K item codes to filter by. E.g. [&#39;1.01&#39;] for material agreements, [&#39;2.01&#39;] for asset acquisitions, [&#39;5.02&#39;] for director/officer changes. A modern code also finds the old Item it replaced on an 8-K filed before 2004-08-23 (&#39;2.02&#39; finds Item 12). Only relevant when form_types includes &#39;8-K&#39;.</pre>
+
+</section><section id="evt_20261221_0008" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
 <h3><a href="/events/evt_20261221_0008/">Constraints of &#39;facts[]&#39; changed; constraints of &#39;results[]&#39; changed in verify_facts (0 breaking, 2 non-breaking)</a></h3>
 <p class="event-meta"><time datetime="2026-12-21T01:43:52.172Z" title="2026-12-21T01:43:52.172Z">2026-12-21 01:43:52 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
 
