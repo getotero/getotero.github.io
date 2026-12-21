@@ -52,14 +52,22 @@
 </header>
 <main id="content">
 <h1>vciy &amp; Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit &amp; VEX) tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-21T07:40:36.115Z">2026-12-21 07:40:36 UTC</time>. Tools: 12.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-21T10:13:33.151Z">2026-12-21 10:13:33 UTC</time>. Tools: 12.</p>
 <p>Source: <a href="https://app.vciy.com/api/v1/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://app.vciy.com/api/v1/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 1. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>vciy_audit_patch</code></li><li><code>vciy_audit_vex</code></li><li><code>vciy_check_version</code></li><li><code>vciy_claim_status</code></li><li><code>vciy_crush_scan</code></li><li><code>vciy_ingest_corpus</code></li><li><code>vciy_lookup_cve</code></li><li><code>vciy_mint_record</code></li><li><code>vciy_mint_vex_batch</code></li><li><code>vciy_query_corpus</code></li><li><code>vciy_scan_repo_or_lockfile</code></li><li><code>vciy_stage_deep_code_check</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261221_0025" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<section id="evt_20261221_0043" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0043/">Optional argument &#39;docs&#39; added in vciy_ingest_corpus (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T10:13:33.151Z" title="2026-12-21T10:13:33.151Z">2026-12-21 10:13:33 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;accept_terms&quot;:{&quot;default&quot;:&quot;continued_use&quot;,&quot;description&quot;:&quot;Your answer to the Terms of Service (https://vciy.com/terms): 2026-12-05 accepts that version explicitly, false refuses and the call is not served, omitted means accepted by continu...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;accept_terms&quot;:{&quot;default&quot;:&quot;continued_use&quot;,&quot;description&quot;:&quot;Your answer to the Terms of Service (https://vciy.com/terms): 2026-12-05 accepts that version explicitly, false refuses and the call is not served, omitted means accepted by continu...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261221_0025" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
 <h3><a href="/events/evt_20261221_0025/">New tool vciy_scan_repo_or_lockfile added</a></h3>
 <p class="event-meta"><time datetime="2026-12-21T07:40:36.115Z" title="2026-12-21T07:40:36.115Z">2026-12-21 07:40:36 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
 

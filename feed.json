@@ -6,6 +6,276 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261221_0046",
+   "url": "https://getotero.com/events/evt_20261221_0046/",
+   "title": "CertScore.ai MCP Light: schema_change: certscore_scan_site",
+   "date_published": "2026-12-21T10:13:45.068Z",
+   "content_text": "Allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].consentRecord.source' widened; allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].settingsBlocker' widened in certscore_scan_site (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"freshness\":{\"description\":\"Scan freshness policy. latest allows eligible recent completed-result reuse when available; refresh requests a new scan. Defaults to latest.\",\"enum\":[\"latest\"...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"freshness\":{\"description\":\"Scan freshness policy. latest allows eligible recent completed-result reuse when available; refresh requests a new scan. Defaults to latest.\",\"enum\":[\"latest\"...\nSource: https://mcp.certscore.ai/mcp/light",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0046",
+    "server_slug": "ai-certscore-mcp-light",
+    "server_name": "CertScore.ai MCP Light",
+    "server_url": "https://mcp.certscore.ai/mcp/light",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.certscore%2Fmcp-light",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "certscore_scan_site",
+    "detected_at": "2026-12-21T10:13:45.068Z",
+    "summary": "Allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].consentRecord.source' widened; allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].settingsBlocker' widened in certscore_scan_site (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"freshness\":{\"description\":\"Scan freshness policy. latest allows eligible recent completed-result reuse when available; refresh requests a new scan. Defaults to latest.\",\"enum\":[\"latest\"...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"freshness\":{\"description\":\"Scan freshness policy. latest allows eligible recent completed-result reuse when available; refresh requests a new scan. Defaults to latest.\",\"enum\":[\"latest\"...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.2.38",
+    "server_version_after": "0.2.38",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0045",
+   "url": "https://getotero.com/events/evt_20261221_0045/",
+   "title": "CertScore.ai MCP Light: schema_change: certscore_get_scan_status",
+   "date_published": "2026-12-21T10:13:45.068Z",
+   "content_text": "Allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].consentRecord.source' widened; allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].settingsBlocker' widened in certscore_get_scan_status (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"scanId\":{\"description\":\"Stable CertScore scan ID returned by certscore_scan_site.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"scanId\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"scanId\":{\"description\":\"Stable CertScore scan ID returned by certscore_scan_site.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"scanId\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http...\nSource: https://mcp.certscore.ai/mcp/light",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0045",
+    "server_slug": "ai-certscore-mcp-light",
+    "server_name": "CertScore.ai MCP Light",
+    "server_url": "https://mcp.certscore.ai/mcp/light",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.certscore%2Fmcp-light",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "certscore_get_scan_status",
+    "detected_at": "2026-12-21T10:13:45.068Z",
+    "summary": "Allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].consentRecord.source' widened; allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].settingsBlocker' widened in certscore_get_scan_status (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"scanId\":{\"description\":\"Stable CertScore scan ID returned by certscore_scan_site.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"scanId\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"scanId\":{\"description\":\"Stable CertScore scan ID returned by certscore_scan_site.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"scanId\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.2.38",
+    "server_version_after": "0.2.38",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0044",
+   "url": "https://getotero.com/events/evt_20261221_0044/",
+   "title": "CertScore.ai MCP Light: schema_change: certscore_get_scan_bundle",
+   "date_published": "2026-12-21T10:13:45.068Z",
+   "content_text": "Allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].consentRecord.source' widened; allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].settingsBlocker' widened in certscore_get_scan_bundle (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...\nSource: https://mcp.certscore.ai/mcp/light",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0044",
+    "server_slug": "ai-certscore-mcp-light",
+    "server_name": "CertScore.ai MCP Light",
+    "server_url": "https://mcp.certscore.ai/mcp/light",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.certscore%2Fmcp-light",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "certscore_get_scan_bundle",
+    "detected_at": "2026-12-21T10:13:45.068Z",
+    "summary": "Allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].consentRecord.source' widened; allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].settingsBlocker' widened in certscore_get_scan_bundle (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.2.38",
+    "server_version_after": "0.2.38",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0043",
+   "url": "https://getotero.com/events/evt_20261221_0043/",
+   "title": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX): schema_change: vciy_ingest_corpus",
+   "date_published": "2026-12-21T10:13:33.151Z",
+   "content_text": "Optional argument 'docs' added in vciy_ingest_corpus (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"accept_terms\":{\"default\":\"continued_use\",\"description\":\"Your answer to the Terms of Service (https://vciy.com/terms): 2026-12-05 accepts that version explicitly, false refuses and the call is not served, omitted means accepted by continu...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"accept_terms\":{\"default\":\"continued_use\",\"description\":\"Your answer to the Terms of Service (https://vciy.com/terms): 2026-12-05 accepts that version explicitly, false refuses and the call is not served, omitted means accepted by continu...\nSource: https://app.vciy.com/api/v1/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0043",
+    "server_slug": "ai-voxell-vciy",
+    "server_name": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX)",
+    "server_url": "https://app.vciy.com/api/v1/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "vciy_ingest_corpus",
+    "detected_at": "2026-12-21T10:13:33.151Z",
+    "summary": "Optional argument 'docs' added in vciy_ingest_corpus (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"accept_terms\":{\"default\":\"continued_use\",\"description\":\"Your answer to the Terms of Service (https://vciy.com/terms): 2026-12-05 accepts that version explicitly, false refuses and the call is not served, omitted means accepted by continu...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"accept_terms\":{\"default\":\"continued_use\",\"description\":\"Your answer to the Terms of Service (https://vciy.com/terms): 2026-12-05 accepts that version explicitly, false refuses and the call is not served, omitted means accepted by continu...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0042",
+   "url": "https://getotero.com/events/evt_20261221_0042/",
+   "title": "iLang: tool_added: ilang_video",
+   "date_published": "2026-12-21T10:13:16.227Z",
+   "content_text": "New tool ilang_video added\nAfter: Return the engineering book 本机出片 1.3 (DSH-BENJI-CHUPIAN, in Chinese): from one sentence the agent installs the iLang Media Timeline engine (imt 0.3.2, pip, official sources only, asking first), writes the blueprint, passes the gate and renders a vertical short film on the user's own machine, ever...\nSource: https://mcp.ilang.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0042",
+    "server_slug": "ai-ilang-mcp",
+    "server_name": "iLang",
+    "server_url": "https://mcp.ilang.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ilang%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "ilang_video",
+    "detected_at": "2026-12-21T10:13:16.227Z",
+    "summary": "New tool ilang_video added",
+    "before_excerpt": null,
+    "after_excerpt": "Return the engineering book 本机出片 1.3 (DSH-BENJI-CHUPIAN, in Chinese): from one sentence the agent installs the iLang Media Timeline engine (imt 0.3.2, pip, official sources only, asking first), writes the blueprint, passes the gate and renders a vertical short film on the user's own machine, ever...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0041",
+   "url": "https://getotero.com/events/evt_20261221_0041/",
+   "title": "iLang: tool_added: ilang_route",
+   "date_published": "2026-12-21T10:13:16.227Z",
+   "content_text": "New tool ilang_route added\nAfter: Return ILANG-ROUTE 1.0, the routing book for a host that offers several models (WorkBuddy, DeepSeek Harness, Claude Code, Cursor): the agent reads the host's own model list with the price the host prints beside each model (WorkBuddy shows a multiplier such as 0.00x, 0.11x, 1.62x), sorts it lowest...\nSource: https://mcp.ilang.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0041",
+    "server_slug": "ai-ilang-mcp",
+    "server_name": "iLang",
+    "server_url": "https://mcp.ilang.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ilang%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "ilang_route",
+    "detected_at": "2026-12-21T10:13:16.227Z",
+    "summary": "New tool ilang_route added",
+    "before_excerpt": null,
+    "after_excerpt": "Return ILANG-ROUTE 1.0, the routing book for a host that offers several models (WorkBuddy, DeepSeek Harness, Claude Code, Cursor): the agent reads the host's own model list with the price the host prints beside each model (WorkBuddy shows a multiplier such as 0.00x, 0.11x, 1.62x), sorts it lowest...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0040",
+   "url": "https://getotero.com/events/evt_20261221_0040/",
+   "title": "iLang: tool_added: ilang_mem_forever",
+   "date_published": "2026-12-21T10:13:16.227Z",
+   "content_text": "New tool ilang_mem_forever added\nAfter: Return Mem-Forever 3.4, the memory layer of iLang: how an AI keeps what it learns with its owner, in a private Git repository the owner holds (template github.com/ilang-ai/Mem-Forever). The text comes back as the file on ilang.ai/memory/ (about 6,100 characters), followed by a JSON line with vers...\nSource: https://mcp.ilang.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0040",
+    "server_slug": "ai-ilang-mcp",
+    "server_name": "iLang",
+    "server_url": "https://mcp.ilang.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ilang%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "ilang_mem_forever",
+    "detected_at": "2026-12-21T10:13:16.227Z",
+    "summary": "New tool ilang_mem_forever added",
+    "before_excerpt": null,
+    "after_excerpt": "Return Mem-Forever 3.4, the memory layer of iLang: how an AI keeps what it learns with its owner, in a private Git repository the owner holds (template github.com/ilang-ai/Mem-Forever). The text comes back as the file on ilang.ai/memory/ (about 6,100 characters), followed by a JSON line with vers...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0039",
+   "url": "https://getotero.com/events/evt_20261221_0039/",
+   "title": "iLang: tool_added: ilang_audit",
+   "date_published": "2026-12-21T10:13:16.227Z",
+   "content_text": "New tool ilang_audit added\nAfter: Return ILANG-AUDIT 1.0, the book for multi-party audit: the model that did a step never passes it; another model judges each RUBRIC item from the task, the RUBRIC and the output only, a third decides when they disagree on a step that cannot be rolled back, and every verdict is a JUDGE block in th...\nSource: https://mcp.ilang.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0039",
+    "server_slug": "ai-ilang-mcp",
+    "server_name": "iLang",
+    "server_url": "https://mcp.ilang.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ilang%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "ilang_audit",
+    "detected_at": "2026-12-21T10:13:16.227Z",
+    "summary": "New tool ilang_audit added",
+    "before_excerpt": null,
+    "after_excerpt": "Return ILANG-AUDIT 1.0, the book for multi-party audit: the model that did a step never passes it; another model judges each RUBRIC item from the task, the RUBRIC and the output only, a third decides when they disagree on a step that cannot be rolled back, and every verdict is a JUDGE block in th...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261221_0038",
    "url": "https://getotero.com/events/evt_20261221_0038/",
    "title": "DeepSieve: description_change: set_monitoring",
@@ -3283,286 +3553,6 @@
     "summary": "Constraints of input changed; constraints of output changed in create_job_application (0 breaking, 2 non-breaking)",
     "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company\":{\"description\":\"The name of the company you applied to.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and t...",
     "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"The name of the company you applied to.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0259",
-   "url": "https://getotero.com/events/evt_20261220_0259/",
-   "title": "GigHQ.ai: schema_change: check_stale_applications",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in check_stale_applications (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0259",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "check_stale_applications",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in check_stale_applications (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0258",
-   "url": "https://getotero.com/events/evt_20261220_0258/",
-   "title": "GigHQ.ai: schema_change: add_profile_section_item",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in add_profile_section_item (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0258",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "add_profile_section_item",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in add_profile_section_item (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0257",
-   "url": "https://getotero.com/events/evt_20261220_0257/",
-   "title": "GigHQ.ai: schema_change: add_job_application_note",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in add_job_application_note (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application to attach this note to.\",\"type\":\"string\"},\"body\":{\"description\":\"The note text (plain text or Markdown). Max 3000 characters.\",\"maxLength\":3000,\"type\":\"st...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application to attach this note to.\",\"type\":\"string\"},\"body\":{\"description\":\"The note text (plain text or Markdown). Max 3000 characters.\",\"maxLength\":3000,\"type...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0257",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "add_job_application_note",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in add_job_application_note (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application to attach this note to.\",\"type\":\"string\"},\"body\":{\"description\":\"The note text (plain text or Markdown). Max 3000 characters.\",\"maxLength\":3000,\"type\":\"st...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application to attach this note to.\",\"type\":\"string\"},\"body\":{\"description\":\"The note text (plain text or Markdown). Max 3000 characters.\",\"maxLength\":3000,\"type...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0256",
-   "url": "https://getotero.com/events/evt_20261220_0256/",
-   "title": "GigHQ.ai: schema_change: add_experience",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in add_experience (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company\":{\"description\":\"Company name.\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by rol...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"Company name.\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things b...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0256",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "add_experience",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in add_experience (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company\":{\"description\":\"Company name.\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by rol...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"Company name.\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things b...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0255",
-   "url": "https://getotero.com/events/evt_20261220_0255/",
-   "title": "GigHQ.ai: schema_change: add_education",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in add_education (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0255",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "add_education",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in add_education (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0254",
-   "url": "https://getotero.com/events/evt_20261220_0254/",
-   "title": "GigHQ.ai: schema_change: add_contact_interaction",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in add_contact_interaction (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"body\":{\"description\":\"Short note about the interaction — what was discussed or sent. Max 3000 characters.\",\"maxLength\":3000,\"type\":\"string\"},\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},\"cont...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"body\":{\"description\":\"Short note about the interaction — what was discussed or sent. Max 3000 characters.\",\"maxLength\":3000,\"type\":\"string\"},\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0254",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "add_contact_interaction",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in add_contact_interaction (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"body\":{\"description\":\"Short note about the interaction — what was discussed or sent. Max 3000 characters.\",\"maxLength\":3000,\"type\":\"string\"},\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},\"cont...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"body\":{\"description\":\"Short note about the interaction — what was discussed or sent. Max 3000 characters.\",\"maxLength\":3000,\"type\":\"string\"},\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0253",
-   "url": "https://getotero.com/events/evt_20261220_0253/",
-   "title": "GigHQ.ai: schema_change: add_certification",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in add_certification (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0253",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "add_certification",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in add_certification (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0252",
-   "url": "https://getotero.com/events/evt_20261220_0252/",
-   "title": "GigHQ.ai: schema_change: add_career_entry",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in add_career_entry (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0252",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "add_career_entry",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in add_career_entry (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
     "excerpt_truncated": true,
     "flags": [
      "version_unchanged"
