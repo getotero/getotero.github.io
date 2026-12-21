@@ -6,6 +6,1255 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261221_0080",
+   "url": "https://getotero.com/events/evt_20261221_0080/",
+   "title": "SAP MCP Server: description_change: sap_sns_validate_records",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Description text of sap_sns_validate_records changed (input.domain.description)\nBefore: The .sol domain name whose SNS records should be validated for SAP agent compatibility\nAfter: The .sns domain whose SNS records should be validated for SAP agent compatibility\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0080",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_sns_validate_records",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_sns_validate_records changed (input.domain.description)",
+    "before_excerpt": "The .sol domain name whose SNS records should be validated for SAP agent compatibility",
+    "after_excerpt": "The .sns domain whose SNS records should be validated for SAP agent compatibility",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0079",
+   "url": "https://getotero.com/events/evt_20261221_0079/",
+   "title": "SAP MCP Server: description_change: sap_sns_resolve_wallet",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Description text of sap_sns_resolve_wallet changed (description, input.domain.description)\nBefore: Resolve a .sol domain to a wallet public key. The tool prefers the SOL record when available and falls back to the domain owner field from the SNS account header.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_pai...\nAfter: Resolve a .sns domain to a wallet public key. The tool prefers the SOL record when available and falls back to the registry owner derived from the name service account header.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_paym...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0079",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_sns_resolve_wallet",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_sns_resolve_wallet changed (description, input.domain.description)",
+    "before_excerpt": "Resolve a .sol domain to a wallet public key. The tool prefers the SOL record when available and falls back to the domain owner field from the SNS account header.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_pai...",
+    "after_excerpt": "Resolve a .sns domain to a wallet public key. The tool prefers the SOL record when available and falls back to the registry owner derived from the name service account header.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_paym...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0078",
+   "url": "https://getotero.com/events/evt_20261221_0078/",
+   "title": "SAP MCP Server: description_change: sap_sns_resolve_domain",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Description text of sap_sns_resolve_domain changed (description, input.domain.description)\nBefore: Resolve a .sol domain to its wallet/owner and configured SNS records using direct Solana Name Service account reads. Agents should treat TXT/Pic/Url records as optional metadata and fall back to the wallet owner when no SOL record exists.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow...\nAfter: Resolve a .sns domain to its wallet/owner and configured SNS records, with the SAP-linked metadata parsed from the TXT payload when present. Agents should treat TXT/Pic/Url records as optional metadata and fall back to the wallet owner when no SOL record exists.\n\nSAP MCP execution guidance: Inten...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0078",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_sns_resolve_domain",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_sns_resolve_domain changed (description, input.domain.description)",
+    "before_excerpt": "Resolve a .sol domain to its wallet/owner and configured SNS records using direct Solana Name Service account reads. Agents should treat TXT/Pic/Url records as optional metadata and fall back to the wallet owner when no SOL record exists.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow...",
+    "after_excerpt": "Resolve a .sns domain to its wallet/owner and configured SNS records, with the SAP-linked metadata parsed from the TXT payload when present. Agents should treat TXT/Pic/Url records as optional metadata and fall back to the wallet owner when no SOL record exists.\n\nSAP MCP execution guidance: Inten...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0077",
+   "url": "https://getotero.com/events/evt_20261221_0077/",
+   "title": "SAP MCP Server: description_change: sap_sns_register_agent_domain",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Description text of sap_sns_register_agent_domain changed (description, input.agentWallet.description, input.domain.description, input.pic.description, input.records.description, input.sapData.description, input.setAsPrimary.description)\nBefore: Temporarily unavailable. SAP MCP does not currently publish an SNS registration write path because the historical Bonfida SNS npm package is not installable from npmjs. Use this tool only to receive the fail-fast status before any payment or signing attempt.\n\nSAP MCP execution guidance: Intent: l...\nAfter: Build the unsigned instruction set to register a .sns domain for a SAP agent (registration, optional TXT/Url identity records, optional set-as-primary). Registration fee is paid in USDC from the agent wallet's associated token account. The caller signs and submits with its own wallet — SAP MCP ho...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0077",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_sns_register_agent_domain",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_sns_register_agent_domain changed (description, input.agentWallet.description, input.domain.description, input.pic.description, input.records.description, input.sapData.description, input.setAsPrimary.description)",
+    "before_excerpt": "Temporarily unavailable. SAP MCP does not currently publish an SNS registration write path because the historical Bonfida SNS npm package is not installable from npmjs. Use this tool only to receive the fail-fast status before any payment or signing attempt.\n\nSAP MCP execution guidance: Intent: l...",
+    "after_excerpt": "Build the unsigned instruction set to register a .sns domain for a SAP agent (registration, optional TXT/Url identity records, optional set-as-primary). Registration fee is paid in USDC from the agent wallet's associated token account. The caller signs and submits with its own wallet — SAP MCP ho...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0076",
+   "url": "https://getotero.com/events/evt_20261221_0076/",
+   "title": "SAP MCP Server: description_change: sap_sns_get_record_pda",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Description text of sap_sns_get_record_pda changed (description, input.domain.description, input.recordType.description)\nBefore: Derive the Solana Name Service record PDA for a root .sol domain and record type such as SOL, TXT, Pic, Url, or IPFS.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 ...\nAfter: Derive the Solana Name Service V1 record PDA for a .sns domain and record type such as SOL, TXT, pic, url, IPFS, ETH, BTC, etc. Deterministic and read-only.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_to...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0076",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_sns_get_record_pda",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_sns_get_record_pda changed (description, input.domain.description, input.recordType.description)",
+    "before_excerpt": "Derive the Solana Name Service record PDA for a root .sol domain and record type such as SOL, TXT, Pic, Url, or IPFS.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 ...",
+    "after_excerpt": "Derive the Solana Name Service V1 record PDA for a .sns domain and record type such as SOL, TXT, pic, url, IPFS, ETH, BTC, etc. Deterministic and read-only.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_to...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0075",
+   "url": "https://getotero.com/events/evt_20261221_0075/",
+   "title": "SAP MCP Server: description_change: sap_sns_get_record",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Description text of sap_sns_get_record changed (description, input.domain.description, input.recordType.description)\nBefore: Fetch a single SNS record value for a .sol domain using direct Solana Name Service account reads. Returns null if the record account is absent or empty.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool w...\nAfter: Fetch a single SNS record value for a .sns domain. Returns null if the record is absent. Accepts record labels case-insensitively (SOL, txt, url, pic, IPFS, ETH, BTC, etc.).\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_paym...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0075",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_sns_get_record",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_sns_get_record changed (description, input.domain.description, input.recordType.description)",
+    "before_excerpt": "Fetch a single SNS record value for a .sol domain using direct Solana Name Service account reads. Returns null if the record account is absent or empty.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool w...",
+    "after_excerpt": "Fetch a single SNS record value for a .sns domain. Returns null if the record is absent. Accepts record labels case-insensitively (SOL, txt, url, pic, IPFS, ETH, BTC, etc.).\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_paym...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0074",
+   "url": "https://getotero.com/events/evt_20261221_0074/",
+   "title": "SAP MCP Server: description_change: sap_sns_get_domain_records",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Description text of sap_sns_get_domain_records changed (description, input.domain.description)\nBefore: Fetch known SNS records for a .sol domain using direct Solana Name Service account reads. Returns a key-value map for records that exist and can be decoded.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_to...\nAfter: Fetch known SNS records for a .sns domain. Returns a key-value map for the records that exist (SOL, TXT, twitter, github, discord, telegram, email, url, pic).\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0074",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_sns_get_domain_records",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_sns_get_domain_records changed (description, input.domain.description)",
+    "before_excerpt": "Fetch known SNS records for a .sol domain using direct Solana Name Service account reads. Returns a key-value map for records that exist and can be decoded.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_to...",
+    "after_excerpt": "Fetch known SNS records for a .sns domain. Returns a key-value map for the records that exist (SOL, TXT, twitter, github, discord, telegram, email, url, pic).\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0073",
+   "url": "https://getotero.com/events/evt_20261221_0073/",
+   "title": "SAP MCP Server: description_change: sap_sns_get_domain_pda",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Description text of sap_sns_get_domain_pda changed (description, input.domain.description)\nBefore: Derive the Solana Name Service domain PDA for a .sol domain. This helper is deterministic, read-only, and does not require any external SNS SDK.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the ...\nAfter: Derive the Solana Name Service domain PDA for a .sns domain. This helper is deterministic, read-only. Accepts a full .sns name or a bare name.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the ru...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0073",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_sns_get_domain_pda",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_sns_get_domain_pda changed (description, input.domain.description)",
+    "before_excerpt": "Derive the Solana Name Service domain PDA for a .sol domain. This helper is deterministic, read-only, and does not require any external SNS SDK.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the ...",
+    "after_excerpt": "Derive the Solana Name Service domain PDA for a .sns domain. This helper is deterministic, read-only. Accepts a full .sns name or a bare name.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the ru...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0072",
+   "url": "https://getotero.com/events/evt_20261221_0072/",
+   "title": "SAP MCP Server: description_change: sap_sns_check_ownership",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Description text of sap_sns_check_ownership changed (description, input.domain.description)\nBefore: Check whether a wallet matches the resolved SNS wallet for a .sol domain. This uses the SOL record when present and the domain owner as fallback.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the r...\nAfter: Check whether a wallet matches the resolved SNS wallet for a .sns domain. Uses the SOL record when present and the registry owner as fallback.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runt...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0072",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_sns_check_ownership",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_sns_check_ownership changed (description, input.domain.description)",
+    "before_excerpt": "Check whether a wallet matches the resolved SNS wallet for a .sol domain. This uses the SOL record when present and the domain owner as fallback.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the r...",
+    "after_excerpt": "Check whether a wallet matches the resolved SNS wallet for a .sns domain. Uses the SOL record when present and the registry owner as fallback.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runt...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0071",
+   "url": "https://getotero.com/events/evt_20261221_0071/",
+   "title": "SAP MCP Server: description_change: sap_sns_check_domain",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Description text of sap_sns_check_domain changed (description, input.domain.description)\nBefore: Check whether a .sol domain is available by deriving its Solana Name Service PDA and checking whether the account exists on-chain. This is a read-only helper and does not require the historical Bonfida npm package.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: priced by hos...\nAfter: Check whether a .sns domain is available for registration. Derives its Solana Name Service PDA and checks whether the account exists on-chain. Accepts a full .sns name or a bare name; legacy .sol inputs are rejected (legacy .sol resolution is paused since slot 452,825,395).\n\nSAP MCP execution gui...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0071",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_sns_check_domain",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_sns_check_domain changed (description, input.domain.description)",
+    "before_excerpt": "Check whether a .sol domain is available by deriving its Solana Name Service PDA and checking whether the account exists on-chain. This is a read-only helper and does not require the historical Bonfida npm package.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: priced by hos...",
+    "after_excerpt": "Check whether a .sns domain is available for registration. Derives its Solana Name Service PDA and checks whether the account exists on-chain. Accepts a full .sns name or a bare name; legacy .sol inputs are rejected (legacy .sol resolution is paused since slot 452,825,395).\n\nSAP MCP execution gui...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0070",
+   "url": "https://getotero.com/events/evt_20261221_0070/",
+   "title": "SAP MCP Server: description_change: sap_sns_build_set_primary_domain_transaction",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Description text of sap_sns_build_set_primary_domain_transaction changed (description, input.domain.description)\nBefore: Temporarily unavailable. Setting primary SNS domains is disabled in SAP MCP until the SNS write path is migrated to a current installable SDK and covered by end-to-end tests.\n\nSAP MCP execution guidance: Intent: hosted unsigned transaction builder. Pricing: paid builder; estimate first, then pay/...\nAfter: Build the unsigned instruction to set a .sns domain as the wallet primary domain. The caller signs and submits with its own wallet — SAP MCP holds no keys.\n\nSAP MCP execution guidance: Intent: hosted unsigned transaction builder. Pricing: paid builder; estimate first, then pay/build and finalize ...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0070",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_sns_build_set_primary_domain_transaction",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_sns_build_set_primary_domain_transaction changed (description, input.domain.description)",
+    "before_excerpt": "Temporarily unavailable. Setting primary SNS domains is disabled in SAP MCP until the SNS write path is migrated to a current installable SDK and covered by end-to-end tests.\n\nSAP MCP execution guidance: Intent: hosted unsigned transaction builder. Pricing: paid builder; estimate first, then pay/...",
+    "after_excerpt": "Build the unsigned instruction to set a .sns domain as the wallet primary domain. The caller signs and submits with its own wallet — SAP MCP holds no keys.\n\nSAP MCP execution guidance: Intent: hosted unsigned transaction builder. Pricing: paid builder; estimate first, then pay/build and finalize ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0069",
+   "url": "https://getotero.com/events/evt_20261221_0069/",
+   "title": "SAP MCP Server: description_change: sap_sns_build_manage_record_transaction",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Description text of sap_sns_build_manage_record_transaction changed (description, input.domain.description, input.recordType.description)\nBefore: Temporarily unavailable. SAP MCP does not currently publish an SNS record write builder because the historical Bonfida SNS npm package is not installable from npmjs. The tool fails fast before payment or signing.\n\nSAP MCP execution guidance: Intent: hosted unsigned transaction builder. Pricing: p...\nAfter: Build the unsigned instruction(s) to create, update, or delete an SNS record on a .sns domain (create when absent, update when present, delete when value is null). The caller signs and submits with its own wallet — SAP MCP holds no keys.\n\nSAP MCP execution guidance: Intent: hosted unsigned transa...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0069",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_sns_build_manage_record_transaction",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_sns_build_manage_record_transaction changed (description, input.domain.description, input.recordType.description)",
+    "before_excerpt": "Temporarily unavailable. SAP MCP does not currently publish an SNS record write builder because the historical Bonfida SNS npm package is not installable from npmjs. The tool fails fast before payment or signing.\n\nSAP MCP execution guidance: Intent: hosted unsigned transaction builder. Pricing: p...",
+    "after_excerpt": "Build the unsigned instruction(s) to create, update, or delete an SNS record on a .sns domain (create when absent, update when present, delete when value is null). The caller signs and submits with its own wallet — SAP MCP holds no keys.\n\nSAP MCP execution guidance: Intent: hosted unsigned transa...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0068",
+   "url": "https://getotero.com/events/evt_20261221_0068/",
+   "title": "SAP MCP Server: description_change: sap_sns_batch_check_domains",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Description text of sap_sns_batch_check_domains changed (description, input.domains.description, input.domains[].description)\nBefore: Check availability for multiple .sol domains (up to 25) by deriving each SNS PDA and checking account existence on-chain. This is read-only and safe for hosted mode.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid builder; estimate first, then pay/build and finalize unsi...\nAfter: Check availability for multiple .sns domains (up to 25): each SNS PDA is derived and probed on-chain. Read-only and safe for hosted mode. Accepts full .sns names or bare names.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid builder; estimate first, then pay/build and fi...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0068",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_sns_batch_check_domains",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_sns_batch_check_domains changed (description, input.domains.description, input.domains[].description)",
+    "before_excerpt": "Check availability for multiple .sol domains (up to 25) by deriving each SNS PDA and checking account existence on-chain. This is read-only and safe for hosted mode.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid builder; estimate first, then pay/build and finalize unsi...",
+    "after_excerpt": "Check availability for multiple .sns domains (up to 25): each SNS PDA is derived and probed on-chain. Read-only and safe for hosted mode. Accepts full .sns names or bare names.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid builder; estimate first, then pay/build and fi...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0067",
+   "url": "https://getotero.com/events/evt_20261221_0067/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_submit_onboard_trader",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_submit_onboard_trader changed (description, input.description)\nBefore: Submit a user-signed Phoenix activation transaction through Phoenix's co-signing API (send-register-ixs): Phoenix validates it, adds the onboarder signature, simulates, verifies the onboarder pays nothing, and broadcasts. Pair with sap_phoenix_build_onboard_trader. After success verify with sap_p...\nAfter: Submit a user-signed Phoenix activation transaction through Phoenix's co-signing API (send-register-ixs): Phoenix validates it, adds the onboarder signature, simulates, verifies the onboarder pays nothing, and broadcasts. Pair with sap_phoenix_build_onboard_trader. After success verify with sap_p...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0067",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_submit_onboard_trader",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_submit_onboard_trader changed (description, input.description)",
+    "before_excerpt": "Submit a user-signed Phoenix activation transaction through Phoenix's co-signing API (send-register-ixs): Phoenix validates it, adds the onboarder signature, simulates, verifies the onboarder pays nothing, and broadcasts. Pair with sap_phoenix_build_onboard_trader. After success verify with sap_p...",
+    "after_excerpt": "Submit a user-signed Phoenix activation transaction through Phoenix's co-signing API (send-register-ixs): Phoenix validates it, adds the onboarder signature, simulates, verifies the onboarder pays nothing, and broadcasts. Pair with sap_phoenix_build_onboard_trader. After success verify with sap_p...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0066",
+   "url": "https://getotero.com/events/evt_20261221_0066/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_trader_state",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_trader_state changed (description, input.description)\nBefore: Get Phoenix trader state snapshot (subaccounts, positions, collateral). You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call...\nAfter: Get Phoenix trader state snapshot (subaccounts, positions, collateral). You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: free; call directly without x402. Routing: free hosted call; ...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0066",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_trader_state",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_trader_state changed (description, input.description)",
+    "before_excerpt": "Get Phoenix trader state snapshot (subaccounts, positions, collateral). You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call...",
+    "after_excerpt": "Get Phoenix trader state snapshot (subaccounts, positions, collateral). You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: free; call directly without x402. Routing: free hosted call; ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0065",
+   "url": "https://getotero.com/events/evt_20261221_0065/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_trader_pnl",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_trader_pnl changed (description, input.description)\nBefore: Get Phoenix trader PnL history. You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot repla...\nAfter: Get Phoenix trader PnL history. You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact wh...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0065",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_trader_pnl",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_trader_pnl changed (description, input.description)",
+    "before_excerpt": "Get Phoenix trader PnL history. You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot repla...",
+    "after_excerpt": "Get Phoenix trader PnL history. You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact wh...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0064",
+   "url": "https://getotero.com/events/evt_20261221_0064/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_trader",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_trader changed (description, input.description)\nBefore: Get Phoenix trader state (positions, orders, collateral). You MUST provide the trader's wallet address (base58 public key). If querying your own positions, use your own wallet address. Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: paid read-prem...\nAfter: Get Phoenix trader state (positions, orders, collateral). You MUST provide the trader's wallet address (base58 public key). If querying your own positions, use your own wallet address. Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: free; call dir...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0064",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_trader",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_trader changed (description, input.description)",
+    "before_excerpt": "Get Phoenix trader state (positions, orders, collateral). You MUST provide the trader's wallet address (base58 public key). If querying your own positions, use your own wallet address. Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: paid read-prem...",
+    "after_excerpt": "Get Phoenix trader state (positions, orders, collateral). You MUST provide the trader's wallet address (base58 public key). If querying your own positions, use your own wallet address. Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: free; call dir...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0063",
+   "url": "https://getotero.com/events/evt_20261221_0063/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_supported_chains",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_supported_chains changed (description, input.description)\nBefore: List all chains supported by Relay.link for cross-chain deposits to Solana. Returns chain IDs, names, and native currency info. Use this to show users which chains they can deposit from. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate ...\nAfter: List all chains supported by Relay.link for cross-chain deposits to Solana. Returns chain IDs, names, and native currency info. Use this to show users which chains they can deposit from. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: priced by hosted x402 challe...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0063",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_supported_chains",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_supported_chains changed (description, input.description)",
+    "before_excerpt": "List all chains supported by Relay.link for cross-chain deposits to Solana. Returns chain IDs, names, and native currency info. Use this to show users which chains they can deposit from. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate ...",
+    "after_excerpt": "List all chains supported by Relay.link for cross-chain deposits to Solana. Returns chain IDs, names, and native currency info. Use this to show users which chains they can deposit from. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: priced by hosted x402 challe...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0062",
+   "url": "https://getotero.com/events/evt_20261221_0062/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_orderbook",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_orderbook changed (description, input.description)\nBefore: Get Phoenix orderbook for a symbol. Use depth to limit the number of bid/ask levels returned (default 20, max 100). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot rep...\nAfter: Get Phoenix orderbook for a symbol. Use depth to limit the number of bid/ask levels returned (default 20, max 100). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact ...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0062",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_orderbook",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_orderbook changed (description, input.description)",
+    "before_excerpt": "Get Phoenix orderbook for a symbol. Use depth to limit the number of bid/ask levels returned (default 20, max 100). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot rep...",
+    "after_excerpt": "Get Phoenix orderbook for a symbol. Use depth to limit the number of bid/ask levels returned (default 20, max 100). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0061",
+   "url": "https://getotero.com/events/evt_20261221_0061/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_markets",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_markets changed (description, input.description)\nBefore: List all Phoenix perp markets WITH live stats merged: symbol, mark price, oracle price, 24h volume, open interest, funding rates, leverage tiers. Sorted data source for opportunity ranking and dashboards. Free read — stats come from one batched /v1/markets/stats/latest call.\n\nSAP MCP execution gu...\nAfter: List all Phoenix perp markets WITH live stats merged: symbol, mark price, oracle price, 24h volume, open interest, funding rates, leverage tiers. Sorted data source for opportunity ranking and dashboards. Free read — stats come from one batched /v1/markets/stats/latest call.\n\nSAP MCP execution gu...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0061",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_markets",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_markets changed (description, input.description)",
+    "before_excerpt": "List all Phoenix perp markets WITH live stats merged: symbol, mark price, oracle price, 24h volume, open interest, funding rates, leverage tiers. Sorted data source for opportunity ranking and dashboards. Free read — stats come from one batched /v1/markets/stats/latest call.\n\nSAP MCP execution gu...",
+    "after_excerpt": "List all Phoenix perp markets WITH live stats merged: symbol, mark price, oracle price, 24h volume, open interest, funding rates, leverage tiers. Sorted data source for opportunity ranking and dashboards. Free read — stats come from one batched /v1/markets/stats/latest call.\n\nSAP MCP execution gu...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0060",
+   "url": "https://getotero.com/events/evt_20261221_0060/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_market_stats",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_market_stats changed (description, input.description)\nBefore: Get Phoenix market stats history (24h volume, OI, funding). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_e...\nAfter: Get Phoenix market stats history (24h volume, OI, funding). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders ne...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0060",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_market_stats",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_market_stats changed (description, input.description)",
+    "before_excerpt": "Get Phoenix market stats history (24h volume, OI, funding). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_e...",
+    "after_excerpt": "Get Phoenix market stats history (24h volume, OI, funding). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders ne...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0059",
+   "url": "https://getotero.com/events/evt_20261221_0059/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_market_fills",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_market_fills changed (description, input.description)\nBefore: Get recent fills for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_estimate_tool_cost fir...\nAfter: Get recent fills for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders never receive keypair b...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0059",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_market_fills",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_market_fills changed (description, input.description)",
+    "before_excerpt": "Get recent fills for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_estimate_tool_cost fir...",
+    "after_excerpt": "Get recent fills for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders never receive keypair b...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0058",
+   "url": "https://getotero.com/events/evt_20261221_0058/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_market",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_market changed (description, input.description)\nBefore: Get Phoenix market metadata for a symbol (e.g. SOL, BTC). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_est...\nAfter: Get Phoenix market metadata for a symbol (e.g. SOL, BTC). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders neve...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0058",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_market",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_market changed (description, input.description)",
+    "before_excerpt": "Get Phoenix market metadata for a symbol (e.g. SOL, BTC). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_est...",
+    "after_excerpt": "Get Phoenix market metadata for a symbol (e.g. SOL, BTC). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders neve...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0057",
+   "url": "https://getotero.com/events/evt_20261221_0057/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_funding_history",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_funding_history changed (description, input.description)\nBefore: Get Phoenix funding rate history for a symbol. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_estimate_tool_...\nAfter: Get Phoenix funding rate history for a symbol. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders never receive k...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0057",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_funding_history",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_funding_history changed (description, input.description)",
+    "before_excerpt": "Get Phoenix funding rate history for a symbol. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_estimate_tool_...",
+    "after_excerpt": "Get Phoenix funding rate history for a symbol. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders never receive k...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0056",
+   "url": "https://getotero.com/events/evt_20261221_0056/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_exchange",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_exchange changed (description, input.description)\nBefore: Get Phoenix exchange snapshot: all markets, status, configuration. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; cal...\nAfter: Get Phoenix exchange snapshot: all markets, status, configuration. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/buil...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0056",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_exchange",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_exchange changed (description, input.description)",
+    "before_excerpt": "Get Phoenix exchange snapshot: all markets, status, configuration. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; cal...",
+    "after_excerpt": "Get Phoenix exchange snapshot: all markets, status, configuration. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/buil...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0055",
+   "url": "https://getotero.com/events/evt_20261221_0055/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_deposit_status",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_deposit_status changed (description, input.description)\nBefore: Check the status of a cross-chain deposit via Relay.link. Returns the current status (pending/success/failed/refunded), transaction hashes, and chain IDs. Use the requestId from sap_phoenix_get_cross_chain_quote. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: pa...\nAfter: Check the status of a cross-chain deposit via Relay.link. Returns the current status (pending/success/failed/refunded), transaction hashes, and chain IDs. Use the requestId from sap_phoenix_get_cross_chain_quote. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: pr...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0055",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_deposit_status",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_deposit_status changed (description, input.description)",
+    "before_excerpt": "Check the status of a cross-chain deposit via Relay.link. Returns the current status (pending/success/failed/refunded), transaction hashes, and chain IDs. Use the requestId from sap_phoenix_get_cross_chain_quote. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: pa...",
+    "after_excerpt": "Check the status of a cross-chain deposit via Relay.link. Returns the current status (pending/success/failed/refunded), transaction hashes, and chain IDs. Use the requestId from sap_phoenix_get_cross_chain_quote. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: pr...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0054",
+   "url": "https://getotero.com/events/evt_20261221_0054/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_cross_chain_quote",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_cross_chain_quote changed (description, input.description)\nBefore: Get a cross-chain deposit quote from Relay.link. Generates a deposit address that the user sends funds to (from Ethereum, Base, Arbitrum, or any supported EVM chain) and receives USDC on Solana automatically. The user just sends a normal transfer to the deposit address — no wallet connection or b...\nAfter: Get a cross-chain deposit quote from Relay.link. Generates a deposit address that the user sends funds to (from Ethereum, Base, Arbitrum, or any supported EVM chain) and receives USDC on Solana automatically. The user just sends a normal transfer to the deposit address — no wallet connection or b...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0054",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_cross_chain_quote",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_cross_chain_quote changed (description, input.description)",
+    "before_excerpt": "Get a cross-chain deposit quote from Relay.link. Generates a deposit address that the user sends funds to (from Ethereum, Base, Arbitrum, or any supported EVM chain) and receives USDC on Solana automatically. The user just sends a normal transfer to the deposit address — no wallet connection or b...",
+    "after_excerpt": "Get a cross-chain deposit quote from Relay.link. Generates a deposit address that the user sends funds to (from Ethereum, Base, Arbitrum, or any supported EVM chain) and receives USDC on Solana automatically. The user just sends a normal transfer to the deposit address — no wallet connection or b...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0053",
+   "url": "https://getotero.com/events/evt_20261221_0053/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_get_candles",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_candles changed (description, input.description)\nBefore: Get OHLCV candles for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_estimate_tool_cost fi...\nAfter: Get OHLCV candles for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders never receive keypair ...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0053",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_get_candles",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_get_candles changed (description, input.description)",
+    "before_excerpt": "Get OHLCV candles for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_estimate_tool_cost fi...",
+    "after_excerpt": "Get OHLCV candles for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders never receive keypair ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0052",
+   "url": "https://getotero.com/events/evt_20261221_0052/",
+   "title": "SAP MCP Server: description_change: sap_phoenix_build_onboard_trader",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_build_onboard_trader changed (description, input.description)\nBefore: Build Phoenix trader ACTIVATION instructions (enables all six capabilities incl. deposit). ALWAYS required after register — a RegisterTrader-only account is frozen and every deposit simulates CapabilityDenied. Fetches instructions from Phoenix's build-register-ixs API (the only source of the Onbo...\nAfter: Build Phoenix trader ACTIVATION instructions (enables all six capabilities incl. deposit). ALWAYS required after register — a RegisterTrader-only account is frozen and every deposit simulates CapabilityDenied. Fetches instructions from Phoenix's build-register-ixs API (the only source of the Onbo...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0052",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_phoenix_build_onboard_trader",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_phoenix_build_onboard_trader changed (description, input.description)",
+    "before_excerpt": "Build Phoenix trader ACTIVATION instructions (enables all six capabilities incl. deposit). ALWAYS required after register — a RegisterTrader-only account is frozen and every deposit simulates CapabilityDenied. Fetches instructions from Phoenix's build-register-ixs API (the only source of the Onbo...",
+    "after_excerpt": "Build Phoenix trader ACTIVATION instructions (enables all six capabilities incl. deposit). ALWAYS required after register — a RegisterTrader-only account is frozen and every deposit simulates CapabilityDenied. Fetches instructions from Phoenix's build-register-ixs API (the only source of the Onbo...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0051",
+   "url": "https://getotero.com/events/evt_20261221_0051/",
+   "title": "SAP MCP Server: description_change: sap_perpspad_launch_dbc",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_perpspad_launch_dbc changed (description, input.description)\nBefore: DEPRECATED alias; use sap_steve_launch_build_dbc. Build a Steve-native direct Meteora DBC launch: create config, initialize pool, transfer creator authority to the 70/30 escrow PDA, then initialize escrow. A requested initial buy is built separately after pool confirmation with sap_steve_launch_b...\nAfter: DEPRECATED alias; use sap_steve_launch_build_dbc. Build a Steve-native direct Meteora DBC launch: create config, initialize pool, transfer creator authority to the 70/30 escrow PDA, then initialize escrow. A requested initial buy is built separately after pool confirmation with sap_steve_launch_b...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0051",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "sap_perpspad_launch_dbc",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of sap_perpspad_launch_dbc changed (description, input.description)",
+    "before_excerpt": "DEPRECATED alias; use sap_steve_launch_build_dbc. Build a Steve-native direct Meteora DBC launch: create config, initialize pool, transfer creator authority to the 70/30 escrow PDA, then initialize escrow. A requested initial buy is built separately after pool confirmation with sap_steve_launch_b...",
+    "after_excerpt": "DEPRECATED alias; use sap_steve_launch_build_dbc. Build a Steve-native direct Meteora DBC launch: create config, initialize pool, transfer creator authority to the 70/30 escrow PDA, then initialize escrow. A requested initial buy is built separately after pool confirmation with sap_steve_launch_b...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0050",
+   "url": "https://getotero.com/events/evt_20261221_0050/",
+   "title": "SAP MCP Server: description_change: jupiter_universal_deposit_status",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of jupiter_universal_deposit_status changed (description, input.description)\nBefore: Track a Jupiter Universal Deposit cross-chain transfer. Returns status (pending/success/failed), transaction hashes. Use requestId from jupiter_universal_deposit_quote. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_...\nAfter: Track a Jupiter Universal Deposit cross-chain transfer. Returns status (pending/success/failed), transaction hashes. Use requestId from jupiter_universal_deposit_quote. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: free; call directly without x402. Routing: free ...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0050",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "jupiter_universal_deposit_status",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of jupiter_universal_deposit_status changed (description, input.description)",
+    "before_excerpt": "Track a Jupiter Universal Deposit cross-chain transfer. Returns status (pending/success/failed), transaction hashes. Use requestId from jupiter_universal_deposit_quote. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_...",
+    "after_excerpt": "Track a Jupiter Universal Deposit cross-chain transfer. Returns status (pending/success/failed), transaction hashes. Use requestId from jupiter_universal_deposit_quote. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: free; call directly without x402. Routing: free ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0049",
+   "url": "https://getotero.com/events/evt_20261221_0049/",
+   "title": "SAP MCP Server: description_change: jupiter_universal_deposit_quote",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of jupiter_universal_deposit_quote changed (description, input.description)\nBefore: Jupiter Universal Deposit: generate a deposit address to bridge funds from any EVM chain (Ethereum, Base, Arbitrum, etc.) to Solana USDC. Powered by Relay.link — same infrastructure as jup.ag/deposit. The user sends a normal transfer to the deposit address and receives USDC on Solana automaticall...\nAfter: Jupiter Universal Deposit: generate a deposit address to bridge funds from any EVM chain (Ethereum, Base, Arbitrum, etc.) to Solana USDC. Powered by Relay.link — same infrastructure as jup.ag/deposit. The user sends a normal transfer to the deposit address and receives USDC on Solana automaticall...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0049",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "jupiter_universal_deposit_quote",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of jupiter_universal_deposit_quote changed (description, input.description)",
+    "before_excerpt": "Jupiter Universal Deposit: generate a deposit address to bridge funds from any EVM chain (Ethereum, Base, Arbitrum, etc.) to Solana USDC. Powered by Relay.link — same infrastructure as jup.ag/deposit. The user sends a normal transfer to the deposit address and receives USDC on Solana automaticall...",
+    "after_excerpt": "Jupiter Universal Deposit: generate a deposit address to bridge funds from any EVM chain (Ethereum, Base, Arbitrum, etc.) to Solana USDC. Powered by Relay.link — same infrastructure as jup.ag/deposit. The user sends a normal transfer to the deposit address and receives USDC on Solana automaticall...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0048",
+   "url": "https://getotero.com/events/evt_20261221_0048/",
+   "title": "SAP MCP Server: description_change: jupiter_universal_deposit_chains",
+   "date_published": "2026-12-21T15:59:58.475Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of jupiter_universal_deposit_chains changed (description, input.description)\nBefore: List all chains supported by Jupiter Universal Deposit for cross-chain transfers to Solana. Returns chain IDs, names, and popular chains. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when th...\nAfter: List all chains supported by Jupiter Universal Deposit for cross-chain transfers to Solana. Returns chain IDs, names, and popular chains. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and ...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0048",
+    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
+    "server_name": "SAP MCP Server",
+    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "jupiter_universal_deposit_chains",
+    "detected_at": "2026-12-21T15:59:58.475Z",
+    "summary": "Description text of jupiter_universal_deposit_chains changed (description, input.description)",
+    "before_excerpt": "List all chains supported by Jupiter Universal Deposit for cross-chain transfers to Solana. Returns chain IDs, names, and popular chains. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when th...",
+    "after_excerpt": "List all chains supported by Jupiter Universal Deposit for cross-chain transfers to Solana. Returns chain IDs, names, and popular chains. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.9.86",
+    "server_version_after": "0.9.87",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
    "id": "evt_20261221_0047",
    "url": "https://getotero.com/events/evt_20261221_0047/",
    "title": "ai.shumi/mcp: tool_added: get_coin_positioning",
@@ -2396,1161 +3645,6 @@
     "summary": "Constraints of input changed; constraints of output changed in update_certification (0 breaking, 2 non-breaking)",
     "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"certification_id\":{\"description\":\"Integer certification id from list_certifications.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"certification_uuid\":{\"description\":\"Certification UUID...",
     "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"certification_id\":{\"description\":\"Integer certification id from list_certifications.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"certification_uuid\":{\"description\":\"Certification...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0293",
-   "url": "https://getotero.com/events/evt_20261220_0293/",
-   "title": "GigHQ.ai: schema_change: update_career_entry",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in update_career_entry (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0293",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "update_career_entry",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in update_career_entry (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0292",
-   "url": "https://getotero.com/events/evt_20261220_0292/",
-   "title": "GigHQ.ai: schema_change: toggle_job_application_interest",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in toggle_job_application_interest (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0292",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "toggle_job_application_interest",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in toggle_job_application_interest (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0291",
-   "url": "https://getotero.com/events/evt_20261220_0291/",
-   "title": "GigHQ.ai: schema_change: search_job_applications",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in search_job_applications (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company\":{\"description\":\"Company name to search for. Case-insensitive substring match. Omit to search across all companies.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, ...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"Company name to search for. Case-insensitive substring match. Omit to search across all companies.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this t...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0291",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "search_job_applications",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in search_job_applications (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company\":{\"description\":\"Company name to search for. Case-insensitive substring match. Omit to search across all companies.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, ...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"Company name to search for. Case-insensitive substring match. Omit to search across all companies.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this t...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0290",
-   "url": "https://getotero.com/events/evt_20261220_0290/",
-   "title": "GigHQ.ai: schema_change: search_contacts",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in search_contacts (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0290",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "search_contacts",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in search_contacts (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0289",
-   "url": "https://getotero.com/events/evt_20261220_0289/",
-   "title": "GigHQ.ai: schema_change: search_companies",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in search_companies (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0289",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "search_companies",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in search_companies (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0288",
-   "url": "https://getotero.com/events/evt_20261220_0288/",
-   "title": "GigHQ.ai: schema_change: save_career_compass",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in save_career_compass (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"career_stage\":{\"description\":\"Career stage: 'Career Starter', 'Experienced Professional', or 'Career Switcher'. 'Career Advancer' is the former name of 'Experienced Professional' and is still accepted.\",\"enum\":[\"Ca...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_stage\":{\"description\":\"Career stage: 'Career Starter', 'Experienced Professional', or 'Career Switcher'. 'Career Advancer' is the former name of 'Experienced Professional' and is still accepted.\",\"enum\"...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0288",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "save_career_compass",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in save_career_compass (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"career_stage\":{\"description\":\"Career stage: 'Career Starter', 'Experienced Professional', or 'Career Switcher'. 'Career Advancer' is the former name of 'Experienced Professional' and is still accepted.\",\"enum\":[\"Ca...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_stage\":{\"description\":\"Career stage: 'Career Starter', 'Experienced Professional', or 'Career Switcher'. 'Career Advancer' is the former name of 'Experienced Professional' and is still accepted.\",\"enum\"...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0287",
-   "url": "https://getotero.com/events/evt_20261220_0287/",
-   "title": "GigHQ.ai: schema_change: prepare_for_interview",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in prepare_for_interview (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_uuid\":{\"description\":\"UUID of the saved GigHQ job application to prepare for.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_uuid\":{\"description\":\"UUID of the saved GigHQ job application to prepare for.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0287",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "prepare_for_interview",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in prepare_for_interview (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_uuid\":{\"description\":\"UUID of the saved GigHQ job application to prepare for.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_uuid\":{\"description\":\"UUID of the saved GigHQ job application to prepare for.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0286",
-   "url": "https://getotero.com/events/evt_20261220_0286/",
-   "title": "GigHQ.ai: schema_change: lookup_h1b_sponsorship",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in lookup_h1b_sponsorship (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company_name\":{\"description\":\"The name of the company to look up (e.g., 'Google').\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Des...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company_name\":{\"description\":\"The name of the company to look up (e.g., 'Google').\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0286",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "lookup_h1b_sponsorship",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in lookup_h1b_sponsorship (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company_name\":{\"description\":\"The name of the company to look up (e.g., 'Google').\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Des...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company_name\":{\"description\":\"The name of the company to look up (e.g., 'Google').\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0285",
-   "url": "https://getotero.com/events/evt_20261220_0285/",
-   "title": "GigHQ.ai: schema_change: list_job_application_notes",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in list_job_application_notes (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application whose notes to retrieve.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. D...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application whose notes to retrieve.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analyti...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0285",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "list_job_application_notes",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in list_job_application_notes (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application whose notes to retrieve.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. D...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application whose notes to retrieve.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analyti...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0284",
-   "url": "https://getotero.com/events/evt_20261220_0284/",
-   "title": "GigHQ.ai: schema_change: list_experiences",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in list_experiences (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"compact\":{\"description\":\"If true, return only uuid, experience_id, role, company, current, start, and end, with no description fields. Use this when you only need IDs, titles, companies, or dates (e.g. before add_c...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"compact\":{\"description\":\"If true, return only uuid, experience_id, role, company, current, start, and end, with no description fields. Use this when you only need IDs, titles, companies, or dates (e.g. before ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0284",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "list_experiences",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in list_experiences (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"compact\":{\"description\":\"If true, return only uuid, experience_id, role, company, current, start, and end, with no description fields. Use this when you only need IDs, titles, companies, or dates (e.g. before add_c...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"compact\":{\"description\":\"If true, return only uuid, experience_id, role, company, current, start, and end, with no description fields. Use this when you only need IDs, titles, companies, or dates (e.g. before ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0283",
-   "url": "https://getotero.com/events/evt_20261220_0283/",
-   "title": "GigHQ.ai: schema_change: list_education",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in list_education (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0283",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "list_education",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in list_education (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0282",
-   "url": "https://getotero.com/events/evt_20261220_0282/",
-   "title": "GigHQ.ai: schema_change: list_certifications",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in list_certifications (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0282",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "list_certifications",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in list_certifications (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0281",
-   "url": "https://getotero.com/events/evt_20261220_0281/",
-   "title": "GigHQ.ai: schema_change: list_career_entries",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in list_career_entries (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"compact\":{\"description\":\"If true, return the compact list (same as fields='compact'): uuid, title, type, entry_date, experience_id, tags, and metrics, with no description.\",\"type\":\"boolean\"},\"context\":{\"description...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"compact\":{\"description\":\"If true, return the compact list (same as fields='compact'): uuid, title, type, entry_date, experience_id, tags, and metrics, with no description.\",\"type\":\"boolean\"},\"context\":{\"descri...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0281",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "list_career_entries",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in list_career_entries (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"compact\":{\"description\":\"If true, return the compact list (same as fields='compact'): uuid, title, type, entry_date, experience_id, tags, and metrics, with no description.\",\"type\":\"boolean\"},\"context\":{\"description...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"compact\":{\"description\":\"If true, return the compact list (same as fields='compact'): uuid, title, type, entry_date, experience_id, tags, and metrics, with no description.\",\"type\":\"boolean\"},\"context\":{\"descri...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0280",
-   "url": "https://getotero.com/events/evt_20261220_0280/",
-   "title": "GigHQ.ai: schema_change: get_started",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in get_started (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0280",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_started",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in get_started (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0279",
-   "url": "https://getotero.com/events/evt_20261220_0279/",
-   "title": "GigHQ.ai: schema_change: get_recent_applications",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of output changed in get_recent_applications (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...\nAfter: {\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0279",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_recent_applications",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of output changed in get_recent_applications (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0278",
-   "url": "https://getotero.com/events/evt_20261220_0278/",
-   "title": "GigHQ.ai: schema_change: get_profile",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in get_profile (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0278",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_profile",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in get_profile (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0277",
-   "url": "https://getotero.com/events/evt_20261220_0277/",
-   "title": "GigHQ.ai: schema_change: get_job_fit_evidence",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in get_job_fit_evidence (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_uuid\":{\"description\":\"UUID of the saved GigHQ job application.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_uuid\":{\"description\":\"UUID of the saved GigHQ job application.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0277",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_job_fit_evidence",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in get_job_fit_evidence (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_uuid\":{\"description\":\"UUID of the saved GigHQ job application.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_uuid\":{\"description\":\"UUID of the saved GigHQ job application.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0276",
-   "url": "https://getotero.com/events/evt_20261220_0276/",
-   "title": "GigHQ.ai: schema_change: get_job_details",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in get_job_details (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0276",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_job_details",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in get_job_details (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0275",
-   "url": "https://getotero.com/events/evt_20261220_0275/",
-   "title": "GigHQ.ai: schema_change: get_job_application",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in get_job_application (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0275",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_job_application",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in get_job_application (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0274",
-   "url": "https://getotero.com/events/evt_20261220_0274/",
-   "title": "GigHQ.ai: schema_change: get_contact",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in get_contact (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, s...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by ro...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0274",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_contact",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in get_contact (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, s...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by ro...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0273",
-   "url": "https://getotero.com/events/evt_20261220_0273/",
-   "title": "GigHQ.ai: schema_change: get_company_details",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in get_company_details (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"companyId\":{\"description\":\"The UUID for the company (obtain from search_companies), or a plain company name — the tool will auto-resolve a name to a UUID if a valid UUID is not provided.\",\"type\":\"string\"},\"context\"...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"companyId\":{\"description\":\"The UUID for the company (obtain from search_companies), or a plain company name — the tool will auto-resolve a name to a UUID if a valid UUID is not provided.\",\"type\":\"string\"},\"con...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0273",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_company_details",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in get_company_details (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"companyId\":{\"description\":\"The UUID for the company (obtain from search_companies), or a plain company name — the tool will auto-resolve a name to a UUID if a valid UUID is not provided.\",\"type\":\"string\"},\"context\"...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"companyId\":{\"description\":\"The UUID for the company (obtain from search_companies), or a plain company name — the tool will auto-resolve a name to a UUID if a valid UUID is not provided.\",\"type\":\"string\"},\"con...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0272",
-   "url": "https://getotero.com/events/evt_20261220_0272/",
-   "title": "GigHQ.ai: schema_change: get_career_journal_prompts",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in get_career_journal_prompts (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0272",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_career_journal_prompts",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in get_career_journal_prompts (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0271",
-   "url": "https://getotero.com/events/evt_20261220_0271/",
-   "title": "GigHQ.ai: schema_change: get_career_entry",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in get_career_entry (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0271",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_career_entry",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in get_career_entry (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0270",
-   "url": "https://getotero.com/events/evt_20261220_0270/",
-   "title": "GigHQ.ai: schema_change: get_career_compass",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of output changed in get_career_compass (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...\nAfter: {\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0270",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_career_compass",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of output changed in get_career_compass (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0269",
-   "url": "https://getotero.com/events/evt_20261220_0269/",
-   "title": "GigHQ.ai: schema_change: generate_career_compass",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in generate_career_compass (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"career_stage\":{\"description\":\"The user's career stage, if known: 'Career Starter', 'Experienced Professional', or 'Career Switcher' ('Career Advancer', the former name of 'Experienced Professional', is still accept...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_stage\":{\"description\":\"The user's career stage, if known: 'Career Starter', 'Experienced Professional', or 'Career Switcher' ('Career Advancer', the former name of 'Experienced Professional', is still a...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0269",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "generate_career_compass",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in generate_career_compass (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"career_stage\":{\"description\":\"The user's career stage, if known: 'Career Starter', 'Experienced Professional', or 'Career Switcher' ('Career Advancer', the former name of 'Experienced Professional', is still accept...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_stage\":{\"description\":\"The user's career stage, if known: 'Career Starter', 'Experienced Professional', or 'Career Switcher' ('Career Advancer', the former name of 'Experienced Professional', is still a...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0268",
-   "url": "https://getotero.com/events/evt_20261220_0268/",
-   "title": "GigHQ.ai: schema_change: find_job_application",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in find_job_application (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company\":{\"description\":\"Company name to match (case-insensitive substring).\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analyt...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"Company name to match (case-insensitive substring).\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's a...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0268",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "find_job_application",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in find_job_application (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company\":{\"description\":\"Company name to match (case-insensitive substring).\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analyt...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"Company name to match (case-insensitive substring).\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's a...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0267",
-   "url": "https://getotero.com/events/evt_20261220_0267/",
-   "title": "GigHQ.ai: schema_change: export_career_backup",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in export_career_backup (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0267",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "export_career_backup",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in export_career_backup (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0266",
-   "url": "https://getotero.com/events/evt_20261220_0266/",
-   "title": "GigHQ.ai: schema_change: delete_profile_section_item",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in delete_profile_section_item (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0266",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "delete_profile_section_item",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in delete_profile_section_item (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0265",
-   "url": "https://getotero.com/events/evt_20261220_0265/",
-   "title": "GigHQ.ai: schema_change: delete_job_application_note",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in delete_job_application_note (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application this note belongs to.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Desc...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application this note belongs to.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics....\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0265",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "delete_job_application_note",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in delete_job_application_note (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application this note belongs to.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Desc...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application this note belongs to.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics....",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0264",
-   "url": "https://getotero.com/events/evt_20261220_0264/",
-   "title": "GigHQ.ai: schema_change: delete_experience",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in delete_experience (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0264",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "delete_experience",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in delete_experience (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0263",
-   "url": "https://getotero.com/events/evt_20261220_0263/",
-   "title": "GigHQ.ai: schema_change: delete_education",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in delete_education (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0263",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "delete_education",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in delete_education (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0262",
-   "url": "https://getotero.com/events/evt_20261220_0262/",
-   "title": "GigHQ.ai: schema_change: delete_certification",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in delete_certification (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"certification_id\":{\"description\":\"Integer certification id from list_certifications.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"certification_uuid\":{\"description\":\"Certification UUID...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"certification_id\":{\"description\":\"Integer certification id from list_certifications.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"certification_uuid\":{\"description\":\"Certification...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0262",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "delete_certification",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in delete_certification (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"certification_id\":{\"description\":\"Integer certification id from list_certifications.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"certification_uuid\":{\"description\":\"Certification UUID...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"certification_id\":{\"description\":\"Integer certification id from list_certifications.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"certification_uuid\":{\"description\":\"Certification...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0261",
-   "url": "https://getotero.com/events/evt_20261220_0261/",
-   "title": "GigHQ.ai: schema_change: delete_career_entry",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in delete_career_entry (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0261",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "delete_career_entry",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in delete_career_entry (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
     "excerpt_truncated": true,
     "flags": [
      "version_unchanged"
