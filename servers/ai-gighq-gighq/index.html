@@ -52,14 +52,46 @@
 </header>
 <main id="content">
 <h1>GigHQ.ai tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-21T16:00:30.527Z">2026-12-21 16:00:30 UTC</time>. Tools: 53.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-21T19:02:57.768Z">2026-12-21 19:02:57 UTC</time>. Tools: 53.</p>
 <p>Source: <a href="https://mcp.gighq.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://mcp.gighq.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 0. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>add_career_entry</code></li><li><code>add_certification</code></li><li><code>add_contact_interaction</code></li><li><code>add_education</code></li><li><code>add_experience</code></li><li><code>add_job_application_note</code></li><li><code>add_profile_section_item</code></li><li><code>check_stale_applications</code></li><li><code>create_job_application</code></li><li><code>delete_career_entry</code></li><li><code>delete_certification</code></li><li><code>delete_education</code></li><li><code>delete_experience</code></li><li><code>delete_job_application_note</code></li><li><code>delete_profile_section_item</code></li><li><code>export_career_backup</code></li><li><code>find_job_application</code></li><li><code>generate_career_compass</code></li><li><code>get_career_compass</code></li><li><code>get_career_entry</code></li><li><code>get_career_journal_prompts</code></li><li><code>get_company_details</code></li><li><code>get_contact</code></li><li><code>get_job_application</code></li><li><code>get_job_details</code></li><li><code>get_job_fit_evidence</code></li><li><code>get_profile</code></li><li><code>get_recent_applications</code></li><li><code>get_started</code></li><li><code>list_career_entries</code></li><li><code>list_certifications</code></li><li><code>list_education</code></li><li><code>list_experiences</code></li><li><code>list_job_application_notes</code></li><li><code>lookup_h1b_sponsorship</code></li><li><code>prepare_for_interview</code></li><li><code>save_career_compass</code></li><li><code>search_companies</code></li><li><code>search_contacts</code></li><li><code>search_job_applications</code></li><li><code>toggle_job_application_interest</code></li><li><code>update_career_entry</code></li><li><code>update_certification</code></li><li><code>update_contact_status</code></li><li><code>update_education</code></li><li><code>update_experience</code></li><li><code>update_job_application</code></li><li><code>update_job_application_note</code></li><li><code>update_job_application_status</code></li><li><code>update_profile</code></li><li><code>update_profile_section</code></li><li><code>update_profile_section_item</code></li><li><code>weekly_job_search_summary</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261220_0313" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<section id="evt_20261221_0087" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0087/">Description text of update_profile changed (input.cover_letter_ai_instructions.description, input.general_ai_instructions.description, input.resume_ai_instructions.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T19:02:57.768Z" title="2026-12-21T19:02:57.768Z">2026-12-21 19:02:57 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>Custom instructions for cover letter generation (max 4000 characters).</pre>
+<h4>After</h4><pre>Custom instructions for cover letter generation (max 8000 characters).</pre>
+
+</section><section id="evt_20261221_0086" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0086/">Constraints of &#39;cover_letter_ai_instructions&#39; changed; constraints of &#39;general_ai_instructions&#39; changed; constraints of &#39;resume_ai_instructions&#39; changed in update_profile (0 breaking, 3 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T19:02:57.768Z" title="2026-12-21T19:02:57.768Z">2026-12-21 19:02:57 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;career_journal_reminder_frequency&quot;:{&quot;enum&quot;:[&quot;monthly&quot;,&quot;quarterly&quot;,&quot;off&quot;],&quot;type&quot;:&quot;string&quot;},&quot;career_stage&quot;:{&quot;anyOf&quot;:[{&quot;enum&quot;:[&quot;starter&quot;,&quot;advancer&quot;,&quot;switcher&quot;],&quot;type&quot;:&quot;string&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;description&quot;:&quot;Car...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;career_journal_reminder_frequency&quot;:{&quot;enum&quot;:[&quot;monthly&quot;,&quot;quarterly&quot;,&quot;off&quot;],&quot;type&quot;:&quot;string&quot;},&quot;career_stage&quot;:{&quot;anyOf&quot;:[{&quot;enum&quot;:[&quot;starter&quot;,&quot;advancer&quot;,&quot;switcher&quot;],&quot;type&quot;:&quot;string&quot;},{&quot;type&quot;:&quot;null&quot;}],&quot;description&quot;:&quot;Car...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261221_0085" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261221_0085/">Description text of search_companies changed (description, input.name.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T19:02:57.768Z" title="2026-12-21T19:02:57.768Z">2026-12-21 19:02:57 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: length_growth.</p>
+<h4>Before</h4><pre>Search for companies by name to retrieve their unique identifiers (UUIDs).</pre>
+<h4>After</h4><pre>Search GigHQ companies by name (case-insensitive substring match) to retrieve their unique identifiers (UUIDs). `name` is optional: omit it (or pass an empty string) to list the most recently added companies instead. `query`, `search`, `company`, and `company_name` are accepted aliases for `name`...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261221_0084" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261221_0084/">Optional argument &#39;company&#39; added; optional argument &#39;company_name&#39; added; argument &#39;name&#39; no longer required; optional argument &#39;query&#39; added; and 3 more in search_companies (0 breaking, 7 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-21T19:02:57.768Z" title="2026-12-21T19:02:57.768Z">2026-12-21 19:02:57 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> Flags: version_unchanged.</p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;context&quot;:{&quot;description&quot;:&quot;A few words on why you are calling this tool, for the server developer&#39;s analytics. Describe people and things by role, such as \&quot;a customer\&quot;. Do not quote the user or include names, ...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;https://json-schema.org/draft/2020-12/schema&quot;,&quot;properties&quot;:{&quot;company&quot;:{&quot;description&quot;:&quot;Alias for `name` (ignored when `name` is non-empty).&quot;,&quot;type&quot;:&quot;string&quot;},&quot;company_name&quot;:{&quot;description&quot;:&quot;Alias for `name` (ignored when `name` is non-empty).&quot;,&quot;type&quot;:&quot;string&quot;},&quot;context&quot;:{...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0313" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
 <h3><a href="/events/evt_20261220_0313/">Description text of update_profile changed (description)</a></h3>
 <p class="event-meta"><time datetime="2026-12-20T21:58:15.764Z" title="2026-12-20T21:58:15.764Z">2026-12-20 21:58:15 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> Flags: version_unchanged.</p>
 <p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>

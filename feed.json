@@ -6,6 +6,259 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261221_0087",
+   "url": "https://getotero.com/events/evt_20261221_0087/",
+   "title": "GigHQ.ai: description_change: update_profile",
+   "date_published": "2026-12-21T19:02:57.768Z",
+   "content_text": "Description text of update_profile changed (input.cover_letter_ai_instructions.description, input.general_ai_instructions.description, input.resume_ai_instructions.description)\nBefore: Custom instructions for cover letter generation (max 4000 characters).\nAfter: Custom instructions for cover letter generation (max 8000 characters).\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0087",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "update_profile",
+    "detected_at": "2026-12-21T19:02:57.768Z",
+    "summary": "Description text of update_profile changed (input.cover_letter_ai_instructions.description, input.general_ai_instructions.description, input.resume_ai_instructions.description)",
+    "before_excerpt": "Custom instructions for cover letter generation (max 4000 characters).",
+    "after_excerpt": "Custom instructions for cover letter generation (max 8000 characters).",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0086",
+   "url": "https://getotero.com/events/evt_20261221_0086/",
+   "title": "GigHQ.ai: schema_change: update_profile",
+   "date_published": "2026-12-21T19:02:57.768Z",
+   "content_text": "Constraints of 'cover_letter_ai_instructions' changed; constraints of 'general_ai_instructions' changed; constraints of 'resume_ai_instructions' changed in update_profile (0 breaking, 3 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0086",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "update_profile",
+    "detected_at": "2026-12-21T19:02:57.768Z",
+    "summary": "Constraints of 'cover_letter_ai_instructions' changed; constraints of 'general_ai_instructions' changed; constraints of 'resume_ai_instructions' changed in update_profile (0 breaking, 3 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0085",
+   "url": "https://getotero.com/events/evt_20261221_0085/",
+   "title": "GigHQ.ai: description_change: search_companies",
+   "date_published": "2026-12-21T19:02:57.768Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of search_companies changed (description, input.name.description)\nBefore: Search for companies by name to retrieve their unique identifiers (UUIDs).\nAfter: Search GigHQ companies by name (case-insensitive substring match) to retrieve their unique identifiers (UUIDs). `name` is optional: omit it (or pass an empty string) to list the most recently added companies instead. `query`, `search`, `company`, and `company_name` are accepted aliases for `name`...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0085",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "search_companies",
+    "detected_at": "2026-12-21T19:02:57.768Z",
+    "summary": "Description text of search_companies changed (description, input.name.description)",
+    "before_excerpt": "Search for companies by name to retrieve their unique identifiers (UUIDs).",
+    "after_excerpt": "Search GigHQ companies by name (case-insensitive substring match) to retrieve their unique identifiers (UUIDs). `name` is optional: omit it (or pass an empty string) to list the most recently added companies instead. `query`, `search`, `company`, and `company_name` are accepted aliases for `name`...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "length_growth"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261221_0084",
+   "url": "https://getotero.com/events/evt_20261221_0084/",
+   "title": "GigHQ.ai: schema_change: search_companies",
+   "date_published": "2026-12-21T19:02:57.768Z",
+   "content_text": "Optional argument 'company' added; optional argument 'company_name' added; argument 'name' no longer required; optional argument 'query' added; and 3 more in search_companies (0 breaking, 7 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"Alias for `name` (ignored when `name` is non-empty).\",\"type\":\"string\"},\"company_name\":{\"description\":\"Alias for `name` (ignored when `name` is non-empty).\",\"type\":\"string\"},\"context\":{...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0084",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "search_companies",
+    "detected_at": "2026-12-21T19:02:57.768Z",
+    "summary": "Optional argument 'company' added; optional argument 'company_name' added; argument 'name' no longer required; optional argument 'query' added; and 3 more in search_companies (0 breaking, 7 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"Alias for `name` (ignored when `name` is non-empty).\",\"type\":\"string\"},\"company_name\":{\"description\":\"Alias for `name` (ignored when `name` is non-empty).\",\"type\":\"string\"},\"context\":{...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0083",
+   "url": "https://getotero.com/events/evt_20261221_0083/",
+   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_smart_money",
+   "date_published": "2026-12-21T19:02:42.209Z",
+   "content_text": "Description text of get_smart_money changed (description)\nBefore: [measured] Smart money on Hyperliquid: how whale wallets are positioned and what they did.\n    Per coin: whale accounts long vs short, notional and leverage per side, notional within 5% of\n    its liquidation price, and the flow over the window (what the same wallets added and cut,\n    in coins v...\nAfter: [measured] Smart money on Hyperliquid: how whale wallets are positioned and what they did.\n    Per coin: whale accounts long vs short, notional and leverage per side, notional within 5% of\n    its liquidation price, and the flow over the window (what the same wallets added and cut,\n    in coins v...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0083",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_smart_money",
+    "detected_at": "2026-12-21T19:02:42.209Z",
+    "summary": "Description text of get_smart_money changed (description)",
+    "before_excerpt": "[measured] Smart money on Hyperliquid: how whale wallets are positioned and what they did.\n    Per coin: whale accounts long vs short, notional and leverage per side, notional within 5% of\n    its liquidation price, and the flow over the window (what the same wallets added and cut,\n    in coins v...",
+    "after_excerpt": "[measured] Smart money on Hyperliquid: how whale wallets are positioned and what they did.\n    Per coin: whale accounts long vs short, notional and leverage per side, notional within 5% of\n    its liquidation price, and the flow over the window (what the same wallets added and cut,\n    in coins v...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0082",
+   "url": "https://getotero.com/events/evt_20261221_0082/",
+   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_hl_whales",
+   "date_published": "2026-12-21T19:02:42.209Z",
+   "content_text": "Description text of get_hl_whales changed (description)\nBefore: [measured] Leveraged positions of about 13,600 Hyperliquid accounts (the 10,000 largest plus\n    every account seen trading) with the\n    exchange-reported liquidation price, closest to liquidation first (sort='value' = largest\n    first). Filters: coin (BTC), side (long|short), min_usd, max_dist...\nAfter: [measured] Leveraged positions of about 12,000 Hyperliquid accounts (the 10,000 largest plus\n    every account seen trading) with the\n    exchange-reported liquidation price, closest to liquidation first (sort='value' = largest\n    first). Filters: coin (BTC), side (long|short), min_usd, max_dist...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0082",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_hl_whales",
+    "detected_at": "2026-12-21T19:02:42.209Z",
+    "summary": "Description text of get_hl_whales changed (description)",
+    "before_excerpt": "[measured] Leveraged positions of about 13,600 Hyperliquid accounts (the 10,000 largest plus\n    every account seen trading) with the\n    exchange-reported liquidation price, closest to liquidation first (sort='value' = largest\n    first). Filters: coin (BTC), side (long|short), min_usd, max_dist...",
+    "after_excerpt": "[measured] Leveraged positions of about 12,000 Hyperliquid accounts (the 10,000 largest plus\n    every account seen trading) with the\n    exchange-reported liquidation price, closest to liquidation first (sort='value' = largest\n    first). Filters: coin (BTC), side (long|short), min_usd, max_dist...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261221_0081",
+   "url": "https://getotero.com/events/evt_20261221_0081/",
+   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_hl_liquidation_map",
+   "date_published": "2026-12-21T19:02:42.209Z",
+   "content_text": "Description text of get_hl_liquidation_map changed (description)\nBefore: [measured, RISK AHEAD, Hyperliquid] REAL open positions on Hyperliquid binned by the\n    liquidation price the exchange itself reports: the 10,000 largest accounts plus every account\n    seen trading since the reader started (about 13,600 accounts, ~40-45% of venue open interest, stated\n    in co...\nAfter: [measured, RISK AHEAD, Hyperliquid] REAL open positions on Hyperliquid binned by the\n    liquidation price the exchange itself reports: the 10,000 largest accounts plus every account\n    seen trading since the reader started (about 12,000 accounts, ~40-45% of venue open interest, stated\n    in co...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261221_0081",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_hl_liquidation_map",
+    "detected_at": "2026-12-21T19:02:42.209Z",
+    "summary": "Description text of get_hl_liquidation_map changed (description)",
+    "before_excerpt": "[measured, RISK AHEAD, Hyperliquid] REAL open positions on Hyperliquid binned by the\n    liquidation price the exchange itself reports: the 10,000 largest accounts plus every account\n    seen trading since the reader started (about 13,600 accounts, ~40-45% of venue open interest, stated\n    in co...",
+    "after_excerpt": "[measured, RISK AHEAD, Hyperliquid] REAL open positions on Hyperliquid binned by the\n    liquidation price the exchange itself reports: the 10,000 largest accounts plus every account\n    seen trading since the reader started (about 12,000 accounts, ~40-45% of venue open interest, stated\n    in co...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261221_0080",
    "url": "https://getotero.com/events/evt_20261221_0080/",
    "title": "SAP MCP Server: description_change: sap_sns_validate_records",
@@ -3400,251 +3653,6 @@
     "summary": "Constraints of 'cover_letter_ai_instructions' changed; constraints of 'general_ai_instructions' changed; constraints of 'resume_ai_instructions' changed; constraints of input changed; and 1 more in update_profile (0 breaking, 5 non-breaking)",
     "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Career s...",
     "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0300",
-   "url": "https://getotero.com/events/evt_20261220_0300/",
-   "title": "GigHQ.ai: schema_change: update_job_application_status",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in update_job_application_status (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0300",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "update_job_application_status",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in update_job_application_status (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0299",
-   "url": "https://getotero.com/events/evt_20261220_0299/",
-   "title": "GigHQ.ai: schema_change: update_job_application_note",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in update_job_application_note (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application this note belongs to.\",\"type\":\"string\"},\"body\":{\"description\":\"Updated note text. Max 3000 characters.\",\"maxLength\":3000,\"type\":\"string\"},\"category\":{\"des...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application this note belongs to.\",\"type\":\"string\"},\"body\":{\"description\":\"Updated note text. Max 3000 characters.\",\"maxLength\":3000,\"type\":\"string\"},\"category\":...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0299",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "update_job_application_note",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in update_job_application_note (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application this note belongs to.\",\"type\":\"string\"},\"body\":{\"description\":\"Updated note text. Max 3000 characters.\",\"maxLength\":3000,\"type\":\"string\"},\"category\":{\"des...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application this note belongs to.\",\"type\":\"string\"},\"body\":{\"description\":\"Updated note text. Max 3000 characters.\",\"maxLength\":3000,\"type\":\"string\"},\"category\":...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0298",
-   "url": "https://getotero.com/events/evt_20261220_0298/",
-   "title": "GigHQ.ai: schema_change: update_job_application",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in update_job_application (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0298",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "update_job_application",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in update_job_application (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0297",
-   "url": "https://getotero.com/events/evt_20261220_0297/",
-   "title": "GigHQ.ai: schema_change: update_experience",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in update_experience (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company\":{\"description\":\"Updated company name.\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and thing...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"Updated company name.\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0297",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "update_experience",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in update_experience (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company\":{\"description\":\"Updated company name.\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and thing...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"Updated company name.\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0296",
-   "url": "https://getotero.com/events/evt_20261220_0296/",
-   "title": "GigHQ.ai: schema_change: update_education",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in update_education (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0296",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "update_education",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in update_education (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0295",
-   "url": "https://getotero.com/events/evt_20261220_0295/",
-   "title": "GigHQ.ai: schema_change: update_contact_status",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in update_contact_status (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, s...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by ro...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0295",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "update_contact_status",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in update_contact_status (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, s...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by ro...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0294",
-   "url": "https://getotero.com/events/evt_20261220_0294/",
-   "title": "GigHQ.ai: schema_change: update_certification",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of input changed; constraints of output changed in update_certification (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"certification_id\":{\"description\":\"Integer certification id from list_certifications.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"certification_uuid\":{\"description\":\"Certification UUID...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"certification_id\":{\"description\":\"Integer certification id from list_certifications.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"certification_uuid\":{\"description\":\"Certification...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0294",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "update_certification",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of input changed; constraints of output changed in update_certification (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"certification_id\":{\"description\":\"Integer certification id from list_certifications.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"certification_uuid\":{\"description\":\"Certification UUID...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"certification_id\":{\"description\":\"Integer certification id from list_certifications.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"certification_uuid\":{\"description\":\"Certification...",
     "excerpt_truncated": true,
     "flags": [
      "version_unchanged"
