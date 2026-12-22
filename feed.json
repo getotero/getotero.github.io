@@ -6,6 +6,74 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261222_0008",
+   "url": "https://getotero.com/events/evt_20261222_0008/",
+   "title": "CallMCP — Phone Call MCP Server: schema_change: set_owner_phone",
+   "date_published": "2026-12-22T07:25:36.973Z",
+   "content_text": "Optional argument 'ring_first_saved' added in set_owner_phone (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"business_id\":{\"description\":\"Business ID (optional only when the token can access exactly one business).\",\"type\":\"string\"},\"contact_email\":{\"description\":\"Only used with declined=true: an email for the inquiry record, if given.\",\"type\":\"string\"},\"contact_name\":{\"des...\nAfter: {\"inputSchema\":{\"properties\":{\"business_id\":{\"description\":\"Business ID (optional only when the token can access exactly one business).\",\"type\":\"string\"},\"contact_email\":{\"description\":\"Only used with declined=true: an email for the inquiry record, if given.\",\"type\":\"string\"},\"contact_name\":{\"des...\nSource: https://callmcp.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0008",
+    "server_slug": "ai-callmcp-server",
+    "server_name": "CallMCP — Phone Call MCP Server",
+    "server_url": "https://callmcp.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "set_owner_phone",
+    "detected_at": "2026-12-22T07:25:36.973Z",
+    "summary": "Optional argument 'ring_first_saved' added in set_owner_phone (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"business_id\":{\"description\":\"Business ID (optional only when the token can access exactly one business).\",\"type\":\"string\"},\"contact_email\":{\"description\":\"Only used with declined=true: an email for the inquiry record, if given.\",\"type\":\"string\"},\"contact_name\":{\"des...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"business_id\":{\"description\":\"Business ID (optional only when the token can access exactly one business).\",\"type\":\"string\"},\"contact_email\":{\"description\":\"Only used with declined=true: an email for the inquiry record, if given.\",\"type\":\"string\"},\"contact_name\":{\"des...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0007",
+   "url": "https://getotero.com/events/evt_20261222_0007/",
+   "title": "SEOcrawl AI: description_change: get_ai_visibility_by_topic",
+   "date_published": "2026-12-22T07:25:34.636Z",
+   "content_text": "Description text of get_ai_visibility_by_topic changed (description, output.insufficient_history.description, output.points.description)\nBefore: Get per-topic AI Tracker visibility for one property, the same numbers as the Topics tab. Each topic has topic_id, topic_title, visibility (current, 0-100), visibility_change (percent vs the previous period, null when the previous window has no baseline), prompt_count and a daily series. The seri...\nAfter: Get per-topic AI Tracker visibility for one property, the same numbers as the Topics tab. Each topic has topic_id, topic_title, visibility (current, 0-100), visibility_change (percent vs the previous period, null when the previous window has no baseline), prompt_count and a daily series. The seri...\nSource: https://mcp.seocrawl.ai",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0007",
+    "server_slug": "ai-seocrawl-mcp",
+    "server_name": "SEOcrawl AI",
+    "server_url": "https://mcp.seocrawl.ai",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_ai_visibility_by_topic",
+    "detected_at": "2026-12-22T07:25:34.636Z",
+    "summary": "Description text of get_ai_visibility_by_topic changed (description, output.insufficient_history.description, output.points.description)",
+    "before_excerpt": "Get per-topic AI Tracker visibility for one property, the same numbers as the Topics tab. Each topic has topic_id, topic_title, visibility (current, 0-100), visibility_change (percent vs the previous period, null when the previous window has no baseline), prompt_count and a daily series. The seri...",
+    "after_excerpt": "Get per-topic AI Tracker visibility for one property, the same numbers as the Topics tab. Each topic has topic_id, topic_title, visibility (current, 0-100), visibility_change (percent vs the previous period, null when the previous window has no baseline), prompt_count and a daily series. The seri...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261222_0006",
    "url": "https://getotero.com/events/evt_20261222_0006/",
    "title": "CallMCP — Phone Call MCP Server: description_change: prepare_call",
@@ -3579,76 +3647,6 @@
     "security_reasons": [
      "suspicious wording flag"
     ]
-   }
-  },
-  {
-   "id": "evt_20261220_0312",
-   "url": "https://getotero.com/events/evt_20261220_0312/",
-   "title": "GigHQ.ai: schema_change: update_profile",
-   "date_published": "2026-12-20T21:58:15.764Z",
-   "content_text": "Argument 'country_code' removed; argument 'disability' removed; argument 'email_signature' removed; argument 'gender' removed; and 9 more in update_profile (12 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0312",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "update_profile",
-    "detected_at": "2026-12-20T21:58:15.764Z",
-    "summary": "Argument 'country_code' removed; argument 'disability' removed; argument 'email_signature' removed; argument 'gender' removed; and 9 more in update_profile (12 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0311",
-   "url": "https://getotero.com/events/evt_20261220_0311/",
-   "title": "GigHQ.ai: schema_change: get_started",
-   "date_published": "2026-12-20T21:58:15.764Z",
-   "content_text": "Argument 'account_snapshot.profile.has_resume' removed in get_started (1 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0311",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_started",
-    "detected_at": "2026-12-20T21:58:15.764Z",
-    "summary": "Argument 'account_snapshot.profile.has_resume' removed in get_started (1 breaking, 0 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
    }
   }
  ]
