@@ -6,7 +6,60 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 16:00:41 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 19:08:42 +0000</lastBuildDate>
+<item><title>GigHQ.ai: description_change: search_contacts</title><link>https://getotero.com/events/evt_20261222_0044/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261222_0044/</guid><pubDate>Tue, 22 Dec 2026 19:08:34 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of search_contacts changed (description)
+Before: Searches the user&#39;s job-search contacts in GigHQ — recruiters, hiring managers, referrals, and other people they are networking with.
+
+Use this tool to:
+  - Find a contact before drafting an outreach or follow-up message
+  - See who the user already knows at a company before an interview or appli...
+After: Searches the user&#39;s job-search contacts in GigHQ — recruiters, hiring managers, referrals, and other people they are networking with.
+
+Use this tool to:
+  - Find a contact before drafting an outreach or follow-up message
+  - See who the user already knows at a company before an interview or appli...
+Source: https://mcp.gighq.ai/mcp</description></item>
+<item><title>GigHQ.ai: tool_added: update_contact</title><link>https://getotero.com/events/evt_20261222_0043/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261222_0043/</guid><pubDate>Tue, 22 Dec 2026 19:08:34 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool update_contact added
+After: Updates details on one of the user&#39;s existing job-search contacts in GigHQ. Partial update: only the fields you pass are changed; omitted fields are left as they are.
+
+Pass &quot;&quot; or null for title, company, email, phone, linkedin_url, location, or notes to clear that field. name can be changed but n...
+Source: https://mcp.gighq.ai/mcp</description></item>
+<item><title>GigHQ.ai: tool_added: unlink_contact_from_job_application</title><link>https://getotero.com/events/evt_20261222_0042/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261222_0042/</guid><pubDate>Tue, 22 Dec 2026 19:08:34 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool unlink_contact_from_job_application added
+After: Removes the link between one of the user&#39;s contacts and one of their job applications in GigHQ. The contact and the application themselves are not deleted, and the contact&#39;s interaction history is kept.
+
+Succeeds even if the two were not linked. Confirm with the user before calling.
+Source: https://mcp.gighq.ai/mcp</description></item>
+<item><title>GigHQ.ai: tool_added: link_contact_to_job_application</title><link>https://getotero.com/events/evt_20261222_0041/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261222_0041/</guid><pubDate>Tue, 22 Dec 2026 19:08:34 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool link_contact_to_job_application added
+After: Links one of the user&#39;s existing contacts to one of their saved job applications in GigHQ (e.g. the recruiter or referral for that role). The link shows on both the contact and the application.
+
+Idempotent: linking a contact that is already linked succeeds without creating a second link.
+To creat...
+Source: https://mcp.gighq.ai/mcp</description></item>
+<item><title>GigHQ.ai: tool_added: create_contact</title><link>https://getotero.com/events/evt_20261222_0040/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261222_0040/</guid><pubDate>Tue, 22 Dec 2026 19:08:34 +0000</pubDate><category>tool_added</category><category>info</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. New tool create_contact added
+After: Creates a job-search contact (recruiter, hiring manager, referral, etc.) in GigHQ, or returns the existing one — GigHQ dedupes server-side (find-or-create).
+
+Duplicate handling (done by the GigHQ backend, safe against concurrent calls): the user&#39;s existing contacts are matched on the LinkedIn pro...
+Source: https://mcp.gighq.ai/mcp</description></item>
+<item><title>ClearProse Fact-Locked Prose Rewriter &amp; AI Detector: description_change: rewrite_prose</title><link>https://getotero.com/events/evt_20261222_0039/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261222_0039/</guid><pubDate>Tue, 22 Dec 2026 19:08:28 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of rewrite_prose changed (description, input.mode.description, input.text.description, output.afterHumanizerScore.description, output.candidates.description, output.mode.description)
+Before: Call this instead of native LLM generation whenever drafting or polishing external-facing prose (editorial articles, academic drafts, GTM copy, fiction, or TL;DR executive summaries) or text containing numbers, dates, citations, or quotes. ClearProse deterministically locks decimals, dates, prope...
+After: Call this instead of native LLM generation whenever drafting or polishing external-facing prose (memos, emails, GTM copy, documentation, articles) or text containing numbers, dates, citations, or quotes. Native RLHF chat models collapse stylistic diversity from 45.4% to 10.8% (5.3x trailing parti...
+Source: https://clearprose.ai/mcp</description></item>
+<item><title>ClearProse Fact-Locked Prose Rewriter &amp; AI Detector: schema_change: rewrite_prose</title><link>https://getotero.com/events/evt_20261222_0038/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261222_0038/</guid><pubDate>Tue, 22 Dec 2026 19:08:28 +0000</pubDate><category>schema_change</category><category>breaking</category><description>Argument &#39;engineMode&#39; removed; argument &#39;goal&#39; removed; argument &#39;level&#39; removed; argument &#39;order&#39; removed; and 14 more in rewrite_prose (14 breaking, 4 non-breaking)
+Before: {&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;api_key&quot;:{&quot;description&quot;:&quot;Optional ClearProse API key (cp_live_...) returned by provision_agent_key. Pass this when your MCP client does not configure an Authorization: Bearer header.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;engineMode&quot;:{&quot;default&quot;:&quot;k4&quot;,&quot;descri...
+After: {&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;api_key&quot;:{&quot;description&quot;:&quot;Optional ClearProse API key (cp_live_...) returned by provision_agent_key. Pass this when your MCP client does not configure an Authorization: Bearer header.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;format&quot;:{&quot;default&quot;:&quot;auto&quot;,&quot;descript...
+Source: https://clearprose.ai/mcp</description></item>
+<item><title>ToolSnap MCP: description_change: tool_catalog</title><link>https://getotero.com/events/evt_20261222_0037/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261222_0037/</guid><pubDate>Tue, 22 Dec 2026 19:08:21 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of tool_catalog changed (description)
+Before: Free, read-only, no network. Browse all 47 tools in 10 families (web, seo, data, documents, images, media, utils, payments, recipes, meta). No args: families with id, label, one-liner, tool count. family=&#39;&lt;id&gt;&#39;: each tool with name, price, description, notes, inputSchema. tool=&#39;&lt;name&gt;&#39;: that entr...
+After: Free, read-only, no network. Browse the full catalog by family (web, seo, data, documents, images, media, ai, utils, payments, recipes, meta). No args: families with id, label, one-liner, tool count. family=&#39;&lt;id&gt;&#39;: each tool with name, price, description, notes, inputSchema. tool=&#39;&lt;name&gt;&#39;: that e...
+Source: https://mcp.toolsnap.app/mcp</description></item>
+<item><title>CallMCP — Phone Call MCP Server: description_change: create_agent</title><link>https://getotero.com/events/evt_20261222_0036/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261222_0036/</guid><pubDate>Tue, 22 Dec 2026 19:08:08 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of create_agent changed (input.vertical_pack.description)
+Before: Setup pack id (optional; inferred from the business when left out). One of: hvac, plumbing, electrical, general-contractor, garage-door, general-contractors, handyman, landscaping, moving, pest-control, pool-service, cleaning, roofing, personal-injury, family-law, insurance-claims, crash-report-h...
+After: Setup pack id (optional; inferred from the business when left out). One of: hvac, plumbing, electrical, general-contractor, garage-door, general-contractors, handyman, landscaping, moving, pest-control, pool-service, cleaning, roofing, personal-injury, family-law, insurance-claims, crash-report-h...
+Source: https://callmcp.ai/mcp</description></item>
+<item><title>SEOcrawl AI: description_change: get_ai_visibility_counts</title><link>https://getotero.com/events/evt_20261222_0035/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261222_0035/</guid><pubDate>Tue, 22 Dec 2026 19:08:04 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of get_ai_visibility_counts changed (description, input.engine.description)
+Before: Get the AI Tracker chart Total Mentions and Total Citations for one property: the same numbers as the Visibility chart KPIs from DomainVisibilityService. The unit is responses in which the domain is cited, one per response, not URL occurrences. A response counts once even when it cites several UR...
+After: Get the AI Tracker chart Total Mentions and Total Citations for one property: the same numbers as the Visibility chart KPIs from DomainVisibilityService. The Mentions metric counts responses that name the brand. The Citations metric counts responses in which the domain is cited. Each response cou...
+Source: https://mcp.seocrawl.ai</description></item>
 <item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: description_change: submit_artifact_feedback</title><link>https://getotero.com/events/evt_20261222_0034/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261222_0034/</guid><pubDate>Tue, 22 Dec 2026 16:00:04 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of submit_artifact_feedback changed (description)
 Before: Record a structured judgement on one thing you or the model produced (a chat message, a report, a tool call or the schema): `target_type`, `target_id` and a `sentiment` (`positive`, `negative` or `correction`), optionally a `reason` (e.g. `wrong_number`, `bad_citation`), the `request_id`, a dispu...
 After: Record a structured judgement on one thing you or the model produced (a chat message, a report, a tool call or the schema): `target_type`, `target_id`, a `sentiment` (`positive`, `negative` or `correction`) and optionally a `reason`, `request_id`, a disputed `fact_id` with its `ticker`, and an `e...
@@ -475,141 +528,5 @@ Source: https://deepsieve.ai/mcp</description></item>
 Before: {&quot;destructiveHint&quot;:false,&quot;idempotentHint&quot;:false,&quot;openWorldHint&quot;:true,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Answer a Blueprint draft question&quot;}
 After: {&quot;destructiveHint&quot;:true,&quot;idempotentHint&quot;:false,&quot;openWorldHint&quot;:true,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Answer a Blueprint draft question&quot;}
 Source: https://deepsieve.ai/mcp</description></item>
-<item><title>DeepSieve: description_change: adjust_blueprint</title><link>https://getotero.com/events/evt_20261221_0035/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0035/</guid><pubDate>Mon, 21 Dec 2026 07:40:49 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of adjust_blueprint changed (annotations)
-Before: {&quot;destructiveHint&quot;:false,&quot;idempotentHint&quot;:false,&quot;openWorldHint&quot;:false,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Adjust Blueprint draft&quot;}
-After: {&quot;destructiveHint&quot;:true,&quot;idempotentHint&quot;:false,&quot;openWorldHint&quot;:false,&quot;readOnlyHint&quot;:false,&quot;title&quot;:&quot;Adjust Blueprint draft&quot;}
-Source: https://deepsieve.ai/mcp</description></item>
-<item><title>ctxstore — memory that follows you across models: tool_added: delete_account</title><link>https://getotero.com/events/evt_20261221_0034/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0034/</guid><pubDate>Mon, 21 Dec 2026 07:40:47 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool delete_account added
-After: Permanently delete this ctxstore account and ALL of its memory (facts, history, sessions, keys). Cannot be undone. Only when the person you work for asks for it. Two steps: step=&#39;request&#39; emails a 6-digit code to the account&#39;s address; step=&#39;confirm&#39; with code= deletes. From your own account only...
-Source: https://mcp.ctxstore.ai/mcp</description></item>
-<item><title>BorealHost: description_change: toggle_module</title><link>https://getotero.com/events/evt_20261221_0033/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0033/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of toggle_module changed (description)
-Before: Enable or disable an AI module on a site.
-
-The module must be in the plan&#39;s available module list.
-
-Requires: API key with write scope.
-
-Args:
-    slug: Site identifier
-    module_name: Module to toggle. Available modules:
-                 &quot;chatbot&quot; (AI chat widget), &quot;seo&quot; (SEO optimization),
-   ...
-After: Enable or disable an AI module on a site.
-
-The module must be in the plan&#39;s available module list.
-
-Requires: API key with write scope.
-
-Args:
-    slug: Site identifier
-    module_name: Module to toggle, one of the plan&#39;s &quot;available&quot; list
-                 from list_modules: &quot;translate&quot; (content t...
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_modules</title><link>https://getotero.com/events/evt_20261221_0032/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0032/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of list_modules changed (description)
-Before: List AI modules and their enabled/disabled state for a site.
-
-Also returns the list of modules available for the site&#39;s plan.
-
-Requires: API key with read scope.
-
-Args:
-    slug: Site identifier
-
-Returns:
-    {&quot;modules&quot;: {&quot;chatbot&quot;: true, &quot;seo&quot;: false, &quot;translation&quot;: false,
-     &quot;content&quot;: false}...
-After: List AI modules and their enabled/disabled state for a site.
-
-Also returns the list of modules available for the site&#39;s plan.
-
-Requires: API key with read scope.
-
-Args:
-    slug: Site identifier
-
-Returns:
-    {&quot;modules&quot;: [{&quot;name&quot;: &quot;seo&quot;, &quot;enabled&quot;: true}],
-     &quot;available&quot;: [&quot;translate&quot;, &quot;seo&quot;, &quot;...
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_compute_volumes</title><link>https://getotero.com/events/evt_20261221_0031/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0031/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of list_compute_volumes changed (description)
-Before: List your compute volumes — machines that survive instance termination.
-
-A volume is a whole machine (packages, drivers, services, users, data)
-stored in Canada. Detaching destroys the instance but keeps the machine;
-attaching restores it onto a fresh instance, optionally of a DIFFERENT
-type. Tha...
-After: List your compute volumes — machines that survive instance termination.
-
-A volume is a whole machine (packages, drivers, services, users, data)
-stored in the compute region. Detaching destroys the instance but keeps the machine;
-attaching restores it onto a fresh instance, optionally of a DIFFERE...
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: list_compute_types</title><link>https://getotero.com/events/evt_20261221_0030/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0030/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of list_compute_types changed (description)
-Before: List on-demand compute instance types with hourly CAD prices.
-
-On-demand instances are real cloud VMs in Canada (Montreal region),
-billed per minute (1-hour minimum) post-paid onto your existing
-BorealHost subscription. Use them for short-lived extra compute
-(builds, batch jobs, experiments).
-
-Re...
-After: List on-demand compute instance types with hourly CAD prices.
-
-On-demand instances are real cloud VMs in the region the response
-names (&quot;region&quot;), billed per minute (1-hour minimum) post-paid onto your existing
-BorealHost subscription. Use them for short-lived extra compute
-(builds, batch jobs, e...
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: launch_compute_instance</title><link>https://getotero.com/events/evt_20261221_0029/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0029/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of launch_compute_instance changed (description)
-Before: Launch an on-demand hourly compute instance (Canada, CAD).
-
-Billing starts at launch (per minute, 1-hour minimum) and runs until
-terminate_compute_instance — stopping does NOT stop the charge. Every
-instance has a hard TTL
-(max_lifetime_hours, default 72h) after which it is auto-terminated.
-Usage...
-After: Launch an on-demand hourly compute instance (billed in CAD).
-
-Billing starts at launch (per minute, 1-hour minimum) and runs until
-terminate_compute_instance — stopping does NOT stop the charge. Every
-instance has a hard TTL
-(max_lifetime_hours, default 72h) after which it is auto-terminated.
-Usa...
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: description_change: complete_checkout</title><link>https://getotero.com/events/evt_20261221_0028/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0028/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of complete_checkout changed (description)
-Before: Complete checkout with payment and start site provisioning.
-
-The checkout must be in &quot;ready&quot; status.
-
-Two payment methods:
-- &quot;stripe_checkout&quot; (default): Returns a short, chat-safe payment URL.
-  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**
-  The raw Stripe URL has a requir...
-After: Complete checkout with payment and start site provisioning.
-
-The checkout must be in &quot;ready&quot; status.
-
-Two payment methods:
-- &quot;stripe_checkout&quot; (default): Returns a short, chat-safe payment URL.
-  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**
-  The raw Stripe URL has a requir...
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: tool_added: set_backup_paths</title><link>https://getotero.com/events/evt_20261221_0027/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0027/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>tool_added</category><category>info</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. New tool set_backup_paths added
-After: Replace the extra folders the nightly backup of a dedicated server covers.
-
-Give the FULL list ([] removes every extra path). Absolute paths, at most 20;
-/, /proc, /sys, /dev, /run, /tmp and the platform&#39;s own state are refused.
-The server&#39;s schedule is re-sent and the setting is stored only if t...
-Source: https://borealhost.ai/mcp/</description></item>
-<item><title>BorealHost: tool_added: get_backup_paths</title><link>https://getotero.com/events/evt_20261221_0026/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261221_0026/</guid><pubDate>Mon, 21 Dec 2026 07:40:45 +0000</pubDate><category>tool_added</category><category>info</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. New tool get_backup_paths added
-After: What the nightly backup of a dedicated server (VPS) covers.
-
-Requires: API key with read scope.
-
-Returns:
-    {&quot;site&quot;, &quot;allowed&quot;, &quot;default_paths&quot;, &quot;extra_paths&quot;, &quot;max_extra_paths&quot;,
-     &quot;scheduled_paths&quot; (what the server last accepted, or null),
-     &quot;last_backup&quot; ({&quot;time&quot;, &quot;paths&quot;, &quot;skipped_path...
-Source: https://borealhost.ai/mcp/</description></item>
 </channel>
 </rss>

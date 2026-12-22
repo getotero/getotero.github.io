@@ -6,6 +6,356 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261222_0044",
+   "url": "https://getotero.com/events/evt_20261222_0044/",
+   "title": "GigHQ.ai: description_change: search_contacts",
+   "date_published": "2026-12-22T19:08:34.821Z",
+   "content_text": "Description text of search_contacts changed (description)\nBefore: Searches the user's job-search contacts in GigHQ — recruiters, hiring managers, referrals, and other people they are networking with.\n\nUse this tool to:\n  - Find a contact before drafting an outreach or follow-up message\n  - See who the user already knows at a company before an interview or appli...\nAfter: Searches the user's job-search contacts in GigHQ — recruiters, hiring managers, referrals, and other people they are networking with.\n\nUse this tool to:\n  - Find a contact before drafting an outreach or follow-up message\n  - See who the user already knows at a company before an interview or appli...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0044",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "search_contacts",
+    "detected_at": "2026-12-22T19:08:34.821Z",
+    "summary": "Description text of search_contacts changed (description)",
+    "before_excerpt": "Searches the user's job-search contacts in GigHQ — recruiters, hiring managers, referrals, and other people they are networking with.\n\nUse this tool to:\n  - Find a contact before drafting an outreach or follow-up message\n  - See who the user already knows at a company before an interview or appli...",
+    "after_excerpt": "Searches the user's job-search contacts in GigHQ — recruiters, hiring managers, referrals, and other people they are networking with.\n\nUse this tool to:\n  - Find a contact before drafting an outreach or follow-up message\n  - See who the user already knows at a company before an interview or appli...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0043",
+   "url": "https://getotero.com/events/evt_20261222_0043/",
+   "title": "GigHQ.ai: tool_added: update_contact",
+   "date_published": "2026-12-22T19:08:34.821Z",
+   "content_text": "New tool update_contact added\nAfter: Updates details on one of the user's existing job-search contacts in GigHQ. Partial update: only the fields you pass are changed; omitted fields are left as they are.\n\nPass \"\" or null for title, company, email, phone, linkedin_url, location, or notes to clear that field. name can be changed but n...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0043",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "update_contact",
+    "detected_at": "2026-12-22T19:08:34.821Z",
+    "summary": "New tool update_contact added",
+    "before_excerpt": null,
+    "after_excerpt": "Updates details on one of the user's existing job-search contacts in GigHQ. Partial update: only the fields you pass are changed; omitted fields are left as they are.\n\nPass \"\" or null for title, company, email, phone, linkedin_url, location, or notes to clear that field. name can be changed but n...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0042",
+   "url": "https://getotero.com/events/evt_20261222_0042/",
+   "title": "GigHQ.ai: tool_added: unlink_contact_from_job_application",
+   "date_published": "2026-12-22T19:08:34.821Z",
+   "content_text": "New tool unlink_contact_from_job_application added\nAfter: Removes the link between one of the user's contacts and one of their job applications in GigHQ. The contact and the application themselves are not deleted, and the contact's interaction history is kept.\n\nSucceeds even if the two were not linked. Confirm with the user before calling.\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0042",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "unlink_contact_from_job_application",
+    "detected_at": "2026-12-22T19:08:34.821Z",
+    "summary": "New tool unlink_contact_from_job_application added",
+    "before_excerpt": null,
+    "after_excerpt": "Removes the link between one of the user's contacts and one of their job applications in GigHQ. The contact and the application themselves are not deleted, and the contact's interaction history is kept.\n\nSucceeds even if the two were not linked. Confirm with the user before calling.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0041",
+   "url": "https://getotero.com/events/evt_20261222_0041/",
+   "title": "GigHQ.ai: tool_added: link_contact_to_job_application",
+   "date_published": "2026-12-22T19:08:34.821Z",
+   "content_text": "New tool link_contact_to_job_application added\nAfter: Links one of the user's existing contacts to one of their saved job applications in GigHQ (e.g. the recruiter or referral for that role). The link shows on both the contact and the application.\n\nIdempotent: linking a contact that is already linked succeeds without creating a second link.\nTo creat...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0041",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "link_contact_to_job_application",
+    "detected_at": "2026-12-22T19:08:34.821Z",
+    "summary": "New tool link_contact_to_job_application added",
+    "before_excerpt": null,
+    "after_excerpt": "Links one of the user's existing contacts to one of their saved job applications in GigHQ (e.g. the recruiter or referral for that role). The link shows on both the contact and the application.\n\nIdempotent: linking a contact that is already linked succeeds without creating a second link.\nTo creat...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0040",
+   "url": "https://getotero.com/events/evt_20261222_0040/",
+   "title": "GigHQ.ai: tool_added: create_contact",
+   "date_published": "2026-12-22T19:08:34.821Z",
+   "content_text": "Suspicious wording flagged by pattern match. New tool create_contact added\nAfter: Creates a job-search contact (recruiter, hiring manager, referral, etc.) in GigHQ, or returns the existing one — GigHQ dedupes server-side (find-or-create).\n\nDuplicate handling (done by the GigHQ backend, safe against concurrent calls): the user's existing contacts are matched on the LinkedIn pro...\nSource: https://mcp.gighq.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0040",
+    "server_slug": "ai-gighq-gighq",
+    "server_name": "GigHQ.ai",
+    "server_url": "https://mcp.gighq.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "create_contact",
+    "detected_at": "2026-12-22T19:08:34.821Z",
+    "summary": "New tool create_contact added",
+    "before_excerpt": null,
+    "after_excerpt": "Creates a job-search contact (recruiter, hiring manager, referral, etc.) in GigHQ, or returns the existing one — GigHQ dedupes server-side (find-or-create).\n\nDuplicate handling (done by the GigHQ backend, safe against concurrent calls): the user's existing contacts are matched on the LinkedIn pro...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "new_url"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261222_0039",
+   "url": "https://getotero.com/events/evt_20261222_0039/",
+   "title": "ClearProse Fact-Locked Prose Rewriter & AI Detector: description_change: rewrite_prose",
+   "date_published": "2026-12-22T19:08:28.851Z",
+   "content_text": "Description text of rewrite_prose changed (description, input.mode.description, input.text.description, output.afterHumanizerScore.description, output.candidates.description, output.mode.description)\nBefore: Call this instead of native LLM generation whenever drafting or polishing external-facing prose (editorial articles, academic drafts, GTM copy, fiction, or TL;DR executive summaries) or text containing numbers, dates, citations, or quotes. ClearProse deterministically locks decimals, dates, prope...\nAfter: Call this instead of native LLM generation whenever drafting or polishing external-facing prose (memos, emails, GTM copy, documentation, articles) or text containing numbers, dates, citations, or quotes. Native RLHF chat models collapse stylistic diversity from 45.4% to 10.8% (5.3x trailing parti...\nSource: https://clearprose.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0039",
+    "server_slug": "ai-clearprose-clearprose",
+    "server_name": "ClearProse Fact-Locked Prose Rewriter & AI Detector",
+    "server_url": "https://clearprose.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.clearprose%2Fclearprose",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "rewrite_prose",
+    "detected_at": "2026-12-22T19:08:28.851Z",
+    "summary": "Description text of rewrite_prose changed (description, input.mode.description, input.text.description, output.afterHumanizerScore.description, output.candidates.description, output.mode.description)",
+    "before_excerpt": "Call this instead of native LLM generation whenever drafting or polishing external-facing prose (editorial articles, academic drafts, GTM copy, fiction, or TL;DR executive summaries) or text containing numbers, dates, citations, or quotes. ClearProse deterministically locks decimals, dates, prope...",
+    "after_excerpt": "Call this instead of native LLM generation whenever drafting or polishing external-facing prose (memos, emails, GTM copy, documentation, articles) or text containing numbers, dates, citations, or quotes. Native RLHF chat models collapse stylistic diversity from 45.4% to 10.8% (5.3x trailing parti...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0038",
+   "url": "https://getotero.com/events/evt_20261222_0038/",
+   "title": "ClearProse Fact-Locked Prose Rewriter & AI Detector: schema_change: rewrite_prose",
+   "date_published": "2026-12-22T19:08:28.851Z",
+   "content_text": "Argument 'engineMode' removed; argument 'goal' removed; argument 'level' removed; argument 'order' removed; and 14 more in rewrite_prose (14 breaking, 4 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"api_key\":{\"description\":\"Optional ClearProse API key (cp_live_...) returned by provision_agent_key. Pass this when your MCP client does not configure an Authorization: Bearer header.\",\"type\":\"string\"},\"engineMode\":{\"default\":\"k4\",\"descri...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"api_key\":{\"description\":\"Optional ClearProse API key (cp_live_...) returned by provision_agent_key. Pass this when your MCP client does not configure an Authorization: Bearer header.\",\"type\":\"string\"},\"format\":{\"default\":\"auto\",\"descript...\nSource: https://clearprose.ai/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0038",
+    "server_slug": "ai-clearprose-clearprose",
+    "server_name": "ClearProse Fact-Locked Prose Rewriter & AI Detector",
+    "server_url": "https://clearprose.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.clearprose%2Fclearprose",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "rewrite_prose",
+    "detected_at": "2026-12-22T19:08:28.851Z",
+    "summary": "Argument 'engineMode' removed; argument 'goal' removed; argument 'level' removed; argument 'order' removed; and 14 more in rewrite_prose (14 breaking, 4 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"api_key\":{\"description\":\"Optional ClearProse API key (cp_live_...) returned by provision_agent_key. Pass this when your MCP client does not configure an Authorization: Bearer header.\",\"type\":\"string\"},\"engineMode\":{\"default\":\"k4\",\"descri...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"api_key\":{\"description\":\"Optional ClearProse API key (cp_live_...) returned by provision_agent_key. Pass this when your MCP client does not configure an Authorization: Bearer header.\",\"type\":\"string\"},\"format\":{\"default\":\"auto\",\"descript...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0037",
+   "url": "https://getotero.com/events/evt_20261222_0037/",
+   "title": "ToolSnap MCP: description_change: tool_catalog",
+   "date_published": "2026-12-22T19:08:21.471Z",
+   "content_text": "Description text of tool_catalog changed (description)\nBefore: Free, read-only, no network. Browse all 47 tools in 10 families (web, seo, data, documents, images, media, utils, payments, recipes, meta). No args: families with id, label, one-liner, tool count. family='<id>': each tool with name, price, description, notes, inputSchema. tool='<name>': that entr...\nAfter: Free, read-only, no network. Browse the full catalog by family (web, seo, data, documents, images, media, ai, utils, payments, recipes, meta). No args: families with id, label, one-liner, tool count. family='<id>': each tool with name, price, description, notes, inputSchema. tool='<name>': that e...\nSource: https://mcp.toolsnap.app/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0037",
+    "server_slug": "app-toolsnap-toolsnap-mcp",
+    "server_name": "ToolSnap MCP",
+    "server_url": "https://mcp.toolsnap.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.toolsnap%2Ftoolsnap-mcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "tool_catalog",
+    "detected_at": "2026-12-22T19:08:21.471Z",
+    "summary": "Description text of tool_catalog changed (description)",
+    "before_excerpt": "Free, read-only, no network. Browse all 47 tools in 10 families (web, seo, data, documents, images, media, utils, payments, recipes, meta). No args: families with id, label, one-liner, tool count. family='<id>': each tool with name, price, description, notes, inputSchema. tool='<name>': that entr...",
+    "after_excerpt": "Free, read-only, no network. Browse the full catalog by family (web, seo, data, documents, images, media, ai, utils, payments, recipes, meta). No args: families with id, label, one-liner, tool count. family='<id>': each tool with name, price, description, notes, inputSchema. tool='<name>': that e...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0036",
+   "url": "https://getotero.com/events/evt_20261222_0036/",
+   "title": "CallMCP — Phone Call MCP Server: description_change: create_agent",
+   "date_published": "2026-12-22T19:08:08.191Z",
+   "content_text": "Description text of create_agent changed (input.vertical_pack.description)\nBefore: Setup pack id (optional; inferred from the business when left out). One of: hvac, plumbing, electrical, general-contractor, garage-door, general-contractors, handyman, landscaping, moving, pest-control, pool-service, cleaning, roofing, personal-injury, family-law, insurance-claims, crash-report-h...\nAfter: Setup pack id (optional; inferred from the business when left out). One of: hvac, plumbing, electrical, general-contractor, garage-door, general-contractors, handyman, landscaping, moving, pest-control, pool-service, cleaning, roofing, personal-injury, family-law, insurance-claims, crash-report-h...\nSource: https://callmcp.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0036",
+    "server_slug": "ai-callmcp-server",
+    "server_name": "CallMCP — Phone Call MCP Server",
+    "server_url": "https://callmcp.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "create_agent",
+    "detected_at": "2026-12-22T19:08:08.191Z",
+    "summary": "Description text of create_agent changed (input.vertical_pack.description)",
+    "before_excerpt": "Setup pack id (optional; inferred from the business when left out). One of: hvac, plumbing, electrical, general-contractor, garage-door, general-contractors, handyman, landscaping, moving, pest-control, pool-service, cleaning, roofing, personal-injury, family-law, insurance-claims, crash-report-h...",
+    "after_excerpt": "Setup pack id (optional; inferred from the business when left out). One of: hvac, plumbing, electrical, general-contractor, garage-door, general-contractors, handyman, landscaping, moving, pest-control, pool-service, cleaning, roofing, personal-injury, family-law, insurance-claims, crash-report-h...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0035",
+   "url": "https://getotero.com/events/evt_20261222_0035/",
+   "title": "SEOcrawl AI: description_change: get_ai_visibility_counts",
+   "date_published": "2026-12-22T19:08:04.268Z",
+   "content_text": "Description text of get_ai_visibility_counts changed (description, input.engine.description)\nBefore: Get the AI Tracker chart Total Mentions and Total Citations for one property: the same numbers as the Visibility chart KPIs from DomainVisibilityService. The unit is responses in which the domain is cited, one per response, not URL occurrences. A response counts once even when it cites several UR...\nAfter: Get the AI Tracker chart Total Mentions and Total Citations for one property: the same numbers as the Visibility chart KPIs from DomainVisibilityService. The Mentions metric counts responses that name the brand. The Citations metric counts responses in which the domain is cited. Each response cou...\nSource: https://mcp.seocrawl.ai",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0035",
+    "server_slug": "ai-seocrawl-mcp",
+    "server_name": "SEOcrawl AI",
+    "server_url": "https://mcp.seocrawl.ai",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_ai_visibility_counts",
+    "detected_at": "2026-12-22T19:08:04.268Z",
+    "summary": "Description text of get_ai_visibility_counts changed (description, input.engine.description)",
+    "before_excerpt": "Get the AI Tracker chart Total Mentions and Total Citations for one property: the same numbers as the Visibility chart KPIs from DomainVisibilityService. The unit is responses in which the domain is cited, one per response, not URL occurrences. A response counts once even when it cites several UR...",
+    "after_excerpt": "Get the AI Tracker chart Total Mentions and Total Citations for one property: the same numbers as the Visibility chart KPIs from DomainVisibilityService. The Mentions metric counts responses that name the brand. The Citations metric counts responses in which the domain is cited. Each response cou...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261222_0034",
    "url": "https://getotero.com/events/evt_20261222_0034/",
    "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: submit_artifact_feedback",
@@ -3210,424 +3560,6 @@
     "security_relevant": true,
     "security_reasons": [
      "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0035",
-   "url": "https://getotero.com/events/evt_20261221_0035/",
-   "title": "DeepSieve: description_change: adjust_blueprint",
-   "date_published": "2026-12-21T07:40:49.719Z",
-   "content_text": "Description text of adjust_blueprint changed (annotations)\nBefore: {\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Adjust Blueprint draft\"}\nAfter: {\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Adjust Blueprint draft\"}\nSource: https://deepsieve.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0035",
-    "server_slug": "ai-deepsieve-deepsieve",
-    "server_name": "DeepSieve",
-    "server_url": "https://deepsieve.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "adjust_blueprint",
-    "detected_at": "2026-12-21T07:40:49.719Z",
-    "summary": "Description text of adjust_blueprint changed (annotations)",
-    "before_excerpt": "{\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Adjust Blueprint draft\"}",
-    "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Adjust Blueprint draft\"}",
-    "excerpt_truncated": false,
-    "flags": [
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0034",
-   "url": "https://getotero.com/events/evt_20261221_0034/",
-   "title": "ctxstore — memory that follows you across models: tool_added: delete_account",
-   "date_published": "2026-12-21T07:40:47.232Z",
-   "content_text": "New tool delete_account added\nAfter: Permanently delete this ctxstore account and ALL of its memory (facts, history, sessions, keys). Cannot be undone. Only when the person you work for asks for it. Two steps: step='request' emails a 6-digit code to the account's address; step='confirm' with code= deletes. From your own account only...\nSource: https://mcp.ctxstore.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0034",
-    "server_slug": "ai-ctxstore-ctxstore-mcp",
-    "server_name": "ctxstore — memory that follows you across models",
-    "server_url": "https://mcp.ctxstore.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ctxstore%2Fctxstore-mcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "delete_account",
-    "detected_at": "2026-12-21T07:40:47.232Z",
-    "summary": "New tool delete_account added",
-    "before_excerpt": null,
-    "after_excerpt": "Permanently delete this ctxstore account and ALL of its memory (facts, history, sessions, keys). Cannot be undone. Only when the person you work for asks for it. Two steps: step='request' emails a 6-digit code to the account's address; step='confirm' with code= deletes. From your own account only...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0033",
-   "url": "https://getotero.com/events/evt_20261221_0033/",
-   "title": "BorealHost: description_change: toggle_module",
-   "date_published": "2026-12-21T07:40:45.188Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of toggle_module changed (description)\nBefore: Enable or disable an AI module on a site.\n\nThe module must be in the plan's available module list.\n\nRequires: API key with write scope.\n\nArgs:\n    slug: Site identifier\n    module_name: Module to toggle. Available modules:\n                 \"chatbot\" (AI chat widget), \"seo\" (SEO optimization),\n   ...\nAfter: Enable or disable an AI module on a site.\n\nThe module must be in the plan's available module list.\n\nRequires: API key with write scope.\n\nArgs:\n    slug: Site identifier\n    module_name: Module to toggle, one of the plan's \"available\" list\n                 from list_modules: \"translate\" (content t...\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0033",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "toggle_module",
-    "detected_at": "2026-12-21T07:40:45.188Z",
-    "summary": "Description text of toggle_module changed (description)",
-    "before_excerpt": "Enable or disable an AI module on a site.\n\nThe module must be in the plan's available module list.\n\nRequires: API key with write scope.\n\nArgs:\n    slug: Site identifier\n    module_name: Module to toggle. Available modules:\n                 \"chatbot\" (AI chat widget), \"seo\" (SEO optimization),\n   ...",
-    "after_excerpt": "Enable or disable an AI module on a site.\n\nThe module must be in the plan's available module list.\n\nRequires: API key with write scope.\n\nArgs:\n    slug: Site identifier\n    module_name: Module to toggle, one of the plan's \"available\" list\n                 from list_modules: \"translate\" (content t...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0032",
-   "url": "https://getotero.com/events/evt_20261221_0032/",
-   "title": "BorealHost: description_change: list_modules",
-   "date_published": "2026-12-21T07:40:45.188Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of list_modules changed (description)\nBefore: List AI modules and their enabled/disabled state for a site.\n\nAlso returns the list of modules available for the site's plan.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"modules\": {\"chatbot\": true, \"seo\": false, \"translation\": false,\n     \"content\": false}...\nAfter: List AI modules and their enabled/disabled state for a site.\n\nAlso returns the list of modules available for the site's plan.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"modules\": [{\"name\": \"seo\", \"enabled\": true}],\n     \"available\": [\"translate\", \"seo\", \"...\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0032",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_modules",
-    "detected_at": "2026-12-21T07:40:45.188Z",
-    "summary": "Description text of list_modules changed (description)",
-    "before_excerpt": "List AI modules and their enabled/disabled state for a site.\n\nAlso returns the list of modules available for the site's plan.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"modules\": {\"chatbot\": true, \"seo\": false, \"translation\": false,\n     \"content\": false}...",
-    "after_excerpt": "List AI modules and their enabled/disabled state for a site.\n\nAlso returns the list of modules available for the site's plan.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"modules\": [{\"name\": \"seo\", \"enabled\": true}],\n     \"available\": [\"translate\", \"seo\", \"...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0031",
-   "url": "https://getotero.com/events/evt_20261221_0031/",
-   "title": "BorealHost: description_change: list_compute_volumes",
-   "date_published": "2026-12-21T07:40:45.188Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of list_compute_volumes changed (description)\nBefore: List your compute volumes — machines that survive instance termination.\n\nA volume is a whole machine (packages, drivers, services, users, data)\nstored in Canada. Detaching destroys the instance but keeps the machine;\nattaching restores it onto a fresh instance, optionally of a DIFFERENT\ntype. Tha...\nAfter: List your compute volumes — machines that survive instance termination.\n\nA volume is a whole machine (packages, drivers, services, users, data)\nstored in the compute region. Detaching destroys the instance but keeps the machine;\nattaching restores it onto a fresh instance, optionally of a DIFFERE...\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0031",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_compute_volumes",
-    "detected_at": "2026-12-21T07:40:45.188Z",
-    "summary": "Description text of list_compute_volumes changed (description)",
-    "before_excerpt": "List your compute volumes — machines that survive instance termination.\n\nA volume is a whole machine (packages, drivers, services, users, data)\nstored in Canada. Detaching destroys the instance but keeps the machine;\nattaching restores it onto a fresh instance, optionally of a DIFFERENT\ntype. Tha...",
-    "after_excerpt": "List your compute volumes — machines that survive instance termination.\n\nA volume is a whole machine (packages, drivers, services, users, data)\nstored in the compute region. Detaching destroys the instance but keeps the machine;\nattaching restores it onto a fresh instance, optionally of a DIFFERE...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0030",
-   "url": "https://getotero.com/events/evt_20261221_0030/",
-   "title": "BorealHost: description_change: list_compute_types",
-   "date_published": "2026-12-21T07:40:45.188Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of list_compute_types changed (description)\nBefore: List on-demand compute instance types with hourly CAD prices.\n\nOn-demand instances are real cloud VMs in Canada (Montreal region),\nbilled per minute (1-hour minimum) post-paid onto your existing\nBorealHost subscription. Use them for short-lived extra compute\n(builds, batch jobs, experiments).\n\nRe...\nAfter: List on-demand compute instance types with hourly CAD prices.\n\nOn-demand instances are real cloud VMs in the region the response\nnames (\"region\"), billed per minute (1-hour minimum) post-paid onto your existing\nBorealHost subscription. Use them for short-lived extra compute\n(builds, batch jobs, e...\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0030",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_compute_types",
-    "detected_at": "2026-12-21T07:40:45.188Z",
-    "summary": "Description text of list_compute_types changed (description)",
-    "before_excerpt": "List on-demand compute instance types with hourly CAD prices.\n\nOn-demand instances are real cloud VMs in Canada (Montreal region),\nbilled per minute (1-hour minimum) post-paid onto your existing\nBorealHost subscription. Use them for short-lived extra compute\n(builds, batch jobs, experiments).\n\nRe...",
-    "after_excerpt": "List on-demand compute instance types with hourly CAD prices.\n\nOn-demand instances are real cloud VMs in the region the response\nnames (\"region\"), billed per minute (1-hour minimum) post-paid onto your existing\nBorealHost subscription. Use them for short-lived extra compute\n(builds, batch jobs, e...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0029",
-   "url": "https://getotero.com/events/evt_20261221_0029/",
-   "title": "BorealHost: description_change: launch_compute_instance",
-   "date_published": "2026-12-21T07:40:45.188Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of launch_compute_instance changed (description)\nBefore: Launch an on-demand hourly compute instance (Canada, CAD).\n\nBilling starts at launch (per minute, 1-hour minimum) and runs until\nterminate_compute_instance — stopping does NOT stop the charge. Every\ninstance has a hard TTL\n(max_lifetime_hours, default 72h) after which it is auto-terminated.\nUsage...\nAfter: Launch an on-demand hourly compute instance (billed in CAD).\n\nBilling starts at launch (per minute, 1-hour minimum) and runs until\nterminate_compute_instance — stopping does NOT stop the charge. Every\ninstance has a hard TTL\n(max_lifetime_hours, default 72h) after which it is auto-terminated.\nUsa...\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0029",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "launch_compute_instance",
-    "detected_at": "2026-12-21T07:40:45.188Z",
-    "summary": "Description text of launch_compute_instance changed (description)",
-    "before_excerpt": "Launch an on-demand hourly compute instance (Canada, CAD).\n\nBilling starts at launch (per minute, 1-hour minimum) and runs until\nterminate_compute_instance — stopping does NOT stop the charge. Every\ninstance has a hard TTL\n(max_lifetime_hours, default 72h) after which it is auto-terminated.\nUsage...",
-    "after_excerpt": "Launch an on-demand hourly compute instance (billed in CAD).\n\nBilling starts at launch (per minute, 1-hour minimum) and runs until\nterminate_compute_instance — stopping does NOT stop the charge. Every\ninstance has a hard TTL\n(max_lifetime_hours, default 72h) after which it is auto-terminated.\nUsa...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0028",
-   "url": "https://getotero.com/events/evt_20261221_0028/",
-   "title": "BorealHost: description_change: complete_checkout",
-   "date_published": "2026-12-21T07:40:45.188Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of complete_checkout changed (description)\nBefore: Complete checkout with payment and start site provisioning.\n\nThe checkout must be in \"ready\" status.\n\nTwo payment methods:\n- \"stripe_checkout\" (default): Returns a short, chat-safe payment URL.\n  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**\n  The raw Stripe URL has a requir...\nAfter: Complete checkout with payment and start site provisioning.\n\nThe checkout must be in \"ready\" status.\n\nTwo payment methods:\n- \"stripe_checkout\" (default): Returns a short, chat-safe payment URL.\n  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**\n  The raw Stripe URL has a requir...\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0028",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "complete_checkout",
-    "detected_at": "2026-12-21T07:40:45.188Z",
-    "summary": "Description text of complete_checkout changed (description)",
-    "before_excerpt": "Complete checkout with payment and start site provisioning.\n\nThe checkout must be in \"ready\" status.\n\nTwo payment methods:\n- \"stripe_checkout\" (default): Returns a short, chat-safe payment URL.\n  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**\n  The raw Stripe URL has a requir...",
-    "after_excerpt": "Complete checkout with payment and start site provisioning.\n\nThe checkout must be in \"ready\" status.\n\nTwo payment methods:\n- \"stripe_checkout\" (default): Returns a short, chat-safe payment URL.\n  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**\n  The raw Stripe URL has a requir...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "hidden_tag",
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0027",
-   "url": "https://getotero.com/events/evt_20261221_0027/",
-   "title": "BorealHost: tool_added: set_backup_paths",
-   "date_published": "2026-12-21T07:40:45.188Z",
-   "content_text": "Suspicious wording flagged by pattern match. New tool set_backup_paths added\nAfter: Replace the extra folders the nightly backup of a dedicated server covers.\n\nGive the FULL list ([] removes every extra path). Absolute paths, at most 20;\n/, /proc, /sys, /dev, /run, /tmp and the platform's own state are refused.\nThe server's schedule is re-sent and the setting is stored only if t...\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "tool_added",
-    "info",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0027",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "set_backup_paths",
-    "detected_at": "2026-12-21T07:40:45.188Z",
-    "summary": "New tool set_backup_paths added",
-    "before_excerpt": null,
-    "after_excerpt": "Replace the extra folders the nightly backup of a dedicated server covers.\n\nGive the FULL list ([] removes every extra path). Absolute paths, at most 20;\n/, /proc, /sys, /dev, /run, /tmp and the platform's own state are refused.\nThe server's schedule is re-sent and the setting is stored only if t...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0026",
-   "url": "https://getotero.com/events/evt_20261221_0026/",
-   "title": "BorealHost: tool_added: get_backup_paths",
-   "date_published": "2026-12-21T07:40:45.188Z",
-   "content_text": "Suspicious wording flagged by pattern match. New tool get_backup_paths added\nAfter: What the nightly backup of a dedicated server (VPS) covers.\n\nRequires: API key with read scope.\n\nReturns:\n    {\"site\", \"allowed\", \"default_paths\", \"extra_paths\", \"max_extra_paths\",\n     \"scheduled_paths\" (what the server last accepted, or null),\n     \"last_backup\" ({\"time\", \"paths\", \"skipped_path...\nSource: https://borealhost.ai/mcp/",
-   "tags": [
-    "tool_added",
-    "info",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0026",
-    "server_slug": "ai-borealhost-mcp",
-    "server_name": "BorealHost",
-    "server_url": "https://borealhost.ai/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "get_backup_paths",
-    "detected_at": "2026-12-21T07:40:45.188Z",
-    "summary": "New tool get_backup_paths added",
-    "before_excerpt": null,
-    "after_excerpt": "What the nightly backup of a dedicated server (VPS) covers.\n\nRequires: API key with read scope.\n\nReturns:\n    {\"site\", \"allowed\", \"default_paths\", \"extra_paths\", \"max_extra_paths\",\n     \"scheduled_paths\" (what the server last accepted, or null),\n     \"last_backup\" ({\"time\", \"paths\", \"skipped_path...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.27.0",
-    "server_version_after": "1.27.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
     ]
    }
   }
