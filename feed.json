@@ -6,6 +6,204 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261222_0006",
+   "url": "https://getotero.com/events/evt_20261222_0006/",
+   "title": "CallMCP — Phone Call MCP Server: description_change: prepare_call",
+   "date_published": "2026-12-22T01:20:47.600Z",
+   "content_text": "Description text of prepare_call changed (description)\nBefore: Use when a connected user wants to review an outbound business call before dialing. Creates a five-minute review card and invalidates any older review for this connection. Pass business_name so the card names the business. No call is placed. Tell the user to tap Confirm call on the card. Never ca...\nAfter: Use when a connected user asks Kai to phone a business to check stock, ask a price, confirm availability or request a reservation. Show the business, number and task for approval. Preparing the card does not dial. A question alone is not a call request. Creates a five-minute review card and inval...\nSource: https://callmcp.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0006",
+    "server_slug": "ai-callmcp-server",
+    "server_name": "CallMCP — Phone Call MCP Server",
+    "server_url": "https://callmcp.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "prepare_call",
+    "detected_at": "2026-12-22T01:20:47.600Z",
+    "summary": "Description text of prepare_call changed (description)",
+    "before_excerpt": "Use when a connected user wants to review an outbound business call before dialing. Creates a five-minute review card and invalidates any older review for this connection. Pass business_name so the card names the business. No call is placed. Tell the user to tap Confirm call on the card. Never ca...",
+    "after_excerpt": "Use when a connected user asks Kai to phone a business to check stock, ask a price, confirm availability or request a reservation. Show the business, number and task for approval. Preparing the card does not dial. A question alone is not a call request. Creates a five-minute review card and inval...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0005",
+   "url": "https://getotero.com/events/evt_20261222_0005/",
+   "title": "CallMCP — Phone Call MCP Server: schema_change: prepare_call",
+   "date_published": "2026-12-22T01:20:47.600Z",
+   "content_text": "Optional argument 'candidate_ref' added in prepare_call (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"agent_id\":{\"description\":\"Calling agent to use when several are available.\",\"type\":\"string\"},\"business_id\":{\"description\":\"Required when more than one business is accessible.\",\"type\":\"string\"},\"business_name\":{\"description\":\"Name of the ...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"agent_id\":{\"description\":\"Calling agent to use when several are available.\",\"type\":\"string\"},\"business_id\":{\"description\":\"Required when more than one business is accessible.\",\"type\":\"string\"},\"business_name\":{\"description\":\"Name of the ...\nSource: https://callmcp.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0005",
+    "server_slug": "ai-callmcp-server",
+    "server_name": "CallMCP — Phone Call MCP Server",
+    "server_url": "https://callmcp.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "prepare_call",
+    "detected_at": "2026-12-22T01:20:47.600Z",
+    "summary": "Optional argument 'candidate_ref' added in prepare_call (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"agent_id\":{\"description\":\"Calling agent to use when several are available.\",\"type\":\"string\"},\"business_id\":{\"description\":\"Required when more than one business is accessible.\",\"type\":\"string\"},\"business_name\":{\"description\":\"Name of the ...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"agent_id\":{\"description\":\"Calling agent to use when several are available.\",\"type\":\"string\"},\"business_id\":{\"description\":\"Required when more than one business is accessible.\",\"type\":\"string\"},\"business_name\":{\"description\":\"Name of the ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0004",
+   "url": "https://getotero.com/events/evt_20261222_0004/",
+   "title": "CallMCP — Phone Call MCP Server: description_change: check_call_status",
+   "date_published": "2026-12-22T01:20:47.600Z",
+   "content_text": "Description text of check_call_status changed (description)\nBefore: Check the status of a call by its ID: while it is live, the latest turns and any question Kai is waiting on; after, its outcome and any queued automatic retry. If the person asks to stop a queued retry, use cancel_retry_action. Also takes the intent_id of a call scheduled for calling hours and sa...\nAfter: Use an existing call ID to report what the business said and whether the requested task was completed. Never redial to check a result. Check the status of a call by its ID: while it is live, the latest turns and any question Kai is waiting on; after, its outcome and any queued automatic retry. If...\nSource: https://callmcp.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0004",
+    "server_slug": "ai-callmcp-server",
+    "server_name": "CallMCP — Phone Call MCP Server",
+    "server_url": "https://callmcp.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "check_call_status",
+    "detected_at": "2026-12-22T01:20:47.600Z",
+    "summary": "Description text of check_call_status changed (description)",
+    "before_excerpt": "Check the status of a call by its ID: while it is live, the latest turns and any question Kai is waiting on; after, its outcome and any queued automatic retry. If the person asks to stop a queued retry, use cancel_retry_action. Also takes the intent_id of a call scheduled for calling hours and sa...",
+    "after_excerpt": "Use an existing call ID to report what the business said and whether the requested task was completed. Never redial to check a result. Check the status of a call by its ID: while it is live, the latest turns and any question Kai is waiting on; after, its outcome and any queued automatic retry. If...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0003",
+   "url": "https://getotero.com/events/evt_20261222_0003/",
+   "title": "CallMCP — Phone Call MCP Server: tool_added: find_business_for_call",
+   "date_published": "2026-12-22T01:20:47.600Z",
+   "content_text": "New tool find_business_for_call added\nAfter: For a requested business call without a known number, search Google Maps for one public business by name and user-provided area. Ask for missing location first. No personal searches or lists. Show Google Maps attribution and addresses. Ask the user to select a branch, then pass its candidate_ref ...\nSource: https://callmcp.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0003",
+    "server_slug": "ai-callmcp-server",
+    "server_name": "CallMCP — Phone Call MCP Server",
+    "server_url": "https://callmcp.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "find_business_for_call",
+    "detected_at": "2026-12-22T01:20:47.600Z",
+    "summary": "New tool find_business_for_call added",
+    "before_excerpt": null,
+    "after_excerpt": "For a requested business call without a known number, search Google Maps for one public business by name and user-provided area. Ask for missing location first. No personal searches or lists. Show Google Maps attribution and addresses. Ask the user to select a branch, then pass its candidate_ref ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0002",
+   "url": "https://getotero.com/events/evt_20261222_0002/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: verify_filing_figures",
+   "date_published": "2026-12-22T01:20:42.353Z",
+   "content_text": "Description text of verify_filing_figures changed (description, output.results[].display.description, output.results[].formula_id.description)\nBefore: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...\nAfter: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0002",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "verify_filing_figures",
+    "detected_at": "2026-12-22T01:20:42.353Z",
+    "summary": "Description text of verify_filing_figures changed (description, output.results[].display.description, output.results[].formula_id.description)",
+    "before_excerpt": "Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...",
+    "after_excerpt": "Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.59.0",
+    "server_version_after": "3.60.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0001",
+   "url": "https://getotero.com/events/evt_20261222_0001/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: verify_filing_figures",
+   "date_published": "2026-12-22T01:20:42.353Z",
+   "content_text": "Optional argument 'items[].calc' added; optional argument 'results[].calc' added; optional argument 'results[].inputs[].fact_id' added; optional argument 'results[].inputs[].fact_ref' added; and 4 more in verify_filing_figures (2 breaking, 6 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0001",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "verify_filing_figures",
+    "detected_at": "2026-12-22T01:20:42.353Z",
+    "summary": "Optional argument 'items[].calc' added; optional argument 'results[].calc' added; optional argument 'results[].inputs[].fact_id' added; optional argument 'results[].inputs[].fact_ref' added; and 4 more in verify_filing_figures (2 breaking, 6 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.59.0",
+    "server_version_after": "3.60.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261221_0091",
    "url": "https://getotero.com/events/evt_20261221_0091/",
    "title": "CertScore.ai MCP Light: schema_change: certscore_scan_site",
@@ -3441,218 +3639,6 @@
     "summary": "Argument 'account_snapshot.profile.has_resume' removed in get_started (1 breaking, 0 non-breaking)",
     "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
     "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0310",
-   "url": "https://getotero.com/events/evt_20261220_0310/",
-   "title": "GigHQ.ai: description_change: get_profile",
-   "date_published": "2026-12-20T21:58:15.764Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of get_profile changed (description)\nBefore: Returns the user's GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, AI-...\nAfter: Returns the user's GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, and...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0310",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_profile",
-    "detected_at": "2026-12-20T21:58:15.764Z",
-    "summary": "Description text of get_profile changed (description)",
-    "before_excerpt": "Returns the user's GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, AI-...",
-    "after_excerpt": "Returns the user's GigHQ profile as a clean core snapshot: name (first, last, preferred), email, professional summary, location (city, country, time zone), career stage and career-switch type, target industry and role, job-seeker status, application goals, reminder/recommendation preferences, and...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261220_0309",
-   "url": "https://getotero.com/events/evt_20261220_0309/",
-   "title": "GigHQ.ai: schema_change: get_profile",
-   "date_published": "2026-12-20T21:58:15.764Z",
-   "content_text": "Argument 'profile.has_resume' removed; argument 'profile.resume_file' removed in get_profile (2 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0309",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_profile",
-    "detected_at": "2026-12-20T21:58:15.764Z",
-    "summary": "Argument 'profile.has_resume' removed; argument 'profile.resume_file' removed in get_profile (2 breaking, 0 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0308",
-   "url": "https://getotero.com/events/evt_20261220_0308/",
-   "title": "CarsJudge: used car checks: description_change: report_coverage",
-   "date_published": "2026-12-20T21:58:06.461Z",
-   "content_text": "Description text of report_coverage changed (description)\nBefore: What a CarsJudge vehicle history report contains for this car (United States, Canada, Europe), what it does not cover, and what it costs (EUR, USD, CAD, GBP or PLN). Useful when a person asks what a history report contains or costs.\nAfter: What a CarsJudge vehicle history report contains for this car (United States, Canada, Europe) and what it costs (EUR, USD, CAD, GBP or PLN). Useful when a person asks what a history report contains or costs.\nSource: https://carsjudge.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0308",
-    "server_slug": "ai-carsjudge-carsjudge",
-    "server_name": "CarsJudge: used car checks",
-    "server_url": "https://carsjudge.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.carsjudge%2Fcarsjudge",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "report_coverage",
-    "detected_at": "2026-12-20T21:58:06.461Z",
-    "summary": "Description text of report_coverage changed (description)",
-    "before_excerpt": "What a CarsJudge vehicle history report contains for this car (United States, Canada, Europe), what it does not cover, and what it costs (EUR, USD, CAD, GBP or PLN). Useful when a person asks what a history report contains or costs.",
-    "after_excerpt": "What a CarsJudge vehicle history report contains for this car (United States, Canada, Europe) and what it costs (EUR, USD, CAD, GBP or PLN). Useful when a person asks what a history report contains or costs.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0307",
-   "url": "https://getotero.com/events/evt_20261220_0307/",
-   "title": "CarsJudge: used car checks: description_change: buy_report_link",
-   "date_published": "2026-12-20T21:58:06.461Z",
-   "content_text": "Description text of buy_report_link changed (description)\nBefore: A link the person opens to buy and read the full history of this car (US and Canada: accidents, title problems, mileage, theft; Europe: service history with mileage, mileage rollback check, stolen check, market value). They pay on CarsJudge with Apple Pay, Google Pay or a card and read it there. ...\nAfter: A link the person opens to buy and read the full history of this car (US: accidents, title problems, mileage, theft; Canada: accidents, salvage, mileage; Europe: service history with mileage, mileage rollback check, stolen check, market value). They pay on CarsJudge with Apple Pay, Google Pay or ...\nSource: https://carsjudge.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0307",
-    "server_slug": "ai-carsjudge-carsjudge",
-    "server_name": "CarsJudge: used car checks",
-    "server_url": "https://carsjudge.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.carsjudge%2Fcarsjudge",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "buy_report_link",
-    "detected_at": "2026-12-20T21:58:06.461Z",
-    "summary": "Description text of buy_report_link changed (description)",
-    "before_excerpt": "A link the person opens to buy and read the full history of this car (US and Canada: accidents, title problems, mileage, theft; Europe: service history with mileage, mileage rollback check, stolen check, market value). They pay on CarsJudge with Apple Pay, Google Pay or a card and read it there. ...",
-    "after_excerpt": "A link the person opens to buy and read the full history of this car (US: accidents, title problems, mileage, theft; Canada: accidents, salvage, mileage; Europe: service history with mileage, mileage rollback check, stolen check, market value). They pay on CarsJudge with Apple Pay, Google Pay or ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0306",
-   "url": "https://getotero.com/events/evt_20261220_0306/",
-   "title": "Vaaya: description_change: llm",
-   "date_published": "2026-12-20T21:57:35.340Z",
-   "content_text": "Description text of llm changed (description)\nBefore: Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...\nAfter: Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...\nSource: https://vaaya.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0306",
-    "server_slug": "ai-vaaya-mcp",
-    "server_name": "Vaaya",
-    "server_url": "https://vaaya.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.vaaya%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "llm",
-    "detected_at": "2026-12-20T21:57:35.340Z",
-    "summary": "Description text of llm changed (description)",
-    "before_excerpt": "Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...",
-    "after_excerpt": "Ask a DIFFERENT LLM a question and get its answer, billed per token from the Vaaya wallet (the model provider's cost with zero markup, usually a fraction of a cent). Use it to get a second opinion from a rival model, cross-check an answer, summarize a huge blob cheaply, or query a specific model ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261220_0305",
-   "url": "https://getotero.com/events/evt_20261220_0305/",
-   "title": "GigHQ.ai: schema_change: weekly_job_search_summary",
-   "date_published": "2026-12-20T18:59:59.967Z",
-   "content_text": "Constraints of output changed in weekly_job_search_summary (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...\nAfter: {\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261220_0305",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "weekly_job_search_summary",
-    "detected_at": "2026-12-20T18:59:59.967Z",
-    "summary": "Constraints of output changed in weekly_job_search_summary (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...",
     "excerpt_truncated": true,
     "flags": [
      "version_unchanged"
