@@ -56,7 +56,7 @@
 <div class="hero-copy">
 <h1>MCP server tool changes and downtime</h1>
 <p class="lede">A public change and outage feed for the MCP servers your agents depend on, checked every 3 hours.</p>
-<p class="stats">Servers watched: <strong>200</strong>. Last poll: <time datetime="2026-12-22T07:26:05.985Z" title="2026-12-22T07:26:05.985Z">2026-12-22 07:26:05 UTC</time>.</p>
+<p class="stats">Servers watched: <strong>200</strong>. Last poll: <time datetime="2026-12-22T10:01:20.756Z" title="2026-12-22T10:01:20.756Z">2026-12-22 10:01:20 UTC</time>.</p>
 <div class="cta">
 <a class="btn btn-primary" href="#pricing" data-ga="hero_plans_click">Founding pre-order from $9/mo</a>
 <a class="cta-link" href="/feed/" data-ga="hero_feed_click">Browse the public feed</a>
@@ -65,7 +65,7 @@
 <section class="drift-week tag-card tag-raised">
 <span class="hole" aria-hidden="true"></span>
 <h2>Drift this week</h2>
-<p>From Otero's own checks since <time datetime="2026-12-15T07:26:06.244Z">2026-12-15 07:26:06 UTC</time>: <strong>1150</strong> events, <strong>622</strong> description edits, <strong>0</strong> outages, <strong>315</strong> labeled security-relevant.</p>
+<p>From Otero's own checks since <time datetime="2026-12-15T10:01:20.947Z">2026-12-15 10:01:20 UTC</time>: <strong>1158</strong> events, <strong>623</strong> description edits, <strong>0</strong> outages, <strong>316</strong> labeled security-relevant.</p>
 </section>
 </div>
 </div>
@@ -73,7 +73,47 @@
 <h2 id="newest-h">Newest changes</h2>
 <p><a href="/feed/">All changes</a> or <a href="/feed/security/">security-relevant only</a>.</p>
 
-<ul class="events" role="list"><li class="event sev-non_breaking" id="evt_20261222_0008" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<ul class="events" role="list"><li class="event sev-breaking" id="evt_20261222_0016" data-type="auth_now_required" data-severity="breaking" data-security-relevant="true">
+<p class="event-summary"><a href="/events/evt_20261222_0016/">Server now requires sign-in (HTTP 401); removed from active polling</a></p>
+<p class="event-meta"><span class="name">ai.shumi/mcp</span> · <span class="type">auth_now_required</span> · <span class="sev">breaking</span> · <time datetime="2026-12-22T10:00:50.910Z" title="2026-12-22T10:00:50.910Z">2026-12-22 10:00:50 UTC</time></p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: sign-in now required.</p>
+
+</li><li class="event sev-notice" id="evt_20261222_0015" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<p class="event-summary"><a href="/events/evt_20261222_0015/">Description text of relay_user_feedback changed (description)</a></p>
+<p class="event-meta"><span class="name">quran.ai</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-22T10:00:42.858Z" title="2026-12-22T10:00:42.858Z">2026-12-22 10:00:42 UTC</time></p>
+
+
+</li><li class="event sev-non_breaking" id="evt_20261222_0014" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<p class="event-summary"><a href="/events/evt_20261222_0014/">Optional argument &#39;contact&#39; added in relay_user_feedback (0 breaking, 1 non-breaking)</a></p>
+<p class="event-meta"><span class="name">quran.ai</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-22T10:00:42.858Z" title="2026-12-22T10:00:42.858Z">2026-12-22 10:00:42 UTC</time></p>
+
+
+</li><li class="event sev-non_breaking" id="evt_20261222_0013" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<p class="event-summary"><a href="/events/evt_20261222_0013/">Optional argument &#39;words[].gloss_span&#39; added in fetch_word_morphology (0 breaking, 1 non-breaking)</a></p>
+<p class="event-meta"><span class="name">quran.ai</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-22T10:00:42.858Z" title="2026-12-22T10:00:42.858Z">2026-12-22 10:00:42 UTC</time></p>
+
+
+</li><li class="event sev-info" id="evt_20261222_0012" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<p class="event-summary"><a href="/events/evt_20261222_0012/">New tool interactive_study_graph_undo added</a></p>
+<p class="event-meta"><span class="name">quran.ai</span> · <span class="type">tool_added</span> · <span class="sev">info</span> · <time datetime="2026-12-22T10:00:42.858Z" title="2026-12-22T10:00:42.858Z">2026-12-22 10:00:42 UTC</time></p>
+
+
+</li><li class="event sev-info" id="evt_20261222_0011" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<p class="event-summary"><a href="/events/evt_20261222_0011/">New tool interactive_study_graph_map added</a></p>
+<p class="event-meta"><span class="name">quran.ai</span> · <span class="type">tool_added</span> · <span class="sev">info</span> · <time datetime="2026-12-22T10:00:42.858Z" title="2026-12-22T10:00:42.858Z">2026-12-22 10:00:42 UTC</time></p>
+
+
+</li><li class="event sev-info" id="evt_20261222_0010" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<p class="event-summary"><a href="/events/evt_20261222_0010/">New tool interactive_study_graph_explore added</a></p>
+<p class="event-meta"><span class="name">quran.ai</span> · <span class="type">tool_added</span> · <span class="sev">info</span> · <time datetime="2026-12-22T10:00:42.858Z" title="2026-12-22T10:00:42.858Z">2026-12-22 10:00:42 UTC</time></p>
+
+
+</li><li class="event sev-info" id="evt_20261222_0009" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<p class="event-summary"><a href="/events/evt_20261222_0009/">New tool interactive_study_graph_change added</a></p>
+<p class="event-meta"><span class="name">quran.ai</span> · <span class="type">tool_added</span> · <span class="sev">info</span> · <time datetime="2026-12-22T10:00:42.858Z" title="2026-12-22T10:00:42.858Z">2026-12-22 10:00:42 UTC</time></p>
+
+
+</li><li class="event sev-non_breaking" id="evt_20261222_0008" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
 <p class="event-summary"><a href="/events/evt_20261222_0008/">Optional argument &#39;ring_first_saved&#39; added in set_owner_phone (0 breaking, 1 non-breaking)</a></p>
 <p class="event-meta"><span class="name">CallMCP — Phone Call MCP Server</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-22T07:25:36.973Z" title="2026-12-22T07:25:36.973Z">2026-12-22 07:25:36 UTC</time></p>
 
@@ -131,46 +171,6 @@
 </li><li class="event sev-non_breaking" id="evt_20261221_0088" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
 <p class="event-summary"><a href="/events/evt_20261221_0088/">Optional argument &#39;market_url&#39; added in check_thesis (0 breaking, 1 non-breaking)</a></p>
 <p class="event-meta"><span class="name">DJZS Trust MCP</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-21T21:53:11.897Z" title="2026-12-21T21:53:11.897Z">2026-12-21 21:53:11 UTC</time></p>
-
-
-</li><li class="event sev-notice" id="evt_20261221_0087" data-type="description_change" data-severity="notice" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261221_0087/">Description text of update_profile changed (input.cover_letter_ai_instructions.description, input.general_ai_instructions.description, input.resume_ai_instructions.description)</a></p>
-<p class="event-meta"><span class="name">GigHQ.ai</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-21T19:02:57.768Z" title="2026-12-21T19:02:57.768Z">2026-12-21 19:02:57 UTC</time></p>
-
-
-</li><li class="event sev-non_breaking" id="evt_20261221_0086" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261221_0086/">Constraints of &#39;cover_letter_ai_instructions&#39; changed; constraints of &#39;general_ai_instructions&#39; changed; constraints of &#39;resume_ai_instructions&#39; changed in update_profile (0 breaking, 3 non-breaking)</a></p>
-<p class="event-meta"><span class="name">GigHQ.ai</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-21T19:02:57.768Z" title="2026-12-21T19:02:57.768Z">2026-12-21 19:02:57 UTC</time></p>
-
-
-</li><li class="event sev-notice" id="evt_20261221_0085" data-type="description_change" data-severity="notice" data-security-relevant="true">
-<p class="event-summary"><a href="/events/evt_20261221_0085/">Description text of search_companies changed (description, input.name.description)</a></p>
-<p class="event-meta"><span class="name">GigHQ.ai</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-21T19:02:57.768Z" title="2026-12-21T19:02:57.768Z">2026-12-21 19:02:57 UTC</time></p>
-<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
-<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: length_growth.</p>
-</li><li class="event sev-non_breaking" id="evt_20261221_0084" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261221_0084/">Optional argument &#39;company&#39; added; optional argument &#39;company_name&#39; added; argument &#39;name&#39; no longer required; optional argument &#39;query&#39; added; and 3 more in search_companies (0 breaking, 7 non-breaking)</a></p>
-<p class="event-meta"><span class="name">GigHQ.ai</span> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> · <time datetime="2026-12-21T19:02:57.768Z" title="2026-12-21T19:02:57.768Z">2026-12-21 19:02:57 UTC</time></p>
-
-
-</li><li class="event sev-notice" id="evt_20261221_0083" data-type="description_change" data-severity="notice" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261221_0083/">Description text of get_smart_money changed (description)</a></p>
-<p class="event-meta"><span class="name">LiquidVision — Crypto Derivatives Data</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-21T19:02:42.209Z" title="2026-12-21T19:02:42.209Z">2026-12-21 19:02:42 UTC</time></p>
-
-
-</li><li class="event sev-notice" id="evt_20261221_0082" data-type="description_change" data-severity="notice" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261221_0082/">Description text of get_hl_whales changed (description)</a></p>
-<p class="event-meta"><span class="name">LiquidVision — Crypto Derivatives Data</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-21T19:02:42.209Z" title="2026-12-21T19:02:42.209Z">2026-12-21 19:02:42 UTC</time></p>
-
-
-</li><li class="event sev-notice" id="evt_20261221_0081" data-type="description_change" data-severity="notice" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261221_0081/">Description text of get_hl_liquidation_map changed (description)</a></p>
-<p class="event-meta"><span class="name">LiquidVision — Crypto Derivatives Data</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-21T19:02:42.209Z" title="2026-12-21T19:02:42.209Z">2026-12-21 19:02:42 UTC</time></p>
-
-
-</li><li class="event sev-notice" id="evt_20261221_0080" data-type="description_change" data-severity="notice" data-security-relevant="false">
-<p class="event-summary"><a href="/events/evt_20261221_0080/">Description text of sap_sns_validate_records changed (input.domain.description)</a></p>
-<p class="event-meta"><span class="name">SAP MCP Server</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-21T15:59:58.475Z" title="2026-12-21T15:59:58.475Z">2026-12-21 15:59:58 UTC</time></p>
 
 
 </li></ul>

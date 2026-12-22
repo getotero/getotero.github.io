@@ -53,7 +53,7 @@
 <main id="content">
 <h1>Security-relevant changes</h1>
 <p>Events labeled security-relevant: a suspicious wording flag, a change to tool annotations, or a server that now asks for sign-in. This is a label, not a verdict that a server is unsafe. <a href="/feed/">Show all changes</a>.</p>
-<p>Security-relevant events: <strong>315</strong>.</p>
+<p>Security-relevant events: <strong>316</strong>.</p>
 <div class="filters" data-filters>
 <fieldset>
 <legend>Filter this page</legend>
@@ -65,7 +65,12 @@
 <p class="filter-status" data-filter-status aria-live="polite">Showing all on this page.</p>
 </div>
 
-<ul class="events" role="list"><li class="event sev-notice" id="evt_20261221_0085" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<ul class="events" role="list"><li class="event sev-breaking" id="evt_20261222_0016" data-type="auth_now_required" data-severity="breaking" data-security-relevant="true">
+<p class="event-summary"><a href="/events/evt_20261222_0016/">Server now requires sign-in (HTTP 401); removed from active polling</a></p>
+<p class="event-meta"><span class="name">ai.shumi/mcp</span> · <span class="type">auth_now_required</span> · <span class="sev">breaking</span> · <time datetime="2026-12-22T10:00:50.910Z" title="2026-12-22T10:00:50.910Z">2026-12-22 10:00:50 UTC</time></p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: sign-in now required.</p>
+
+</li><li class="event sev-notice" id="evt_20261221_0085" data-type="description_change" data-severity="notice" data-security-relevant="true">
 <p class="event-summary"><a href="/events/evt_20261221_0085/">Description text of search_companies changed (description, input.name.description)</a></p>
 <p class="event-meta"><span class="name">GigHQ.ai</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-21T19:02:57.768Z" title="2026-12-21T19:02:57.768Z">2026-12-21 19:02:57 UTC</time></p>
 <p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
@@ -307,11 +312,6 @@
 <p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: new_url.</p>
 </li><li class="event sev-notice" id="evt_20261220_0198" data-type="description_change" data-severity="notice" data-security-relevant="true">
 <p class="event-summary"><a href="/events/evt_20261220_0198/">Description text of write_file changed (annotations)</a></p>
-<p class="event-meta"><span class="name">BorealHost</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-20T03:55:06.554Z" title="2026-12-20T03:55:06.554Z">2026-12-20 03:55:06 UTC</time></p>
-<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: annotations changed.</p>
-
-</li><li class="event sev-notice" id="evt_20261220_0197" data-type="description_change" data-severity="notice" data-security-relevant="true">
-<p class="event-summary"><a href="/events/evt_20261220_0197/">Description text of wp_update_all changed (annotations)</a></p>
 <p class="event-meta"><span class="name">BorealHost</span> · <span class="type">description_change</span> · <span class="sev">notice</span> · <time datetime="2026-12-20T03:55:06.554Z" title="2026-12-20T03:55:06.554Z">2026-12-20 03:55:06 UTC</time></p>
 <p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: annotations changed.</p>
 
