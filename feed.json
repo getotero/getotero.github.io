@@ -6,6 +6,237 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261222_0034",
+   "url": "https://getotero.com/events/evt_20261222_0034/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: submit_artifact_feedback",
+   "date_published": "2026-12-22T16:00:04.374Z",
+   "content_text": "Description text of submit_artifact_feedback changed (description)\nBefore: Record a structured judgement on one thing you or the model produced (a chat message, a report, a tool call or the schema): `target_type`, `target_id` and a `sentiment` (`positive`, `negative` or `correction`), optionally a `reason` (e.g. `wrong_number`, `bad_citation`), the `request_id`, a dispu...\nAfter: Record a structured judgement on one thing you or the model produced (a chat message, a report, a tool call or the schema): `target_type`, `target_id`, a `sentiment` (`positive`, `negative` or `correction`) and optionally a `reason`, `request_id`, a disputed `fact_id` with its `ticker`, and an `e...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0034",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "submit_artifact_feedback",
+    "detected_at": "2026-12-22T16:00:04.374Z",
+    "summary": "Description text of submit_artifact_feedback changed (description)",
+    "before_excerpt": "Record a structured judgement on one thing you or the model produced (a chat message, a report, a tool call or the schema): `target_type`, `target_id` and a `sentiment` (`positive`, `negative` or `correction`), optionally a `reason` (e.g. `wrong_number`, `bad_citation`), the `request_id`, a dispu...",
+    "after_excerpt": "Record a structured judgement on one thing you or the model produced (a chat message, a report, a tool call or the schema): `target_type`, `target_id`, a `sentiment` (`positive`, `negative` or `correction`) and optionally a `reason`, `request_id`, a disputed `fact_id` with its `ticker`, and an `e...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.60.0",
+    "server_version_after": "3.61.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0033",
+   "url": "https://getotero.com/events/evt_20261222_0033/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: get_valuation_metrics",
+   "date_published": "2026-12-22T16:00:04.374Z",
+   "content_text": "Description text of get_valuation_metrics changed (description)\nBefore: Profitability, cash-flow and leverage metrics per period for one company (margins, returns, debt to equity, free cash flow), each with its provenance, plus two assumption-free reference points (`graham_number`, `ncav_per_share`). Use it when the provenance or the reference points matter; for the ...\nAfter: Profitability, cash-flow and leverage metrics per period for one company (margins, returns, debt to equity, free cash flow), each with its provenance, plus two assumption-free reference points (`graham_number`, `ncav_per_share`). For the full ratio table use `get_financial_ratios`; for what a com...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0033",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_valuation_metrics",
+    "detected_at": "2026-12-22T16:00:04.374Z",
+    "summary": "Description text of get_valuation_metrics changed (description)",
+    "before_excerpt": "Profitability, cash-flow and leverage metrics per period for one company (margins, returns, debt to equity, free cash flow), each with its provenance, plus two assumption-free reference points (`graham_number`, `ncav_per_share`). Use it when the provenance or the reference points matter; for the ...",
+    "after_excerpt": "Profitability, cash-flow and leverage metrics per period for one company (margins, returns, debt to equity, free cash flow), each with its provenance, plus two assumption-free reference points (`graham_number`, `ncav_per_share`). For the full ratio table use `get_financial_ratios`; for what a com...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.60.0",
+    "server_version_after": "3.61.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0032",
+   "url": "https://getotero.com/events/evt_20261222_0032/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: get_pit_universe",
+   "date_published": "2026-12-22T16:00:04.374Z",
+   "content_text": "Description text of get_pit_universe changed (description)\nBefore: Who was in an index on `as_of_date`, survivorship-free (members on that date, including those delisted since). Use it for any past date; for current S&P 500 members use `search_companies`. To check one company pass its CIK, `index` and the date: present means member. Coverage: S&P 500 members on ...\nAfter: Who was in an index on `as_of_date`, survivorship-free (members on that date, delisted since or not). For current S&P 500 members use `search_companies`. To check one company pass its CIK, `index` and the date: present means member. Coverage: S&P 500 members on a date, including former members, f...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0032",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_pit_universe",
+    "detected_at": "2026-12-22T16:00:04.374Z",
+    "summary": "Description text of get_pit_universe changed (description)",
+    "before_excerpt": "Who was in an index on `as_of_date`, survivorship-free (members on that date, including those delisted since). Use it for any past date; for current S&P 500 members use `search_companies`. To check one company pass its CIK, `index` and the date: present means member. Coverage: S&P 500 members on ...",
+    "after_excerpt": "Who was in an index on `as_of_date`, survivorship-free (members on that date, delisted since or not). For current S&P 500 members use `search_companies`. To check one company pass its CIK, `index` and the date: present means member. Coverage: S&P 500 members on a date, including former members, f...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.60.0",
+    "server_version_after": "3.61.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0031",
+   "url": "https://getotero.com/events/evt_20261222_0031/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: get_financial_ratios",
+   "date_published": "2026-12-22T16:00:04.374Z",
+   "content_text": "Description text of get_financial_ratios changed (description)\nBefore: Precomputed ratios for one company by period. A bare call returns the 2 most recent periods without growth and rank; pass `categories` for those and `limit` (up to 20) for more periods. Categories: profitability, liquidity, leverage, efficiency, per-share, owner earnings (owner-earnings free cash...\nAfter: Precomputed ratios for one company by period. A bare call returns the 2 most recent periods without growth and rank; pass `categories` for those and `limit` (up to 20) for more periods. Categories: profitability, liquidity, leverage, efficiency, per-share, owner earnings, price-free valuation ref...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0031",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_financial_ratios",
+    "detected_at": "2026-12-22T16:00:04.374Z",
+    "summary": "Description text of get_financial_ratios changed (description)",
+    "before_excerpt": "Precomputed ratios for one company by period. A bare call returns the 2 most recent periods without growth and rank; pass `categories` for those and `limit` (up to 20) for more periods. Categories: profitability, liquidity, leverage, efficiency, per-share, owner earnings (owner-earnings free cash...",
+    "after_excerpt": "Precomputed ratios for one company by period. A bare call returns the 2 most recent periods without growth and rank; pass `categories` for those and `limit` (up to 20) for more periods. Categories: profitability, liquidity, leverage, efficiency, per-share, owner earnings, price-free valuation ref...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.60.0",
+    "server_version_after": "3.61.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0030",
+   "url": "https://getotero.com/events/evt_20261222_0030/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: compute_dcf",
+   "date_published": "2026-12-22T16:00:04.374Z",
+   "content_text": "Description text of compute_dcf changed (description)\nBefore: Two-stage discounted-cash-flow scenario on your assumptions: stage-1 growth, WACC, terminal growth, horizon. Returns value per share, enterprise and equity value and a 5×5 WACC × terminal-growth grid, each with a display string to quote exactly with its assumptions. It is a scenario, never \"the v...\nAfter: Two-stage discounted-cash-flow scenario on your assumptions: stage-1 growth, WACC, terminal growth, horizon. Returns value per share, enterprise and equity value and a 5×5 WACC × terminal-growth grid, each with a display string to quote exactly with its assumptions. It is a scenario, never \"the v...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0030",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "compute_dcf",
+    "detected_at": "2026-12-22T16:00:04.374Z",
+    "summary": "Description text of compute_dcf changed (description)",
+    "before_excerpt": "Two-stage discounted-cash-flow scenario on your assumptions: stage-1 growth, WACC, terminal growth, horizon. Returns value per share, enterprise and equity value and a 5×5 WACC × terminal-growth grid, each with a display string to quote exactly with its assumptions. It is a scenario, never \"the v...",
+    "after_excerpt": "Two-stage discounted-cash-flow scenario on your assumptions: stage-1 growth, WACC, terminal growth, horizon. Returns value per share, enterprise and equity value and a 5×5 WACC × terminal-growth grid, each with a display string to quote exactly with its assumptions. It is a scenario, never \"the v...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.60.0",
+    "server_version_after": "3.61.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0029",
+   "url": "https://getotero.com/events/evt_20261222_0029/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: tool_added: match_reported",
+   "date_published": "2026-12-22T16:00:04.374Z",
+   "content_text": "New tool match_reported added\nAfter: Find the filing facts that a number printed in a DOCUMENT could come from. Never use it to find a receipt for a number you produced.\n\nKey args: `cik`, `as_of_date`, `items` (each `id`, `value`, `precision`, `unit`). Returns per item `state` (`found`, `none`, `too_many`) and up to 8 `candidates`, ...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0029",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "match_reported",
+    "detected_at": "2026-12-22T16:00:04.374Z",
+    "summary": "New tool match_reported added",
+    "before_excerpt": null,
+    "after_excerpt": "Find the filing facts that a number printed in a DOCUMENT could come from. Never use it to find a receipt for a number you produced.\n\nKey args: `cik`, `as_of_date`, `items` (each `id`, `value`, `precision`, `unit`). Returns per item `state` (`found`, `none`, `too_many`) and up to 8 `candidates`, ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.60.0",
+    "server_version_after": "3.61.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0028",
+   "url": "https://getotero.com/events/evt_20261222_0028/",
+   "title": "Cellarion Wine Registry: description_change: get_wine",
+   "date_published": "2026-12-22T16:00:02.389Z",
+   "content_text": "Description text of get_wine changed (description)\nBefore: Full registry record for one wine: producer, region, appellation, classification, grapes, community rating, the AI tasting profile when the wine has been enriched (for signed-in callers with body, tannin, acidity and sweetness as words; where a wine is assessed more closely, bodyLevel, tanninLeve...\nAfter: Full registry record for one wine: producer, region, appellation, classification, grapes, community rating, the AI tasting profile when the wine has been enriched (for signed-in callers with body, tannin, acidity and sweetness as words; where a wine is assessed more closely, bodyLevel, tanninLeve...\nSource: https://cellarion.app/api/mcp/public",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0028",
+    "server_slug": "app-cellarion-wine-registry",
+    "server_name": "Cellarion Wine Registry",
+    "server_url": "https://cellarion.app/api/mcp/public",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.cellarion%2Fwine-registry",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_wine",
+    "detected_at": "2026-12-22T16:00:02.389Z",
+    "summary": "Description text of get_wine changed (description)",
+    "before_excerpt": "Full registry record for one wine: producer, region, appellation, classification, grapes, community rating, the AI tasting profile when the wine has been enriched (for signed-in callers with body, tannin, acidity and sweetness as words; where a wine is assessed more closely, bodyLevel, tanninLeve...",
+    "after_excerpt": "Full registry record for one wine: producer, region, appellation, classification, grapes, community rating, the AI tasting profile when the wine has been enriched (for signed-in callers with body, tannin, acidity and sweetness as words; where a wine is assessed more closely, bodyLevel, tanninLeve...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "1.349.0",
+    "server_version_after": "1.350.1",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261222_0027",
    "url": "https://getotero.com/events/evt_20261222_0027/",
    "title": "ClearProse Fact-Locked Prose Rewriter & AI Detector: description_change: rewrite_prose",
@@ -3398,245 +3629,6 @@
     "security_reasons": [
      "suspicious wording flag"
     ]
-   }
-  },
-  {
-   "id": "evt_20261221_0025",
-   "url": "https://getotero.com/events/evt_20261221_0025/",
-   "title": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX): tool_added: vciy_scan_repo_or_lockfile",
-   "date_published": "2026-12-21T07:40:36.115Z",
-   "content_text": "New tool vciy_scan_repo_or_lockfile added\nAfter: Deterministic zero-key scan of a public GitHub repository URL, container image tag, or dependency lockfile against held CNA, NIST NVD, and CISA KEV version ranges. Returns placed findings, fail-closed .trivyignore.yaml preview with canonical receipt links, and a prefilled Counter claim link. By c...\nSource: https://app.vciy.com/api/v1/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0025",
-    "server_slug": "ai-voxell-vciy",
-    "server_name": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX)",
-    "server_url": "https://app.vciy.com/api/v1/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "vciy_scan_repo_or_lockfile",
-    "detected_at": "2026-12-21T07:40:36.115Z",
-    "summary": "New tool vciy_scan_repo_or_lockfile added",
-    "before_excerpt": null,
-    "after_excerpt": "Deterministic zero-key scan of a public GitHub repository URL, container image tag, or dependency lockfile against held CNA, NIST NVD, and CISA KEV version ranges. Returns placed findings, fail-closed .trivyignore.yaml preview with canonical receipt links, and a prefilled Counter claim link. By c...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0024",
-   "url": "https://getotero.com/events/evt_20261221_0024/",
-   "title": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX): tool_added: vciy_query_corpus",
-   "date_published": "2026-12-21T07:40:36.115Z",
-   "content_text": "New tool vciy_query_corpus added\nAfter: Run a cited RAG query over an ephemeral (preview_token) or durable (corpus_id / corpus_key) VDR corpus. Returns verbatim passages, CVE receipt URLs, Contradiction X-Ray flags, remaining query balance, and upgrade link. By calling this service, or continuing to use it, you accept the Terms of Serv...\nSource: https://app.vciy.com/api/v1/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0024",
-    "server_slug": "ai-voxell-vciy",
-    "server_name": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX)",
-    "server_url": "https://app.vciy.com/api/v1/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "vciy_query_corpus",
-    "detected_at": "2026-12-21T07:40:36.115Z",
-    "summary": "New tool vciy_query_corpus added",
-    "before_excerpt": null,
-    "after_excerpt": "Run a cited RAG query over an ephemeral (preview_token) or durable (corpus_id / corpus_key) VDR corpus. Returns verbatim passages, CVE receipt URLs, Contradiction X-Ray flags, remaining query balance, and upgrade link. By calling this service, or continuing to use it, you accept the Terms of Serv...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0023",
-   "url": "https://getotero.com/events/evt_20261221_0023/",
-   "title": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX): tool_added: vciy_ingest_corpus",
-   "date_published": "2026-12-21T07:40:36.115Z",
-   "content_text": "New tool vciy_ingest_corpus added\nAfter: Zero-key 72-hour Ephemeral Auto-RAG ingest (or authenticated --append with VCIY_CORPUS_KEY) over repository security policies, manifests, and lockfiles. Runs Contradiction X-Ray against live CISA KEV and OTel attributes and returns a live MCP endpoint, preview URL, and $49 Keep Corpus checkout li...\nSource: https://app.vciy.com/api/v1/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0023",
-    "server_slug": "ai-voxell-vciy",
-    "server_name": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX)",
-    "server_url": "https://app.vciy.com/api/v1/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "vciy_ingest_corpus",
-    "detected_at": "2026-12-21T07:40:36.115Z",
-    "summary": "New tool vciy_ingest_corpus added",
-    "before_excerpt": null,
-    "after_excerpt": "Zero-key 72-hour Ephemeral Auto-RAG ingest (or authenticated --append with VCIY_CORPUS_KEY) over repository security policies, manifests, and lockfiles. Runs Contradiction X-Ray against live CISA KEV and OTel attributes and returns a live MCP endpoint, preview URL, and $49 Keep Corpus checkout li...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0022",
-   "url": "https://getotero.com/events/evt_20261221_0022/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: verify_filing_figures",
-   "date_published": "2026-12-21T07:40:23.982Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of verify_filing_figures changed (output.results[].error.description)\nBefore: outcome error. `retryable` true = transient: retry, do not queue for a person.\nAfter: outcome error. `retryable` true = transient: retry, do not queue for a person. `SOURCE_NOT_A_FILING`: what EDGAR served for the filing is not its text (a folder's directory listing, an empty document), so nothing was checked: never read it as `not_found`.\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0022",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "verify_filing_figures",
-    "detected_at": "2026-12-21T07:40:23.982Z",
-    "summary": "Description text of verify_filing_figures changed (output.results[].error.description)",
-    "before_excerpt": "outcome error. `retryable` true = transient: retry, do not queue for a person.",
-    "after_excerpt": "outcome error. `retryable` true = transient: retry, do not queue for a person. `SOURCE_NOT_A_FILING`: what EDGAR served for the filing is not its text (a folder's directory listing, an empty document), so nothing was checked: never read it as `not_found`.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "length_growth"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "3.58.0",
-    "server_version_after": "3.59.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0021",
-   "url": "https://getotero.com/events/evt_20261221_0021/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: read_filing_section",
-   "date_published": "2026-12-21T07:40:23.982Z",
-   "content_text": "Description text of read_filing_section changed (input.key.description)\nBefore: Section key from list_filing_sections: '7', '1A', 'I-2', 'II-1A', 'note-3', 'explanatory-note', '2.02', 'ex-99.1', 'document'. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...\nAfter: Section key from list_filing_sections: '7', '1A', 'I-2', 'II-1A', 'note-3', 'explanatory-note', '2.02', 'ex-99.1', 'document'. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0021",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "read_filing_section",
-    "detected_at": "2026-12-21T07:40:23.982Z",
-    "summary": "Description text of read_filing_section changed (input.key.description)",
-    "before_excerpt": "Section key from list_filing_sections: '7', '1A', 'I-2', 'II-1A', 'note-3', 'explanatory-note', '2.02', 'ex-99.1', 'document'. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...",
-    "after_excerpt": "Section key from list_filing_sections: '7', '1A', 'I-2', 'II-1A', 'note-3', 'explanatory-note', '2.02', 'ex-99.1', 'document'. 10-K keys are Item numbers (1 to 16 when present); 10-Q keys are I-1..I-4 and II-1, II-1A, II-2, II-5, II-6; 8-K keys are its Items (`2.02` results, `5.02` officers, `7.0...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.58.0",
-    "server_version_after": "3.59.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0020",
-   "url": "https://getotero.com/events/evt_20261221_0020/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: list_filing_sections",
-   "date_published": "2026-12-21T07:40:23.982Z",
-   "content_text": "Description text of list_filing_sections changed (output.unread_documents.description, output.unread_documents[].reason.description)\nBefore: Exhibits the index lists that the text does not include: an 8-K's unread EX-99, or every exhibit of a registration statement or prospectus. Empty when none.\nAfter: Exhibits the filing lists that the text does not include: an 8-K's unread EX-99, every exhibit of a registration statement or prospectus, or (a filing read from its complete submission, before 2001) every exhibit other than EX-13 and EX-99. Empty when none.\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0020",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_filing_sections",
-    "detected_at": "2026-12-21T07:40:23.982Z",
-    "summary": "Description text of list_filing_sections changed (output.unread_documents.description, output.unread_documents[].reason.description)",
-    "before_excerpt": "Exhibits the index lists that the text does not include: an 8-K's unread EX-99, or every exhibit of a registration statement or prospectus. Empty when none.",
-    "after_excerpt": "Exhibits the filing lists that the text does not include: an 8-K's unread EX-99, every exhibit of a registration statement or prospectus, or (a filing read from its complete submission, before 2001) every exhibit other than EX-13 and EX-99. Empty when none.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.58.0",
-    "server_version_after": "3.59.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0019",
-   "url": "https://getotero.com/events/evt_20261221_0019/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: list_filing_sections",
-   "date_published": "2026-12-21T07:40:23.982Z",
-   "content_text": "Optional argument 'notes[].alias' added; optional argument 'sections[].alias' added in list_filing_sections (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"accession\":{\"description\":\"EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. '0000320193-19-000119'. Take it from ...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"accession\":{\"description\":\"EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. '0000320193-19-000119'. Take it from ...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0019",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "list_filing_sections",
-    "detected_at": "2026-12-21T07:40:23.982Z",
-    "summary": "Optional argument 'notes[].alias' added; optional argument 'sections[].alias' added in list_filing_sections (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"accession\":{\"description\":\"EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. '0000320193-19-000119'. Take it from ...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"accession\":{\"description\":\"EDGAR accession number of any filing (10-K, 10-Q, 8-K, 20-F, 40-F, 6-K, S-1, F-1, S-3, S-4, F-4, POS AM, ...), e.g. '0000320193-19-000119'. Take it from ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.58.0",
-    "server_version_after": "3.59.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
    }
   }
  ]
