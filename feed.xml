@@ -6,7 +6,7 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 01:21:17 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 04:01:52 +0000</lastBuildDate>
 <item><title>CallMCP — Phone Call MCP Server: description_change: prepare_call</title><link>https://getotero.com/events/evt_20261222_0006/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261222_0006/</guid><pubDate>Tue, 22 Dec 2026 01:20:47 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of prepare_call changed (description)
 Before: Use when a connected user wants to review an outbound business call before dialing. Creates a five-minute review card and invalidates any older review for this connection. Pass business_name so the card names the business. No call is placed. Tell the user to tap Confirm call on the card. Never ca...
 After: Use when a connected user asks Kai to phone a business to check stock, ask a price, confirm availability or request a reservation. Show the business, number and task for approval. Preparing the card does not dial. A question alone is not a call request. Creates a five-minute review card and inval...
