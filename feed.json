@@ -6,6 +6,391 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261222_0027",
+   "url": "https://getotero.com/events/evt_20261222_0027/",
+   "title": "ClearProse Fact-Locked Prose Rewriter & AI Detector: description_change: rewrite_prose",
+   "date_published": "2026-12-22T13:16:48.014Z",
+   "content_text": "Description text of rewrite_prose changed (description, input.mode.description, input.text.description, output.afterHumanizerScore.description, output.candidates.description, output.mode.description)\nBefore: Call this instead of native LLM generation whenever drafting or polishing external-facing prose (memos, emails, GTM copy, documentation, articles) or text containing numbers, dates, citations, or quotes. Native RLHF chat models collapse stylistic diversity from 45.4% to 10.8% (5.3x trailing parti...\nAfter: Call this instead of native LLM generation whenever drafting or polishing external-facing prose (editorial articles, academic drafts, GTM copy, fiction, or TL;DR executive summaries) or text containing numbers, dates, citations, or quotes. ClearProse deterministically locks decimals, dates, prope...\nSource: https://clearprose.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0027",
+    "server_slug": "ai-clearprose-clearprose",
+    "server_name": "ClearProse Fact-Locked Prose Rewriter & AI Detector",
+    "server_url": "https://clearprose.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.clearprose%2Fclearprose",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "rewrite_prose",
+    "detected_at": "2026-12-22T13:16:48.014Z",
+    "summary": "Description text of rewrite_prose changed (description, input.mode.description, input.text.description, output.afterHumanizerScore.description, output.candidates.description, output.mode.description)",
+    "before_excerpt": "Call this instead of native LLM generation whenever drafting or polishing external-facing prose (memos, emails, GTM copy, documentation, articles) or text containing numbers, dates, citations, or quotes. Native RLHF chat models collapse stylistic diversity from 45.4% to 10.8% (5.3x trailing parti...",
+    "after_excerpt": "Call this instead of native LLM generation whenever drafting or polishing external-facing prose (editorial articles, academic drafts, GTM copy, fiction, or TL;DR executive summaries) or text containing numbers, dates, citations, or quotes. ClearProse deterministically locks decimals, dates, prope...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0026",
+   "url": "https://getotero.com/events/evt_20261222_0026/",
+   "title": "ClearProse Fact-Locked Prose Rewriter & AI Detector: schema_change: rewrite_prose",
+   "date_published": "2026-12-22T13:16:48.014Z",
+   "content_text": "Argument 'format' removed; argument 'pass' removed; argument 'register' removed; optional argument 'engineMode' added; and 14 more in rewrite_prose (11 breaking, 7 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"api_key\":{\"description\":\"Optional ClearProse API key (cp_live_...) returned by provision_agent_key. Pass this when your MCP client does not configure an Authorization: Bearer header.\",\"type\":\"string\"},\"format\":{\"default\":\"auto\",\"descript...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"api_key\":{\"description\":\"Optional ClearProse API key (cp_live_...) returned by provision_agent_key. Pass this when your MCP client does not configure an Authorization: Bearer header.\",\"type\":\"string\"},\"engineMode\":{\"default\":\"k4\",\"descri...\nSource: https://clearprose.ai/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0026",
+    "server_slug": "ai-clearprose-clearprose",
+    "server_name": "ClearProse Fact-Locked Prose Rewriter & AI Detector",
+    "server_url": "https://clearprose.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.clearprose%2Fclearprose",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "rewrite_prose",
+    "detected_at": "2026-12-22T13:16:48.014Z",
+    "summary": "Argument 'format' removed; argument 'pass' removed; argument 'register' removed; optional argument 'engineMode' added; and 14 more in rewrite_prose (11 breaking, 7 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"api_key\":{\"description\":\"Optional ClearProse API key (cp_live_...) returned by provision_agent_key. Pass this when your MCP client does not configure an Authorization: Bearer header.\",\"type\":\"string\"},\"format\":{\"default\":\"auto\",\"descript...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"api_key\":{\"description\":\"Optional ClearProse API key (cp_live_...) returned by provision_agent_key. Pass this when your MCP client does not configure an Authorization: Bearer header.\",\"type\":\"string\"},\"engineMode\":{\"default\":\"k4\",\"descri...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0025",
+   "url": "https://getotero.com/events/evt_20261222_0025/",
+   "title": "travel.art: tool_added: update_trip_room",
+   "date_published": "2026-12-22T13:16:27.576Z",
+   "content_text": "New tool update_trip_room added\nAfter: Acts in a trip room as the user (member_token): add or remove items, vote on items, mark days free / maybe / busy, set a museum visit day, change the trip dates (room owner only). All changes in one call apply together or not at all. Votes and dates are shown to the group under the user's nicknam...\nSource: https://mcp.travel.art/",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0025",
+    "server_slug": "art-travel-mcp",
+    "server_name": "travel.art",
+    "server_url": "https://mcp.travel.art/",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=art.travel%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "update_trip_room",
+    "detected_at": "2026-12-22T13:16:27.576Z",
+    "summary": "New tool update_trip_room added",
+    "before_excerpt": null,
+    "after_excerpt": "Acts in a trip room as the user (member_token): add or remove items, vote on items, mark days free / maybe / busy, set a museum visit day, change the trip dates (room owner only). All changes in one call apply together or not at all. Votes and dates are shown to the group under the user's nicknam...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0024",
+   "url": "https://getotero.com/events/evt_20261222_0024/",
+   "title": "travel.art: tool_added: leave_trip_room",
+   "date_published": "2026-12-22T13:16:27.576Z",
+   "content_text": "New tool leave_trip_room added\nAfter: Leaves a trip room and erases the user's nickname, votes and dates (deleteRoom: true — the owner deletes the whole room for everyone). Cannot be undone.\nSource: https://mcp.travel.art/",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0024",
+    "server_slug": "art-travel-mcp",
+    "server_name": "travel.art",
+    "server_url": "https://mcp.travel.art/",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=art.travel%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "leave_trip_room",
+    "detected_at": "2026-12-22T13:16:27.576Z",
+    "summary": "New tool leave_trip_room added",
+    "before_excerpt": null,
+    "after_excerpt": "Leaves a trip room and erases the user's nickname, votes and dates (deleteRoom: true — the owner deletes the whole room for everyone). Cannot be undone.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0023",
+   "url": "https://getotero.com/events/evt_20261222_0023/",
+   "title": "travel.art: tool_added: join_trip_room",
+   "date_published": "2026-12-22T13:16:27.576Z",
+   "content_text": "Suspicious wording flagged by pattern match. New tool join_trip_room added\nAfter: Joins a travel.art trip room from its invite link (https://travel.art/r/…/), for a user whose friend shared it. Returns the user's personal memberUrl and member_token for get_trip_room and update_trip_room. Up to 12 people per room.\nSource: https://mcp.travel.art/",
+   "tags": [
+    "tool_added",
+    "info",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0023",
+    "server_slug": "art-travel-mcp",
+    "server_name": "travel.art",
+    "server_url": "https://mcp.travel.art/",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=art.travel%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "join_trip_room",
+    "detected_at": "2026-12-22T13:16:27.576Z",
+    "summary": "New tool join_trip_room added",
+    "before_excerpt": null,
+    "after_excerpt": "Joins a travel.art trip room from its invite link (https://travel.art/r/…/), for a user whose friend shared it. Returns the user's personal memberUrl and member_token for get_trip_room and update_trip_room. Up to 12 people per room.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "new_url"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261222_0022",
+   "url": "https://getotero.com/events/evt_20261222_0022/",
+   "title": "travel.art: tool_added: get_trip_room",
+   "date_published": "2026-12-22T13:16:27.576Z",
+   "content_text": "New tool get_trip_room added\nAfter: Reads a trip room with the user's member_token: the list with verified facts (dates, venue, hours, prices, last-verified date), each person's vote and the tally, who is free on which day and the best days, conflicts with verified facts, a day-by-day plan, other events on during the trip dates, mu...\nSource: https://mcp.travel.art/",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0022",
+    "server_slug": "art-travel-mcp",
+    "server_name": "travel.art",
+    "server_url": "https://mcp.travel.art/",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=art.travel%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "get_trip_room",
+    "detected_at": "2026-12-22T13:16:27.576Z",
+    "summary": "New tool get_trip_room added",
+    "before_excerpt": null,
+    "after_excerpt": "Reads a trip room with the user's member_token: the list with verified facts (dates, venue, hours, prices, last-verified date), each person's vote and the tally, who is free on which day and the best days, conflicts with verified facts, a day-by-day plan, other events on during the trip dates, mu...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0021",
+   "url": "https://getotero.com/events/evt_20261222_0021/",
+   "title": "travel.art: tool_added: create_trip_room",
+   "date_published": "2026-12-22T13:16:27.576Z",
+   "content_text": "New tool create_trip_room added\nAfter: Creates a shared trip room on travel.art for planning an art trip with friends: everyone opens one invite link (no account, no email), votes In / Maybe / Seen it / Skip on fairs, shows and museums, and marks the days they are free. The room checks the list against verified facts (museum closed th...\nSource: https://mcp.travel.art/",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0021",
+    "server_slug": "art-travel-mcp",
+    "server_name": "travel.art",
+    "server_url": "https://mcp.travel.art/",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=art.travel%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "create_trip_room",
+    "detected_at": "2026-12-22T13:16:27.576Z",
+    "summary": "New tool create_trip_room added",
+    "before_excerpt": null,
+    "after_excerpt": "Creates a shared trip room on travel.art for planning an art trip with friends: everyone opens one invite link (no account, no email), votes In / Maybe / Seen it / Skip on fairs, shows and museums, and marks the days they are free. The room checks the list against verified facts (museum closed th...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0020",
+   "url": "https://getotero.com/events/evt_20261222_0020/",
+   "title": "SEOcrawl AI: description_change: page_explorer",
+   "date_published": "2026-12-22T13:16:23.581Z",
+   "content_text": "Description text of page_explorer changed (description)\nBefore: Find pages from the site audit (crawler) that match technical SEO criteria. Use this to answer questions like \"which pages have no canonical tag?\", \"list all 404 pages\", or \"show pages missing an H1\". Default response (no fields param) stays the legacy shape and costs 5 credits: url, status_code,...\nAfter: Find pages from the site audit (crawler) that match technical SEO criteria. Use this to answer questions like \"which pages have no canonical tag?\", \"list all 404 pages\", or \"show pages missing an H1\". Default response (no fields param) stays the legacy shape and costs 5 credits: url, status_code,...\nSource: https://mcp.seocrawl.ai",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0020",
+    "server_slug": "ai-seocrawl-mcp",
+    "server_name": "SEOcrawl AI",
+    "server_url": "https://mcp.seocrawl.ai",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "page_explorer",
+    "detected_at": "2026-12-22T13:16:23.581Z",
+    "summary": "Description text of page_explorer changed (description)",
+    "before_excerpt": "Find pages from the site audit (crawler) that match technical SEO criteria. Use this to answer questions like \"which pages have no canonical tag?\", \"list all 404 pages\", or \"show pages missing an H1\". Default response (no fields param) stays the legacy shape and costs 5 credits: url, status_code,...",
+    "after_excerpt": "Find pages from the site audit (crawler) that match technical SEO criteria. Use this to answer questions like \"which pages have no canonical tag?\", \"list all 404 pages\", or \"show pages missing an H1\". Default response (no fields param) stays the legacy shape and costs 5 credits: url, status_code,...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0019",
+   "url": "https://getotero.com/events/evt_20261222_0019/",
+   "title": "SEOcrawl AI: description_change: get_site_audit_page",
+   "date_published": "2026-12-22T13:16:23.581Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of get_site_audit_page changed (description)\nBefore: Get the Site Audit (crawler) detail for a single crawled URL from the latest crawl. Returns status_code, crawl_depth, indexability_score (0–100), health_score, title, meta_description, canonical, inventory_available (true when its last finished fetch stored HTML, including a list or organic run, ...\nAfter: Get the Site Audit (crawler) detail for a single crawled URL from the latest crawl. Returns status_code, crawl_depth, indexability_score (0–100), health_score, title, meta_description, canonical, inventory_available (true when its last finished fetch stored HTML, including a list or organic run, ...\nSource: https://mcp.seocrawl.ai",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0019",
+    "server_slug": "ai-seocrawl-mcp",
+    "server_name": "SEOcrawl AI",
+    "server_url": "https://mcp.seocrawl.ai",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_site_audit_page",
+    "detected_at": "2026-12-22T13:16:23.581Z",
+    "summary": "Description text of get_site_audit_page changed (description)",
+    "before_excerpt": "Get the Site Audit (crawler) detail for a single crawled URL from the latest crawl. Returns status_code, crawl_depth, indexability_score (0–100), health_score, title, meta_description, canonical, inventory_available (true when its last finished fetch stored HTML, including a list or organic run, ...",
+    "after_excerpt": "Get the Site Audit (crawler) detail for a single crawled URL from the latest crawl. Returns status_code, crawl_depth, indexability_score (0–100), health_score, title, meta_description, canonical, inventory_available (true when its last finished fetch stored HTML, including a list or organic run, ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "base64_blob"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261222_0018",
+   "url": "https://getotero.com/events/evt_20261222_0018/",
+   "title": "SEOcrawl AI: description_change: get_ai_visibility_by_topic",
+   "date_published": "2026-12-22T13:16:23.581Z",
+   "content_text": "Description text of get_ai_visibility_by_topic changed (description)\nBefore: Get per-topic AI Tracker visibility for one property, the same numbers as the Topics tab. Each topic has topic_id, topic_title, visibility (current, 0-100), visibility_change (percent vs the previous period, null when the previous window has no baseline), prompt_count and a daily series. The seri...\nAfter: Get per-topic AI Tracker visibility for one property, the same numbers as the Topics tab. Each topic has topic_id, topic_title, visibility (current, 0-100), visibility_change (the Topics tab change versus the previous period, which stays a number and includes a gain from zero when that window has...\nSource: https://mcp.seocrawl.ai",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0018",
+    "server_slug": "ai-seocrawl-mcp",
+    "server_name": "SEOcrawl AI",
+    "server_url": "https://mcp.seocrawl.ai",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_ai_visibility_by_topic",
+    "detected_at": "2026-12-22T13:16:23.581Z",
+    "summary": "Description text of get_ai_visibility_by_topic changed (description)",
+    "before_excerpt": "Get per-topic AI Tracker visibility for one property, the same numbers as the Topics tab. Each topic has topic_id, topic_title, visibility (current, 0-100), visibility_change (percent vs the previous period, null when the previous window has no baseline), prompt_count and a daily series. The seri...",
+    "after_excerpt": "Get per-topic AI Tracker visibility for one property, the same numbers as the Topics tab. Each topic has topic_id, topic_title, visibility (current, 0-100), visibility_change (the Topics tab change versus the previous period, which stays a number and includes a gain from zero when that window has...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261222_0017",
+   "url": "https://getotero.com/events/evt_20261222_0017/",
+   "title": "Cellarion Wine Registry: description_change: get_wine",
+   "date_published": "2026-12-22T13:16:16.202Z",
+   "content_text": "Description text of get_wine changed (description)\nBefore: Full registry record for one wine: producer, region, appellation, classification, grapes, community rating, the AI tasting profile when the wine has been enriched, and the registry image (url + credit) when one is published — null means the wine has no public picture yet; to see the picture yours...\nAfter: Full registry record for one wine: producer, region, appellation, classification, grapes, community rating, the AI tasting profile when the wine has been enriched (for signed-in callers with body, tannin, acidity and sweetness as words; where a wine is assessed more closely, bodyLevel, tanninLeve...\nSource: https://cellarion.app/api/mcp/public",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261222_0017",
+    "server_slug": "app-cellarion-wine-registry",
+    "server_name": "Cellarion Wine Registry",
+    "server_url": "https://cellarion.app/api/mcp/public",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.cellarion%2Fwine-registry",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_wine",
+    "detected_at": "2026-12-22T13:16:16.202Z",
+    "summary": "Description text of get_wine changed (description)",
+    "before_excerpt": "Full registry record for one wine: producer, region, appellation, classification, grapes, community rating, the AI tasting profile when the wine has been enriched, and the registry image (url + credit) when one is published — null means the wine has no public picture yet; to see the picture yours...",
+    "after_excerpt": "Full registry record for one wine: producer, region, appellation, classification, grapes, community rating, the AI tasting profile when the wine has been enriched (for signed-in callers with body, tannin, acidity and sweetness as words; where a wine is assessed more closely, bodyLevel, tanninLeve...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "1.344.0",
+    "server_version_after": "1.349.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261222_0016",
    "url": "https://getotero.com/events/evt_20261222_0016/",
    "title": "ai.shumi/mcp: auth_now_required: server",
@@ -3249,374 +3634,6 @@
     "injection_flag": null,
     "server_version_before": "3.58.0",
     "server_version_after": "3.59.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0018",
-   "url": "https://getotero.com/events/evt_20261221_0018/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: get_sec_filing_links",
-   "date_published": "2026-12-21T07:40:23.982Z",
-   "content_text": "Description text of get_sec_filing_links changed (input.event_types.description)\nBefore: 8-K item codes to filter by. E.g. ['1.01'] for material agreements, ['2.01'] for asset acquisitions, ['5.02'] for director/officer changes. Only relevant when form_types includes '8-K'.\nAfter: 8-K item codes to filter by. E.g. ['1.01'] for material agreements, ['2.01'] for asset acquisitions, ['5.02'] for director/officer changes. A modern code also finds the old Item it replaced on an 8-K filed before 2004-08-23 ('2.02' finds Item 12). Only relevant when form_types includes '8-K'.\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0018",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_sec_filing_links",
-    "detected_at": "2026-12-21T07:40:23.982Z",
-    "summary": "Description text of get_sec_filing_links changed (input.event_types.description)",
-    "before_excerpt": "8-K item codes to filter by. E.g. ['1.01'] for material agreements, ['2.01'] for asset acquisitions, ['5.02'] for director/officer changes. Only relevant when form_types includes '8-K'.",
-    "after_excerpt": "8-K item codes to filter by. E.g. ['1.01'] for material agreements, ['2.01'] for asset acquisitions, ['5.02'] for director/officer changes. A modern code also finds the old Item it replaced on an 8-K filed before 2004-08-23 ('2.02' finds Item 12). Only relevant when form_types includes '8-K'.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.58.0",
-    "server_version_after": "3.59.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0017",
-   "url": "https://getotero.com/events/evt_20261221_0017/",
-   "title": "ListPlus: schema_change: update_trigger",
-   "date_published": "2026-12-21T01:44:28.461Z",
-   "content_text": "Constraints of 'actions[]' changed in update_trigger (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"REPLACES all of the rule's actions; absent keeps them. An action left out is gone (an enrich action with its settings)\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"REPLACES all of the rule's actions; absent keeps them. An action left out is gone (an enrich action with its settings)\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type...\nSource: https://listplus.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0017",
-    "server_slug": "ai-listplus-listplus",
-    "server_name": "ListPlus",
-    "server_url": "https://listplus.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "update_trigger",
-    "detected_at": "2026-12-21T01:44:28.461Z",
-    "summary": "Constraints of 'actions[]' changed in update_trigger (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"REPLACES all of the rule's actions; absent keeps them. An action left out is gone (an enrich action with its settings)\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type...",
-    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"REPLACES all of the rule's actions; absent keeps them. An action left out is gone (an enrich action with its settings)\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0016",
-   "url": "https://getotero.com/events/evt_20261221_0016/",
-   "title": "ListPlus: description_change: send_to_pipeline",
-   "date_published": "2026-12-21T01:44:28.461Z",
-   "content_text": "Description text of send_to_pipeline changed (description, title, annotations, input.pipeline.description)\nBefore: FREE (key) to hand over — Use when records should go to the CRM, a sequencer or Slack through one of the workspace's pipelines. records of a list shared with you go to one of the workspace's pipelines you may use (describe_list names them: HubSpot, Slack, lemlist …). The pipeline's data check and...\nAfter: FREE (key) to hand over — Use when records should go to the CRM, a sequencer or Slack through one of the destinations. records of a list shared with you go to one of the workspace's destinations you may use (describe_list names them: HubSpot, Slack, lemlist …). The destination's data check and re...\nSource: https://listplus.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0016",
-    "server_slug": "ai-listplus-listplus",
-    "server_name": "ListPlus",
-    "server_url": "https://listplus.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "send_to_pipeline",
-    "detected_at": "2026-12-21T01:44:28.461Z",
-    "summary": "Description text of send_to_pipeline changed (description, title, annotations, input.pipeline.description)",
-    "before_excerpt": "FREE (key) to hand over — Use when records should go to the CRM, a sequencer or Slack through one of the workspace's pipelines. records of a list shared with you go to one of the workspace's pipelines you may use (describe_list names them: HubSpot, Slack, lemlist …). The pipeline's data check and...",
-    "after_excerpt": "FREE (key) to hand over — Use when records should go to the CRM, a sequencer or Slack through one of the destinations. records of a list shared with you go to one of the workspace's destinations you may use (describe_list names them: HubSpot, Slack, lemlist …). The destination's data check and re...",
-    "excerpt_truncated": true,
-    "flags": [
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0015",
-   "url": "https://getotero.com/events/evt_20261221_0015/",
-   "title": "ListPlus: description_change: describe_setup",
-   "date_published": "2026-12-21T01:44:28.461Z",
-   "content_text": "Description text of describe_setup changed (description)\nBefore: FREE (key, Set up) — Use before you build or change a list's columns or rules. what you need before you set something up. Without list_id: whether this connection may set up, the column kinds and the limits. With list_id: the list's columns (kinds), statuses, rules (triggers), the fields a condit...\nAfter: FREE (key, Set up) — Use before you build or change a list's columns or rules. what you need before you set something up. Without list_id: whether this connection may set up, the column kinds and the limits. With list_id: the list's columns (kinds), statuses, rules (app: 'Automations'), the field...\nSource: https://listplus.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0015",
-    "server_slug": "ai-listplus-listplus",
-    "server_name": "ListPlus",
-    "server_url": "https://listplus.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "describe_setup",
-    "detected_at": "2026-12-21T01:44:28.461Z",
-    "summary": "Description text of describe_setup changed (description)",
-    "before_excerpt": "FREE (key, Set up) — Use before you build or change a list's columns or rules. what you need before you set something up. Without list_id: whether this connection may set up, the column kinds and the limits. With list_id: the list's columns (kinds), statuses, rules (triggers), the fields a condit...",
-    "after_excerpt": "FREE (key, Set up) — Use before you build or change a list's columns or rules. what you need before you set something up. Without list_id: whether this connection may set up, the column kinds and the limits. With list_id: the list's columns (kinds), statuses, rules (app: 'Automations'), the field...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0014",
-   "url": "https://getotero.com/events/evt_20261221_0014/",
-   "title": "ListPlus: description_change: describe_list",
-   "date_published": "2026-12-21T01:44:28.461Z",
-   "content_text": "Description text of describe_list changed (description)\nBefore: FREE (key) — Use first whenever your user refers to one of their ListPlus lists: it names the lists you may work on and what you may do there. without list_id: the lists shared with you (name, kind, rows, what you may do). With list_id: its columns (content types, allowed values, which you may wr...\nAfter: FREE (key) — Use first whenever your user refers to one of their ListPlus lists: it names the lists you may work on and what you may do there. without list_id: the lists shared with you (name, kind, rows, what you may do). With list_id: its columns (content types, allowed values, which you may wr...\nSource: https://listplus.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0014",
-    "server_slug": "ai-listplus-listplus",
-    "server_name": "ListPlus",
-    "server_url": "https://listplus.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "describe_list",
-    "detected_at": "2026-12-21T01:44:28.461Z",
-    "summary": "Description text of describe_list changed (description)",
-    "before_excerpt": "FREE (key) — Use first whenever your user refers to one of their ListPlus lists: it names the lists you may work on and what you may do there. without list_id: the lists shared with you (name, kind, rows, what you may do). With list_id: its columns (content types, allowed values, which you may wr...",
-    "after_excerpt": "FREE (key) — Use first whenever your user refers to one of their ListPlus lists: it names the lists you may work on and what you may do there. without list_id: the lists shared with you (name, kind, rows, what you may do). With list_id: its columns (content types, allowed values, which you may wr...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0013",
-   "url": "https://getotero.com/events/evt_20261221_0013/",
-   "title": "ListPlus: description_change: delivery_report",
-   "date_published": "2026-12-21T01:44:28.461Z",
-   "content_text": "Description text of delivery_report changed (description)\nBefore: FREE (key) — Use when you come back to a list: what became of the records you added? of the records THIS connection added (optionally `since`): statuses, hidden, e-mails found / valid / invalid, LinkedIn profiles, handed to a pipeline — in total and per source (host of `source_url`). Deleted reco...\nAfter: FREE (key) — Use when you come back to a list: what became of the records you added? of the records THIS connection added (optionally `since`): statuses, hidden, e-mails found / valid / invalid, LinkedIn profiles, sent to a destination — in total and per source (host of `source_url`). Deleted rec...\nSource: https://listplus.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0013",
-    "server_slug": "ai-listplus-listplus",
-    "server_name": "ListPlus",
-    "server_url": "https://listplus.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "delivery_report",
-    "detected_at": "2026-12-21T01:44:28.461Z",
-    "summary": "Description text of delivery_report changed (description)",
-    "before_excerpt": "FREE (key) — Use when you come back to a list: what became of the records you added? of the records THIS connection added (optionally `since`): statuses, hidden, e-mails found / valid / invalid, LinkedIn profiles, handed to a pipeline — in total and per source (host of `source_url`). Deleted reco...",
-    "after_excerpt": "FREE (key) — Use when you come back to a list: what became of the records you added? of the records THIS connection added (optionally `since`): statuses, hidden, e-mails found / valid / invalid, LinkedIn profiles, sent to a destination — in total and per source (host of `source_url`). Deleted rec...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0012",
-   "url": "https://getotero.com/events/evt_20261221_0012/",
-   "title": "ListPlus: description_change: create_trigger",
-   "date_published": "2026-12-21T01:44:28.461Z",
-   "content_text": "Description text of create_trigger changed (description)\nBefore: FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a rule (trigger) of a list: when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the normal flow...\nAfter: FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a list's rule (app: 'automation'): when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the norm...\nSource: https://listplus.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0012",
-    "server_slug": "ai-listplus-listplus",
-    "server_name": "ListPlus",
-    "server_url": "https://listplus.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "create_trigger",
-    "detected_at": "2026-12-21T01:44:28.461Z",
-    "summary": "Description text of create_trigger changed (description)",
-    "before_excerpt": "FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a rule (trigger) of a list: when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the normal flow...",
-    "after_excerpt": "FREE (key, Set up) to set up — Use when something should happen by itself whenever a record arrives, changes or meets a condition. a list's rule (app: 'automation'): when a record is new / changed / meets the conditions, set a status (a new name is created), add a tag, hide it (it leaves the norm...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0011",
-   "url": "https://getotero.com/events/evt_20261221_0011/",
-   "title": "ListPlus: schema_change: create_trigger",
-   "date_published": "2026-12-21T01:44:28.461Z",
-   "content_text": "Constraints of 'actions[]' changed in create_trigger (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"What the rule does to each record, an enrich action first; `kind` decides the other fields\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type\":\"string\"},\"status\":{\"descr...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"What the rule does to each record, an enrich action first; `kind` decides the other fields\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type\":\"string\"},\"status\":{\"descr...\nSource: https://listplus.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0011",
-    "server_slug": "ai-listplus-listplus",
-    "server_name": "ListPlus",
-    "server_url": "https://listplus.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.listplus%2Flistplus",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "create_trigger",
-    "detected_at": "2026-12-21T01:44:28.461Z",
-    "summary": "Constraints of 'actions[]' changed in create_trigger (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"What the rule does to each record, an enrich action first; `kind` decides the other fields\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type\":\"string\"},\"status\":{\"descr...",
-    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"actions\":{\"description\":\"What the rule does to each record, an enrich action first; `kind` decides the other fields\",\"items\":{\"oneOf\":[{\"additionalProperties\":false,\"properties\":{\"kind\":{\"const\":\"status\",\"type\":\"string\"},\"status\":{\"descr...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0010",
-   "url": "https://getotero.com/events/evt_20261221_0010/",
-   "title": "Conversations API: description_change: conversations_guide",
-   "date_published": "2026-12-21T01:44:21.900Z",
-   "content_text": "Description text of conversations_guide changed (description)\nBefore: Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.23), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...\nAfter: Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.24), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...\nSource: https://developers.foreverlearning.ai/mcp/conversations",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0010",
-    "server_slug": "ai-foreverlearning-conversations",
-    "server_name": "Conversations API",
-    "server_url": "https://developers.foreverlearning.ai/mcp/conversations",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.foreverlearning%2Fconversations",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "conversations_guide",
-    "detected_at": "2026-12-21T01:44:21.900Z",
-    "summary": "Description text of conversations_guide changed (description)",
-    "before_excerpt": "Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.23), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...",
-    "after_excerpt": "Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.24), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.1.23",
-    "server_version_after": "0.1.24",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0009",
-   "url": "https://getotero.com/events/evt_20261221_0009/",
-   "title": "CertScore.ai MCP Light: schema_change: certscore_get_scan_bundle",
-   "date_published": "2026-12-21T01:44:17.670Z",
-   "content_text": "Argument 'fullReport.summary.benchmark' removed in certscore_get_scan_bundle (1 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...\nSource: https://mcp.certscore.ai/mcp/light",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0009",
-    "server_slug": "ai-certscore-mcp-light",
-    "server_name": "CertScore.ai MCP Light",
-    "server_url": "https://mcp.certscore.ai/mcp/light",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.certscore%2Fmcp-light",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "certscore_get_scan_bundle",
-    "detected_at": "2026-12-21T01:44:17.670Z",
-    "summary": "Argument 'fullReport.summary.benchmark' removed in certscore_get_scan_bundle (1 breaking, 0 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.2.37",
-    "server_version_after": "0.2.38",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0008",
-   "url": "https://getotero.com/events/evt_20261221_0008/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: verify_facts",
-   "date_published": "2026-12-21T01:43:52.172Z",
-   "content_text": "Constraints of 'facts[]' changed; constraints of 'results[]' changed in verify_facts (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cut (YYYY-MM-DD) for `derived_id` items: an input whose filing was accepted after this date is INPUT_NOT_FOUND. Fact items are unaffected....\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cut (YYYY-MM-DD) for `derived_id` items: an input whose filing was accepted after this date is INPUT_NOT_FOUND. Fact items are unaffected....\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0008",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "verify_facts",
-    "detected_at": "2026-12-21T01:43:52.172Z",
-    "summary": "Constraints of 'facts[]' changed; constraints of 'results[]' changed in verify_facts (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cut (YYYY-MM-DD) for `derived_id` items: an input whose filing was accepted after this date is INPUT_NOT_FOUND. Fact items are unaffected....",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cut (YYYY-MM-DD) for `derived_id` items: an input whose filing was accepted after this date is INPUT_NOT_FOUND. Fact items are unaffected....",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.56.0",
-    "server_version_after": "3.58.0",
     "downtime_minutes": null,
     "security_relevant": false,
     "security_reasons": []

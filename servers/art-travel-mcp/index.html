@@ -52,14 +52,54 @@
 </header>
 <main id="content">
 <h1>travel.art tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-22T10:00:52.691Z">2026-12-22 10:00:52 UTC</time>. Tools: 10.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-22T13:16:27.576Z">2026-12-22 13:16:27 UTC</time>. Tools: 15.</p>
 <p>Source: <a href="https://mcp.travel.art/" rel="nofollow noopener" data-ga="outbound_source_click">https://mcp.travel.art/</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=art.travel%2Fmcp" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 2. Added 2026-12-12.</p>
 <h2>Current tools</h2>
-<ul class="tools"><li><code>check_museum_day</code></li><li><code>find_art_events</code></li><li><code>find_layover_itinerary</code></li><li><code>find_museum_guide</code></li><li><code>find_places</code></li><li><code>get_city_itinerary</code></li><li><code>get_event</code></li><li><code>recommend_art_trip</code></li><li><code>watch</code></li><li><code>what_changed</code></li></ul>
+<ul class="tools"><li><code>check_museum_day</code></li><li><code>create_trip_room</code></li><li><code>find_art_events</code></li><li><code>find_layover_itinerary</code></li><li><code>find_museum_guide</code></li><li><code>find_places</code></li><li><code>get_city_itinerary</code></li><li><code>get_event</code></li><li><code>get_trip_room</code></li><li><code>join_trip_room</code></li><li><code>leave_trip_room</code></li><li><code>recommend_art_trip</code></li><li><code>update_trip_room</code></li><li><code>watch</code></li><li><code>what_changed</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261220_0245" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<section id="evt_20261222_0025" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261222_0025/">New tool update_trip_room added</a></h3>
+<p class="event-meta"><time datetime="2026-12-22T13:16:27.576Z" title="2026-12-22T13:16:27.576Z">2026-12-22 13:16:27 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
+
+
+
+<h4>After</h4><pre>Acts in a trip room as the user (member_token): add or remove items, vote on items, mark days free / maybe / busy, set a museum visit day, change the trip dates (room owner only). All changes in one call apply together or not at all. Votes and dates are shown to the group under the user&#39;s nicknam...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261222_0024" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261222_0024/">New tool leave_trip_room added</a></h3>
+<p class="event-meta"><time datetime="2026-12-22T13:16:27.576Z" title="2026-12-22T13:16:27.576Z">2026-12-22 13:16:27 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
+
+
+
+<h4>After</h4><pre>Leaves a trip room and erases the user&#39;s nickname, votes and dates (deleteRoom: true — the owner deletes the whole room for everyone). Cannot be undone.</pre>
+
+</section><section id="evt_20261222_0023" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="true">
+<h3><a href="/events/evt_20261222_0023/">New tool join_trip_room added</a></h3>
+<p class="event-meta"><time datetime="2026-12-22T13:16:27.576Z" title="2026-12-22T13:16:27.576Z">2026-12-22 13:16:27 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: new_url.</p>
+
+<h4>After</h4><pre>Joins a travel.art trip room from its invite link (https://travel.art/r/…/), for a user whose friend shared it. Returns the user&#39;s personal memberUrl and member_token for get_trip_room and update_trip_room. Up to 12 people per room.</pre>
+
+</section><section id="evt_20261222_0022" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261222_0022/">New tool get_trip_room added</a></h3>
+<p class="event-meta"><time datetime="2026-12-22T13:16:27.576Z" title="2026-12-22T13:16:27.576Z">2026-12-22 13:16:27 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
+
+
+
+<h4>After</h4><pre>Reads a trip room with the user&#39;s member_token: the list with verified facts (dates, venue, hours, prices, last-verified date), each person&#39;s vote and the tally, who is free on which day and the best days, conflicts with verified facts, a day-by-day plan, other events on during the trip dates, mu...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261222_0021" class="event sev-info" data-type="tool_added" data-severity="info" data-security-relevant="false">
+<h3><a href="/events/evt_20261222_0021/">New tool create_trip_room added</a></h3>
+<p class="event-meta"><time datetime="2026-12-22T13:16:27.576Z" title="2026-12-22T13:16:27.576Z">2026-12-22 13:16:27 UTC</time> · <span class="type">tool_added</span> · <span class="sev">info</span> </p>
+
+
+
+<h4>After</h4><pre>Creates a shared trip room on travel.art for planning an art trip with friends: everyone opens one invite link (no account, no email), votes In / Maybe / Seen it / Skip on fairs, shows and museums, and marks the days they are free. The room checks the list against verified facts (museum closed th...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261220_0245" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
 <h3><a href="/events/evt_20261220_0245/">Optional argument &#39;watch&#39; added in what_changed (0 breaking, 1 non-breaking)</a></h3>
 <p class="event-meta"><time datetime="2026-12-20T15:49:41.993Z" title="2026-12-20T15:49:41.993Z">2026-12-20 15:49:41 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
 
