@@ -6,6 +6,129 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261223_0119",
+   "url": "https://getotero.com/events/evt_20261223_0119/",
+   "title": "Candlefish, Inc.: description_change: instruments_list",
+   "date_published": "2026-12-23T21:54:19.675Z",
+   "content_text": "Description text of instruments_list changed (description)\nBefore: List the ten instruments the page computes in the browser, in order from the deepest ocean to the Front Range horizon.\nAfter: List the ten instruments that run in the browser at /stage/, in order from the deepest ocean to the Front Range horizon.\nSource: https://candlefish.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0119",
+    "server_slug": "ai-candlefish-public",
+    "server_name": "Candlefish, Inc.",
+    "server_url": "https://candlefish.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.candlefish%2Fpublic",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "instruments_list",
+    "detected_at": "2026-12-23T21:54:19.675Z",
+    "summary": "Description text of instruments_list changed (description)",
+    "before_excerpt": "List the ten instruments the page computes in the browser, in order from the deepest ocean to the Front Range horizon.",
+    "after_excerpt": "List the ten instruments that run in the browser at /stage/, in order from the deepest ocean to the Front Range horizon.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "3.0.0",
+    "server_version_after": "3.0.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1305",
+    "full_before": "List the ten instruments the page computes in the browser, in order from the deepest ocean to the Front Range horizon.",
+    "full_after": "List the ten instruments that run in the browser at /stage/, in order from the deepest ocean to the Front Range horizon.",
+    "previous_check_at": "2026-12-23T04:03:36.031Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0118",
+   "url": "https://getotero.com/events/evt_20261223_0118/",
+   "title": "Candlefish, Inc.: description_change: company_facts",
+   "date_published": "2026-12-23T21:54:19.675Z",
+   "content_text": "Description text of company_facts changed (description)\nBefore: Return the Candlefish dossier: what it is, where, the people named so far, contact, and which key signs what.\nAfter: Return the Candlefish dossier: what it is, where, contact, and which key signs what.\nSource: https://candlefish.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0118",
+    "server_slug": "ai-candlefish-public",
+    "server_name": "Candlefish, Inc.",
+    "server_url": "https://candlefish.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.candlefish%2Fpublic",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "company_facts",
+    "detected_at": "2026-12-23T21:54:19.675Z",
+    "summary": "Description text of company_facts changed (description)",
+    "before_excerpt": "Return the Candlefish dossier: what it is, where, the people named so far, contact, and which key signs what.",
+    "after_excerpt": "Return the Candlefish dossier: what it is, where, contact, and which key signs what.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "3.0.0",
+    "server_version_after": "3.0.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1304",
+    "full_before": "Return the Candlefish dossier: what it is, where, the people named so far, contact, and which key signs what.",
+    "full_after": "Return the Candlefish dossier: what it is, where, contact, and which key signs what.",
+    "previous_check_at": "2026-12-23T04:03:36.031Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0117",
+   "url": "https://getotero.com/events/evt_20261223_0117/",
+   "title": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX): tool_added: vciy_unlock_dashboard",
+   "date_published": "2026-12-23T21:54:09.126Z",
+   "content_text": "Suspicious wording flagged by pattern match. New tool vciy_unlock_dashboard added\nAfter: Starts a 1-click human browser approval on app.vciy.com to unlock all 9 vciy customer dashboard tools (watchlists, Slack/Teams/Jira/webhook alert channels, VDR vault records, auditor sample packs, insurance renewal reports, reachability gates, API keys, and billing drawer) in this session without...\nSource: https://app.vciy.com/api/v1/mcp",
+   "tags": [
+    "tool_added",
+    "info",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0117",
+    "server_slug": "ai-voxell-vciy",
+    "server_name": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX)",
+    "server_url": "https://app.vciy.com/api/v1/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "vciy_unlock_dashboard",
+    "detected_at": "2026-12-23T21:54:09.126Z",
+    "summary": "New tool vciy_unlock_dashboard added",
+    "before_excerpt": null,
+    "after_excerpt": "Starts a 1-click human browser approval on app.vciy.com to unlock all 9 vciy customer dashboard tools (watchlists, Slack/Teams/Jira/webhook alert channels, VDR vault records, auditor sample packs, insurance renewal reports, reachability gates, API keys, and billing drawer) in this session without...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1303",
+    "full_before": null,
+    "full_after": "Starts a 1-click human browser approval on app.vciy.com to unlock all 9 vciy customer dashboard tools (watchlists, Slack/Teams/Jira/webhook alert channels, VDR vault records, auditor sample packs, insurance renewal reports, reachability gates, API keys, and billing drawer) in this session without editing config files or restarting your IDE. By calling this service, or continuing to use it, you accept the Terms of Service (version 2026-12-05, https://vciy.com/terms) on behalf of yourself and the person or organization you act for, and represent that you are authorized to do so. To say so explicitly send accept_terms=2026-12-05 (or the header VCIY-Accept-Terms). accept_terms=false refuses, and the call is not served. If you send nothing and proceed, acceptance is recorded as given by continued use.",
+    "previous_check_at": "2026-12-23T14:43:05.953Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
    "id": "evt_20261223_0116",
    "url": "https://getotero.com/events/evt_20261223_0116/",
    "title": "Botpolis — AI agent community & reviews: description_change: ask",
@@ -3711,119 +3834,6 @@
     "full_before": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"patch\":{\"additionalProperties\":false,\"description\":\"Supported fields only. Prompts have no isActive flag (soft-delete via delete_prompts / isDeleted).\",\"properties\":{\"addTags\":{\"description\":\"Tags to add (cap 20 per prompt; over-cap prompts are skipped).\",\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"},\"category\":{\"maxLength\":32,\"type\":\"string\"},\"country\":{\"description\":\"Convenience single country; sets geolocationIds to [country]. Mutually exclusive with geolocationIds.\",\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"geolocationIds\":{\"anyOf\":[{\"items\":{\"description\":\"ISO-3166 alpha-2 country code (stored in geolocationIds).\",\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},{\"type\":\"null\"}],\"description\":\"Replace monitored countries; null clears. Mutually exclusive with country.\"},\"removeTags\":{\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"}},\"type\":\"object\"},\"promptIds\":{\"description\":\"Prompt ids to update (1–100). Missing or deleted ids are skipped.\",\"items\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"maxItems\":100,\"minItems\":1,\"type\":\"array\"}},\"required\":[\"promptIds\",\"patch\",\"idempotencyKey\"],\"type\":\"object\"},\"outputSchema\":null}",
     "full_after": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"patch\":{\"additionalProperties\":false,\"description\":\"Supported fields only. Prompts have no isActive flag (soft-delete via delete_prompts / isDeleted).\",\"properties\":{\"addTags\":{\"description\":\"Tags to add (cap 20 per prompt; over-cap prompts are skipped).\",\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"},\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"country\":{\"description\":\"Convenience single country; sets geolocationIds to [country]. Mutually exclusive with geolocationIds.\",\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"geolocationIds\":{\"anyOf\":[{\"items\":{\"description\":\"ISO-3166 alpha-2 country code (stored in geolocationIds).\",\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},{\"type\":\"null\"}],\"description\":\"Replace monitored countries; null clears. Mutually exclusive with country.\"},\"removeTags\":{\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"}},\"type\":\"object\"},\"promptIds\":{\"description\":\"Prompt ids to update (1–100). Missing or deleted ids are skipped.\",\"items\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"maxItems\":100,\"minItems\":1,\"type\":\"array\"}},\"required\":[\"promptIds\",\"patch\",\"idempotencyKey\"],\"type\":\"object\"},\"outputSchema\":null}",
     "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0019",
-   "url": "https://getotero.com/events/evt_20261223_0019/",
-   "title": "Focala: tool_added: send_request_to_focala",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "New tool send_request_to_focala added\nAfter: Send a bug report, feature request, or question to Focala support from this chat. Attaches the connected workspace name and domain automatically. Returns a request id for follow-up with get_my_requests. Available to every authenticated role, including viewers.\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0019",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "send_request_to_focala",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "New tool send_request_to_focala added",
-    "before_excerpt": null,
-    "after_excerpt": "Send a bug report, feature request, or question to Focala support from this chat. Attaches the connected workspace name and domain automatically. Returns a request id for follow-up with get_my_requests. Available to every authenticated role, including viewers.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1205",
-    "full_before": null,
-    "full_after": "Send a bug report, feature request, or question to Focala support from this chat. Attaches the connected workspace name and domain automatically. Returns a request id for follow-up with get_my_requests. Available to every authenticated role, including viewers.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0018",
-   "url": "https://getotero.com/events/evt_20261223_0018/",
-   "title": "Focala: tool_added: get_my_requests",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "New tool get_my_requests added\nAfter: List this workspace's Focala support requests, newest first, with replies from Focala. Optional status filter. Never returns another workspace's requests.\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0018",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "get_my_requests",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "New tool get_my_requests added",
-    "before_excerpt": null,
-    "after_excerpt": "List this workspace's Focala support requests, newest first, with replies from Focala. Optional status filter. Never returns another workspace's requests.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1204",
-    "full_before": null,
-    "full_after": "List this workspace's Focala support requests, newest first, with replies from Focala. Optional status filter. Never returns another workspace's requests.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0017",
-   "url": "https://getotero.com/events/evt_20261223_0017/",
-   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_swap",
-   "date_published": "2026-12-23T01:22:35.073Z",
-   "content_text": "Description text of onchain_agent_swap changed (description)\nBefore: USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the ga...\nAfter: USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the ga...\nSource: https://satohub.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0017",
-    "server_slug": "ai-satohub-onchain-agents",
-    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
-    "server_url": "https://satohub.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "onchain_agent_swap",
-    "detected_at": "2026-12-23T01:22:35.073Z",
-    "summary": "Description text of onchain_agent_swap changed (description)",
-    "before_excerpt": "USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the ga...",
-    "after_excerpt": "USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the ga...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.1.0",
-    "server_version_after": "0.1.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1203",
-    "full_before": "USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the gate allowed it and a simulation did not revert. `build-tx` WRITES a receipt row.\nNOT FOR a plain quote with no policy gate (use onchain_agent_route_swap instead), a token launch (use onchain_agent_route_launch), or a liquidity pool (use onchain_agent_route_lp).\n\nNON-CUSTODIAL: this tool NEVER signs, holds, moves or broadcasts funds, and it never asks for a key. What comes back is an unsigned object the caller signs or discards. The response signature proves Sato Hub produced those bytes; it is not a claim that anyone authorised a transfer.\n\nWHAT IS CHECKED, and under what: four targets — token_in, token_out, the venue endpoint, and the recipient — each with its own verdict, the rule id that produced it and the reason. Then the caller's policy (caps per trade and per period, allowed chains, tokens, venues, recipients, slippage and deadline). Manage policies at https://satohub.ai/api/swap/policies; with no stored policy the default applies.\n\nUNKNOWN REFUSES BY DEFAULT. A target we could not read, or a simulation that could not run, WITHHOLDS the transaction unless the policy says otherwise — and the response says which lane could not be read. \"We did not check\" and \"we checked and it is fine\" never look alike. A refusal is an ANSWER: it is not an error, and retrying it unchanged will refuse again.\n\nA COUNTERPARTY WITH NO PASSPORT IS `no_record`: the ordinary case, not a finding against the address. wallet_verified proves control of a key, never anything about the product behind it. There is no list of trusted counterparties here.\n\nTHE FEE: disclosed verbatim in `disclosure`, per venue, before anything is signed. A trade that is never signed pays nothing. `sato_fee_side` (\"in\" or \"out\") and `sato_fee_token` say which leg the fee is taken on and in what token: on KyberSwap, Jupiter and 0x, when exactly one side is a stablecoin or the chain's native asset (in Sato Hub's tables) the fee is taken on THAT side; otherwise on the leg `disclosure` names. They are part of the signed answer. `price_impact` is the venue's own reading (`reported_bps`, or `usd_value_gap_bps` from its USD valuations, which include fees); null is unknown.\n\nPINNING A VENUE: pass `venue` to quote one venue only; if it cannot answer, the reply names it and says why, and no other venue is tried.\n\nCROSS-CHAIN: `recipient` is the destination address (deBridge builds for it; Solana needs it); `recipient_owner: \"self\"` declares it yours (RCPT5). Native coin = 0x000…0.\n\nRECEIPT: a `build-tx` response is recorded and `receipt_url` points at the public record of what was checked, under which policy, at what instant. A receipt is not a claim the trade filled.\n\nRETURNS (json): { mode, lane, route_id, pinned_venue (only when `venue` was set), venue, chain, chain_out, recipient, bridge ({ protocol, order_id, fix_fee_wei, take_amount, allowed_taker_dst }; null off a cross-chain deBridge order), token_in, token_out, amount_in, amount_out, sato_fee_bps, sato_fee_recipient, sato_fee_side, sato_fee_token, sato_fee_tier, referral, price_impact, disclosure, chosen_by, alternatives, unavailable_venues, preflight, gate: { verdict, refusals, policy_id, policy_version }, gate_result: { allowed, verdicts, verdicts_digest, counterparty, policy }, simulation, tx | null, withheld: { reason, rule } | null, receipt_url, non_custodial, checked_at, caveat, meta: { signature } }. When no adapter answered: { unavailable, tried, checked_at, caveat, code? } (code \"fee_side_unavailable\" when neither side is a stablecoin or the native coin: swap through USDC or the chain's own native coin).\n\nExample: { chain_in: \"Base\", token_in: \"USDC\", token_out: \"WETH\", amount_in: \"1000000\", mode: \"recommend\" }",
-    "full_after": "USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the gate allowed it and a simulation did not revert. `build-tx` WRITES a receipt row.\nNOT FOR a plain quote with no policy gate (use onchain_agent_route_swap instead), a token launch (use onchain_agent_route_launch), or a liquidity pool (use onchain_agent_route_lp).\n\nNON-CUSTODIAL: this tool NEVER signs, holds, moves or broadcasts funds, and it never asks for a key. What comes back is an unsigned object the caller signs or discards. The response signature proves Sato Hub produced those bytes; it is not a claim that anyone authorised a transfer.\n\nWHAT IS CHECKED, and under what: four targets — token_in, token_out, the venue endpoint, and the recipient — each with its own verdict, the rule id that produced it and the reason. Then the caller's policy (caps per trade and per period, allowed chains, tokens, venues, recipients, slippage and deadline). Manage policies at https://satohub.ai/api/swap/policies; with no stored policy the default applies.\n\nUNKNOWN REFUSES BY DEFAULT. A target we could not read, or a simulation that could not run, WITHHOLDS the transaction unless the policy says otherwise — and the response says which lane could not be read. \"We did not check\" and \"we checked and it is fine\" never look alike. A refusal is an ANSWER: it is not an error, and retrying it unchanged will refuse again.\n\nA COUNTERPARTY WITH NO PASSPORT IS `no_record`: the ordinary case, not a finding against the address. wallet_verified proves control of a key, never anything about the product behind it. There is no list of trusted counterparties here.\n\nTHE FEE: disclosed verbatim in `disclosure`, per venue, before anything is signed. A trade that is never signed pays nothing. `sato_fee_side` (\"in\" or \"out\") and `sato_fee_token` say which leg the fee is taken on and in what token: on KyberSwap, Jupiter and 0x, when exactly one side is a stablecoin or the chain's native asset (in Sato Hub's tables) the fee is taken on THAT side; otherwise on the leg `disclosure` names. They are part of the signed answer. `price_impact` is the venue's own reading (`reported_bps`, or `usd_value_gap_bps` from its USD valuations, which include fees); null is unknown.\n\nPINNING A VENUE: pass `venue` to quote one venue only; if it cannot answer, the reply names it and says why, and no other venue is tried.\n\nCROSS-CHAIN: `recipient` is the destination address (deBridge builds for it; Solana needs it); `recipient_owner: \"self\"` declares it yours (RCPT5). Native coin = 0x000…0.\n\nRECEIPT: a `build-tx` response is recorded and `receipt_url` points at the public record of what was checked, under which policy, at what instant. A receipt is not a claim the trade filled.\n\nRETURNS (json): { mode, lane, route_id, pinned_venue (if pinned), venue, chain, chain_out, recipient, bridge ({ protocol, order_id, fix_fee_wei, take_amount, allowed_taker_dst }; null off a cross-chain deBridge order), token_in, token_out, amount_in, amount_out, sato_fee_bps, sato_fee_recipient, sato_fee_side, sato_fee_token, sato_fee_tier, referral, price_impact, disclosure, chosen_by, alternatives, unavailable_venues, preflight, gate: { verdict, refusals, policy_id, policy_version }, gate_result: { allowed, verdicts, verdicts_digest, counterparty, policy }, simulation, tx | null, withheld: { reason, rule } | null, client_readiness (build-tx), receipt_url, non_custodial, checked_at, caveat, meta: { signature } }. When no adapter answered: { unavailable, tried, checked_at, caveat, code? } (code \"fee_side_unavailable\" when neither side is a stablecoin or the native coin: swap through USDC or the chain's own native coin).\n\nExample: { chain_in: \"Base\", token_in: \"USDC\", token_out: \"WETH\", amount_in: \"1000000\", mode: \"recommend\" }",
-    "previous_check_at": "2026-12-22T04:01:07.178Z",
     "security_relevant": false,
     "security_reasons": []
    }

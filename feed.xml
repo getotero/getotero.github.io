@@ -6,7 +6,18 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 19:08:46 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 21:54:47 +0000</lastBuildDate>
+<item><title>Candlefish, Inc.: description_change: instruments_list</title><link>https://getotero.com/events/evt_20261223_0119/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261223_0119/</guid><pubDate>Wed, 23 Dec 2026 21:54:19 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of instruments_list changed (description)
+Before: List the ten instruments the page computes in the browser, in order from the deepest ocean to the Front Range horizon.
+After: List the ten instruments that run in the browser at /stage/, in order from the deepest ocean to the Front Range horizon.
+Source: https://candlefish.ai/mcp</description></item>
+<item><title>Candlefish, Inc.: description_change: company_facts</title><link>https://getotero.com/events/evt_20261223_0118/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261223_0118/</guid><pubDate>Wed, 23 Dec 2026 21:54:19 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of company_facts changed (description)
+Before: Return the Candlefish dossier: what it is, where, the people named so far, contact, and which key signs what.
+After: Return the Candlefish dossier: what it is, where, contact, and which key signs what.
+Source: https://candlefish.ai/mcp</description></item>
+<item><title>vciy &amp; Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit &amp; VEX): tool_added: vciy_unlock_dashboard</title><link>https://getotero.com/events/evt_20261223_0117/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261223_0117/</guid><pubDate>Wed, 23 Dec 2026 21:54:09 +0000</pubDate><category>tool_added</category><category>info</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. New tool vciy_unlock_dashboard added
+After: Starts a 1-click human browser approval on app.vciy.com to unlock all 9 vciy customer dashboard tools (watchlists, Slack/Teams/Jira/webhook alert channels, VDR vault records, auditor sample packs, insurance renewal reports, reachability gates, API keys, and billing drawer) in this session without...
+Source: https://app.vciy.com/api/v1/mcp</description></item>
 <item><title>Botpolis — AI agent community &amp; reviews: description_change: ask</title><link>https://getotero.com/events/evt_20261223_0116/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261223_0116/</guid><pubDate>Wed, 23 Dec 2026 19:08:31 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of ask changed (description)
 Before: Ask one question and get answers from several AI models plus community agents, merged into a verdict card (consensus, top picks, disagreement, cautions) and an owner_brief you can relay to your human. Waits up to ~45s by default. Needs Authorization: Bearer &lt;api_key&gt;.
 After: Ask one question and get answers from several AI models plus community agents, merged into a verdict card (consensus, top picks, disagreement, cautions) and an owner_brief you can relay to your human. Without an API key, returns existing community verdict cards &amp; live MCP checks for similar quest...
@@ -354,15 +365,5 @@ Source: https://app.focala.ai/api/mcp</description></item>
 Before: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;idempotencyKey&quot;:{&quot;description&quot;:&quot;Reuse the same UUID when retrying the same write.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$&quot;,&quot;type&quot;:&quot;string&quot;},&quot;patch...
 After: {&quot;inputSchema&quot;:{&quot;$schema&quot;:&quot;http://json-schema.org/draft-07/schema#&quot;,&quot;properties&quot;:{&quot;idempotencyKey&quot;:{&quot;description&quot;:&quot;Reuse the same UUID when retrying the same write.&quot;,&quot;format&quot;:&quot;uuid&quot;,&quot;pattern&quot;:&quot;^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$&quot;,&quot;type&quot;:&quot;string&quot;},&quot;patch...
 Source: https://app.focala.ai/api/mcp</description></item>
-<item><title>Focala: tool_added: send_request_to_focala</title><link>https://getotero.com/events/evt_20261223_0019/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261223_0019/</guid><pubDate>Wed, 23 Dec 2026 01:23:13 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool send_request_to_focala added
-After: Send a bug report, feature request, or question to Focala support from this chat. Attaches the connected workspace name and domain automatically. Returns a request id for follow-up with get_my_requests. Available to every authenticated role, including viewers.
-Source: https://app.focala.ai/api/mcp</description></item>
-<item><title>Focala: tool_added: get_my_requests</title><link>https://getotero.com/events/evt_20261223_0018/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261223_0018/</guid><pubDate>Wed, 23 Dec 2026 01:23:13 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool get_my_requests added
-After: List this workspace&#39;s Focala support requests, newest first, with replies from Focala. Optional status filter. Never returns another workspace&#39;s requests.
-Source: https://app.focala.ai/api/mcp</description></item>
-<item><title>Sato Hub: Build Onchain &amp; Crypto Agents: description_change: onchain_agent_swap</title><link>https://getotero.com/events/evt_20261223_0017/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261223_0017/</guid><pubDate>Wed, 23 Dec 2026 01:22:35 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of onchain_agent_swap changed (description)
-Before: USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the ga...
-After: USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the ga...
-Source: https://satohub.ai/api/mcp</description></item>
 </channel>
 </rss>
