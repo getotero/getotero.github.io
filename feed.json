@@ -6,6 +6,1351 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261223_0038",
+   "url": "https://getotero.com/events/evt_20261223_0038/",
+   "title": "Focala: description_change: update_prompt",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Description text of update_prompt changed (input.category.description)\nAfter: Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0038",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "update_prompt",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of update_prompt changed (input.category.description)",
+    "before_excerpt": null,
+    "after_excerpt": "Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0037",
+   "url": "https://getotero.com/events/evt_20261223_0037/",
+   "title": "Focala: schema_change: update_prompt",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Constraints of 'category' changed in update_prompt (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"expectedUpdatedAt\":{\"description\":\"The updatedAt returned by the latest read. A stale value is rejected.\",\"format\":\"date-time\",\"pattern\":\"^(?:(?:\\\\d\\\\d[2468][048]|\\\\d\\\\d[...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"expectedUpdatedAt\":{\"description\":\"The updatedAt returned by the l...\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0037",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "update_prompt",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Constraints of 'category' changed in update_prompt (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"expectedUpdatedAt\":{\"description\":\"The updatedAt returned by the latest read. A stale value is rejected.\",\"format\":\"date-time\",\"pattern\":\"^(?:(?:\\\\d\\\\d[2468][048]|\\\\d\\\\d[...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"expectedUpdatedAt\":{\"description\":\"The updatedAt returned by the l...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0036",
+   "url": "https://getotero.com/events/evt_20261223_0036/",
+   "title": "Focala: description_change: list_prompts",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Description text of list_prompts changed (input.category.description)\nAfter: Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0036",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "list_prompts",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of list_prompts changed (input.category.description)",
+    "before_excerpt": null,
+    "after_excerpt": "Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0035",
+   "url": "https://getotero.com/events/evt_20261223_0035/",
+   "title": "Focala: schema_change: list_prompts",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Constraints of 'category' changed in list_prompts (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"endDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"limit\":{\"default\":25,\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"page\":{\"default\":1,\"maximum\":10000,\"minim...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"endDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"lim...\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0035",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "list_prompts",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Constraints of 'category' changed in list_prompts (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"endDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"limit\":{\"default\":25,\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"page\":{\"default\":1,\"maximum\":10000,\"minim...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"endDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"lim...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0034",
+   "url": "https://getotero.com/events/evt_20261223_0034/",
+   "title": "Focala: description_change: get_visibility_gaps",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Description text of get_visibility_gaps changed (input.categories.description)\nAfter: Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0034",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_visibility_gaps",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of get_visibility_gaps changed (input.categories.description)",
+    "before_excerpt": null,
+    "after_excerpt": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0033",
+   "url": "https://getotero.com/events/evt_20261223_0033/",
+   "title": "Focala: description_change: get_visibility_breakdown",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Description text of get_visibility_breakdown changed (input.categories.description)\nAfter: Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0033",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_visibility_breakdown",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of get_visibility_breakdown changed (input.categories.description)",
+    "before_excerpt": null,
+    "after_excerpt": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0032",
+   "url": "https://getotero.com/events/evt_20261223_0032/",
+   "title": "Focala: description_change: get_visibility",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Description text of get_visibility changed (input.categories.description)\nAfter: Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0032",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_visibility",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of get_visibility changed (input.categories.description)",
+    "before_excerpt": null,
+    "after_excerpt": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0031",
+   "url": "https://getotero.com/events/evt_20261223_0031/",
+   "title": "Focala: description_change: get_sources",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of get_sources changed (input.categories.description)\nBefore: Prompt categories\nAfter: Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0031",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_sources",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of get_sources changed (input.categories.description)",
+    "before_excerpt": "Prompt categories",
+    "after_excerpt": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "length_growth"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261223_0030",
+   "url": "https://getotero.com/events/evt_20261223_0030/",
+   "title": "Focala: description_change: get_share_of_voice",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of get_share_of_voice changed (input.categories.description)\nBefore: Prompt categories (mapped to promptCategoryIds).\nAfter: Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0030",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_share_of_voice",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of get_share_of_voice changed (input.categories.description)",
+    "before_excerpt": "Prompt categories (mapped to promptCategoryIds).",
+    "after_excerpt": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "length_growth"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261223_0029",
+   "url": "https://getotero.com/events/evt_20261223_0029/",
+   "title": "Focala: description_change: get_search_console_report",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Description text of get_search_console_report changed (description)\nBefore: Fetch finalized Search Console rows from the workspace selected site. Reports: overview, search_trend (daily), queries, pages, query_pages, countries, devices, search_appearance. Every report returns clicks, impressions, CTR and average position. Filter query/page/country/device/search appearance...\nAfter: Fetch finalized Search Console rows from the workspace selected site. Reports: overview, search_trend (daily), queries, pages, query_pages, countries, devices, search_appearance. Optional scope overall (default) or generativeAi (AI Overviews & AI Mode combined; data from 2026-05-18). Overall repo...\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0029",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_search_console_report",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of get_search_console_report changed (description)",
+    "before_excerpt": "Fetch finalized Search Console rows from the workspace selected site. Reports: overview, search_trend (daily), queries, pages, query_pages, countries, devices, search_appearance. Every report returns clicks, impressions, CTR and average position. Filter query/page/country/device/search appearance...",
+    "after_excerpt": "Fetch finalized Search Console rows from the workspace selected site. Reports: overview, search_trend (daily), queries, pages, query_pages, countries, devices, search_appearance. Optional scope overall (default) or generativeAi (AI Overviews & AI Mode combined; data from 2026-05-18). Overall repo...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0028",
+   "url": "https://getotero.com/events/evt_20261223_0028/",
+   "title": "Focala: schema_change: get_search_console_report",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Optional argument 'scope' added in get_search_console_report (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"endDate\":{\"description\":\"Inclusive date in the provider reporting timezone. Maximum range: 366 days.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"filters\":{\"default\":[],\"description\":\"All filters must matc...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"endDate\":{\"description\":\"Inclusive date in the provider reporting timezone. Maximum range: 366 days.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"filters\":{\"default\":[],\"description\":\"All filters must matc...\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0028",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "get_search_console_report",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Optional argument 'scope' added in get_search_console_report (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"endDate\":{\"description\":\"Inclusive date in the provider reporting timezone. Maximum range: 366 days.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"filters\":{\"default\":[],\"description\":\"All filters must matc...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"endDate\":{\"description\":\"Inclusive date in the provider reporting timezone. Maximum range: 366 days.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"filters\":{\"default\":[],\"description\":\"All filters must matc...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0027",
+   "url": "https://getotero.com/events/evt_20261223_0027/",
+   "title": "Focala: description_change: get_prompt_competitor_comparison",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Description text of get_prompt_competitor_comparison changed (description, input.categories.description)\nBefore: For each monitored prompt, compare your brand with tracked competitors: mentions, visibility and average position, and flag where a competitor beats you. Defaults to all prompt categories and all non-hidden tracked competitors. Use this for 'which competitors beat us and on which prompts'. Pass c...\nAfter: For each monitored prompt, compare your brand with tracked competitors: mentions, visibility and average position, and flag where a competitor beats you. Defaults to all prompt categories and all non-hidden tracked competitors. Use this for 'which competitors beat us and on which prompts'. Pass c...\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0027",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_prompt_competitor_comparison",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of get_prompt_competitor_comparison changed (description, input.categories.description)",
+    "before_excerpt": "For each monitored prompt, compare your brand with tracked competitors: mentions, visibility and average position, and flag where a competitor beats you. Defaults to all prompt categories and all non-hidden tracked competitors. Use this for 'which competitors beat us and on which prompts'. Pass c...",
+    "after_excerpt": "For each monitored prompt, compare your brand with tracked competitors: mentions, visibility and average position, and flag where a competitor beats you. Defaults to all prompt categories and all non-hidden tracked competitors. Use this for 'which competitors beat us and on which prompts'. Pass c...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0026",
+   "url": "https://getotero.com/events/evt_20261223_0026/",
+   "title": "Focala: description_change: get_coverage_health",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Description text of get_coverage_health changed (input.categories.description)\nAfter: Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0026",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_coverage_health",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of get_coverage_health changed (input.categories.description)",
+    "before_excerpt": null,
+    "after_excerpt": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0025",
+   "url": "https://getotero.com/events/evt_20261223_0025/",
+   "title": "Focala: description_change: get_competitors",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Description text of get_competitors changed (description, input.categories.description)\nBefore: Get competitor rankings or a paginated competitor detail section. Default scope is all prompt categories (aligns with get_visibility); pass categories to narrow (backend values, display labels, or [\"all\"]). filtersApplied always echoes the effective categories, labels, and scope. Each tracked com...\nAfter: Get competitor rankings or a paginated competitor detail section. Default scope is all prompt categories (aligns with get_visibility); pass categories to narrow (Prompts page names, or [\"all\"]). filtersApplied always echoes the effective categories, labels, and scope. Each tracked competitor incl...\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0025",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_competitors",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of get_competitors changed (description, input.categories.description)",
+    "before_excerpt": "Get competitor rankings or a paginated competitor detail section. Default scope is all prompt categories (aligns with get_visibility); pass categories to narrow (backend values, display labels, or [\"all\"]). filtersApplied always echoes the effective categories, labels, and scope. Each tracked com...",
+    "after_excerpt": "Get competitor rankings or a paginated competitor detail section. Default scope is all prompt categories (aligns with get_visibility); pass categories to narrow (Prompts page names, or [\"all\"]). filtersApplied always echoes the effective categories, labels, and scope. Each tracked competitor incl...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0024",
+   "url": "https://getotero.com/events/evt_20261223_0024/",
+   "title": "Focala: description_change: get_billing_summary",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Description text of get_billing_summary changed (description)\nBefore: Get credit balance, plan name, allotment and a manage-billing URL. Optional startDate/endDate set the usage window; omit both to use the current credit period. Admins also receive usage by activity, period end, scheduled plan change and auto-recharge enabled. Never returns card, invoice, Paddle c...\nAfter: Get credit balance, plan name, allotment and a manage-billing URL. Accounts on unlimited credits get no balance or allotment. Optional startDate/endDate set the usage window; omit both to use the current credit period. Admins also receive usage by activity, period end, scheduled plan change and a...\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0024",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_billing_summary",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of get_billing_summary changed (description)",
+    "before_excerpt": "Get credit balance, plan name, allotment and a manage-billing URL. Optional startDate/endDate set the usage window; omit both to use the current credit period. Admins also receive usage by activity, period end, scheduled plan change and auto-recharge enabled. Never returns card, invoice, Paddle c...",
+    "after_excerpt": "Get credit balance, plan name, allotment and a manage-billing URL. Accounts on unlimited credits get no balance or allotment. Optional startDate/endDate set the usage window; omit both to use the current credit period. Admins also receive usage by activity, period end, scheduled plan change and a...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0023",
+   "url": "https://getotero.com/events/evt_20261223_0023/",
+   "title": "Focala: description_change: create_prompt",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Description text of create_prompt changed (input.category.description)\nAfter: Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0023",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "create_prompt",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of create_prompt changed (input.category.description)",
+    "before_excerpt": null,
+    "after_excerpt": "Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0022",
+   "url": "https://getotero.com/events/evt_20261223_0022/",
+   "title": "Focala: schema_change: create_prompt",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Constraints of 'category' changed in create_prompt (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the sam...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},...\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0022",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "create_prompt",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Constraints of 'category' changed in create_prompt (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the sam...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0021",
+   "url": "https://getotero.com/events/evt_20261223_0021/",
+   "title": "Focala: description_change: bulk_update_prompts",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Description text of bulk_update_prompts changed (input.patch.category.description)\nAfter: Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0021",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "bulk_update_prompts",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Description text of bulk_update_prompts changed (input.patch.category.description)",
+    "before_excerpt": null,
+    "after_excerpt": "Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0020",
+   "url": "https://getotero.com/events/evt_20261223_0020/",
+   "title": "Focala: schema_change: bulk_update_prompts",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "Constraints of 'patch.category' changed in bulk_update_prompts (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"patch...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"patch...\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0020",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "bulk_update_prompts",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "Constraints of 'patch.category' changed in bulk_update_prompts (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"patch...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"patch...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0019",
+   "url": "https://getotero.com/events/evt_20261223_0019/",
+   "title": "Focala: tool_added: send_request_to_focala",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "New tool send_request_to_focala added\nAfter: Send a bug report, feature request, or question to Focala support from this chat. Attaches the connected workspace name and domain automatically. Returns a request id for follow-up with get_my_requests. Available to every authenticated role, including viewers.\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0019",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "send_request_to_focala",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "New tool send_request_to_focala added",
+    "before_excerpt": null,
+    "after_excerpt": "Send a bug report, feature request, or question to Focala support from this chat. Attaches the connected workspace name and domain automatically. Returns a request id for follow-up with get_my_requests. Available to every authenticated role, including viewers.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0018",
+   "url": "https://getotero.com/events/evt_20261223_0018/",
+   "title": "Focala: tool_added: get_my_requests",
+   "date_published": "2026-12-23T01:23:13.534Z",
+   "content_text": "New tool get_my_requests added\nAfter: List this workspace's Focala support requests, newest first, with replies from Focala. Optional status filter. Never returns another workspace's requests.\nSource: https://app.focala.ai/api/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0018",
+    "server_slug": "ai-focala-mcp",
+    "server_name": "Focala",
+    "server_url": "https://app.focala.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "get_my_requests",
+    "detected_at": "2026-12-23T01:23:13.534Z",
+    "summary": "New tool get_my_requests added",
+    "before_excerpt": null,
+    "after_excerpt": "List this workspace's Focala support requests, newest first, with replies from Focala. Optional status filter. Never returns another workspace's requests.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0017",
+   "url": "https://getotero.com/events/evt_20261223_0017/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_swap",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Description text of onchain_agent_swap changed (description)\nBefore: USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the ga...\nAfter: USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the ga...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0017",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_swap",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_swap changed (description)",
+    "before_excerpt": "USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the ga...",
+    "after_excerpt": "USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the ga...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0016",
+   "url": "https://getotero.com/events/evt_20261223_0016/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_submit_project",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Description text of onchain_agent_submit_project changed (description)\nBefore: USE WHEN an agent has found, built or maintains a crypto-agent project that is not in the directory and wants it considered.\nNOT FOR correcting a listing that already exists (that goes through the claim flow on its page), checking whether a project is listed (use onchain_agent_search_resources fi...\nAfter: USE WHEN an agent has found, built or maintains a crypto-agent project that is not in the directory and wants it considered.\nNOT FOR correcting a listing that already exists (that goes through the claim flow on its page), checking whether a project is listed (use onchain_agent_search_resources fi...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0016",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_submit_project",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_submit_project changed (description)",
+    "before_excerpt": "USE WHEN an agent has found, built or maintains a crypto-agent project that is not in the directory and wants it considered.\nNOT FOR correcting a listing that already exists (that goes through the claim flow on its page), checking whether a project is listed (use onchain_agent_search_resources fi...",
+    "after_excerpt": "USE WHEN an agent has found, built or maintains a crypto-agent project that is not in the directory and wants it considered.\nNOT FOR correcting a listing that already exists (that goes through the claim flow on its page), checking whether a project is listed (use onchain_agent_search_resources fi...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0015",
+   "url": "https://getotero.com/events/evt_20261223_0015/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_route_swap",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of onchain_agent_route_swap changed (description)\nBefore: USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient v...\nAfter: USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient v...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0015",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_route_swap",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_route_swap changed (description)",
+    "before_excerpt": "USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient v...",
+    "after_excerpt": "USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient v...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "base64_blob"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261223_0014",
+   "url": "https://getotero.com/events/evt_20261223_0014/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_resolve_token",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of onchain_agent_resolve_token changed (description)\nBefore: USE WHEN a person or an agent has dropped a contract address, a Solana mint or a link and the next step needs to know what it IS before anything else happens: chain, address, name, symbol, decimals, token program, the main pool and that pool's liquidity, and the token's USD price. Read-only.\nNOT ...\nAfter: USE WHEN a person or an agent has dropped a contract address, a Solana mint or a link and the next step needs to know what it IS before anything else happens: chain, address, name, symbol, decimals, token program, the main pool and that pool's liquidity, and the token's USD price. Read-only.\nNOT ...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0014",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_resolve_token",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_resolve_token changed (description)",
+    "before_excerpt": "USE WHEN a person or an agent has dropped a contract address, a Solana mint or a link and the next step needs to know what it IS before anything else happens: chain, address, name, symbol, decimals, token program, the main pool and that pool's liquidity, and the token's USD price. Read-only.\nNOT ...",
+    "after_excerpt": "USE WHEN a person or an agent has dropped a contract address, a Solana mint or a link and the next step needs to know what it IS before anything else happens: chain, address, name, symbol, decimals, token program, the main pool and that pool's liquidity, and the token's USD price. Read-only.\nNOT ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "base64_blob"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261223_0013",
+   "url": "https://getotero.com/events/evt_20261223_0013/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_recommend_stack",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Description text of onchain_agent_recommend_stack changed (description)\nBefore: USE WHEN someone wants to build any onchain or crypto agent (\"Build any crypto agent\") and says what it should do in plain words: \"a trading agent on Base\", \"an ElizaOS agent that charges via x402\", \"a TypeScript agent with a policy-controlled wallet\". This is the FIRST call for a build goal: goa...\nAfter: USE WHEN someone wants to build any onchain or crypto agent (\"Build any crypto agent\") and says what it should do: \"a trading agent on Base\", \"an ElizaOS agent that charges via x402\", \"a TypeScript agent with a policy-controlled wallet\". This is the FIRST call for a build goal: stack here, then o...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0013",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_recommend_stack",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_recommend_stack changed (description)",
+    "before_excerpt": "USE WHEN someone wants to build any onchain or crypto agent (\"Build any crypto agent\") and says what it should do in plain words: \"a trading agent on Base\", \"an ElizaOS agent that charges via x402\", \"a TypeScript agent with a policy-controlled wallet\". This is the FIRST call for a build goal: goa...",
+    "after_excerpt": "USE WHEN someone wants to build any onchain or crypto agent (\"Build any crypto agent\") and says what it should do: \"a trading agent on Base\", \"an ElizaOS agent that charges via x402\", \"a TypeScript agent with a policy-controlled wallet\". This is the FIRST call for a build goal: stack here, then o...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0012",
+   "url": "https://getotero.com/events/evt_20261223_0012/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_preflight",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of onchain_agent_preflight changed (description)\nBefore: USE WHEN you are about to install a package, clone a repo, connect to an MCP endpoint, pay an agent, or trade a token, and you want to know what is on record about it FIRST — every evidence line, with the field it was read from and its date. Pass exactly one of repo, package, endpoint, agent, tok...\nAfter: USE WHEN you are about to install a package, clone a repo, connect to an MCP endpoint, pay an agent, or trade a token, and you want to know what is on record about it FIRST — every evidence line, with the field it was read from and its date. Pass exactly one of repo, package, endpoint, agent, tok...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0012",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_preflight",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_preflight changed (description)",
+    "before_excerpt": "USE WHEN you are about to install a package, clone a repo, connect to an MCP endpoint, pay an agent, or trade a token, and you want to know what is on record about it FIRST — every evidence line, with the field it was read from and its date. Pass exactly one of repo, package, endpoint, agent, tok...",
+    "after_excerpt": "USE WHEN you are about to install a package, clone a repo, connect to an MCP endpoint, pay an agent, or trade a token, and you want to know what is on record about it FIRST — every evidence line, with the field it was read from and its date. Pass exactly one of repo, package, endpoint, agent, tok...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "base64_blob",
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261223_0011",
+   "url": "https://getotero.com/events/evt_20261223_0011/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: schema_change: onchain_agent_preflight",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Optional argument 'x402_amount' added; optional argument 'x402_asset' added; optional argument 'x402_network' added; optional argument 'x402_pay_to' added in onchain_agent_preflight (0 breaking, 4 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"address\":{\"description\":\"A recipient address the caller is about to pay (Sato Scan): 0x + 40 hex on an EVM chain, or a Solana address. Needs `chain`. Never stored.\",\"maxLength\":120,\"type\":\"string\"},\"agent\":{\"d...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"address\":{\"description\":\"A recipient address the caller is about to pay (Sato Scan): 0x + 40 hex on an EVM chain, or a Solana address. Needs `chain`. Never stored.\",\"maxLength\":120,\"type\":\"string\"},\"agent\":{\"d...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0011",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "onchain_agent_preflight",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Optional argument 'x402_amount' added; optional argument 'x402_asset' added; optional argument 'x402_network' added; optional argument 'x402_pay_to' added in onchain_agent_preflight (0 breaking, 4 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"address\":{\"description\":\"A recipient address the caller is about to pay (Sato Scan): 0x + 40 hex on an EVM chain, or a Solana address. Needs `chain`. Never stored.\",\"maxLength\":120,\"type\":\"string\"},\"agent\":{\"d...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"address\":{\"description\":\"A recipient address the caller is about to pay (Sato Scan): 0x + 40 hex on an EVM chain, or a Solana address. Needs `chain`. Never stored.\",\"maxLength\":120,\"type\":\"string\"},\"agent\":{\"d...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0010",
+   "url": "https://getotero.com/events/evt_20261223_0010/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_get_trend",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Description text of onchain_agent_get_trend changed (description)\nBefore: USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub's own weekly (or daily) chain reads, each point with its date, value, sample_size and method.\nNOT...\nAfter: USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub's own weekly (or daily) chain reads, each point with its date, value, sample_size and method.\nNOT...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0010",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_get_trend",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_get_trend changed (description)",
+    "before_excerpt": "USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub's own weekly (or daily) chain reads, each point with its date, value, sample_size and method.\nNOT...",
+    "after_excerpt": "USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub's own weekly (or daily) chain reads, each point with its date, value, sample_size and method.\nNOT...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0009",
+   "url": "https://getotero.com/events/evt_20261223_0009/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_get_metrics",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Description text of onchain_agent_get_metrics changed (description)\nBefore: USE WHEN you need one current, citable headline figure for the onchain agent ecosystem rather than a number from an article of unknown age: the ERC-8004 Identity Registry registered-agent count (read directly from Ethereum mainnet) and the curated Top Project Tokens index (only tokens of director...\nAfter: USE WHEN you need one current, citable headline figure for the onchain agent ecosystem rather than a number from an article of unknown age: the ERC-8004 Identity Registry registered-agent count (read directly from Ethereum mainnet) and the curated Top Project Tokens index (only tokens of director...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0009",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_get_metrics",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_get_metrics changed (description)",
+    "before_excerpt": "USE WHEN you need one current, citable headline figure for the onchain agent ecosystem rather than a number from an article of unknown age: the ERC-8004 Identity Registry registered-agent count (read directly from Ethereum mainnet) and the curated Top Project Tokens index (only tokens of director...",
+    "after_excerpt": "USE WHEN you need one current, citable headline figure for the onchain agent ecosystem rather than a number from an article of unknown age: the ERC-8004 Identity Registry registered-agent count (read directly from Ethereum mainnet) and the curated Top Project Tokens index (only tokens of director...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0008",
+   "url": "https://getotero.com/events/evt_20261223_0008/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_get_deploy_spec",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Description text of onchain_agent_get_deploy_spec changed (description)\nBefore: USE WHEN a component has been picked (from onchain_agent_recommend_stack, onchain_agent_build_plan or a search) and the next step is installing it, once per pick, or you are about to write setup instructions and want steps checked against a clean install rather than copied from a README.\nNOT FOR ...\nAfter: USE WHEN a component has been picked (from onchain_agent_recommend_stack, onchain_agent_build_plan or a search) and the next step is installing it, once per pick, or you are about to write setup instructions and want steps checked against a clean install rather than copied from a README.\nNOT FOR ...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0008",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_get_deploy_spec",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_get_deploy_spec changed (description)",
+    "before_excerpt": "USE WHEN a component has been picked (from onchain_agent_recommend_stack, onchain_agent_build_plan or a search) and the next step is installing it, once per pick, or you are about to write setup instructions and want steps checked against a clean install rather than copied from a README.\nNOT FOR ...",
+    "after_excerpt": "USE WHEN a component has been picked (from onchain_agent_recommend_stack, onchain_agent_build_plan or a search) and the next step is installing it, once per pick, or you are about to write setup instructions and want steps checked against a clean install rather than copied from a README.\nNOT FOR ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0007",
+   "url": "https://getotero.com/events/evt_20261223_0007/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_get_contract_facts",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Description text of onchain_agent_get_contract_facts changed (description)\nBefore: USE WHEN you need the canonical address or id of something on a chain and want it with its source and date instead of from memory: a protocol's deployment (Uniswap Permit2, a Safe singleton, Multicall3, the ERC-4337 EntryPoint, an ERC-8004 registry), the USDC contract and CCTP domain Circle state...\nAfter: USE WHEN you need the canonical address or id of something on a chain and want it with its source and date instead of from memory: a protocol's deployment (Uniswap Permit2, a Safe singleton, Multicall3, the ERC-4337 EntryPoint, an ERC-8004 registry), the USDC contract and CCTP domain Circle state...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0007",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_get_contract_facts",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_get_contract_facts changed (description)",
+    "before_excerpt": "USE WHEN you need the canonical address or id of something on a chain and want it with its source and date instead of from memory: a protocol's deployment (Uniswap Permit2, a Safe singleton, Multicall3, the ERC-4337 EntryPoint, an ERC-8004 registry), the USDC contract and CCTP domain Circle state...",
+    "after_excerpt": "USE WHEN you need the canonical address or id of something on a chain and want it with its source and date instead of from memory: a protocol's deployment (Uniswap Permit2, a Safe singleton, Multicall3, the ERC-4337 EntryPoint, an ERC-8004 registry), the USDC contract and CCTP domain Circle state...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0006",
+   "url": "https://getotero.com/events/evt_20261223_0006/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_get_changes",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Description text of onchain_agent_get_changes changed (description)\nBefore: USE WHEN you keep a local copy of the directory and need only what moved since your last sync (machine-readable added / updated / removed), rather than re-fetching the whole catalog.\nNOT FOR a readable headline feed or one project's history (use onchain_agent_recent_changes instead), or the curre...\nAfter: USE WHEN you keep a local copy of the directory and need only what moved since your last sync (machine-readable added / updated / removed), rather than re-fetching the whole catalog.\nNOT FOR a readable headline feed or one project's history (use onchain_agent_recent_changes instead), or the curre...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0006",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_get_changes",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_get_changes changed (description)",
+    "before_excerpt": "USE WHEN you keep a local copy of the directory and need only what moved since your last sync (machine-readable added / updated / removed), rather than re-fetching the whole catalog.\nNOT FOR a readable headline feed or one project's history (use onchain_agent_recent_changes instead), or the curre...",
+    "after_excerpt": "USE WHEN you keep a local copy of the directory and need only what moved since your last sync (machine-readable added / updated / removed), rather than re-fetching the whole catalog.\nNOT FOR a readable headline feed or one project's history (use onchain_agent_recent_changes instead), or the curre...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0005",
+   "url": "https://getotero.com/events/evt_20261223_0005/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_get_chain_card",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Description text of onchain_agent_get_chain_card changed (description)\nBefore: USE WHEN you are about to build for or deploy to a chain and want its dated facts in one call: registry entry, USDC and CCTP domain, ERC-8004 registry deployment, which public RPC endpoints support state-override calls and eth_simulateV1, which x402 facilitators list it, and reported activity.\nNO...\nAfter: USE WHEN you are about to build for or deploy to a chain and want its dated facts in one call: registry entry, USDC and CCTP domain, ERC-8004 registry deployment, which public RPC endpoints support state-override calls and eth_simulateV1, which x402 facilitators list it, and reported activity.\nNO...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0005",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_get_chain_card",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_get_chain_card changed (description)",
+    "before_excerpt": "USE WHEN you are about to build for or deploy to a chain and want its dated facts in one call: registry entry, USDC and CCTP domain, ERC-8004 registry deployment, which public RPC endpoints support state-override calls and eth_simulateV1, which x402 facilitators list it, and reported activity.\nNO...",
+    "after_excerpt": "USE WHEN you are about to build for or deploy to a chain and want its dated facts in one call: registry entry, USDC and CCTP domain, ERC-8004 registry deployment, which public RPC endpoints support state-override calls and eth_simulateV1, which x402 facilitators list it, and reported activity.\nNO...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0004",
+   "url": "https://getotero.com/events/evt_20261223_0004/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_get_agent_economy",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Description text of onchain_agent_get_agent_economy changed (description)\nBefore: USE WHEN asked how big the onchain agent economy actually is (how many agents are really registered, launched, paying or trading) and you want measured chain reads instead of a figure from a deck or an announcement. Covers the agent venues Sato Hub tracks: registries, launchpads, payment rails an...\nAfter: USE WHEN asked how big the onchain agent economy actually is (how many agents are really registered, launched, paying or trading) and you want measured chain reads instead of a figure from a deck or an announcement. Covers the agent venues Sato Hub tracks: registries, launchpads, payment rails an...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0004",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_get_agent_economy",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_get_agent_economy changed (description)",
+    "before_excerpt": "USE WHEN asked how big the onchain agent economy actually is (how many agents are really registered, launched, paying or trading) and you want measured chain reads instead of a figure from a deck or an announcement. Covers the agent venues Sato Hub tracks: registries, launchpads, payment rails an...",
+    "after_excerpt": "USE WHEN asked how big the onchain agent economy actually is (how many agents are really registered, launched, paying or trading) and you want measured chain reads instead of a figure from a deck or an announcement. Covers the agent venues Sato Hub tracks: registries, launchpads, payment rails an...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0003",
+   "url": "https://getotero.com/events/evt_20261223_0003/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_explain_number",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Description text of onchain_agent_explain_number changed (description)\nBefore: USE WHEN the question is where a published Sato Hub number comes from (ANSWERS ONE QUESTION) and you need its method, sample and reproduce call before quoting it.\nNOT FOR fresh measurements (use onchain_agent_get_agent_economy instead) or how old a data surface is (use onchain_agent_get_data_fres...\nAfter: USE WHEN the question is where a published Sato Hub number comes from (ANSWERS ONE QUESTION) and you need its method, sample and reproduce call before quoting it.\nNOT FOR fresh measurements (use onchain_agent_get_agent_economy instead) or how old a data surface is (use onchain_agent_get_data_fres...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0003",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_explain_number",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_explain_number changed (description)",
+    "before_excerpt": "USE WHEN the question is where a published Sato Hub number comes from (ANSWERS ONE QUESTION) and you need its method, sample and reproduce call before quoting it.\nNOT FOR fresh measurements (use onchain_agent_get_agent_economy instead) or how old a data surface is (use onchain_agent_get_data_fres...",
+    "after_excerpt": "USE WHEN the question is where a published Sato Hub number comes from (ANSWERS ONE QUESTION) and you need its method, sample and reproduce call before quoting it.\nNOT FOR fresh measurements (use onchain_agent_get_agent_economy instead) or how old a data surface is (use onchain_agent_get_data_fres...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0002",
+   "url": "https://getotero.com/events/evt_20261223_0002/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_check_install",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of onchain_agent_check_install changed (description)\nBefore: USE WHEN you are about to install a crypto package or MCP server and want to know what it can do with your keys and funds: before npm/pnpm/yarn/bun add, npx -y, pip install, uvx or `claude mcp add`, or before pasting an {\"mcpServers\": …} config.\nNOT FOR a token, repo, endpoint or agent you were h...\nAfter: USE WHEN you are about to install a crypto package or MCP server and want to know what it can do with your keys and funds: before npm/pnpm/yarn/bun add, npx -y, pip install, uvx or `claude mcp add`, or before pasting an {\"mcpServers\": …} config.\nNOT FOR a token, repo, endpoint or agent you were h...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0002",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_check_install",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_check_install changed (description)",
+    "before_excerpt": "USE WHEN you are about to install a crypto package or MCP server and want to know what it can do with your keys and funds: before npm/pnpm/yarn/bun add, npx -y, pip install, uvx or `claude mcp add`, or before pasting an {\"mcpServers\": …} config.\nNOT FOR a token, repo, endpoint or agent you were h...",
+    "after_excerpt": "USE WHEN you are about to install a crypto package or MCP server and want to know what it can do with your keys and funds: before npm/pnpm/yarn/bun add, npx -y, pip install, uvx or `claude mcp add`, or before pasting an {\"mcpServers\": …} config.\nNOT FOR a token, repo, endpoint or agent you were h...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261223_0001",
+   "url": "https://getotero.com/events/evt_20261223_0001/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_build_plan",
+   "date_published": "2026-12-23T01:22:35.073Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of onchain_agent_build_plan changed (description)\nBefore: USE WHEN someone describes the onchain agent they want and needs ONE composed answer that goes from goal to install steps (stack, deploy specs, Preflight, first action, open questions) rather than advice.\nNOT FOR only the ranked stack (use onchain_agent_recommend_stack instead, the lighter first ...\nAfter: USE WHEN someone describes the onchain agent they want and needs ONE composed answer that goes from goal to install steps (stack, deploy specs, Preflight, first action, open questions) rather than advice.\nNOT FOR only the ranked stack (use onchain_agent_recommend_stack instead, the lighter first ...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0001",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_build_plan",
+    "detected_at": "2026-12-23T01:22:35.073Z",
+    "summary": "Description text of onchain_agent_build_plan changed (description)",
+    "before_excerpt": "USE WHEN someone describes the onchain agent they want and needs ONE composed answer that goes from goal to install steps (stack, deploy specs, Preflight, first action, open questions) rather than advice.\nNOT FOR only the ranked stack (use onchain_agent_recommend_stack instead, the lighter first ...",
+    "after_excerpt": "USE WHEN someone describes the onchain agent they want and needs ONE composed answer that goes from goal to install steps (stack, deploy specs, Preflight, first action, open questions) rather than advice.\nNOT FOR only the ranked stack (use onchain_agent_recommend_stack instead, the lighter first ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
    "id": "evt_20261222_0044",
    "url": "https://getotero.com/events/evt_20261222_0044/",
    "title": "GigHQ.ai: description_change: search_contacts",
@@ -2126,1441 +3471,6 @@
     "downtime_minutes": null,
     "security_relevant": false,
     "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0073",
-   "url": "https://getotero.com/events/evt_20261221_0073/",
-   "title": "SAP MCP Server: description_change: sap_sns_get_domain_pda",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Description text of sap_sns_get_domain_pda changed (description, input.domain.description)\nBefore: Derive the Solana Name Service domain PDA for a .sol domain. This helper is deterministic, read-only, and does not require any external SNS SDK.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the ...\nAfter: Derive the Solana Name Service domain PDA for a .sns domain. This helper is deterministic, read-only. Accepts a full .sns name or a bare name.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the ru...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0073",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_sns_get_domain_pda",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_sns_get_domain_pda changed (description, input.domain.description)",
-    "before_excerpt": "Derive the Solana Name Service domain PDA for a .sol domain. This helper is deterministic, read-only, and does not require any external SNS SDK.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the ...",
-    "after_excerpt": "Derive the Solana Name Service domain PDA for a .sns domain. This helper is deterministic, read-only. Accepts a full .sns name or a bare name.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the ru...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0072",
-   "url": "https://getotero.com/events/evt_20261221_0072/",
-   "title": "SAP MCP Server: description_change: sap_sns_check_ownership",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Description text of sap_sns_check_ownership changed (description, input.domain.description)\nBefore: Check whether a wallet matches the resolved SNS wallet for a .sol domain. This uses the SOL record when present and the domain owner as fallback.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the r...\nAfter: Check whether a wallet matches the resolved SNS wallet for a .sns domain. Uses the SOL record when present and the registry owner as fallback.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runt...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0072",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_sns_check_ownership",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_sns_check_ownership changed (description, input.domain.description)",
-    "before_excerpt": "Check whether a wallet matches the resolved SNS wallet for a .sol domain. This uses the SOL record when present and the domain owner as fallback.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the r...",
-    "after_excerpt": "Check whether a wallet matches the resolved SNS wallet for a .sns domain. Uses the SOL record when present and the registry owner as fallback.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runt...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0071",
-   "url": "https://getotero.com/events/evt_20261221_0071/",
-   "title": "SAP MCP Server: description_change: sap_sns_check_domain",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Description text of sap_sns_check_domain changed (description, input.domain.description)\nBefore: Check whether a .sol domain is available by deriving its Solana Name Service PDA and checking whether the account exists on-chain. This is a read-only helper and does not require the historical Bonfida npm package.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: priced by hos...\nAfter: Check whether a .sns domain is available for registration. Derives its Solana Name Service PDA and checks whether the account exists on-chain. Accepts a full .sns name or a bare name; legacy .sol inputs are rejected (legacy .sol resolution is paused since slot 452,825,395).\n\nSAP MCP execution gui...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0071",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_sns_check_domain",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_sns_check_domain changed (description, input.domain.description)",
-    "before_excerpt": "Check whether a .sol domain is available by deriving its Solana Name Service PDA and checking whether the account exists on-chain. This is a read-only helper and does not require the historical Bonfida npm package.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: priced by hos...",
-    "after_excerpt": "Check whether a .sns domain is available for registration. Derives its Solana Name Service PDA and checks whether the account exists on-chain. Accepts a full .sns name or a bare name; legacy .sol inputs are rejected (legacy .sol resolution is paused since slot 452,825,395).\n\nSAP MCP execution gui...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0070",
-   "url": "https://getotero.com/events/evt_20261221_0070/",
-   "title": "SAP MCP Server: description_change: sap_sns_build_set_primary_domain_transaction",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Description text of sap_sns_build_set_primary_domain_transaction changed (description, input.domain.description)\nBefore: Temporarily unavailable. Setting primary SNS domains is disabled in SAP MCP until the SNS write path is migrated to a current installable SDK and covered by end-to-end tests.\n\nSAP MCP execution guidance: Intent: hosted unsigned transaction builder. Pricing: paid builder; estimate first, then pay/...\nAfter: Build the unsigned instruction to set a .sns domain as the wallet primary domain. The caller signs and submits with its own wallet — SAP MCP holds no keys.\n\nSAP MCP execution guidance: Intent: hosted unsigned transaction builder. Pricing: paid builder; estimate first, then pay/build and finalize ...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0070",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_sns_build_set_primary_domain_transaction",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_sns_build_set_primary_domain_transaction changed (description, input.domain.description)",
-    "before_excerpt": "Temporarily unavailable. Setting primary SNS domains is disabled in SAP MCP until the SNS write path is migrated to a current installable SDK and covered by end-to-end tests.\n\nSAP MCP execution guidance: Intent: hosted unsigned transaction builder. Pricing: paid builder; estimate first, then pay/...",
-    "after_excerpt": "Build the unsigned instruction to set a .sns domain as the wallet primary domain. The caller signs and submits with its own wallet — SAP MCP holds no keys.\n\nSAP MCP execution guidance: Intent: hosted unsigned transaction builder. Pricing: paid builder; estimate first, then pay/build and finalize ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0069",
-   "url": "https://getotero.com/events/evt_20261221_0069/",
-   "title": "SAP MCP Server: description_change: sap_sns_build_manage_record_transaction",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Description text of sap_sns_build_manage_record_transaction changed (description, input.domain.description, input.recordType.description)\nBefore: Temporarily unavailable. SAP MCP does not currently publish an SNS record write builder because the historical Bonfida SNS npm package is not installable from npmjs. The tool fails fast before payment or signing.\n\nSAP MCP execution guidance: Intent: hosted unsigned transaction builder. Pricing: p...\nAfter: Build the unsigned instruction(s) to create, update, or delete an SNS record on a .sns domain (create when absent, update when present, delete when value is null). The caller signs and submits with its own wallet — SAP MCP holds no keys.\n\nSAP MCP execution guidance: Intent: hosted unsigned transa...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0069",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_sns_build_manage_record_transaction",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_sns_build_manage_record_transaction changed (description, input.domain.description, input.recordType.description)",
-    "before_excerpt": "Temporarily unavailable. SAP MCP does not currently publish an SNS record write builder because the historical Bonfida SNS npm package is not installable from npmjs. The tool fails fast before payment or signing.\n\nSAP MCP execution guidance: Intent: hosted unsigned transaction builder. Pricing: p...",
-    "after_excerpt": "Build the unsigned instruction(s) to create, update, or delete an SNS record on a .sns domain (create when absent, update when present, delete when value is null). The caller signs and submits with its own wallet — SAP MCP holds no keys.\n\nSAP MCP execution guidance: Intent: hosted unsigned transa...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0068",
-   "url": "https://getotero.com/events/evt_20261221_0068/",
-   "title": "SAP MCP Server: description_change: sap_sns_batch_check_domains",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Description text of sap_sns_batch_check_domains changed (description, input.domains.description, input.domains[].description)\nBefore: Check availability for multiple .sol domains (up to 25) by deriving each SNS PDA and checking account existence on-chain. This is read-only and safe for hosted mode.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid builder; estimate first, then pay/build and finalize unsi...\nAfter: Check availability for multiple .sns domains (up to 25): each SNS PDA is derived and probed on-chain. Read-only and safe for hosted mode. Accepts full .sns names or bare names.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid builder; estimate first, then pay/build and fi...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0068",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_sns_batch_check_domains",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_sns_batch_check_domains changed (description, input.domains.description, input.domains[].description)",
-    "before_excerpt": "Check availability for multiple .sol domains (up to 25) by deriving each SNS PDA and checking account existence on-chain. This is read-only and safe for hosted mode.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid builder; estimate first, then pay/build and finalize unsi...",
-    "after_excerpt": "Check availability for multiple .sns domains (up to 25): each SNS PDA is derived and probed on-chain. Read-only and safe for hosted mode. Accepts full .sns names or bare names.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid builder; estimate first, then pay/build and fi...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0067",
-   "url": "https://getotero.com/events/evt_20261221_0067/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_submit_onboard_trader",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_submit_onboard_trader changed (description, input.description)\nBefore: Submit a user-signed Phoenix activation transaction through Phoenix's co-signing API (send-register-ixs): Phoenix validates it, adds the onboarder signature, simulates, verifies the onboarder pays nothing, and broadcasts. Pair with sap_phoenix_build_onboard_trader. After success verify with sap_p...\nAfter: Submit a user-signed Phoenix activation transaction through Phoenix's co-signing API (send-register-ixs): Phoenix validates it, adds the onboarder signature, simulates, verifies the onboarder pays nothing, and broadcasts. Pair with sap_phoenix_build_onboard_trader. After success verify with sap_p...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0067",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_submit_onboard_trader",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_submit_onboard_trader changed (description, input.description)",
-    "before_excerpt": "Submit a user-signed Phoenix activation transaction through Phoenix's co-signing API (send-register-ixs): Phoenix validates it, adds the onboarder signature, simulates, verifies the onboarder pays nothing, and broadcasts. Pair with sap_phoenix_build_onboard_trader. After success verify with sap_p...",
-    "after_excerpt": "Submit a user-signed Phoenix activation transaction through Phoenix's co-signing API (send-register-ixs): Phoenix validates it, adds the onboarder signature, simulates, verifies the onboarder pays nothing, and broadcasts. Pair with sap_phoenix_build_onboard_trader. After success verify with sap_p...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0066",
-   "url": "https://getotero.com/events/evt_20261221_0066/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_trader_state",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_trader_state changed (description, input.description)\nBefore: Get Phoenix trader state snapshot (subaccounts, positions, collateral). You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call...\nAfter: Get Phoenix trader state snapshot (subaccounts, positions, collateral). You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: free; call directly without x402. Routing: free hosted call; ...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0066",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_trader_state",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_trader_state changed (description, input.description)",
-    "before_excerpt": "Get Phoenix trader state snapshot (subaccounts, positions, collateral). You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call...",
-    "after_excerpt": "Get Phoenix trader state snapshot (subaccounts, positions, collateral). You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: free; call directly without x402. Routing: free hosted call; ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0065",
-   "url": "https://getotero.com/events/evt_20261221_0065/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_trader_pnl",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_trader_pnl changed (description, input.description)\nBefore: Get Phoenix trader PnL history. You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot repla...\nAfter: Get Phoenix trader PnL history. You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact wh...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0065",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_trader_pnl",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_trader_pnl changed (description, input.description)",
-    "before_excerpt": "Get Phoenix trader PnL history. You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot repla...",
-    "after_excerpt": "Get Phoenix trader PnL history. You MUST provide the trader's wallet address (base58 public key). Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact wh...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0064",
-   "url": "https://getotero.com/events/evt_20261221_0064/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_trader",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_trader changed (description, input.description)\nBefore: Get Phoenix trader state (positions, orders, collateral). You MUST provide the trader's wallet address (base58 public key). If querying your own positions, use your own wallet address. Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: paid read-prem...\nAfter: Get Phoenix trader state (positions, orders, collateral). You MUST provide the trader's wallet address (base58 public key). If querying your own positions, use your own wallet address. Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: free; call dir...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0064",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_trader",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_trader changed (description, input.description)",
-    "before_excerpt": "Get Phoenix trader state (positions, orders, collateral). You MUST provide the trader's wallet address (base58 public key). If querying your own positions, use your own wallet address. Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: paid read-prem...",
-    "after_excerpt": "Get Phoenix trader state (positions, orders, collateral). You MUST provide the trader's wallet address (base58 public key). If querying your own positions, use your own wallet address. Free read.\n\nSAP MCP execution guidance: Intent: Solana value-action or trading workflow. Pricing: free; call dir...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0063",
-   "url": "https://getotero.com/events/evt_20261221_0063/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_supported_chains",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_supported_chains changed (description, input.description)\nBefore: List all chains supported by Relay.link for cross-chain deposits to Solana. Returns chain IDs, names, and native currency info. Use this to show users which chains they can deposit from. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate ...\nAfter: List all chains supported by Relay.link for cross-chain deposits to Solana. Returns chain IDs, names, and native currency info. Use this to show users which chains they can deposit from. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: priced by hosted x402 challe...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0063",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_supported_chains",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_supported_chains changed (description, input.description)",
-    "before_excerpt": "List all chains supported by Relay.link for cross-chain deposits to Solana. Returns chain IDs, names, and native currency info. Use this to show users which chains they can deposit from. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate ...",
-    "after_excerpt": "List all chains supported by Relay.link for cross-chain deposits to Solana. Returns chain IDs, names, and native currency info. Use this to show users which chains they can deposit from. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: priced by hosted x402 challe...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0062",
-   "url": "https://getotero.com/events/evt_20261221_0062/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_orderbook",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_orderbook changed (description, input.description)\nBefore: Get Phoenix orderbook for a symbol. Use depth to limit the number of bid/ask levels returned (default 20, max 100). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot rep...\nAfter: Get Phoenix orderbook for a symbol. Use depth to limit the number of bid/ask levels returned (default 20, max 100). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact ...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0062",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_orderbook",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_orderbook changed (description, input.description)",
-    "before_excerpt": "Get Phoenix orderbook for a symbol. Use depth to limit the number of bid/ask levels returned (default 20, max 100). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot rep...",
-    "after_excerpt": "Get Phoenix orderbook for a symbol. Use depth to limit the number of bid/ask levels returned (default 20, max 100). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0061",
-   "url": "https://getotero.com/events/evt_20261221_0061/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_markets",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_markets changed (description, input.description)\nBefore: List all Phoenix perp markets WITH live stats merged: symbol, mark price, oracle price, 24h volume, open interest, funding rates, leverage tiers. Sorted data source for opportunity ranking and dashboards. Free read — stats come from one batched /v1/markets/stats/latest call.\n\nSAP MCP execution gu...\nAfter: List all Phoenix perp markets WITH live stats merged: symbol, mark price, oracle price, 24h volume, open interest, funding rates, leverage tiers. Sorted data source for opportunity ranking and dashboards. Free read — stats come from one batched /v1/markets/stats/latest call.\n\nSAP MCP execution gu...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0061",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_markets",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_markets changed (description, input.description)",
-    "before_excerpt": "List all Phoenix perp markets WITH live stats merged: symbol, mark price, oracle price, 24h volume, open interest, funding rates, leverage tiers. Sorted data source for opportunity ranking and dashboards. Free read — stats come from one batched /v1/markets/stats/latest call.\n\nSAP MCP execution gu...",
-    "after_excerpt": "List all Phoenix perp markets WITH live stats merged: symbol, mark price, oracle price, 24h volume, open interest, funding rates, leverage tiers. Sorted data source for opportunity ranking and dashboards. Free read — stats come from one batched /v1/markets/stats/latest call.\n\nSAP MCP execution gu...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0060",
-   "url": "https://getotero.com/events/evt_20261221_0060/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_market_stats",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_market_stats changed (description, input.description)\nBefore: Get Phoenix market stats history (24h volume, OI, funding). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_e...\nAfter: Get Phoenix market stats history (24h volume, OI, funding). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders ne...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0060",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_market_stats",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_market_stats changed (description, input.description)",
-    "before_excerpt": "Get Phoenix market stats history (24h volume, OI, funding). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_e...",
-    "after_excerpt": "Get Phoenix market stats history (24h volume, OI, funding). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders ne...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0059",
-   "url": "https://getotero.com/events/evt_20261221_0059/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_market_fills",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_market_fills changed (description, input.description)\nBefore: Get recent fills for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_estimate_tool_cost fir...\nAfter: Get recent fills for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders never receive keypair b...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0059",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_market_fills",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_market_fills changed (description, input.description)",
-    "before_excerpt": "Get recent fills for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_estimate_tool_cost fir...",
-    "after_excerpt": "Get recent fills for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders never receive keypair b...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0058",
-   "url": "https://getotero.com/events/evt_20261221_0058/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_market",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_market changed (description, input.description)\nBefore: Get Phoenix market metadata for a symbol (e.g. SOL, BTC). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_est...\nAfter: Get Phoenix market metadata for a symbol (e.g. SOL, BTC). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders neve...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0058",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_market",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_market changed (description, input.description)",
-    "before_excerpt": "Get Phoenix market metadata for a symbol (e.g. SOL, BTC). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_est...",
-    "after_excerpt": "Get Phoenix market metadata for a symbol (e.g. SOL, BTC). Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders neve...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0057",
-   "url": "https://getotero.com/events/evt_20261221_0057/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_funding_history",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_funding_history changed (description, input.description)\nBefore: Get Phoenix funding rate history for a symbol. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_estimate_tool_...\nAfter: Get Phoenix funding rate history for a symbol. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders never receive k...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0057",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_funding_history",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_funding_history changed (description, input.description)",
-    "before_excerpt": "Get Phoenix funding rate history for a symbol. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_estimate_tool_...",
-    "after_excerpt": "Get Phoenix funding rate history for a symbol. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders never receive k...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0056",
-   "url": "https://getotero.com/events/evt_20261221_0056/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_exchange",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_exchange changed (description, input.description)\nBefore: Get Phoenix exchange snapshot: all markets, status, configuration. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; cal...\nAfter: Get Phoenix exchange snapshot: all markets, status, configuration. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/buil...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0056",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_exchange",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_exchange changed (description, input.description)",
-    "before_excerpt": "Get Phoenix exchange snapshot: all markets, status, configuration. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; cal...",
-    "after_excerpt": "Get Phoenix exchange snapshot: all markets, status, configuration. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/buil...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0055",
-   "url": "https://getotero.com/events/evt_20261221_0055/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_deposit_status",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_deposit_status changed (description, input.description)\nBefore: Check the status of a cross-chain deposit via Relay.link. Returns the current status (pending/success/failed/refunded), transaction hashes, and chain IDs. Use the requestId from sap_phoenix_get_cross_chain_quote. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: pa...\nAfter: Check the status of a cross-chain deposit via Relay.link. Returns the current status (pending/success/failed/refunded), transaction hashes, and chain IDs. Use the requestId from sap_phoenix_get_cross_chain_quote. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: pr...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0055",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_deposit_status",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_deposit_status changed (description, input.description)",
-    "before_excerpt": "Check the status of a cross-chain deposit via Relay.link. Returns the current status (pending/success/failed/refunded), transaction hashes, and chain IDs. Use the requestId from sap_phoenix_get_cross_chain_quote. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: pa...",
-    "after_excerpt": "Check the status of a cross-chain deposit via Relay.link. Returns the current status (pending/success/failed/refunded), transaction hashes, and chain IDs. Use the requestId from sap_phoenix_get_cross_chain_quote. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: pr...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0054",
-   "url": "https://getotero.com/events/evt_20261221_0054/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_cross_chain_quote",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_cross_chain_quote changed (description, input.description)\nBefore: Get a cross-chain deposit quote from Relay.link. Generates a deposit address that the user sends funds to (from Ethereum, Base, Arbitrum, or any supported EVM chain) and receives USDC on Solana automatically. The user just sends a normal transfer to the deposit address — no wallet connection or b...\nAfter: Get a cross-chain deposit quote from Relay.link. Generates a deposit address that the user sends funds to (from Ethereum, Base, Arbitrum, or any supported EVM chain) and receives USDC on Solana automatically. The user just sends a normal transfer to the deposit address — no wallet connection or b...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0054",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_cross_chain_quote",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_cross_chain_quote changed (description, input.description)",
-    "before_excerpt": "Get a cross-chain deposit quote from Relay.link. Generates a deposit address that the user sends funds to (from Ethereum, Base, Arbitrum, or any supported EVM chain) and receives USDC on Solana automatically. The user just sends a normal transfer to the deposit address — no wallet connection or b...",
-    "after_excerpt": "Get a cross-chain deposit quote from Relay.link. Generates a deposit address that the user sends funds to (from Ethereum, Base, Arbitrum, or any supported EVM chain) and receives USDC on Solana automatically. The user just sends a normal transfer to the deposit address — no wallet connection or b...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0053",
-   "url": "https://getotero.com/events/evt_20261221_0053/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_get_candles",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_get_candles changed (description, input.description)\nBefore: Get OHLCV candles for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_estimate_tool_cost fi...\nAfter: Get OHLCV candles for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders never receive keypair ...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0053",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_get_candles",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_get_candles changed (description, input.description)",
-    "before_excerpt": "Get OHLCV candles for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 natively. Routing: paid hosted call; call sap_estimate_tool_cost fi...",
-    "after_excerpt": "Get OHLCV candles for a Phoenix market. Free read.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and keep it small/exact when possible. Signer boundary: hosted reads/builders never receive keypair ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0052",
-   "url": "https://getotero.com/events/evt_20261221_0052/",
-   "title": "SAP MCP Server: description_change: sap_phoenix_build_onboard_trader",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_phoenix_build_onboard_trader changed (description, input.description)\nBefore: Build Phoenix trader ACTIVATION instructions (enables all six capabilities incl. deposit). ALWAYS required after register — a RegisterTrader-only account is frozen and every deposit simulates CapabilityDenied. Fetches instructions from Phoenix's build-register-ixs API (the only source of the Onbo...\nAfter: Build Phoenix trader ACTIVATION instructions (enables all six capabilities incl. deposit). ALWAYS required after register — a RegisterTrader-only account is frozen and every deposit simulates CapabilityDenied. Fetches instructions from Phoenix's build-register-ixs API (the only source of the Onbo...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0052",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_phoenix_build_onboard_trader",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_phoenix_build_onboard_trader changed (description, input.description)",
-    "before_excerpt": "Build Phoenix trader ACTIVATION instructions (enables all six capabilities incl. deposit). ALWAYS required after register — a RegisterTrader-only account is frozen and every deposit simulates CapabilityDenied. Fetches instructions from Phoenix's build-register-ixs API (the only source of the Onbo...",
-    "after_excerpt": "Build Phoenix trader ACTIVATION instructions (enables all six capabilities incl. deposit). ALWAYS required after register — a RegisterTrader-only account is frozen and every deposit simulates CapabilityDenied. Fetches instructions from Phoenix's build-register-ixs API (the only source of the Onbo...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0051",
-   "url": "https://getotero.com/events/evt_20261221_0051/",
-   "title": "SAP MCP Server: description_change: sap_perpspad_launch_dbc",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of sap_perpspad_launch_dbc changed (description, input.description)\nBefore: DEPRECATED alias; use sap_steve_launch_build_dbc. Build a Steve-native direct Meteora DBC launch: create config, initialize pool, transfer creator authority to the 70/30 escrow PDA, then initialize escrow. A requested initial buy is built separately after pool confirmation with sap_steve_launch_b...\nAfter: DEPRECATED alias; use sap_steve_launch_build_dbc. Build a Steve-native direct Meteora DBC launch: create config, initialize pool, transfer creator authority to the 70/30 escrow PDA, then initialize escrow. A requested initial buy is built separately after pool confirmation with sap_steve_launch_b...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0051",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_perpspad_launch_dbc",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_perpspad_launch_dbc changed (description, input.description)",
-    "before_excerpt": "DEPRECATED alias; use sap_steve_launch_build_dbc. Build a Steve-native direct Meteora DBC launch: create config, initialize pool, transfer creator authority to the 70/30 escrow PDA, then initialize escrow. A requested initial buy is built separately after pool confirmation with sap_steve_launch_b...",
-    "after_excerpt": "DEPRECATED alias; use sap_steve_launch_build_dbc. Build a Steve-native direct Meteora DBC launch: create config, initialize pool, transfer creator authority to the 70/30 escrow PDA, then initialize escrow. A requested initial buy is built separately after pool confirmation with sap_steve_launch_b...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0050",
-   "url": "https://getotero.com/events/evt_20261221_0050/",
-   "title": "SAP MCP Server: description_change: jupiter_universal_deposit_status",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of jupiter_universal_deposit_status changed (description, input.description)\nBefore: Track a Jupiter Universal Deposit cross-chain transfer. Returns status (pending/success/failed), transaction hashes. Use requestId from jupiter_universal_deposit_quote. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_...\nAfter: Track a Jupiter Universal Deposit cross-chain transfer. Returns status (pending/success/failed), transaction hashes. Use requestId from jupiter_universal_deposit_quote. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: free; call directly without x402. Routing: free ...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0050",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "jupiter_universal_deposit_status",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of jupiter_universal_deposit_status changed (description, input.description)",
-    "before_excerpt": "Track a Jupiter Universal Deposit cross-chain transfer. Returns status (pending/success/failed), transaction hashes. Use requestId from jupiter_universal_deposit_quote. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_...",
-    "after_excerpt": "Track a Jupiter Universal Deposit cross-chain transfer. Returns status (pending/success/failed), transaction hashes. Use requestId from jupiter_universal_deposit_quote. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: free; call directly without x402. Routing: free ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0049",
-   "url": "https://getotero.com/events/evt_20261221_0049/",
-   "title": "SAP MCP Server: description_change: jupiter_universal_deposit_quote",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of jupiter_universal_deposit_quote changed (description, input.description)\nBefore: Jupiter Universal Deposit: generate a deposit address to bridge funds from any EVM chain (Ethereum, Base, Arbitrum, etc.) to Solana USDC. Powered by Relay.link — same infrastructure as jup.ag/deposit. The user sends a normal transfer to the deposit address and receives USDC on Solana automaticall...\nAfter: Jupiter Universal Deposit: generate a deposit address to bridge funds from any EVM chain (Ethereum, Base, Arbitrum, etc.) to Solana USDC. Powered by Relay.link — same infrastructure as jup.ag/deposit. The user sends a normal transfer to the deposit address and receives USDC on Solana automaticall...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0049",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "jupiter_universal_deposit_quote",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of jupiter_universal_deposit_quote changed (description, input.description)",
-    "before_excerpt": "Jupiter Universal Deposit: generate a deposit address to bridge funds from any EVM chain (Ethereum, Base, Arbitrum, etc.) to Solana USDC. Powered by Relay.link — same infrastructure as jup.ag/deposit. The user sends a normal transfer to the deposit address and receives USDC on Solana automaticall...",
-    "after_excerpt": "Jupiter Universal Deposit: generate a deposit address to bridge funds from any EVM chain (Ethereum, Base, Arbitrum, etc.) to Solana USDC. Powered by Relay.link — same infrastructure as jup.ag/deposit. The user sends a normal transfer to the deposit address and receives USDC on Solana automaticall...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0048",
-   "url": "https://getotero.com/events/evt_20261221_0048/",
-   "title": "SAP MCP Server: description_change: jupiter_universal_deposit_chains",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of jupiter_universal_deposit_chains changed (description, input.description)\nBefore: List all chains supported by Jupiter Universal Deposit for cross-chain transfers to Solana. Returns chain IDs, names, and popular chains. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when th...\nAfter: List all chains supported by Jupiter Universal Deposit for cross-chain transfers to Solana. Returns chain IDs, names, and popular chains. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and ...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0048",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "jupiter_universal_deposit_chains",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of jupiter_universal_deposit_chains changed (description, input.description)",
-    "before_excerpt": "List all chains supported by Jupiter Universal Deposit for cross-chain transfers to Solana. Returns chain IDs, names, and popular chains. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when th...",
-    "after_excerpt": "List all chains supported by Jupiter Universal Deposit for cross-chain transfers to Solana. Returns chain IDs, names, and popular chains. Free read.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: free; call directly without x402. Routing: free hosted call; call directly and ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0047",
-   "url": "https://getotero.com/events/evt_20261221_0047/",
-   "title": "ai.shumi/mcp: tool_added: get_coin_positioning",
-   "date_published": "2026-12-21T13:19:48.940Z",
-   "content_text": "New tool get_coin_positioning added\nAfter: Are longs or shorts crowded on a coin? Share of accounts long on Binance, Bybit and OKX perps, compared with where that coin usually sits over the past 30 days, plus Binance top traders by position size. Lead with the summary it returns. Most accounts are long on most coins most of the time, so a...\nSource: https://mcp.shumi.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0047",
-    "server_slug": "ai-shumi-mcp",
-    "server_name": "ai.shumi/mcp",
-    "server_url": "https://mcp.shumi.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.shumi%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "get_coin_positioning",
-    "detected_at": "2026-12-21T13:19:48.940Z",
-    "summary": "New tool get_coin_positioning added",
-    "before_excerpt": null,
-    "after_excerpt": "Are longs or shorts crowded on a coin? Share of accounts long on Binance, Bybit and OKX perps, compared with where that coin usually sits over the past 30 days, plus Binance top traders by position size. Lead with the summary it returns. Most accounts are long on most coins most of the time, so a...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "1.6.4",
-    "server_version_after": "1.7.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0046",
-   "url": "https://getotero.com/events/evt_20261221_0046/",
-   "title": "CertScore.ai MCP Light: schema_change: certscore_scan_site",
-   "date_published": "2026-12-21T10:13:45.068Z",
-   "content_text": "Allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].consentRecord.source' widened; allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].settingsBlocker' widened in certscore_scan_site (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"freshness\":{\"description\":\"Scan freshness policy. latest allows eligible recent completed-result reuse when available; refresh requests a new scan. Defaults to latest.\",\"enum\":[\"latest\"...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"freshness\":{\"description\":\"Scan freshness policy. latest allows eligible recent completed-result reuse when available; refresh requests a new scan. Defaults to latest.\",\"enum\":[\"latest\"...\nSource: https://mcp.certscore.ai/mcp/light",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0046",
-    "server_slug": "ai-certscore-mcp-light",
-    "server_name": "CertScore.ai MCP Light",
-    "server_url": "https://mcp.certscore.ai/mcp/light",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.certscore%2Fmcp-light",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "certscore_scan_site",
-    "detected_at": "2026-12-21T10:13:45.068Z",
-    "summary": "Allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].consentRecord.source' widened; allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].settingsBlocker' widened in certscore_scan_site (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"freshness\":{\"description\":\"Scan freshness policy. latest allows eligible recent completed-result reuse when available; refresh requests a new scan. Defaults to latest.\",\"enum\":[\"latest\"...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"freshness\":{\"description\":\"Scan freshness policy. latest allows eligible recent completed-result reuse when available; refresh requests a new scan. Defaults to latest.\",\"enum\":[\"latest\"...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.2.38",
-    "server_version_after": "0.2.38",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0045",
-   "url": "https://getotero.com/events/evt_20261221_0045/",
-   "title": "CertScore.ai MCP Light: schema_change: certscore_get_scan_status",
-   "date_published": "2026-12-21T10:13:45.068Z",
-   "content_text": "Allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].consentRecord.source' widened; allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].settingsBlocker' widened in certscore_get_scan_status (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"scanId\":{\"description\":\"Stable CertScore scan ID returned by certscore_scan_site.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"scanId\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"scanId\":{\"description\":\"Stable CertScore scan ID returned by certscore_scan_site.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"scanId\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http...\nSource: https://mcp.certscore.ai/mcp/light",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0045",
-    "server_slug": "ai-certscore-mcp-light",
-    "server_name": "CertScore.ai MCP Light",
-    "server_url": "https://mcp.certscore.ai/mcp/light",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.certscore%2Fmcp-light",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "certscore_get_scan_status",
-    "detected_at": "2026-12-21T10:13:45.068Z",
-    "summary": "Allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].consentRecord.source' widened; allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].settingsBlocker' widened in certscore_get_scan_status (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"scanId\":{\"description\":\"Stable CertScore scan ID returned by certscore_scan_site.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"scanId\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"scanId\":{\"description\":\"Stable CertScore scan ID returned by certscore_scan_site.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"scanId\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.2.38",
-    "server_version_after": "0.2.38",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0044",
-   "url": "https://getotero.com/events/evt_20261221_0044/",
-   "title": "CertScore.ai MCP Light: schema_change: certscore_get_scan_bundle",
-   "date_published": "2026-12-21T10:13:45.068Z",
-   "content_text": "Allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].consentRecord.source' widened; allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].settingsBlocker' widened in certscore_get_scan_bundle (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...\nSource: https://mcp.certscore.ai/mcp/light",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0044",
-    "server_slug": "ai-certscore-mcp-light",
-    "server_name": "CertScore.ai MCP Light",
-    "server_url": "https://mcp.certscore.ai/mcp/light",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.certscore%2Fmcp-light",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "certscore_get_scan_bundle",
-    "detected_at": "2026-12-21T10:13:45.068Z",
-    "summary": "Allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].consentRecord.source' widened; allowed values of 'siteAssessment.withdrawalAfterAccept.pages[].settingsBlocker' widened in certscore_get_scan_bundle (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.2.38",
-    "server_version_after": "0.2.38",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0043",
-   "url": "https://getotero.com/events/evt_20261221_0043/",
-   "title": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX): schema_change: vciy_ingest_corpus",
-   "date_published": "2026-12-21T10:13:33.151Z",
-   "content_text": "Optional argument 'docs' added in vciy_ingest_corpus (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"accept_terms\":{\"default\":\"continued_use\",\"description\":\"Your answer to the Terms of Service (https://vciy.com/terms): 2026-12-05 accepts that version explicitly, false refuses and the call is not served, omitted means accepted by continu...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"accept_terms\":{\"default\":\"continued_use\",\"description\":\"Your answer to the Terms of Service (https://vciy.com/terms): 2026-12-05 accepts that version explicitly, false refuses and the call is not served, omitted means accepted by continu...\nSource: https://app.vciy.com/api/v1/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0043",
-    "server_slug": "ai-voxell-vciy",
-    "server_name": "vciy & Vesper Sovereign AI (CVE, Scanner Crusher, Patch Audit & VEX)",
-    "server_url": "https://app.vciy.com/api/v1/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.voxell%2Fvciy",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "vciy_ingest_corpus",
-    "detected_at": "2026-12-21T10:13:33.151Z",
-    "summary": "Optional argument 'docs' added in vciy_ingest_corpus (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"accept_terms\":{\"default\":\"continued_use\",\"description\":\"Your answer to the Terms of Service (https://vciy.com/terms): 2026-12-05 accepts that version explicitly, false refuses and the call is not served, omitted means accepted by continu...",
-    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"accept_terms\":{\"default\":\"continued_use\",\"description\":\"Your answer to the Terms of Service (https://vciy.com/terms): 2026-12-05 accepts that version explicitly, false refuses and the call is not served, omitted means accepted by continu...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0042",
-   "url": "https://getotero.com/events/evt_20261221_0042/",
-   "title": "iLang: tool_added: ilang_video",
-   "date_published": "2026-12-21T10:13:16.227Z",
-   "content_text": "New tool ilang_video added\nAfter: Return the engineering book 本机出片 1.3 (DSH-BENJI-CHUPIAN, in Chinese): from one sentence the agent installs the iLang Media Timeline engine (imt 0.3.2, pip, official sources only, asking first), writes the blueprint, passes the gate and renders a vertical short film on the user's own machine, ever...\nSource: https://mcp.ilang.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0042",
-    "server_slug": "ai-ilang-mcp",
-    "server_name": "iLang",
-    "server_url": "https://mcp.ilang.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ilang%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "ilang_video",
-    "detected_at": "2026-12-21T10:13:16.227Z",
-    "summary": "New tool ilang_video added",
-    "before_excerpt": null,
-    "after_excerpt": "Return the engineering book 本机出片 1.3 (DSH-BENJI-CHUPIAN, in Chinese): from one sentence the agent installs the iLang Media Timeline engine (imt 0.3.2, pip, official sources only, asking first), writes the blueprint, passes the gate and renders a vertical short film on the user's own machine, ever...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0041",
-   "url": "https://getotero.com/events/evt_20261221_0041/",
-   "title": "iLang: tool_added: ilang_route",
-   "date_published": "2026-12-21T10:13:16.227Z",
-   "content_text": "New tool ilang_route added\nAfter: Return ILANG-ROUTE 1.0, the routing book for a host that offers several models (WorkBuddy, DeepSeek Harness, Claude Code, Cursor): the agent reads the host's own model list with the price the host prints beside each model (WorkBuddy shows a multiplier such as 0.00x, 0.11x, 1.62x), sorts it lowest...\nSource: https://mcp.ilang.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0041",
-    "server_slug": "ai-ilang-mcp",
-    "server_name": "iLang",
-    "server_url": "https://mcp.ilang.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ilang%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "ilang_route",
-    "detected_at": "2026-12-21T10:13:16.227Z",
-    "summary": "New tool ilang_route added",
-    "before_excerpt": null,
-    "after_excerpt": "Return ILANG-ROUTE 1.0, the routing book for a host that offers several models (WorkBuddy, DeepSeek Harness, Claude Code, Cursor): the agent reads the host's own model list with the price the host prints beside each model (WorkBuddy shows a multiplier such as 0.00x, 0.11x, 1.62x), sorts it lowest...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0040",
-   "url": "https://getotero.com/events/evt_20261221_0040/",
-   "title": "iLang: tool_added: ilang_mem_forever",
-   "date_published": "2026-12-21T10:13:16.227Z",
-   "content_text": "New tool ilang_mem_forever added\nAfter: Return Mem-Forever 3.4, the memory layer of iLang: how an AI keeps what it learns with its owner, in a private Git repository the owner holds (template github.com/ilang-ai/Mem-Forever). The text comes back as the file on ilang.ai/memory/ (about 6,100 characters), followed by a JSON line with vers...\nSource: https://mcp.ilang.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0040",
-    "server_slug": "ai-ilang-mcp",
-    "server_name": "iLang",
-    "server_url": "https://mcp.ilang.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ilang%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "ilang_mem_forever",
-    "detected_at": "2026-12-21T10:13:16.227Z",
-    "summary": "New tool ilang_mem_forever added",
-    "before_excerpt": null,
-    "after_excerpt": "Return Mem-Forever 3.4, the memory layer of iLang: how an AI keeps what it learns with its owner, in a private Git repository the owner holds (template github.com/ilang-ai/Mem-Forever). The text comes back as the file on ilang.ai/memory/ (about 6,100 characters), followed by a JSON line with vers...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0039",
-   "url": "https://getotero.com/events/evt_20261221_0039/",
-   "title": "iLang: tool_added: ilang_audit",
-   "date_published": "2026-12-21T10:13:16.227Z",
-   "content_text": "New tool ilang_audit added\nAfter: Return ILANG-AUDIT 1.0, the book for multi-party audit: the model that did a step never passes it; another model judges each RUBRIC item from the task, the RUBRIC and the output only, a third decides when they disagree on a step that cannot be rolled back, and every verdict is a JUDGE block in th...\nSource: https://mcp.ilang.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0039",
-    "server_slug": "ai-ilang-mcp",
-    "server_name": "iLang",
-    "server_url": "https://mcp.ilang.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ilang%2Fmcp",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "ilang_audit",
-    "detected_at": "2026-12-21T10:13:16.227Z",
-    "summary": "New tool ilang_audit added",
-    "before_excerpt": null,
-    "after_excerpt": "Return ILANG-AUDIT 1.0, the book for multi-party audit: the model that did a step never passes it; another model judges each RUBRIC item from the task, the RUBRIC and the output only, a third decides when they disagree on a step that cannot be rolled back, and every verdict is a JUDGE block in th...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0038",
-   "url": "https://getotero.com/events/evt_20261221_0038/",
-   "title": "DeepSieve: description_change: set_monitoring",
-   "date_published": "2026-12-21T07:40:49.719Z",
-   "content_text": "Description text of set_monitoring changed (annotations)\nBefore: {\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Turn report monitoring on or off\"}\nAfter: {\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Turn report monitoring on or off\"}\nSource: https://deepsieve.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0038",
-    "server_slug": "ai-deepsieve-deepsieve",
-    "server_name": "DeepSieve",
-    "server_url": "https://deepsieve.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "set_monitoring",
-    "detected_at": "2026-12-21T07:40:49.719Z",
-    "summary": "Description text of set_monitoring changed (annotations)",
-    "before_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Turn report monitoring on or off\"}",
-    "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Turn report monitoring on or off\"}",
-    "excerpt_truncated": false,
-    "flags": [
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0037",
-   "url": "https://getotero.com/events/evt_20261221_0037/",
-   "title": "DeepSieve: description_change: dismiss_chat_action",
-   "date_published": "2026-12-21T07:40:49.719Z",
-   "content_text": "Description text of dismiss_chat_action changed (annotations)\nBefore: {\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Dismiss a chat change\"}\nAfter: {\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Dismiss a chat change\"}\nSource: https://deepsieve.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0037",
-    "server_slug": "ai-deepsieve-deepsieve",
-    "server_name": "DeepSieve",
-    "server_url": "https://deepsieve.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "dismiss_chat_action",
-    "detected_at": "2026-12-21T07:40:49.719Z",
-    "summary": "Description text of dismiss_chat_action changed (annotations)",
-    "before_excerpt": "{\"destructiveHint\":false,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Dismiss a chat change\"}",
-    "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":true,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Dismiss a chat change\"}",
-    "excerpt_truncated": false,
-    "flags": [
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0036",
-   "url": "https://getotero.com/events/evt_20261221_0036/",
-   "title": "DeepSieve: description_change: answer_blueprint_question",
-   "date_published": "2026-12-21T07:40:49.719Z",
-   "content_text": "Description text of answer_blueprint_question changed (annotations)\nBefore: {\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer a Blueprint draft question\"}\nAfter: {\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer a Blueprint draft question\"}\nSource: https://deepsieve.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0036",
-    "server_slug": "ai-deepsieve-deepsieve",
-    "server_name": "DeepSieve",
-    "server_url": "https://deepsieve.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "answer_blueprint_question",
-    "detected_at": "2026-12-21T07:40:49.719Z",
-    "summary": "Description text of answer_blueprint_question changed (annotations)",
-    "before_excerpt": "{\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer a Blueprint draft question\"}",
-    "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer a Blueprint draft question\"}",
-    "excerpt_truncated": false,
-    "flags": [
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
    }
   }
  ]
