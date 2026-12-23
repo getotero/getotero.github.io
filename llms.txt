@@ -1,0 +1,14 @@
+# Otero MCP Watch
+
+Otero MCP Watch is a hosted feed of tool-list changes and downtime across 200 public MCP servers. It reads public tool lists with the MCP tools/list method and checks servers about every 3 hours.
+
+It is not a security scanner, and it is not a vulnerability rating or a compliance rating.
+
+## Pages
+- https://getotero.com/
+- https://getotero.com/feed/
+- https://getotero.com/servers/
+- https://getotero.com/methodology/
+- https://getotero.com/changes/
+- https://getotero.com/feed.json
+- https://getotero.com/events.json

@@ -57,6 +57,7 @@
   if (fmt) {
     var times = document.querySelectorAll("time[datetime]");
     for (var i = 0; i < times.length; i++) {
+      if (times[i].hasAttribute("data-exact-utc")) continue;
       var raw = times[i].getAttribute("datetime");
       if (!raw) continue;
       var d = new Date(raw);

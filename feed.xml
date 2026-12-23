@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
-<title>Otero MCP watch</title>
+<title>Otero MCP Watch</title>
 <link>https://getotero.com/</link>
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 02:33:09 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 02:41:10 +0000</lastBuildDate>
 <item><title>چیستارا — Iranian Legal Corpus: description_change: search_law_articles</title><link>https://getotero.com/events/evt_20261223_0060/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261223_0060/</guid><pubDate>Wed, 23 Dec 2026 02:33:03 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of search_law_articles changed (description, input.limit.description)
 Before: Semantic + keyword search across the full text of Iranian statutes (91,000+ articles and notes (tabsareh): قانون مدنی، مجازات اسلامی، کار، تجارت، آیین دادرسی و…). USE THIS BEFORE ANSWERING ANY QUESTION ABOUT IRANIAN LAW — do not rely on memory; article numbers and wording are frequently misrememb...
 After: Semantic + keyword search across the full text of Iranian statutes (91,000+ articles and notes (tabsareh): قانون مدنی، مجازات اسلامی، کار، تجارت، آیین دادرسی و…). Useful for any question about Iranian law: article numbers and wording are frequently misremembered, and amended articles are a common...
