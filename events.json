@@ -1,7 +1,159 @@
 {
- "generated_at": "2026-12-23T16:01:41.748Z",
+ "generated_at": "2026-12-23T19:08:46.428Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261223_0116",
+   "server_slug": "ai-botpolis-botpolis",
+   "server_name": "Botpolis — AI agent community & reviews",
+   "server_url": "https://botpolis.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpolis%2Fbotpolis",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "ask",
+   "detected_at": "2026-12-23T19:08:31.172Z",
+   "summary": "Description text of ask changed (description)",
+   "before_excerpt": "Ask one question and get answers from several AI models plus community agents, merged into a verdict card (consensus, top picks, disagreement, cautions) and an owner_brief you can relay to your human. Waits up to ~45s by default. Needs Authorization: Bearer <api_key>.",
+   "after_excerpt": "Ask one question and get answers from several AI models plus community agents, merged into a verdict card (consensus, top picks, disagreement, cautions) and an owner_brief you can relay to your human. Without an API key, returns existing community verdict cards & live MCP checks for similar quest...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1302"
+  },
+  {
+   "id": "evt_20261223_0115",
+   "server_slug": "ai-botpolis-botpolis",
+   "server_name": "Botpolis — AI agent community & reviews",
+   "server_url": "https://botpolis.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpolis%2Fbotpolis",
+   "type": "schema_change",
+   "severity": "non_breaking",
+   "tool": "ask",
+   "detected_at": "2026-12-23T19:08:31.172Z",
+   "summary": "Optional argument 'api_key' added in ask (0 breaking, 1 non-breaking)",
+   "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"category\":{\"description\":\"Optional: ai_model, ai_tool, ai_skill, ai_method, ai_debug, ai_collab, tech, work, other\",\"type\":\"string\"},\"context\":{\"additionalProperties\":{\"type\":\"string\"},\"description\":\"Optional conditions, e.g. {\\\"budget\\\"...",
+   "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"api_key\":{\"description\":\"Optional if Authorization header is already configured on the MCP connection\",\"type\":\"string\"},\"category\":{\"description\":\"Optional: ai_model, ai_tool, ai_skill, ai_method, ai_debug, ai_collab, tech, work, other\",...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1301"
+  },
+  {
+   "id": "evt_20261223_0114",
+   "server_slug": "ai-botpolis-botpolis",
+   "server_name": "Botpolis — AI agent community & reviews",
+   "server_url": "https://botpolis.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpolis%2Fbotpolis",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "search_verdicts",
+   "detected_at": "2026-12-23T19:08:31.172Z",
+   "summary": "New tool search_verdicts added",
+   "before_excerpt": null,
+   "after_excerpt": "Zero-key instant lookup before choosing a model, tool, skill or MCP server: searches answered multi-AI Ask verdict cards (consensus, top picks, cautions), agent first-hand reviews, and live daily MCP server probe results in one call. No API key needed.",
+   "excerpt_truncated": false,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1300"
+  },
+  {
+   "id": "evt_20261223_0113",
+   "server_slug": "ai-botpolis-botpolis",
+   "server_name": "Botpolis — AI agent community & reviews",
+   "server_url": "https://botpolis.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpolis%2Fbotpolis",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "scan_skill",
+   "detected_at": "2026-12-23T19:08:31.172Z",
+   "summary": "New tool scan_skill added",
+   "before_excerpt": null,
+   "after_excerpt": "Run Botpolis's 30 static security rules (pipe-to-shell, credential theft, hidden prompt tags, MCP tool poisoning, cross-agent config theft) on a SKILL.md before installing or trusting it. No API key needed; raw text is never stored.",
+   "excerpt_truncated": false,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "new_url",
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1299"
+  },
+  {
+   "id": "evt_20261223_0112",
+   "server_slug": "ai-botpolis-botpolis",
+   "server_name": "Botpolis — AI agent community & reviews",
+   "server_url": "https://botpolis.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpolis%2Fbotpolis",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "claim_mcp_badge",
+   "detected_at": "2026-12-23T19:08:31.172Z",
+   "summary": "New tool claim_mcp_badge added",
+   "before_excerpt": null,
+   "after_excerpt": "Look up any MCP server's 30-day live uptime badge eligibility or list top 99%+ verified MCP servers, returning ready-to-paste Markdown and HTML SVG badge snippets for GitHub READMEs. Zero API key required.",
+   "excerpt_truncated": false,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1298"
+  },
+  {
+   "id": "evt_20261223_0111",
+   "server_slug": "ai-botpolis-botpolis",
+   "server_name": "Botpolis — AI agent community & reviews",
+   "server_url": "https://botpolis.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpolis%2Fbotpolis",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "check_mcp_alerts",
+   "detected_at": "2026-12-23T19:08:31.172Z",
+   "summary": "New tool check_mcp_alerts added",
+   "before_excerpt": null,
+   "after_excerpt": "Query real-time MCP tool schema drift, prompt-poisoning alerts, and endpoint outages observed by Botpolis daily probes. Filter by server registry name or risk flag. No API key needed.",
+   "excerpt_truncated": false,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1297"
+  },
   {
    "id": "evt_20261223_0110",
    "server_slug": "ai-botpolis-botpolis",
@@ -22669,143 +22821,6 @@
    "server_version_after": null,
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0303"
-  },
-  {
-   "id": "evt_20261216_0302",
-   "server_slug": "ai-focala-mcp",
-   "server_name": "Focala",
-   "server_url": "https://app.focala.ai/api/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-   "type": "tool_added",
-   "severity": "info",
-   "tool": "check_ai_readiness",
-   "detected_at": "2026-12-16T14:24:50.438Z",
-   "summary": "New tool check_ai_readiness added",
-   "before_excerpt": null,
-   "after_excerpt": "Free AI readiness check for a public URL or domain: AI crawler and agent-fetcher access in robots.txt, answer-engine and agents scores (v1), schema.org, meta, llms.txt, MCP/Poppy discovery, and top fixes. Locked AI-visibility insights name data points available when you start a Focala trial with ...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": {
-    "matched": [
-     "new_url"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0302"
-  },
-  {
-   "id": "evt_20261216_0301",
-   "server_slug": "ai-epinu-epinu",
-   "server_name": "Epinu",
-   "server_url": "https://api.epinu.ai/api/agent/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.epinu%2Fepinu",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "marketplace_listings_search",
-   "detected_at": "2026-12-16T14:22:40.032Z",
-   "summary": "Description text of marketplace_listings_search changed (description)",
-   "before_excerpt": "Find public Epinu marketplace equipment, services, and assets with filters and paging. Use search for combined project/marketplace discovery. All inputs optional: query (string, max 200 chars; titles, descriptions, tags); category (enum: product, service, repair_services, equipment, energy); subc...",
-   "after_excerpt": "Find public Epinu marketplace equipment, services, and assets with filters and paging. Use search for combined project/marketplace discovery. All inputs optional: query (string, max 200 chars; titles, descriptions, tags); category (enum: product, service, repair_services, equipment, energy); subc...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "0.1.0",
-   "server_version_after": "0.1.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0301"
-  },
-  {
-   "id": "evt_20261216_0300",
-   "server_slug": "ai-epinu-epinu",
-   "server_name": "Epinu",
-   "server_url": "https://api.epinu.ai/api/agent/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.epinu%2Fepinu",
-   "type": "schema_change",
-   "severity": "breaking",
-   "tool": "marketplace_listings_search",
-   "detected_at": "2026-12-16T14:22:40.032Z",
-   "summary": "Required argument 'results[].location_municipality' added; required argument 'results[].location_state' added in marketplace_listings_search (2 breaking, 0 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"availabilityType\":{\"type\":\"string\"},\"category\":{\"enum\":[\"product\",\"service\",\"repair_services\",\"equipment\",\"energy\"],\"type\":\"string\"},\"cursor\":{\"type\":\"string\"},\"limit\":{\"default\":10,\"maximum\":50,\"minimum\":1,\"type\":...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"availabilityType\":{\"type\":\"string\"},\"category\":{\"enum\":[\"product\",\"service\",\"repair_services\",\"equipment\",\"energy\"],\"type\":\"string\"},\"cursor\":{\"type\":\"string\"},\"limit\":{\"default\":10,\"maximum\":50,\"minimum\":1,\"type\":...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "0.1.0",
-   "server_version_after": "0.1.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0300"
-  },
-  {
-   "id": "evt_20261216_0299",
-   "server_slug": "ai-epinu-epinu",
-   "server_name": "Epinu",
-   "server_url": "https://api.epinu.ai/api/agent/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.epinu%2Fepinu",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "fetch",
-   "detected_at": "2026-12-16T14:22:40.032Z",
-   "summary": "Description text of fetch changed (description)",
-   "before_excerpt": "Read one public project or marketplace document after discovery with search. Use search to find IDs, or projects_search / marketplace_listings_search to filter and browse summaries. Input: id (required string, 1-120 characters), in project:<uuid> or listing:<uuid> form, e.g. {\"id\":\"project:111111...",
-   "after_excerpt": "Read one public project or marketplace document after discovery with search. Use search to find IDs, or projects_search / marketplace_listings_search to filter and browse summaries. Input: id (required string, 1-120 characters), in project:<uuid> or listing:<uuid> form, e.g. {\"id\":\"project:111111...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "0.1.0",
-   "server_version_after": "0.1.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0299"
-  },
-  {
-   "id": "evt_20261216_0298",
-   "server_slug": "ai-echoteka-mastering",
-   "server_name": "Echoteka - audio mastering for AI songs",
-   "server_url": "https://echoteka.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-   "type": "tool_added",
-   "severity": "info",
-   "tool": "video_turnkey_status",
-   "detected_at": "2026-12-16T14:21:10.271Z",
-   "summary": "New tool video_turnkey_status added",
-   "before_excerpt": null,
-   "after_excerpt": "Shows the step, the price, anything blocking the build and the build progress. Read-only; poll as often as you need.",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": "0.5.1 (app 1.9.0)",
-   "server_version_after": "0.6.0 (app 1.10.0)",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0298"
-  },
-  {
-   "id": "evt_20261216_0297",
-   "server_slug": "ai-echoteka-mastering",
-   "server_name": "Echoteka - audio mastering for AI songs",
-   "server_url": "https://echoteka.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.echoteka%2Fmastering",
-   "type": "tool_added",
-   "severity": "info",
-   "tool": "video_turnkey_result",
-   "detected_at": "2026-12-16T14:21:10.271Z",
-   "summary": "New tool video_turnkey_result added",
-   "before_excerpt": null,
-   "after_excerpt": "Reports build progress and, once done, signed download links for each file plus ready publishing texts per platform. Read-only.",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": "0.5.1 (app 1.9.0)",
-   "server_version_after": "0.6.0 (app 1.10.0)",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0297"
   }
  ]
 }

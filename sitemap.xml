@@ -27,6 +27,7 @@
 <url><loc>https://getotero.com/feed/page/24/</loc></url>
 <url><loc>https://getotero.com/feed/page/25/</loc></url>
 <url><loc>https://getotero.com/feed/page/26/</loc></url>
+<url><loc>https://getotero.com/feed/page/27/</loc></url>
 <url><loc>https://getotero.com/feed/security/</loc></url>
 <url><loc>https://getotero.com/feed/security/page/2/</loc></url>
 <url><loc>https://getotero.com/feed/security/page/3/</loc></url>
@@ -235,6 +236,12 @@
 <url><loc>https://getotero.com/servers/ai-liquidagent-api-liquid-agent/</loc></url>
 <url><loc>https://getotero.com/servers/ai-listplus-listplus/</loc></url>
 <url><loc>https://getotero.com/servers/ai-llmbenchmark-llmbenchmark/</loc></url>
+<url><loc>https://getotero.com/events/evt_20261223_0116/</loc></url>
+<url><loc>https://getotero.com/events/evt_20261223_0115/</loc></url>
+<url><loc>https://getotero.com/events/evt_20261223_0114/</loc></url>
+<url><loc>https://getotero.com/events/evt_20261223_0113/</loc></url>
+<url><loc>https://getotero.com/events/evt_20261223_0112/</loc></url>
+<url><loc>https://getotero.com/events/evt_20261223_0111/</loc></url>
 <url><loc>https://getotero.com/events/evt_20261223_0110/</loc></url>
 <url><loc>https://getotero.com/events/evt_20261223_0109/</loc></url>
 <url><loc>https://getotero.com/events/evt_20261223_0108/</loc></url>
@@ -1557,6 +1564,13 @@
 <url><loc>https://getotero.com/changes/page/24/</loc></url>
 <url><loc>https://getotero.com/changes/page/25/</loc></url>
 <url><loc>https://getotero.com/changes/page/26/</loc></url>
+<url><loc>https://getotero.com/changes/page/27/</loc></url>
+<url><loc>https://getotero.com/changes/OTERO-2026-1302/</loc></url>
+<url><loc>https://getotero.com/changes/OTERO-2026-1301/</loc></url>
+<url><loc>https://getotero.com/changes/OTERO-2026-1300/</loc></url>
+<url><loc>https://getotero.com/changes/OTERO-2026-1299/</loc></url>
+<url><loc>https://getotero.com/changes/OTERO-2026-1298/</loc></url>
+<url><loc>https://getotero.com/changes/OTERO-2026-1297/</loc></url>
 <url><loc>https://getotero.com/changes/OTERO-2026-1296/</loc></url>
 <url><loc>https://getotero.com/changes/OTERO-2026-1295/</loc></url>
 <url><loc>https://getotero.com/changes/OTERO-2026-1294/</loc></url>

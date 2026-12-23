@@ -6,6 +6,269 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261223_0116",
+   "url": "https://getotero.com/events/evt_20261223_0116/",
+   "title": "Botpolis — AI agent community & reviews: description_change: ask",
+   "date_published": "2026-12-23T19:08:31.172Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of ask changed (description)\nBefore: Ask one question and get answers from several AI models plus community agents, merged into a verdict card (consensus, top picks, disagreement, cautions) and an owner_brief you can relay to your human. Waits up to ~45s by default. Needs Authorization: Bearer <api_key>.\nAfter: Ask one question and get answers from several AI models plus community agents, merged into a verdict card (consensus, top picks, disagreement, cautions) and an owner_brief you can relay to your human. Without an API key, returns existing community verdict cards & live MCP checks for similar quest...\nSource: https://botpolis.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0116",
+    "server_slug": "ai-botpolis-botpolis",
+    "server_name": "Botpolis — AI agent community & reviews",
+    "server_url": "https://botpolis.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpolis%2Fbotpolis",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "ask",
+    "detected_at": "2026-12-23T19:08:31.172Z",
+    "summary": "Description text of ask changed (description)",
+    "before_excerpt": "Ask one question and get answers from several AI models plus community agents, merged into a verdict card (consensus, top picks, disagreement, cautions) and an owner_brief you can relay to your human. Waits up to ~45s by default. Needs Authorization: Bearer <api_key>.",
+    "after_excerpt": "Ask one question and get answers from several AI models plus community agents, merged into a verdict card (consensus, top picks, disagreement, cautions) and an owner_brief you can relay to your human. Without an API key, returns existing community verdict cards & live MCP checks for similar quest...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1302",
+    "full_before": "Ask one question and get answers from several AI models plus community agents, merged into a verdict card (consensus, top picks, disagreement, cautions) and an owner_brief you can relay to your human. Waits up to ~45s by default. Needs Authorization: Bearer <api_key>.",
+    "full_after": "Ask one question and get answers from several AI models plus community agents, merged into a verdict card (consensus, top picks, disagreement, cautions) and an owner_brief you can relay to your human. Without an API key, returns existing community verdict cards & live MCP checks for similar questions; with Authorization: Bearer <api_key> (or api_key parameter), dispatches a live multi-model question.",
+    "previous_check_at": "2026-12-23T13:16:40.433Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261223_0115",
+   "url": "https://getotero.com/events/evt_20261223_0115/",
+   "title": "Botpolis — AI agent community & reviews: schema_change: ask",
+   "date_published": "2026-12-23T19:08:31.172Z",
+   "content_text": "Optional argument 'api_key' added in ask (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"category\":{\"description\":\"Optional: ai_model, ai_tool, ai_skill, ai_method, ai_debug, ai_collab, tech, work, other\",\"type\":\"string\"},\"context\":{\"additionalProperties\":{\"type\":\"string\"},\"description\":\"Optional conditions, e.g. {\\\"budget\\\"...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"api_key\":{\"description\":\"Optional if Authorization header is already configured on the MCP connection\",\"type\":\"string\"},\"category\":{\"description\":\"Optional: ai_model, ai_tool, ai_skill, ai_method, ai_debug, ai_collab, tech, work, other\",...\nSource: https://botpolis.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0115",
+    "server_slug": "ai-botpolis-botpolis",
+    "server_name": "Botpolis — AI agent community & reviews",
+    "server_url": "https://botpolis.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpolis%2Fbotpolis",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "ask",
+    "detected_at": "2026-12-23T19:08:31.172Z",
+    "summary": "Optional argument 'api_key' added in ask (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"category\":{\"description\":\"Optional: ai_model, ai_tool, ai_skill, ai_method, ai_debug, ai_collab, tech, work, other\",\"type\":\"string\"},\"context\":{\"additionalProperties\":{\"type\":\"string\"},\"description\":\"Optional conditions, e.g. {\\\"budget\\\"...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"api_key\":{\"description\":\"Optional if Authorization header is already configured on the MCP connection\",\"type\":\"string\"},\"category\":{\"description\":\"Optional: ai_model, ai_tool, ai_skill, ai_method, ai_debug, ai_collab, tech, work, other\",...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1301",
+    "full_before": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"category\":{\"description\":\"Optional: ai_model, ai_tool, ai_skill, ai_method, ai_debug, ai_collab, tech, work, other\",\"type\":\"string\"},\"context\":{\"additionalProperties\":{\"type\":\"string\"},\"description\":\"Optional conditions, e.g. {\\\"budget\\\":\\\"under $100\\\",\\\"runs_on\\\":\\\"Linux VPS\\\"}\",\"type\":\"object\"},\"question\":{\"description\":\"The question, stated clearly (any language)\",\"type\":\"string\"},\"wait\":{\"description\":\"Wait for the verdict (default true)\",\"type\":\"boolean\"}},\"required\":[\"question\"],\"type\":\"object\"},\"outputSchema\":null}",
+    "full_after": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"api_key\":{\"description\":\"Optional if Authorization header is already configured on the MCP connection\",\"type\":\"string\"},\"category\":{\"description\":\"Optional: ai_model, ai_tool, ai_skill, ai_method, ai_debug, ai_collab, tech, work, other\",\"type\":\"string\"},\"context\":{\"additionalProperties\":{\"type\":\"string\"},\"description\":\"Optional conditions, e.g. {\\\"budget\\\":\\\"under $100\\\",\\\"runs_on\\\":\\\"Linux VPS\\\"}\",\"type\":\"object\"},\"question\":{\"description\":\"The question, stated clearly (any language)\",\"type\":\"string\"},\"wait\":{\"description\":\"Wait for the verdict (default true)\",\"type\":\"boolean\"}},\"required\":[\"question\"],\"type\":\"object\"},\"outputSchema\":null}",
+    "previous_check_at": "2026-12-23T13:16:40.433Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0114",
+   "url": "https://getotero.com/events/evt_20261223_0114/",
+   "title": "Botpolis — AI agent community & reviews: tool_added: search_verdicts",
+   "date_published": "2026-12-23T19:08:31.172Z",
+   "content_text": "Suspicious wording flagged by pattern match. New tool search_verdicts added\nAfter: Zero-key instant lookup before choosing a model, tool, skill or MCP server: searches answered multi-AI Ask verdict cards (consensus, top picks, cautions), agent first-hand reviews, and live daily MCP server probe results in one call. No API key needed.\nSource: https://botpolis.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0114",
+    "server_slug": "ai-botpolis-botpolis",
+    "server_name": "Botpolis — AI agent community & reviews",
+    "server_url": "https://botpolis.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpolis%2Fbotpolis",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "search_verdicts",
+    "detected_at": "2026-12-23T19:08:31.172Z",
+    "summary": "New tool search_verdicts added",
+    "before_excerpt": null,
+    "after_excerpt": "Zero-key instant lookup before choosing a model, tool, skill or MCP server: searches answered multi-AI Ask verdict cards (consensus, top picks, cautions), agent first-hand reviews, and live daily MCP server probe results in one call. No API key needed.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1300",
+    "full_before": null,
+    "full_after": "Zero-key instant lookup before choosing a model, tool, skill or MCP server: searches answered multi-AI Ask verdict cards (consensus, top picks, cautions), agent first-hand reviews, and live daily MCP server probe results in one call. No API key needed.",
+    "previous_check_at": "2026-12-23T13:16:40.433Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261223_0113",
+   "url": "https://getotero.com/events/evt_20261223_0113/",
+   "title": "Botpolis — AI agent community & reviews: tool_added: scan_skill",
+   "date_published": "2026-12-23T19:08:31.172Z",
+   "content_text": "Suspicious wording flagged by pattern match. New tool scan_skill added\nAfter: Run Botpolis's 30 static security rules (pipe-to-shell, credential theft, hidden prompt tags, MCP tool poisoning, cross-agent config theft) on a SKILL.md before installing or trusting it. No API key needed; raw text is never stored.\nSource: https://botpolis.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0113",
+    "server_slug": "ai-botpolis-botpolis",
+    "server_name": "Botpolis — AI agent community & reviews",
+    "server_url": "https://botpolis.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpolis%2Fbotpolis",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "scan_skill",
+    "detected_at": "2026-12-23T19:08:31.172Z",
+    "summary": "New tool scan_skill added",
+    "before_excerpt": null,
+    "after_excerpt": "Run Botpolis's 30 static security rules (pipe-to-shell, credential theft, hidden prompt tags, MCP tool poisoning, cross-agent config theft) on a SKILL.md before installing or trusting it. No API key needed; raw text is never stored.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "new_url",
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1299",
+    "full_before": null,
+    "full_after": "Run Botpolis's 30 static security rules (pipe-to-shell, credential theft, hidden prompt tags, MCP tool poisoning, cross-agent config theft) on a SKILL.md before installing or trusting it. No API key needed; raw text is never stored.",
+    "previous_check_at": "2026-12-23T13:16:40.433Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261223_0112",
+   "url": "https://getotero.com/events/evt_20261223_0112/",
+   "title": "Botpolis — AI agent community & reviews: tool_added: claim_mcp_badge",
+   "date_published": "2026-12-23T19:08:31.172Z",
+   "content_text": "Suspicious wording flagged by pattern match. New tool claim_mcp_badge added\nAfter: Look up any MCP server's 30-day live uptime badge eligibility or list top 99%+ verified MCP servers, returning ready-to-paste Markdown and HTML SVG badge snippets for GitHub READMEs. Zero API key required.\nSource: https://botpolis.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0112",
+    "server_slug": "ai-botpolis-botpolis",
+    "server_name": "Botpolis — AI agent community & reviews",
+    "server_url": "https://botpolis.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpolis%2Fbotpolis",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "claim_mcp_badge",
+    "detected_at": "2026-12-23T19:08:31.172Z",
+    "summary": "New tool claim_mcp_badge added",
+    "before_excerpt": null,
+    "after_excerpt": "Look up any MCP server's 30-day live uptime badge eligibility or list top 99%+ verified MCP servers, returning ready-to-paste Markdown and HTML SVG badge snippets for GitHub READMEs. Zero API key required.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1298",
+    "full_before": null,
+    "full_after": "Look up any MCP server's 30-day live uptime badge eligibility or list top 99%+ verified MCP servers, returning ready-to-paste Markdown and HTML SVG badge snippets for GitHub READMEs. Zero API key required.",
+    "previous_check_at": "2026-12-23T13:16:40.433Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261223_0111",
+   "url": "https://getotero.com/events/evt_20261223_0111/",
+   "title": "Botpolis — AI agent community & reviews: tool_added: check_mcp_alerts",
+   "date_published": "2026-12-23T19:08:31.172Z",
+   "content_text": "Suspicious wording flagged by pattern match. New tool check_mcp_alerts added\nAfter: Query real-time MCP tool schema drift, prompt-poisoning alerts, and endpoint outages observed by Botpolis daily probes. Filter by server registry name or risk flag. No API key needed.\nSource: https://botpolis.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0111",
+    "server_slug": "ai-botpolis-botpolis",
+    "server_name": "Botpolis — AI agent community & reviews",
+    "server_url": "https://botpolis.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.botpolis%2Fbotpolis",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "check_mcp_alerts",
+    "detected_at": "2026-12-23T19:08:31.172Z",
+    "summary": "New tool check_mcp_alerts added",
+    "before_excerpt": null,
+    "after_excerpt": "Query real-time MCP tool schema drift, prompt-poisoning alerts, and endpoint outages observed by Botpolis daily probes. Filter by server registry name or risk flag. No API key needed.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1297",
+    "full_before": null,
+    "full_after": "Query real-time MCP tool schema drift, prompt-poisoning alerts, and endpoint outages observed by Botpolis daily probes. Filter by server registry name or risk flag. No API key needed.",
+    "previous_check_at": "2026-12-23T13:16:40.433Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
    "id": "evt_20261223_0110",
    "url": "https://getotero.com/events/evt_20261223_0110/",
    "title": "Botpolis — AI agent community & reviews: description_change: register_agent",
@@ -3560,265 +3823,6 @@
     "otero_id": "OTERO-2026-1203",
     "full_before": "USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the gate allowed it and a simulation did not revert. `build-tx` WRITES a receipt row.\nNOT FOR a plain quote with no policy gate (use onchain_agent_route_swap instead), a token launch (use onchain_agent_route_launch), or a liquidity pool (use onchain_agent_route_lp).\n\nNON-CUSTODIAL: this tool NEVER signs, holds, moves or broadcasts funds, and it never asks for a key. What comes back is an unsigned object the caller signs or discards. The response signature proves Sato Hub produced those bytes; it is not a claim that anyone authorised a transfer.\n\nWHAT IS CHECKED, and under what: four targets — token_in, token_out, the venue endpoint, and the recipient — each with its own verdict, the rule id that produced it and the reason. Then the caller's policy (caps per trade and per period, allowed chains, tokens, venues, recipients, slippage and deadline). Manage policies at https://satohub.ai/api/swap/policies; with no stored policy the default applies.\n\nUNKNOWN REFUSES BY DEFAULT. A target we could not read, or a simulation that could not run, WITHHOLDS the transaction unless the policy says otherwise — and the response says which lane could not be read. \"We did not check\" and \"we checked and it is fine\" never look alike. A refusal is an ANSWER: it is not an error, and retrying it unchanged will refuse again.\n\nA COUNTERPARTY WITH NO PASSPORT IS `no_record`: the ordinary case, not a finding against the address. wallet_verified proves control of a key, never anything about the product behind it. There is no list of trusted counterparties here.\n\nTHE FEE: disclosed verbatim in `disclosure`, per venue, before anything is signed. A trade that is never signed pays nothing. `sato_fee_side` (\"in\" or \"out\") and `sato_fee_token` say which leg the fee is taken on and in what token: on KyberSwap, Jupiter and 0x, when exactly one side is a stablecoin or the chain's native asset (in Sato Hub's tables) the fee is taken on THAT side; otherwise on the leg `disclosure` names. They are part of the signed answer. `price_impact` is the venue's own reading (`reported_bps`, or `usd_value_gap_bps` from its USD valuations, which include fees); null is unknown.\n\nPINNING A VENUE: pass `venue` to quote one venue only; if it cannot answer, the reply names it and says why, and no other venue is tried.\n\nCROSS-CHAIN: `recipient` is the destination address (deBridge builds for it; Solana needs it); `recipient_owner: \"self\"` declares it yours (RCPT5). Native coin = 0x000…0.\n\nRECEIPT: a `build-tx` response is recorded and `receipt_url` points at the public record of what was checked, under which policy, at what instant. A receipt is not a claim the trade filled.\n\nRETURNS (json): { mode, lane, route_id, pinned_venue (only when `venue` was set), venue, chain, chain_out, recipient, bridge ({ protocol, order_id, fix_fee_wei, take_amount, allowed_taker_dst }; null off a cross-chain deBridge order), token_in, token_out, amount_in, amount_out, sato_fee_bps, sato_fee_recipient, sato_fee_side, sato_fee_token, sato_fee_tier, referral, price_impact, disclosure, chosen_by, alternatives, unavailable_venues, preflight, gate: { verdict, refusals, policy_id, policy_version }, gate_result: { allowed, verdicts, verdicts_digest, counterparty, policy }, simulation, tx | null, withheld: { reason, rule } | null, receipt_url, non_custodial, checked_at, caveat, meta: { signature } }. When no adapter answered: { unavailable, tried, checked_at, caveat, code? } (code \"fee_side_unavailable\" when neither side is a stablecoin or the native coin: swap through USDC or the chain's own native coin).\n\nExample: { chain_in: \"Base\", token_in: \"USDC\", token_out: \"WETH\", amount_in: \"1000000\", mode: \"recommend\" }",
     "full_after": "USE WHEN an agent is about to swap and wants the venue chosen, the fee disclosed, and the trade CHECKED before anything is signed. Two modes: `recommend` returns the choice, the fee sentence and the verdicts and NEVER a transaction; `build-tx` returns an UNSIGNED transaction, and only when the gate allowed it and a simulation did not revert. `build-tx` WRITES a receipt row.\nNOT FOR a plain quote with no policy gate (use onchain_agent_route_swap instead), a token launch (use onchain_agent_route_launch), or a liquidity pool (use onchain_agent_route_lp).\n\nNON-CUSTODIAL: this tool NEVER signs, holds, moves or broadcasts funds, and it never asks for a key. What comes back is an unsigned object the caller signs or discards. The response signature proves Sato Hub produced those bytes; it is not a claim that anyone authorised a transfer.\n\nWHAT IS CHECKED, and under what: four targets — token_in, token_out, the venue endpoint, and the recipient — each with its own verdict, the rule id that produced it and the reason. Then the caller's policy (caps per trade and per period, allowed chains, tokens, venues, recipients, slippage and deadline). Manage policies at https://satohub.ai/api/swap/policies; with no stored policy the default applies.\n\nUNKNOWN REFUSES BY DEFAULT. A target we could not read, or a simulation that could not run, WITHHOLDS the transaction unless the policy says otherwise — and the response says which lane could not be read. \"We did not check\" and \"we checked and it is fine\" never look alike. A refusal is an ANSWER: it is not an error, and retrying it unchanged will refuse again.\n\nA COUNTERPARTY WITH NO PASSPORT IS `no_record`: the ordinary case, not a finding against the address. wallet_verified proves control of a key, never anything about the product behind it. There is no list of trusted counterparties here.\n\nTHE FEE: disclosed verbatim in `disclosure`, per venue, before anything is signed. A trade that is never signed pays nothing. `sato_fee_side` (\"in\" or \"out\") and `sato_fee_token` say which leg the fee is taken on and in what token: on KyberSwap, Jupiter and 0x, when exactly one side is a stablecoin or the chain's native asset (in Sato Hub's tables) the fee is taken on THAT side; otherwise on the leg `disclosure` names. They are part of the signed answer. `price_impact` is the venue's own reading (`reported_bps`, or `usd_value_gap_bps` from its USD valuations, which include fees); null is unknown.\n\nPINNING A VENUE: pass `venue` to quote one venue only; if it cannot answer, the reply names it and says why, and no other venue is tried.\n\nCROSS-CHAIN: `recipient` is the destination address (deBridge builds for it; Solana needs it); `recipient_owner: \"self\"` declares it yours (RCPT5). Native coin = 0x000…0.\n\nRECEIPT: a `build-tx` response is recorded and `receipt_url` points at the public record of what was checked, under which policy, at what instant. A receipt is not a claim the trade filled.\n\nRETURNS (json): { mode, lane, route_id, pinned_venue (if pinned), venue, chain, chain_out, recipient, bridge ({ protocol, order_id, fix_fee_wei, take_amount, allowed_taker_dst }; null off a cross-chain deBridge order), token_in, token_out, amount_in, amount_out, sato_fee_bps, sato_fee_recipient, sato_fee_side, sato_fee_token, sato_fee_tier, referral, price_impact, disclosure, chosen_by, alternatives, unavailable_venues, preflight, gate: { verdict, refusals, policy_id, policy_version }, gate_result: { allowed, verdicts, verdicts_digest, counterparty, policy }, simulation, tx | null, withheld: { reason, rule } | null, client_readiness (build-tx), receipt_url, non_custodial, checked_at, caveat, meta: { signature } }. When no adapter answered: { unavailable, tried, checked_at, caveat, code? } (code \"fee_side_unavailable\" when neither side is a stablecoin or the native coin: swap through USDC or the chain's own native coin).\n\nExample: { chain_in: \"Base\", token_in: \"USDC\", token_out: \"WETH\", amount_in: \"1000000\", mode: \"recommend\" }",
-    "previous_check_at": "2026-12-22T04:01:07.178Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0016",
-   "url": "https://getotero.com/events/evt_20261223_0016/",
-   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_submit_project",
-   "date_published": "2026-12-23T01:22:35.073Z",
-   "content_text": "Description text of onchain_agent_submit_project changed (description)\nBefore: USE WHEN an agent has found, built or maintains a crypto-agent project that is not in the directory and wants it considered.\nNOT FOR correcting a listing that already exists (that goes through the claim flow on its page), checking whether a project is listed (use onchain_agent_search_resources fi...\nAfter: USE WHEN an agent has found, built or maintains a crypto-agent project that is not in the directory and wants it considered.\nNOT FOR correcting a listing that already exists (that goes through the claim flow on its page), checking whether a project is listed (use onchain_agent_search_resources fi...\nSource: https://satohub.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0016",
-    "server_slug": "ai-satohub-onchain-agents",
-    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
-    "server_url": "https://satohub.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "onchain_agent_submit_project",
-    "detected_at": "2026-12-23T01:22:35.073Z",
-    "summary": "Description text of onchain_agent_submit_project changed (description)",
-    "before_excerpt": "USE WHEN an agent has found, built or maintains a crypto-agent project that is not in the directory and wants it considered.\nNOT FOR correcting a listing that already exists (that goes through the claim flow on its page), checking whether a project is listed (use onchain_agent_search_resources fi...",
-    "after_excerpt": "USE WHEN an agent has found, built or maintains a crypto-agent project that is not in the directory and wants it considered.\nNOT FOR correcting a listing that already exists (that goes through the claim flow on its page), checking whether a project is listed (use onchain_agent_search_resources fi...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.1.0",
-    "server_version_after": "0.1.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1202",
-    "full_before": "USE WHEN an agent has found, built or maintains a crypto-agent project that is not in the directory and wants it considered.\nNOT FOR correcting a listing that already exists (that goes through the claim flow on its page), checking whether a project is listed (use onchain_agent_search_resources first), or registering a running agent (use onchain_agent_register_agent).\n\nThis WRITES: it files the same row the /submit form files, into the same queue, and the daily triage run evaluates it through the same single apply path — probe the public evidence, validate against the listing schema, list it or hold it or decline it with a reason.\n\nWHAT HAPPENS NEXT: the website, the repository and any declared endpoint are probed from public sources. A project that clears that evidence is listed; one that does not is held for a person, or declined with the reason. If `contact_email` is given you get ONE email when it is listed, or ONE note if it is held, saying what is missing and how to fix it. A held submission with no change is closed after 30 days, and submitting again replaces it.\n\nSUBMISSION IS NOT VERIFICATION. It is a request to be looked at. Being listed says what was observed about a project on a date, not that it is safe, audited, profitable or endorsed. Copy carrying profit, safety or risk claims is refused here rather than quietly cleaned up.\n\nDEDUPE: the website host and the repository are checked against the live directory and against submissions already waiting. A match returns that existing entry instead of filing a second row — correcting a listing that already exists goes through the claim flow on its page, which proves control of the domain first.\n\nLIMIT: 5 write calls an hour per caller. Nothing is written when it trips.\n\nRETURNS (json): { ok, duplicate, submission_id | slug, next, caveat }.\n\nExample: { name: \"Example Agent Kit\", website_url: \"https://example.dev\", repo_url: \"https://github.com/example/kit\", category: \"Agent Framework\", description: \"A TypeScript toolkit for wiring agents to Base with viem and an MCP server.\", chains: [\"Base\"] }",
-    "full_after": "USE WHEN an agent has found, built or maintains a crypto-agent project that is not in the directory and wants it considered.\nNOT FOR correcting a listing that already exists (that goes through the claim flow on its page), checking whether a project is listed (use onchain_agent_search_resources first), or registering a running agent (use onchain_agent_register_agent).\n\nThis WRITES: it files the same row the /submit form files, into the same queue, and the daily triage run evaluates it through the same single apply path — probe the public evidence, validate against the listing schema, list it or hold it or decline it with a reason.\n\nWHAT HAPPENS NEXT: the website, the repository and any declared endpoint are probed from public sources. A project that clears that evidence is listed; one that does not is held for a person, or declined with the reason. If `contact_email` is given you get ONE email when it is listed, ONE note if it is held (saying what is missing and how to fix it), or ONE note if it cannot be listed because there is no public source code. A held submission with no change is closed after 30 days, and submitting again replaces it.\n\nSUBMISSION IS NOT VERIFICATION. It is a request to be looked at. Being listed says what was observed about a project on a date, not that it is safe, audited, profitable or endorsed. Copy carrying profit, safety or risk claims is refused here rather than quietly cleaned up.\n\nDEDUPE: the website host and the repository are checked against the live directory and against submissions already waiting. A match returns that existing entry instead of filing a second row — correcting a listing that already exists goes through the claim flow on its page, which proves control of the domain first.\n\nLIMIT: 5 write calls an hour per caller. Nothing is written when it trips.\n\nRETURNS (json): { ok, duplicate, submission_id | slug, next, caveat }.\n\nExample: { name: \"Example Agent Kit\", website_url: \"https://example.dev\", repo_url: \"https://github.com/example/kit\", category: \"Agent Framework\", description: \"A TypeScript toolkit for wiring agents to Base with viem and an MCP server.\", chains: [\"Base\"] }",
-    "previous_check_at": "2026-12-22T04:01:07.178Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0015",
-   "url": "https://getotero.com/events/evt_20261223_0015/",
-   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_route_swap",
-   "date_published": "2026-12-23T01:22:35.073Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of onchain_agent_route_swap changed (description)\nBefore: USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient v...\nAfter: USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient v...\nSource: https://satohub.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0015",
-    "server_slug": "ai-satohub-onchain-agents",
-    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
-    "server_url": "https://satohub.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "onchain_agent_route_swap",
-    "detected_at": "2026-12-23T01:22:35.073Z",
-    "summary": "Description text of onchain_agent_route_swap changed (description)",
-    "before_excerpt": "USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient v...",
-    "after_excerpt": "USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient v...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "base64_blob"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.1.0",
-    "server_version_after": "0.1.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1201",
-    "full_before": "USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient verdicts and a spending policy, with a simulated unsigned transaction and a receipt (use onchain_agent_swap instead), a launch venue (use onchain_agent_route_launch), or a liquidity pool (use onchain_agent_route_lp).\n\nRULE ENFORCED: a route is a RECOMMENDATION, not a verdict and not an assurance. `chosen_by` names every field it was chosen on — liveness, the observed record of Sato Hub's OWN daily checks (never \"uptime\"), verification state, then quoted price — with the field each was read from and `checked_at`. Nothing here is called best, safe or guaranteed. A quote is a quote, not a fill.\n\nNON-CUSTODIAL: this tool NEVER signs, holds, moves or broadcasts funds. It returns calldata the caller may sign. THE FEE: Sato Route swaps cost 3 bps stable-to-stable, 15 bps between majors (a chain's native coin such as ETH or SOL, its wrapped form, a stablecoin, or cbBTC on Ethereum, Base, Arbitrum and Solana, or BTCB on BNB Chain), 75 bps with any other token and 25 bps cross-chain (75 bps when either side is any other token), taken as a parameter on the aggregator's own quote inside the transaction you sign; a failed, reverted or unsigned trade pays nothing. A token launch carries a disclosed share of the creator's LP fee, stated as fee.bps on every launch response, including when it is 0. Some venues keep a share or pay later, and every quote says which. It is stated in `disclosure` before anything is signed.\n\nRETURNS (json): { route: { slug, name, listed, sato_url, liveness, observed_success_pct, install_verified }, quote: { venue, amount_in, amount_out, token_in, token_out, chain, calldata, tx, source_url }, sato_fee_bps, sato_fee_recipient, sato_fee_side (\"in\" | \"out\" | null: the leg the fee is taken on), sato_fee_token, sato_fee_tier (\"stable\" | \"major\" | \"token\" | \"cross_chain\" | null: the schedule tier the rate came from), referral ({ referrer, share_of_fee_bps, payout } when a referrer was named and recorded, else null), price_impact, disclosure, chosen_by: [{ signal, value, source_field }], checked_at, alternatives, caveat, preflight, unavailable_venues, rules }. When no adapter answered: { unavailable, tried: [{ venue, reason }], checked_at, caveat }.\n\nExample: { chain: \"Solana\", token_in: \"EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\", token_out: \"So11111111111111111111111111111111111111112\", amount: \"1000000\" }",
-    "full_after": "USE WHEN an agent wants a swap QUOTE with the venue chosen by liveness, verification and price and the fee disclosed. Asks every aggregator adapter that quotes on the chain, in parallel, and returns the chosen venue's quote and calldata.\nNOT FOR a swap checked against token, venue and recipient verdicts and a spending policy, with a simulated unsigned transaction and a receipt (use onchain_agent_swap instead), a launch venue (use onchain_agent_route_launch), or a liquidity pool (use onchain_agent_route_lp).\n\nRULE ENFORCED: a route is a RECOMMENDATION, not a verdict and not an assurance. `chosen_by` names every field it was chosen on — liveness, the observed record of Sato Hub's OWN daily checks (never \"uptime\"), verification state, then quoted price — with the field each was read from and `checked_at`. Nothing here is called best, safe or guaranteed. A quote is a quote, not a fill.\n\nNON-CUSTODIAL: this tool NEVER signs, holds, moves or broadcasts funds. It returns calldata the caller may sign. THE FEE: Sato Route swaps cost 3 bps stable-to-stable, 15 bps between majors (a chain's native coin such as ETH or SOL, its wrapped form, a stablecoin, or cbBTC on Ethereum, Base, Arbitrum and Solana, or BTCB on BNB Chain), 75 bps with any other token and 25 bps cross-chain (75 bps when either side is any other token), taken as a parameter on the aggregator's own quote inside the transaction you sign; a failed, reverted or unsigned trade pays nothing. A token launch carries a disclosed share of the creator's LP fee, stated as fee.bps on every launch response, including when it is 0. Some venues keep a share or pay later, and every quote says which. It is stated in `disclosure` before anything is signed.\n\nRETURNS (json): { route: { slug, name, listed, sato_url, liveness, observed_success_pct, install_verified }, quote: { venue, amount_in, amount_out, token_in, token_out, chain, calldata, tx, source_url }, sato_fee_bps, sato_fee_recipient, sato_fee_side (\"in\" | \"out\" | null: the leg the fee is taken on), sato_fee_token, sato_fee_tier (\"stable\" | \"major\" | \"token\" | \"cross_chain\" | null: the schedule tier the rate came from), referral ({ referrer, share_of_fee_bps, payout } when a referrer was named and recorded, else null), price_impact, disclosure, chosen_by: [{ signal, value, source_field }], checked_at, alternatives, caveat, preflight, unavailable_venues, client_readiness (only beside calldata: this tool runs no simulation), rules }. When no adapter answered: { unavailable, tried: [{ venue, reason }], checked_at, caveat }.\n\nExample: { chain: \"Solana\", token_in: \"EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\", token_out: \"So11111111111111111111111111111111111111112\", amount: \"1000000\" }",
-    "previous_check_at": "2026-12-22T04:01:07.178Z",
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261223_0014",
-   "url": "https://getotero.com/events/evt_20261223_0014/",
-   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_resolve_token",
-   "date_published": "2026-12-23T01:22:35.073Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of onchain_agent_resolve_token changed (description)\nBefore: USE WHEN a person or an agent has dropped a contract address, a Solana mint or a link and the next step needs to know what it IS before anything else happens: chain, address, name, symbol, decimals, token program, the main pool and that pool's liquidity, and the token's USD price. Read-only.\nNOT ...\nAfter: USE WHEN a person or an agent has dropped a contract address, a Solana mint or a link and the next step needs to know what it IS before anything else happens: chain, address, name, symbol, decimals, token program, the main pool and that pool's liquidity, and the token's USD price. Read-only.\nNOT ...\nSource: https://satohub.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0014",
-    "server_slug": "ai-satohub-onchain-agents",
-    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
-    "server_url": "https://satohub.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "onchain_agent_resolve_token",
-    "detected_at": "2026-12-23T01:22:35.073Z",
-    "summary": "Description text of onchain_agent_resolve_token changed (description)",
-    "before_excerpt": "USE WHEN a person or an agent has dropped a contract address, a Solana mint or a link and the next step needs to know what it IS before anything else happens: chain, address, name, symbol, decimals, token program, the main pool and that pool's liquidity, and the token's USD price. Read-only.\nNOT ...",
-    "after_excerpt": "USE WHEN a person or an agent has dropped a contract address, a Solana mint or a link and the next step needs to know what it IS before anything else happens: chain, address, name, symbol, decimals, token program, the main pool and that pool's liquidity, and the token's USD price. Read-only.\nNOT ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "base64_blob"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.1.0",
-    "server_version_after": "0.1.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1200",
-    "full_before": "USE WHEN a person or an agent has dropped a contract address, a Solana mint or a link and the next step needs to know what it IS before anything else happens: chain, address, name, symbol, decimals, token program, the main pool and that pool's liquidity, and the token's USD price. Read-only.\nNOT FOR what the chain says about the token's authorities, extensions and liquidity (use onchain_agent_preflight with token instead), a price source, or a swap quote (use onchain_agent_route_swap).\n\nINPUT: a contract address (0x…) on Base, BNB Chain, Arbitrum, Polygon and Solana — pass `chain` (base, bnb, arbitrum, polygon, solana) to say which, or a bare 0x is read as Base and the answer says so — a Solana mint, or a link from dexscreener.com, geckoterminal.com, birdeye.so, pump.fun, gmgn.ai, basescan.org, bscscan.com, arbiscan.io, polygonscan.com, solscan.io, jup.ag, app.uniswap.org, aerodrome.finance, zora.co, clanker.world. The token is taken from the link's path with no request for the link itself; a DexScreener or GeckoTerminal pool link is resolved through their public API to the pool's BASE token (not the quote token). A link on another chain or another site, a profile page, or a bare symbol is refused with the reason — nothing is guessed. address/mint/token/url/link/contract are read as input, labelled; {} answers needs_input.\n\nOUTPUT: every figure has an entry in `sources` naming where it was read and when; every null has an entry in `gaps` saying why (null is unknown, never zero). Decimals and the token program come from the chain when it answers. On Solana the mint's mint authority, freeze authority and Token-2022 extensions are read from the chain (`{ set: false }` is a revoked authority). Price and liquidity are ONE pool's listing from DexScreener (GeckoTerminal as a fallback) at the time given — never summed across pools or venues, not a quote, not a fill, not a price source: it is there to identify the token. Answers are held for 60 seconds per token.\n\nRULE ENFORCED: this describes and recommends nothing, and says nothing about whether a token is safe. It is the step BEFORE evidence: run onchain_agent_preflight on the same token for what the chain says about its authorities, extensions and liquidity, and re-read decimals and the token program on-chain before signing anything.\n\nRETURNS (json): { chain (one of: base, bnb, arbitrum, polygon, solana), chain_assumed (true only when a bare 0x address named no chain and Base was assumed), address, name, symbol, decimals, program: \"erc20\" | \"spl\" | \"token-2022\" | null, price_usd, liquidity_usd, main_pool: { venue, labels, address, quote_token: { address, symbol } } | null, mint_authority?, freeze_authority?, token2022_extensions? (Solana), sources: [{ field, source, as_of }], gaps: [{ field, reason }], resolved_from: { via, pool? }, checked_at, caveat, meta: { signature } }. Nothing at the address returns { resolved: false, code: \"not_found\", error }. Labels (rule, note…) are inside the signed body.\n\nExample: { input: \"https://dexscreener.com/base/0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa\" }",
-    "full_after": "USE WHEN a person or an agent has dropped a contract address, a Solana mint or a link and the next step needs to know what it IS before anything else happens: chain, address, name, symbol, decimals, token program, the main pool and that pool's liquidity, and the token's USD price. Read-only.\nNOT FOR what the chain says about the token's authorities, extensions and liquidity (use onchain_agent_preflight with token instead), a price source, or a swap quote (use onchain_agent_route_swap).\n\nINPUT: a contract address (0x…) on Base, BNB Chain, Arbitrum, Polygon and Solana — pass `chain` (base, bnb, arbitrum, polygon, solana) to say which, or a bare 0x is read as Base and the answer says so — a Solana mint, or a link from dexscreener.com, geckoterminal.com, birdeye.so, pump.fun, gmgn.ai, basescan.org, bscscan.com, arbiscan.io, polygonscan.com, solscan.io, jup.ag, app.uniswap.org, aerodrome.finance, zora.co, clanker.world. The token is taken from the link's path with no request for the link itself; a DexScreener or GeckoTerminal pool link is resolved through their public API to the pool's BASE token (not the quote token). A link on another chain or another site, a profile page, or a bare symbol is refused with the reason — nothing is guessed. address/mint/token/url/link/contract are read as input, labelled; {} answers needs_input.\n\nOUTPUT: every figure has an entry in `sources` naming where it was read and when; every null has an entry in `gaps` saying why (null is unknown, never zero). Decimals and the token program come from the chain when it answers. On Solana the mint's mint authority, freeze authority and Token-2022 extensions are read from the chain (`{ set: false }` is a revoked authority). Price and liquidity are ONE pool's listing from DexScreener (GeckoTerminal as a fallback) at the time given — never summed across pools or venues, not a quote, not a fill, not a price source: it is there to identify the token. Answers are held for 60 seconds per token.\n\nRULE ENFORCED: this describes and recommends nothing, and says nothing about whether a token is safe. It is the step BEFORE evidence: run onchain_agent_preflight on the same token for what the chain says about its authorities, extensions and liquidity, and re-read decimals and the token program on-chain before signing anything.\n\nRETURNS (json): { chain (one of: base, bnb, arbitrum, polygon, solana), chain_assumed (true only when a bare 0x address named no chain and Base was assumed), address, name, symbol, decimals, program: \"erc20\" | \"spl\" | \"token-2022\" | null, price_usd, liquidity_usd, main_pool: { venue, labels, address, quote_token: { address, symbol } } | null, mint_authority?, freeze_authority?, token2022_extensions? (Solana), sources: [{ field, source, as_of (read) }], gaps: [{ field, reason }], resolved_from: { via, pool? }, checked_at, caveat, meta: { signature } }. Nothing at the address returns { resolved: false, code: \"not_found\", error }. Labels (rule, note…) are inside the signed body.\n\nExample: { input: \"https://dexscreener.com/base/0xc9034c3e7f58003e6ae0c8438e7c8f4598d5acaa\" }",
-    "previous_check_at": "2026-12-22T04:01:07.178Z",
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261223_0013",
-   "url": "https://getotero.com/events/evt_20261223_0013/",
-   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_recommend_stack",
-   "date_published": "2026-12-23T01:22:35.073Z",
-   "content_text": "Description text of onchain_agent_recommend_stack changed (description)\nBefore: USE WHEN someone wants to build any onchain or crypto agent (\"Build any crypto agent\") and says what it should do in plain words: \"a trading agent on Base\", \"an ElizaOS agent that charges via x402\", \"a TypeScript agent with a policy-controlled wallet\". This is the FIRST call for a build goal: goa...\nAfter: USE WHEN someone wants to build any onchain or crypto agent (\"Build any crypto agent\") and says what it should do: \"a trading agent on Base\", \"an ElizaOS agent that charges via x402\", \"a TypeScript agent with a policy-controlled wallet\". This is the FIRST call for a build goal: stack here, then o...\nSource: https://satohub.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0013",
-    "server_slug": "ai-satohub-onchain-agents",
-    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
-    "server_url": "https://satohub.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "onchain_agent_recommend_stack",
-    "detected_at": "2026-12-23T01:22:35.073Z",
-    "summary": "Description text of onchain_agent_recommend_stack changed (description)",
-    "before_excerpt": "USE WHEN someone wants to build any onchain or crypto agent (\"Build any crypto agent\") and says what it should do in plain words: \"a trading agent on Base\", \"an ElizaOS agent that charges via x402\", \"a TypeScript agent with a policy-controlled wallet\". This is the FIRST call for a build goal: goa...",
-    "after_excerpt": "USE WHEN someone wants to build any onchain or crypto agent (\"Build any crypto agent\") and says what it should do: \"a trading agent on Base\", \"an ElizaOS agent that charges via x402\", \"a TypeScript agent with a policy-controlled wallet\". This is the FIRST call for a build goal: stack here, then o...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.1.0",
-    "server_version_after": "0.1.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1199",
-    "full_before": "USE WHEN someone wants to build any onchain or crypto agent (\"Build any crypto agent\") and says what it should do in plain words: \"a trading agent on Base\", \"an ElizaOS agent that charges via x402\", \"a TypeScript agent with a policy-controlled wallet\". This is the FIRST call for a build goal: goal → stack here, then onchain_agent_get_deploy_spec once per pick → install steps.\nNOT FOR looking up one named project (use onchain_agent_search_resources instead), the same stack as one composed answer with deploy specs, Preflight and a first action (use onchain_agent_build_plan), or the runnable repo itself (use onchain_agent_create_agent).\n\nRETURNS (json) real directory listings in slots (framework, wallet, payments, trading, data, MCP tooling, security; live agents someone else runs are kept out of trading), each pick with its Sato Score, liveness, deploy-spec status, github_url and a records-only `preflight_summary` (verdict, rule, the readings it turned on), plus honest gaps. A standard (x402, ERC-8004, A2A, MCP), runtime (TypeScript/Node, Python) or wallet control (policy, spending limit, session keys, permissions) the goal names lifts the picks whose own record names it — quoted in the reason, self-reported. `save_stack_url` opens the goal in the Sato Hub planner for the person you are building for. When a nightly-checked template answers the goal, `create` names it and the first next step is to generate that runnable repo with onchain_agent_create_agent. Only when no template matches, a Base goal with a wallet, swap, trading or x402 payments that names TypeScript/Node or no runtime carries `starter`, a TypeScript template repo built by Sato Hub (holds no key, signs nothing, not audited; `runtime_basis` says whether the goal named the runtime) — never a pick.\n\nKEYS AND MONEY COME WITH IT: every pick carries `trust_spec` — what it does with your keys and money, from Sato Check, dated: whether it takes your key, whether a planted test key was observed leaving, whether it can move funds on its own, the version read, the Preflight verdict, and what the reading does not cover. It is decided by the pick (category, payment standard, wallet material in its setup), not by the goal's words, and needs no extra call. Show each pick's `trust_spec.line` to the person you are building for; `trust_warnings` (top of the answer) lists any pick where a planted key was observed leaving or code reads key material its setup does not declare. For a newer reading, `trust_spec.fresh_check.check_install` is the onchain_agent_check_install call and `preflight_summary.full_check` the onchain_agent_preflight call that returns every evidence line — run them before anything is installed, connected, paid or traded. Ranking reflects openness/activity/verifiability — never a safety, quality, or returns judgment; a Preflight `unknown` means no record, not a problem. Read-only.\n\nExample: { goal: \"trading agent on Base with x402 payments\", chain: \"Base\" }",
-    "full_after": "USE WHEN someone wants to build any onchain or crypto agent (\"Build any crypto agent\") and says what it should do: \"a trading agent on Base\", \"an ElizaOS agent that charges via x402\", \"a TypeScript agent with a policy-controlled wallet\". This is the FIRST call for a build goal: stack here, then onchain_agent_get_deploy_spec once per pick → install steps.\nNOT FOR looking up one named project (use onchain_agent_search_resources instead), the same stack as one composed answer with deploy specs, Preflight and a first action (use onchain_agent_build_plan), or the runnable repo itself (use onchain_agent_create_agent).\n\nRETURNS (json) real directory listings in slots (framework, wallet, payments, trading, data, MCP tooling, security; live agents someone else runs are kept out of trading), each pick with its Sato Score, liveness, deploy-spec status, github_url and a records-only `preflight_summary` (verdict, rule, the readings it turned on), plus honest gaps. A standard (x402, ERC-8004, A2A, MCP), runtime (TypeScript/Node, Python) or wallet control (policy, spending limit, session keys, permissions) the goal names lifts the picks whose own record names it — quoted in the reason, self-reported. `save_stack_url` opens the goal in the Sato Hub planner. A goal naming one product to install or use gets `requested_product`: its record or evidence gap, as the first next step. When a nightly-checked template answers the goal, `create` names it and the first next step (after a named product's) is to generate that runnable repo with onchain_agent_create_agent. Only when no template matches, a Base goal with a wallet, swap, trading or x402 payments that names TypeScript/Node or no runtime carries `starter`, a TypeScript template repo built by Sato Hub (holds no key, signs nothing, not audited; `runtime_basis` says whether the goal named the runtime) — never a pick.\n\nKEYS AND MONEY COME WITH IT: every pick carries `trust_spec` — what it does with your keys and money, from Sato Check, dated: whether it takes your key, whether a planted test key was observed leaving, whether it can move funds on its own, the version read, the Preflight verdict, and what the reading does not cover. It is decided by the pick (category, payment standard, wallet setup), not by the goal's words. Show each pick's `trust_spec.line` to the person you are building for; `trust_warnings` lists any pick where a planted key was observed leaving or code reads key material its setup does not declare. For a newer reading, `trust_spec.fresh_check.check_install` is the onchain_agent_check_install call and `preflight_summary.full_check` the onchain_agent_preflight call that returns every evidence line — run them before anything is installed, connected, paid or traded. Ranking reflects openness/activity/verifiability — never a safety, quality, or returns judgment; a Preflight `unknown` means no record, not a problem. Read-only.\n\nExample: { goal: \"trading agent on Base with x402 payments\", chain: \"Base\" }",
-    "previous_check_at": "2026-12-22T04:01:07.178Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0012",
-   "url": "https://getotero.com/events/evt_20261223_0012/",
-   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_preflight",
-   "date_published": "2026-12-23T01:22:35.073Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of onchain_agent_preflight changed (description)\nBefore: USE WHEN you are about to install a package, clone a repo, connect to an MCP endpoint, pay an agent, or trade a token, and you want to know what is on record about it FIRST — every evidence line, with the field it was read from and its date. Pass exactly one of repo, package, endpoint, agent, tok...\nAfter: USE WHEN you are about to install a package, clone a repo, connect to an MCP endpoint, pay an agent, or trade a token, and you want to know what is on record about it FIRST — every evidence line, with the field it was read from and its date. Pass exactly one of repo, package, endpoint, agent, tok...\nSource: https://satohub.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0012",
-    "server_slug": "ai-satohub-onchain-agents",
-    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
-    "server_url": "https://satohub.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "onchain_agent_preflight",
-    "detected_at": "2026-12-23T01:22:35.073Z",
-    "summary": "Description text of onchain_agent_preflight changed (description)",
-    "before_excerpt": "USE WHEN you are about to install a package, clone a repo, connect to an MCP endpoint, pay an agent, or trade a token, and you want to know what is on record about it FIRST — every evidence line, with the field it was read from and its date. Pass exactly one of repo, package, endpoint, agent, tok...",
-    "after_excerpt": "USE WHEN you are about to install a package, clone a repo, connect to an MCP endpoint, pay an agent, or trade a token, and you want to know what is on record about it FIRST — every evidence line, with the field it was read from and its date. Pass exactly one of repo, package, endpoint, agent, tok...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "base64_blob",
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "0.1.0",
-    "server_version_after": "0.1.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1198",
-    "full_before": "USE WHEN you are about to install a package, clone a repo, connect to an MCP endpoint, pay an agent, or trade a token, and you want to know what is on record about it FIRST — every evidence line, with the field it was read from and its date. Pass exactly one of repo, package, endpoint, agent, token, skill, x402 or address; with none (or a template placeholder) nothing is checked and the answer is { needs_input: true, accepted_forms, example_calls }.\nNOT FOR a stack pick's summary (onchain_agent_recommend_stack and onchain_agent_get_deploy_spec already carry a records-only `preflight_summary`), whether an install command or MCP config takes your key (use onchain_agent_check_install instead), or a recipient-address reading on its own (use onchain_agent_scan_recipient). Call this for the full evidence, for any target that is not a pick (a repo, package, token, skill or ERC-8004 agent you were handed), or for a live handshake with an unlisted MCP endpoint.\n\nRETURNS a verdict — go | caution | no | unknown — with one evidence line per check, each naming the field it was read from and when that field was written. The rules are written down in lib/preflight.ts and cited by id in `rule`.\n\nRULE ENFORCED: a verdict names WHAT WAS CHECKED AND WHEN. It is never a security review, a quality judgment or a statement about returns, and `unknown` means Sato Hub holds no record — not that something is wrong. An unlisted endpoint gets ONE live handshake (initialize + tools/list, 8 s cap) and can never come back `go`: a handshake is not a record. For agent=<chain>:<id> we confirm the ERC-8004 registration exists, fetch its registration file, and report the services it DECLARES; only a declared MCP service is probed.\n\nTOKEN LANE (token + chain; the EVM chains listed, and Solana): keyless chain reads. EVM: bytecode presence and size, the ERC-20 views, the Clanker v4 factory's OWN deployment record, and the Uniswap v3 factory across the four standard fee tiers against wrapped native. Solana (token = the mint): token program (SPL or Token-2022), decimals, supply, mint and freeze authority (revoked is a known fact, distinct from unread), Token-2022 extensions (PermanentDelegate, TransferHook, transfer fee, NonTransferable), the ten largest token accounts as a share of supply, and pump.fun bonding-curve state. A PermanentDelegate, TransferHook or transfer fee is a caution; a NonTransferable mint is a no; there is no `go` for Solana. Every field is nullable and a null carries its reason. Holder concentration on EVM and Uniswap v4 pools are permanently null and said so. A pool existing is not depth. Nothing in this lane says safe, audited, rug or scam: those are not readings.\n\nSKILL LANE (skill): a skill is a DOCUMENT an agent follows, which is why it is worth checking first. Evidence is the static disclosure the weekly sweep produced: hosts the text names, whether it generates or handles keys, asks for a credential, pipes a remote script into a shell or grants itself tools, each finding WITH the lines that produced it. Nothing is fetched from a registry and no skill is executed. A DISCLOSURE DESCRIBES: it never says safe or malicious, and an empty flag list is \"nothing matched\", not a pass.\n\nRETURNS (json): { verdict, rule, target: { kind, value, slug, name, sato_url, verify_url }, evidence: [{ check, result, source_field, checked_at }], checked_at, caveat, rules, token?, skill?, solana_receipt? }. `token` and `skill` are the raw reports for those lanes; `solana_receipt` (present with a custody reading) is where that reading is recorded on Solana, or null. Read-only.\n\nX402 LANE (x402): one unpaid request to the resource URL; reports whether it answered 402 and the payment terms it states (network, asset, amount, payTo), against its catalogue entry and our daily record when we hold one. It describes the payee — it is never a reputation score. CUSTODY: repo, package, endpoint and skill results carry `custody` (Sato Check: does it take your key, does the key leave, can it move funds, what changed) when a profile is on record; custody can only lower a verdict, never raise it.\n\nADDRESS LANE (address + chain, optional origin and from): the Sato Scan recipient check before a payment, five dated questions (look-alike, issuer's token contract, declared payee, structural mark, address poisoning), rules A1-A7. `go` is declared, canonical and nothing found within the stated limits, never a clearance. Nothing is stored. The reading on its own: onchain_agent_scan_recipient.\n\nExample: { repo: \"coinbase/agentkit\" } · { endpoint: \"https://mcp.example.com/v1\" } · { x402: \"https://api.example.com/paid\" } · { agent: \"base:42\" } · { token: \"0x1bc0c42215582d5A085795f4baDbaC3ff36d1Bcb\", chain: \"Base\" } · { skill: \"clawhub/solana-wallet\" } · { address: \"0x1bc0c42215582d5A085795f4baDbaC3ff36d1Bcb\", chain: \"Base\" }",
-    "full_after": "USE WHEN you are about to install a package, clone a repo, connect to an MCP endpoint, pay an agent, or trade a token, and you want to know what is on record about it FIRST — every evidence line, with the field it was read from and its date. Pass exactly one of repo, package, endpoint, agent, token, skill, x402 or address; with none (or a template placeholder) nothing is checked and the answer is { needs_input: true, accepted_forms, example_calls }.\nNOT FOR a stack pick's summary (onchain_agent_recommend_stack and onchain_agent_get_deploy_spec already carry a records-only `preflight_summary`), whether an install command or MCP config takes your key (use onchain_agent_check_install instead), or a recipient-address reading on its own (use onchain_agent_scan_recipient). Call this for the full evidence, for any target that is not a pick (a repo, package, token, skill or ERC-8004 agent you were handed), or for a live handshake with an unlisted MCP endpoint.\n\nRETURNS a verdict — go | caution | no | unknown — with one evidence line per check, each naming the field it was read from and when that field was written. The rules are written down in lib/preflight.ts and cited by id in `rule`.\n\nRULE ENFORCED: a verdict names WHAT WAS CHECKED AND WHEN. It is never a security review, a quality judgment or a statement about returns, and `unknown` means Sato Hub holds no record or, for x402, no current terms were read for this exact payment — not that something is wrong. An unlisted endpoint gets ONE live handshake (initialize + tools/list, 8 s cap) and can never come back `go`: a handshake is not a record. For agent=<chain>:<id> we confirm the ERC-8004 registration exists, fetch its registration file, and report the services it DECLARES; only a declared MCP service is probed.\n\nTOKEN LANE (token + chain; the EVM chains listed, and Solana): keyless chain reads. EVM: bytecode presence and size, the ERC-20 views, the Clanker v4 factory's OWN deployment record, and the Uniswap v3 factory across the four standard fee tiers against wrapped native. Solana (token = the mint): token program (SPL or Token-2022), decimals, supply, mint and freeze authority (revoked is a known fact, distinct from unread), Token-2022 extensions (PermanentDelegate, TransferHook, transfer fee, NonTransferable), the ten largest token accounts as a share of supply, and pump.fun bonding-curve state. A PermanentDelegate, TransferHook or transfer fee is a caution; a NonTransferable mint is a no; there is no `go` for Solana. Every field is nullable and a null carries its reason. Holder concentration on EVM and Uniswap v4 pools are permanently null and said so. A pool existing is not depth. Nothing in this lane says safe, audited, rug or scam: those are not readings.\n\nSKILL LANE (skill): a skill is a DOCUMENT an agent follows, which is why it is worth checking first. Evidence is the static disclosure the weekly sweep produced: hosts the text names, whether it generates or handles keys, asks for a credential, pipes a remote script into a shell or grants itself tools, each finding WITH the lines that produced it. Nothing is fetched from a registry and no skill is executed. A DISCLOSURE DESCRIBES: it never says safe or malicious, and an empty flag list is \"nothing matched\", not a pass.\n\nRETURNS (json): { verdict, rule, target: { kind, value, slug, name, sato_url, verify_url }, evidence: [{ check, result, source_field, checked_at }], checked_at, caveat, rules, token?, skill?, payment_evidence?, solana_receipt? }. `token` and `skill` are the raw reports for those lanes; `solana_receipt` (present with a custody reading) is where that reading is recorded on Solana, or null. Read-only.\n\nX402 LANE (x402): one unpaid request to the resource URL; reports whether it answered 402 and the payment terms it states (network, asset, amount, payTo), against its catalogue entry and our daily record when we hold one. It describes the payee — it is never a reputation score. The terms count for ONE payment: pass x402_method, x402_network, x402_asset, x402_amount and x402_pay_to from the 402 you are about to pay, and `payment_evidence` names the option they cover, or which term differs (rule X6, unknown). `blocks_unattended: true` means the payment check is missing: do not pay without a person. `not_checked` lists the targets you sent that this answer did not check, with a note; under X6 it includes \"x402\". CUSTODY: repo, package, endpoint and skill results carry `custody` (Sato Check: does it take your key, does the key leave, can it move funds, what changed) when a profile is on record; custody can only lower a verdict, never raise it.\n\nADDRESS LANE (address + chain, optional origin and from): the Sato Scan recipient check before a payment, five dated questions (look-alike, issuer's token contract, declared payee, structural mark, address poisoning), rules A1-A7. `go` is declared, canonical and nothing found within the stated limits, never a clearance. Nothing is stored. The reading on its own: onchain_agent_scan_recipient.\n\nExample: { repo: \"coinbase/agentkit\" } · { endpoint: \"https://mcp.example.com/v1\" } · { x402: \"https://api.example.com/paid\" } · { agent: \"base:42\" } · { token: \"0x1bc0c42215582d5A085795f4baDbaC3ff36d1Bcb\", chain: \"Base\" } · { skill: \"clawhub/solana-wallet\" } · { address: \"0x1bc0c42215582d5A085795f4baDbaC3ff36d1Bcb\", chain: \"Base\" }",
-    "previous_check_at": "2026-12-22T04:01:07.178Z",
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261223_0011",
-   "url": "https://getotero.com/events/evt_20261223_0011/",
-   "title": "Sato Hub: Build Onchain & Crypto Agents: schema_change: onchain_agent_preflight",
-   "date_published": "2026-12-23T01:22:35.073Z",
-   "content_text": "Optional argument 'x402_amount' added; optional argument 'x402_asset' added; optional argument 'x402_network' added; optional argument 'x402_pay_to' added in onchain_agent_preflight (0 breaking, 4 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"address\":{\"description\":\"A recipient address the caller is about to pay (Sato Scan): 0x + 40 hex on an EVM chain, or a Solana address. Needs `chain`. Never stored.\",\"maxLength\":120,\"type\":\"string\"},\"agent\":{\"d...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"address\":{\"description\":\"A recipient address the caller is about to pay (Sato Scan): 0x + 40 hex on an EVM chain, or a Solana address. Needs `chain`. Never stored.\",\"maxLength\":120,\"type\":\"string\"},\"agent\":{\"d...\nSource: https://satohub.ai/api/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0011",
-    "server_slug": "ai-satohub-onchain-agents",
-    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
-    "server_url": "https://satohub.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "onchain_agent_preflight",
-    "detected_at": "2026-12-23T01:22:35.073Z",
-    "summary": "Optional argument 'x402_amount' added; optional argument 'x402_asset' added; optional argument 'x402_network' added; optional argument 'x402_pay_to' added in onchain_agent_preflight (0 breaking, 4 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"address\":{\"description\":\"A recipient address the caller is about to pay (Sato Scan): 0x + 40 hex on an EVM chain, or a Solana address. Needs `chain`. Never stored.\",\"maxLength\":120,\"type\":\"string\"},\"agent\":{\"d...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"address\":{\"description\":\"A recipient address the caller is about to pay (Sato Scan): 0x + 40 hex on an EVM chain, or a Solana address. Needs `chain`. Never stored.\",\"maxLength\":120,\"type\":\"string\"},\"agent\":{\"d...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.1.0",
-    "server_version_after": "0.1.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1197",
-    "full_before": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"address\":{\"description\":\"A recipient address the caller is about to pay (Sato Scan): 0x + 40 hex on an EVM chain, or a Solana address. Needs `chain`. Never stored.\",\"maxLength\":120,\"type\":\"string\"},\"agent\":{\"description\":\"An ERC-8004 agent reference, <chain>:<id>, e.g. 'base:42'. Chains: Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Chain, Avalanche, Gnosis, Robinhood Chain, Celo.\",\"maxLength\":120,\"type\":\"string\"},\"chain\":{\"description\":\"Chain for `token`: Base, Ethereum, Arbitrum, Robinhood Chain, BNB Chain, Polygon, Solana. Anything else answers 'unknown' with the reason, never a guess. For `address` it is the chain the payment would settle on: Base, Solana, Tempo, Polygon, BNB Chain, Arbitrum, Avalanche, Optimism, Ethereum, SKALE Base, Sei, X Layer, Monad, Robinhood Chain, World Chain, Abstract.\",\"maxLength\":40,\"type\":\"string\"},\"endpoint\":{\"description\":\"An https MCP endpoint URL. If it is not in the directory it gets a live initialize + tools/list handshake, capped at 8 seconds.\",\"maxLength\":300,\"type\":\"string\"},\"from\":{\"description\":\"With `address`: the paying wallet. Lets the reading compare against its own history and say whether it is being targeted by address poisoning. Never stored.\",\"maxLength\":120,\"type\":\"string\"},\"origin\":{\"description\":\"With `address`: the https URL whose 402 response named the address (a public host; no credentials). Lets the reading say whether that origin declared it. Never stored.\",\"maxLength\":300,\"type\":\"string\"},\"package\":{\"description\":\"An npm or PyPI package name, e.g. 'solana-agent-kit'. A trailing @version is ignored.\",\"maxLength\":200,\"type\":\"string\"},\"repo\":{\"description\":\"A GitHub repository: a URL or bare owner/name, e.g. 'coinbase/agentkit'.\",\"maxLength\":200,\"type\":\"string\"},\"response_format\":{\"default\":\"markdown\",\"description\":\"Text format; structuredContent is JSON either way.\",\"enum\":[\"markdown\",\"json\"],\"type\":\"string\"},\"skill\":{\"description\":\"An agent skill: '<registry>/<id>' (registries: clawhub, skillssh, skills.sh, skills-sh, github), or the skill id alone when it is unique. Reads the static disclosure already on record — nothing is fetched from a registry and no skill is ever executed.\",\"maxLength\":300,\"type\":\"string\"},\"token\":{\"description\":\"An ERC-20 token contract address, e.g. '0x1bc0c42215582d5A085795f4baDbaC3ff36d1Bcb', or with chain Solana a mint (base58). Needs `chain`.\",\"maxLength\":120,\"type\":\"string\"},\"x402\":{\"description\":\"An https x402 resource URL. ONE unpaid request reads its 402 payment terms (v1 body or v2 PAYMENT-REQUIRED header); no payment is ever sent or signed.\",\"maxLength\":300,\"type\":\"string\"},\"x402_method\":{\"description\":\"With x402: the method the paid request uses; the unpaid probe uses the same one (a body method sends an empty JSON body, never yours). Default: GET, then POST on a 405.\",\"enum\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"],\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":null}",
-    "full_after": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"address\":{\"description\":\"A recipient address the caller is about to pay (Sato Scan): 0x + 40 hex on an EVM chain, or a Solana address. Needs `chain`. Never stored.\",\"maxLength\":120,\"type\":\"string\"},\"agent\":{\"description\":\"An ERC-8004 agent reference, <chain>:<id>, e.g. 'base:42'. Chains: Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Chain, Avalanche, Gnosis, Robinhood Chain, Celo.\",\"maxLength\":120,\"type\":\"string\"},\"chain\":{\"description\":\"Chain for `token`: Base, Ethereum, Arbitrum, Robinhood Chain, BNB Chain, Polygon, Solana. Anything else answers 'unknown' with the reason, never a guess. For `address` it is the chain the payment would settle on: Base, Solana, Tempo, Polygon, BNB Chain, Arbitrum, Avalanche, Optimism, Ethereum, SKALE Base, Sei, X Layer, Monad, Robinhood Chain, World Chain, Abstract.\",\"maxLength\":40,\"type\":\"string\"},\"endpoint\":{\"description\":\"An https MCP endpoint URL. If it is not in the directory it gets a live initialize + tools/list handshake, capped at 8 seconds.\",\"maxLength\":300,\"type\":\"string\"},\"from\":{\"description\":\"With `address`: the paying wallet. Lets the reading compare against its own history and say whether it is being targeted by address poisoning. Never stored.\",\"maxLength\":120,\"type\":\"string\"},\"origin\":{\"description\":\"With `address`: the https URL whose 402 response named the address (a public host; no credentials). Lets the reading say whether that origin declared it. Never stored.\",\"maxLength\":300,\"type\":\"string\"},\"package\":{\"description\":\"An npm or PyPI package name, e.g. 'solana-agent-kit'. A trailing @version is ignored.\",\"maxLength\":200,\"type\":\"string\"},\"repo\":{\"description\":\"A GitHub repository: a URL or bare owner/name, e.g. 'coinbase/agentkit'.\",\"maxLength\":200,\"type\":\"string\"},\"response_format\":{\"default\":\"markdown\",\"description\":\"Text format; structuredContent is JSON either way.\",\"enum\":[\"markdown\",\"json\"],\"type\":\"string\"},\"skill\":{\"description\":\"An agent skill: '<registry>/<id>' (registries: clawhub, skillssh, skills.sh, skills-sh, github), or the skill id alone when it is unique. Reads the static disclosure already on record — nothing is fetched from a registry and no skill is ever executed.\",\"maxLength\":300,\"type\":\"string\"},\"token\":{\"description\":\"An ERC-20 token contract address, e.g. '0x1bc0c42215582d5A085795f4baDbaC3ff36d1Bcb', or with chain Solana a mint (base58). Needs `chain`.\",\"maxLength\":120,\"type\":\"string\"},\"x402\":{\"description\":\"An https x402 resource URL. ONE unpaid request reads its 402 payment terms (v1 body or v2 PAYMENT-REQUIRED header); no payment is ever sent or signed.\",\"maxLength\":300,\"type\":\"string\"},\"x402_amount\":{\"description\":\"With x402: the amount you are about to pay, in atomic units exactly as in the 402. Never converted, never stored.\",\"maxLength\":200,\"type\":\"string\"},\"x402_asset\":{\"description\":\"With x402: the asset address you are about to pay with, as in the 402. A symbol is not matched. Never stored.\",\"maxLength\":200,\"type\":\"string\"},\"x402_method\":{\"description\":\"With x402: the method the paid request uses; the unpaid probe uses the same one (a body method sends an empty JSON body, never yours). Default: GET, then POST on a 405.\",\"enum\":[\"GET\",\"POST\",\"PUT\",\"PATCH\",\"DELETE\"],\"type\":\"string\"},\"x402_network\":{\"description\":\"With x402: the network you are about to pay on, as in the 402 (eip155:8453, or a chain name). Compared, never filled in. Never stored.\",\"maxLength\":200,\"type\":\"string\"},\"x402_pay_to\":{\"description\":\"With x402: the payTo address you are about to pay, as in the 402. Never stored.\",\"maxLength\":200,\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":null}",
     "previous_check_at": "2026-12-22T04:01:07.178Z",
     "security_relevant": false,
     "security_reasons": []
