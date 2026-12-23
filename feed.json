@@ -6,6 +6,740 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261223_0060",
+   "url": "https://getotero.com/events/evt_20261223_0060/",
+   "title": "چیستارا — Iranian Legal Corpus: description_change: search_law_articles",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Description text of search_law_articles changed (description, input.limit.description)\nBefore: Semantic + keyword search across the full text of Iranian statutes (91,000+ articles and notes (tabsareh): قانون مدنی، مجازات اسلامی، کار، تجارت، آیین دادرسی و…). USE THIS BEFORE ANSWERING ANY QUESTION ABOUT IRANIAN LAW — do not rely on memory; article numbers and wording are frequently misrememb...\nAfter: Semantic + keyword search across the full text of Iranian statutes (91,000+ articles and notes (tabsareh): قانون مدنی، مجازات اسلامی، کار، تجارت، آیین دادرسی و…). Useful for any question about Iranian law: article numbers and wording are frequently misremembered, and amended articles are a common...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0060",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "search_law_articles",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Description text of search_law_articles changed (description, input.limit.description)",
+    "before_excerpt": "Semantic + keyword search across the full text of Iranian statutes (91,000+ articles and notes (tabsareh): قانون مدنی، مجازات اسلامی، کار، تجارت، آیین دادرسی و…). USE THIS BEFORE ANSWERING ANY QUESTION ABOUT IRANIAN LAW — do not rely on memory; article numbers and wording are frequently misrememb...",
+    "after_excerpt": "Semantic + keyword search across the full text of Iranian statutes (91,000+ articles and notes (tabsareh): قانون مدنی، مجازات اسلامی، کار، تجارت، آیین دادرسی و…). Useful for any question about Iranian law: article numbers and wording are frequently misremembered, and amended articles are a common...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0059",
+   "url": "https://getotero.com/events/evt_20261223_0059/",
+   "title": "چیستارا — Iranian Legal Corpus: schema_change: search_law_articles",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Constraints of 'law_filter' changed; constraints of 'query' changed in search_law_articles (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"law_filter\":{\"description\":\"Optional: restrict to one law, e.g. «قانون مدنی» or «قانون کار».\",\"type\":\"string\"},\"limit\":{\"default\":5,\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"The legal question or topic, in Persian or English. Persian gives be...\nAfter: {\"inputSchema\":{\"properties\":{\"law_filter\":{\"description\":\"Optional: restrict to one law, e.g. «قانون مدنی» or «قانون کار».\",\"maxLength\":2000,\"type\":\"string\"},\"limit\":{\"default\":5,\"description\":\"How many results to return, 1 to 5 (default 5).\",\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"d...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0059",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "search_law_articles",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Constraints of 'law_filter' changed; constraints of 'query' changed in search_law_articles (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"law_filter\":{\"description\":\"Optional: restrict to one law, e.g. «قانون مدنی» or «قانون کار».\",\"type\":\"string\"},\"limit\":{\"default\":5,\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"The legal question or topic, in Persian or English. Persian gives be...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"law_filter\":{\"description\":\"Optional: restrict to one law, e.g. «قانون مدنی» or «قانون کار».\",\"maxLength\":2000,\"type\":\"string\"},\"limit\":{\"default\":5,\"description\":\"How many results to return, 1 to 5 (default 5).\",\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"d...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0058",
+   "url": "https://getotero.com/events/evt_20261223_0058/",
+   "title": "چیستارا — Iranian Legal Corpus: description_change: search_circular",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Description text of search_circular changed (input.limit.description)\nAfter: How many results to return, 1 to 5 (default 5).\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0058",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "search_circular",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Description text of search_circular changed (input.limit.description)",
+    "before_excerpt": null,
+    "after_excerpt": "How many results to return, 1 to 5 (default 5).",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0057",
+   "url": "https://getotero.com/events/evt_20261223_0057/",
+   "title": "چیستارا — Iranian Legal Corpus: schema_change: search_circular",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Constraints of 'query' changed in search_circular (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Topic, in Persian.\",\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":null}\nAfter: {\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"description\":\"How many results to return, 1 to 5 (default 5).\",\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Topic, in Persian.\",\"maxLength\":2000,\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":null}\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0057",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "search_circular",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Constraints of 'query' changed in search_circular (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Topic, in Persian.\",\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":null}",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"description\":\"How many results to return, 1 to 5 (default 5).\",\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Topic, in Persian.\",\"maxLength\":2000,\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":null}",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0056",
+   "url": "https://getotero.com/events/evt_20261223_0056/",
+   "title": "چیستارا — Iranian Legal Corpus: description_change: search_case_law",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Description text of search_case_law changed (input.limit.description)\nAfter: How many results to return, 1 to 5 (default 5).\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0056",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "search_case_law",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Description text of search_case_law changed (input.limit.description)",
+    "before_excerpt": null,
+    "after_excerpt": "How many results to return, 1 to 5 (default 5).",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0055",
+   "url": "https://getotero.com/events/evt_20261223_0055/",
+   "title": "چیستارا — Iranian Legal Corpus: schema_change: search_case_law",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Constraints of 'query' changed in search_case_law (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"The legal issue, in Persian.\",\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":null}\nAfter: {\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"description\":\"How many results to return, 1 to 5 (default 5).\",\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"The legal issue, in Persian.\",\"maxLength\":2000,\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0055",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "search_case_law",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Constraints of 'query' changed in search_case_law (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"The legal issue, in Persian.\",\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":null}",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"description\":\"How many results to return, 1 to 5 (default 5).\",\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"The legal issue, in Persian.\",\"maxLength\":2000,\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0054",
+   "url": "https://getotero.com/events/evt_20261223_0054/",
+   "title": "چیستارا — Iranian Legal Corpus: description_change: search_advisory_opinions",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Description text of search_advisory_opinions changed (input.limit.description)\nAfter: How many results to return, 1 to 5 (default 5).\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0054",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "search_advisory_opinions",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Description text of search_advisory_opinions changed (input.limit.description)",
+    "before_excerpt": null,
+    "after_excerpt": "How many results to return, 1 to 5 (default 5).",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0053",
+   "url": "https://getotero.com/events/evt_20261223_0053/",
+   "title": "چیستارا — Iranian Legal Corpus: schema_change: search_advisory_opinions",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Constraints of 'query' changed in search_advisory_opinions (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Topic, in Persian (e.g. «مهریه عندالاستطاعه», «اعسار»).\",\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":null}\nAfter: {\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"description\":\"How many results to return, 1 to 5 (default 5).\",\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Topic, in Persian (e.g. «مهریه عندالاستطاعه», «اعسار»).\",\"maxLength\":2000,\"type\":\"string\"}},\"required\":[\"query\"],\"ty...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0053",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "search_advisory_opinions",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Constraints of 'query' changed in search_advisory_opinions (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Topic, in Persian (e.g. «مهریه عندالاستطاعه», «اعسار»).\",\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":null}",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"description\":\"How many results to return, 1 to 5 (default 5).\",\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Topic, in Persian (e.g. «مهریه عندالاستطاعه», «اعسار»).\",\"maxLength\":2000,\"type\":\"string\"}},\"required\":[\"query\"],\"ty...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0052",
+   "url": "https://getotero.com/events/evt_20261223_0052/",
+   "title": "چیستارا — Iranian Legal Corpus: schema_change: lookup_sentencing_range",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Constraints of 'crime_type' changed in lookup_sentencing_range (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"crime_grade\":{\"description\":\"Optional تعزیری grade (1–8).\",\"type\":\"number\"},\"crime_type\":{\"description\":\"Crime, in Persian (e.g. «کلاهبرداری»، «سرقت»، «خیانت در امانت»).\",\"type\":\"string\"}},\"required\":[\"crime_type\"],\"type\":\"object\"},\"outputSchema\":null}\nAfter: {\"inputSchema\":{\"properties\":{\"crime_grade\":{\"description\":\"Optional تعزیری grade (1–8).\",\"type\":\"number\"},\"crime_type\":{\"description\":\"Crime, in Persian (e.g. «کلاهبرداری»، «سرقت»، «خیانت در امانت»).\",\"maxLength\":2000,\"type\":\"string\"}},\"required\":[\"crime_type\"],\"type\":\"object\"},\"outputSchema\":null}\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0052",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "lookup_sentencing_range",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Constraints of 'crime_type' changed in lookup_sentencing_range (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"crime_grade\":{\"description\":\"Optional تعزیری grade (1–8).\",\"type\":\"number\"},\"crime_type\":{\"description\":\"Crime, in Persian (e.g. «کلاهبرداری»، «سرقت»، «خیانت در امانت»).\",\"type\":\"string\"}},\"required\":[\"crime_type\"],\"type\":\"object\"},\"outputSchema\":null}",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"crime_grade\":{\"description\":\"Optional تعزیری grade (1–8).\",\"type\":\"number\"},\"crime_type\":{\"description\":\"Crime, in Persian (e.g. «کلاهبرداری»، «سرقت»، «خیانت در امانت»).\",\"maxLength\":2000,\"type\":\"string\"}},\"required\":[\"crime_type\"],\"type\":\"object\"},\"outputSchema\":null}",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0051",
+   "url": "https://getotero.com/events/evt_20261223_0051/",
+   "title": "چیستارا — Iranian Legal Corpus: description_change: lookup_procedure",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Description text of lookup_procedure changed (input.case_type.description, input.procedure_name.description)\nBefore: Case type, in Persian.\nAfter: Case type: حقوقی، کیفری، خانواده، کار، اداری، شورای حل اختلاف (or civil, criminal, family, labor, administrative, dispute_council). Optional when procedure_name is given.\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0051",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "lookup_procedure",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Description text of lookup_procedure changed (input.case_type.description, input.procedure_name.description)",
+    "before_excerpt": "Case type, in Persian.",
+    "after_excerpt": "Case type: حقوقی، کیفری، خانواده، کار، اداری، شورای حل اختلاف (or civil, criminal, family, labor, administrative, dispute_council). Optional when procedure_name is given.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0050",
+   "url": "https://getotero.com/events/evt_20261223_0050/",
+   "title": "چیستارا — Iranian Legal Corpus: schema_change: lookup_procedure",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Argument 'case_type' no longer required; allowed values of 'case_type' widened; constraints of 'case_type' changed; constraints of 'procedure_name' changed in lookup_procedure (0 breaking, 4 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"case_type\":{\"description\":\"Case type, in Persian.\",\"enum\":[\"حقوقی\",\"کیفری\",\"خانواده\",\"کار\",\"اداری\"],\"type\":\"string\"},\"procedure_name\":{\"description\":\"Optional procedure key (e.g. tajdid_nazar_madani, faryad_khahi); omit to list all procedures for the case type.\",\"ty...\nAfter: {\"inputSchema\":{\"properties\":{\"case_type\":{\"description\":\"Case type: حقوقی، کیفری، خانواده، کار، اداری، شورای حل اختلاف (or civil, criminal, family, labor, administrative, dispute_council). Optional when procedure_name is given.\",\"maxLength\":2000,\"type\":\"string\"},\"procedure_name\":{\"description\":\"...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0050",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "lookup_procedure",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Argument 'case_type' no longer required; allowed values of 'case_type' widened; constraints of 'case_type' changed; constraints of 'procedure_name' changed in lookup_procedure (0 breaking, 4 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"case_type\":{\"description\":\"Case type, in Persian.\",\"enum\":[\"حقوقی\",\"کیفری\",\"خانواده\",\"کار\",\"اداری\"],\"type\":\"string\"},\"procedure_name\":{\"description\":\"Optional procedure key (e.g. tajdid_nazar_madani, faryad_khahi); omit to list all procedures for the case type.\",\"ty...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"case_type\":{\"description\":\"Case type: حقوقی، کیفری، خانواده، کار، اداری، شورای حل اختلاف (or civil, criminal, family, labor, administrative, dispute_council). Optional when procedure_name is given.\",\"maxLength\":2000,\"type\":\"string\"},\"procedure_name\":{\"description\":\"...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0049",
+   "url": "https://getotero.com/events/evt_20261223_0049/",
+   "title": "چیستارا — Iranian Legal Corpus: description_change: lookup_law_article",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Description text of lookup_law_article changed (description)\nBefore: Fetch the VERBATIM text of a specific article when you already know the law and the article number (e.g. «ماده ۱۰ قانون مدنی»). Use this to verify wording before quoting it. Never paraphrase an article from memory — quote what this returns, and link the source_url. Also returns, when we hold them...\nAfter: Fetch the VERBATIM text of a specific article when you already know the law and the article number (e.g. «ماده ۱۰ قانون مدنی»). Useful for checking the wording before it is quoted; the result carries the source_url to link. Also returns, when we hold them: `section_path` (the article's place in t...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0049",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "lookup_law_article",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Description text of lookup_law_article changed (description)",
+    "before_excerpt": "Fetch the VERBATIM text of a specific article when you already know the law and the article number (e.g. «ماده ۱۰ قانون مدنی»). Use this to verify wording before quoting it. Never paraphrase an article from memory — quote what this returns, and link the source_url. Also returns, when we hold them...",
+    "after_excerpt": "Fetch the VERBATIM text of a specific article when you already know the law and the article number (e.g. «ماده ۱۰ قانون مدنی»). Useful for checking the wording before it is quoted; the result carries the source_url to link. Also returns, when we hold them: `section_path` (the article's place in t...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0048",
+   "url": "https://getotero.com/events/evt_20261223_0048/",
+   "title": "چیستارا — Iranian Legal Corpus: schema_change: lookup_law_article",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Constraints of 'article_number' changed; constraints of 'law' changed in lookup_law_article (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"article_number\":{\"description\":\"Article number, e.g. «۱۰» or «10».\",\"type\":\"string\"},\"law\":{\"description\":\"Law name in Persian, e.g. «قانون مدنی».\",\"type\":\"string\"},\"part\":{\"description\":\"Only for very long texts (treaties, annexes stored as one article): which part...\nAfter: {\"inputSchema\":{\"properties\":{\"article_number\":{\"description\":\"Article number, e.g. «۱۰» or «10».\",\"maxLength\":2000,\"type\":\"string\"},\"law\":{\"description\":\"Law name in Persian, e.g. «قانون مدنی».\",\"maxLength\":2000,\"type\":\"string\"},\"part\":{\"description\":\"Only for very long texts (treaties, annexes ...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0048",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "lookup_law_article",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Constraints of 'article_number' changed; constraints of 'law' changed in lookup_law_article (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"article_number\":{\"description\":\"Article number, e.g. «۱۰» or «10».\",\"type\":\"string\"},\"law\":{\"description\":\"Law name in Persian, e.g. «قانون مدنی».\",\"type\":\"string\"},\"part\":{\"description\":\"Only for very long texts (treaties, annexes stored as one article): which part...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"article_number\":{\"description\":\"Article number, e.g. «۱۰» or «10».\",\"maxLength\":2000,\"type\":\"string\"},\"law\":{\"description\":\"Law name in Persian, e.g. «قانون مدنی».\",\"maxLength\":2000,\"type\":\"string\"},\"part\":{\"description\":\"Only for very long texts (treaties, annexes ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0047",
+   "url": "https://getotero.com/events/evt_20261223_0047/",
+   "title": "چیستارا — Iranian Legal Corpus: description_change: lookup_annual_rate",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of lookup_annual_rate changed (description)\nBefore: Fetch official Iranian yearly rates from the database: minimum wage (min_wage), court filing fees (court_fee_*), salary tax exemption (salary_tax_exemption_annual), daily minimum wage (min_wage_daily), daily seniority-step base (sanavat_base_daily: the daily amount added per year of service, NOT ...\nAfter: Fetch official Iranian yearly rates from the database: minimum wage (min_wage), court filing fees (court_fee_*), salary tax exemption (salary_tax_exemption_annual), daily minimum wage (min_wage_daily), daily seniority-step base (sanavat_base_daily: the daily amount added per year of service, NOT ...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0047",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "lookup_annual_rate",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Description text of lookup_annual_rate changed (description)",
+    "before_excerpt": "Fetch official Iranian yearly rates from the database: minimum wage (min_wage), court filing fees (court_fee_*), salary tax exemption (salary_tax_exemption_annual), daily minimum wage (min_wage_daily), daily seniority-step base (sanavat_base_daily: the daily amount added per year of service, NOT ...",
+    "after_excerpt": "Fetch official Iranian yearly rates from the database: minimum wage (min_wage), court filing fees (court_fee_*), salary tax exemption (salary_tax_exemption_annual), daily minimum wage (min_wage_daily), daily seniority-step base (sanavat_base_daily: the daily amount added per year of service, NOT ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "hidden_chars"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261223_0046",
+   "url": "https://getotero.com/events/evt_20261223_0046/",
+   "title": "چیستارا — Iranian Legal Corpus: schema_change: lookup_annual_rate",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Constraints of 'rate_type' changed in lookup_annual_rate (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"rate_type\":{\"description\":\"Rate key, e.g. min_wage, min_wage_daily, sanavat_base_daily, court_fee_financial_first.\",\"type\":\"string\"},\"year_jalali\":{\"description\":\"Persian year (optional — defaults to the latest available).\",\"type\":\"number\"}},\"required\":[\"rate_type\"]...\nAfter: {\"inputSchema\":{\"properties\":{\"rate_type\":{\"description\":\"Rate key, e.g. min_wage, min_wage_daily, sanavat_base_daily, court_fee_financial_first.\",\"maxLength\":2000,\"type\":\"string\"},\"year_jalali\":{\"description\":\"Persian year (optional — defaults to the latest available).\",\"type\":\"number\"}},\"requir...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0046",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "lookup_annual_rate",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Constraints of 'rate_type' changed in lookup_annual_rate (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"rate_type\":{\"description\":\"Rate key, e.g. min_wage, min_wage_daily, sanavat_base_daily, court_fee_financial_first.\",\"type\":\"string\"},\"year_jalali\":{\"description\":\"Persian year (optional — defaults to the latest available).\",\"type\":\"number\"}},\"required\":[\"rate_type\"]...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"rate_type\":{\"description\":\"Rate key, e.g. min_wage, min_wage_daily, sanavat_base_daily, court_fee_financial_first.\",\"maxLength\":2000,\"type\":\"string\"},\"year_jalali\":{\"description\":\"Persian year (optional — defaults to the latest available).\",\"type\":\"number\"}},\"requir...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0045",
+   "url": "https://getotero.com/events/evt_20261223_0045/",
+   "title": "چیستارا — Iranian Legal Corpus: schema_change: calculate_maritime_time_limit",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Constraints of 'disembarked_date' changed; constraints of 'start_date' changed in calculate_maritime_time_limit (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"disembarked_date\":{\"description\":\"passenger_death_after only: the Jalali date the passenger disembarked.\",\"type\":\"string\"},\"kind\":{\"description\":\"lien_general | lien_salvage | lien_collision_injury | lien_cargo | lien_supplies | seller_recourse | cargo_notice_appare...\nAfter: {\"inputSchema\":{\"properties\":{\"disembarked_date\":{\"description\":\"passenger_death_after only: the Jalali date the passenger disembarked.\",\"maxLength\":2000,\"type\":\"string\"},\"kind\":{\"description\":\"lien_general | lien_salvage | lien_collision_injury | lien_cargo | lien_supplies | seller_recourse | ca...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0045",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "calculate_maritime_time_limit",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Constraints of 'disembarked_date' changed; constraints of 'start_date' changed in calculate_maritime_time_limit (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"disembarked_date\":{\"description\":\"passenger_death_after only: the Jalali date the passenger disembarked.\",\"type\":\"string\"},\"kind\":{\"description\":\"lien_general | lien_salvage | lien_collision_injury | lien_cargo | lien_supplies | seller_recourse | cargo_notice_appare...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"disembarked_date\":{\"description\":\"passenger_death_after only: the Jalali date the passenger disembarked.\",\"maxLength\":2000,\"type\":\"string\"},\"kind\":{\"description\":\"lien_general | lien_salvage | lien_collision_injury | lien_cargo | lien_supplies | seller_recourse | ca...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0044",
+   "url": "https://getotero.com/events/evt_20261223_0044/",
+   "title": "چیستارا — Iranian Legal Corpus: schema_change: calculate_expert_fee",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Constraints of 'as_of' changed in calculate_expert_fee (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"as_of\":{\"description\":\"The date the fee rests on (date of the expert-referral order or notification), Jalali \\\"1405/02/29\\\" or Gregorian \\\"2026-05-19\\\". The 1405 tariff binds from its notification date 1405/05/20 (its art. 59); an earlier as_of is computed with the ...\nAfter: {\"inputSchema\":{\"properties\":{\"as_of\":{\"description\":\"The date the fee rests on (date of the expert-referral order or notification), Jalali \\\"1405/02/29\\\" or Gregorian \\\"2026-05-19\\\". The 1405 tariff binds from its notification date 1405/05/20 (its art. 59); an earlier as_of is computed with the ...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0044",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "calculate_expert_fee",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Constraints of 'as_of' changed in calculate_expert_fee (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"as_of\":{\"description\":\"The date the fee rests on (date of the expert-referral order or notification), Jalali \\\"1405/02/29\\\" or Gregorian \\\"2026-05-19\\\". The 1405 tariff binds from its notification date 1405/05/20 (its art. 59); an earlier as_of is computed with the ...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"as_of\":{\"description\":\"The date the fee rests on (date of the expert-referral order or notification), Jalali \\\"1405/02/29\\\" or Gregorian \\\"2026-05-19\\\". The 1405 tariff binds from its notification date 1405/05/20 (its art. 59); an earlier as_of is computed with the ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0043",
+   "url": "https://getotero.com/events/evt_20261223_0043/",
+   "title": "چیستارا — Iranian Legal Corpus: description_change: calculate_diyeh",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Description text of calculate_diyeh changed (description)\nBefore: Calculate دیه for a bodily injury using the CURRENT official rate and the fractions set by قانون مجازات اسلامی. ALWAYS use this instead of computing دیه yourself: the full-دیه rate changes every Persian year and the per-injury fractions are statutory. Returns the amount with the governing article...\nAfter: Calculate دیه for a bodily injury using the CURRENT official rate and the fractions set by قانون مجازات اسلامی. Useful for any دیه amount: the full-دیه rate changes every Persian year and the per-injury fractions are statutory. Returns the amount with the governing article and the official rate s...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0043",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "calculate_diyeh",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Description text of calculate_diyeh changed (description)",
+    "before_excerpt": "Calculate دیه for a bodily injury using the CURRENT official rate and the fractions set by قانون مجازات اسلامی. ALWAYS use this instead of computing دیه yourself: the full-دیه rate changes every Persian year and the per-injury fractions are statutory. Returns the amount with the governing article...",
+    "after_excerpt": "Calculate دیه for a bodily injury using the CURRENT official rate and the fractions set by قانون مجازات اسلامی. Useful for any دیه amount: the full-دیه rate changes every Persian year and the per-injury fractions are statutory. Returns the amount with the governing article and the official rate s...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0042",
+   "url": "https://getotero.com/events/evt_20261223_0042/",
+   "title": "چیستارا — Iranian Legal Corpus: schema_change: calculate_diyeh",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Constraints of 'death_date' changed; constraints of 'incident_date' changed in calculate_diyeh (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"count\":{\"description\":\"How many (fingers, teeth …). Default 1.\",\"type\":\"integer\"},\"death_date\":{\"description\":\"Jalali date of death when it differs from the act.\",\"type\":\"string\"},\"fraction\":{\"description\":\"دیه fraction between 0 and 1 — only when no injury_type fit...\nAfter: {\"inputSchema\":{\"properties\":{\"count\":{\"description\":\"How many (fingers, teeth …). Default 1.\",\"type\":\"integer\"},\"death_date\":{\"description\":\"Jalali date of death when it differs from the act.\",\"maxLength\":2000,\"type\":\"string\"},\"fraction\":{\"description\":\"دیه fraction between 0 and 1 — only when n...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0042",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "calculate_diyeh",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Constraints of 'death_date' changed; constraints of 'incident_date' changed in calculate_diyeh (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"count\":{\"description\":\"How many (fingers, teeth …). Default 1.\",\"type\":\"integer\"},\"death_date\":{\"description\":\"Jalali date of death when it differs from the act.\",\"type\":\"string\"},\"fraction\":{\"description\":\"دیه fraction between 0 and 1 — only when no injury_type fit...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"count\":{\"description\":\"How many (fingers, teeth …). Default 1.\",\"type\":\"integer\"},\"death_date\":{\"description\":\"Jalali date of death when it differs from the act.\",\"maxLength\":2000,\"type\":\"string\"},\"fraction\":{\"description\":\"دیه fraction between 0 and 1 — only when n...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0041",
+   "url": "https://getotero.com/events/evt_20261223_0041/",
+   "title": "چیستارا — Iranian Legal Corpus: schema_change: calculate_divan_deadline",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Constraints of 'start_date' changed in calculate_divan_deadline (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"abroad\":{\"description\":\"The petitioner lives abroad (the two Court petition kinds only).\",\"type\":\"boolean\"},\"kind\":{\"description\":\"Which deadline.\",\"enum\":[\"divan_answer\",\"divan_board_petition\",\"divan_act_petition\",\"divan_request_answer\",\"violation_appeal\",\"foi_answ...\nAfter: {\"inputSchema\":{\"properties\":{\"abroad\":{\"description\":\"The petitioner lives abroad (the two Court petition kinds only).\",\"type\":\"boolean\"},\"kind\":{\"description\":\"Which deadline.\",\"enum\":[\"divan_answer\",\"divan_board_petition\",\"divan_act_petition\",\"divan_request_answer\",\"violation_appeal\",\"foi_answ...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0041",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "calculate_divan_deadline",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Constraints of 'start_date' changed in calculate_divan_deadline (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"abroad\":{\"description\":\"The petitioner lives abroad (the two Court petition kinds only).\",\"type\":\"boolean\"},\"kind\":{\"description\":\"Which deadline.\",\"enum\":[\"divan_answer\",\"divan_board_petition\",\"divan_act_petition\",\"divan_request_answer\",\"violation_appeal\",\"foi_answ...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"abroad\":{\"description\":\"The petitioner lives abroad (the two Court petition kinds only).\",\"type\":\"boolean\"},\"kind\":{\"description\":\"Which deadline.\",\"enum\":[\"divan_answer\",\"divan_board_petition\",\"divan_act_petition\",\"divan_request_answer\",\"violation_appeal\",\"foi_answ...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0040",
+   "url": "https://getotero.com/events/evt_20261223_0040/",
+   "title": "چیستارا — Iranian Legal Corpus: description_change: calculate_delay_penalty",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "Description text of calculate_delay_penalty changed (input.payments[].description)\nAfter: [Jalali year, month 1–12, amount]\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0040",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "calculate_delay_penalty",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "Description text of calculate_delay_penalty changed (input.payments[].description)",
+    "before_excerpt": null,
+    "after_excerpt": "[Jalali year, month 1–12, amount]",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261223_0039",
+   "url": "https://getotero.com/events/evt_20261223_0039/",
+   "title": "چیستارا — Iranian Legal Corpus: schema_change: calculate_delay_penalty",
+   "date_published": "2026-12-23T02:33:03.693Z",
+   "content_text": "'payments[][]' schema added; constraints of 'payments[]' changed in calculate_delay_penalty (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"end_month\":{\"description\":\"Jalali end month 1–12 (optional).\",\"type\":\"integer\"},\"end_year\":{\"description\":\"Jalali year of calculation/payment.\",\"type\":\"integer\"},\"from_judgment\":{\"description\":\"Final-judgment mode: principal = the judgment's sum, start_year/start_mo...\nAfter: {\"inputSchema\":{\"properties\":{\"end_month\":{\"description\":\"Jalali end month 1–12 (optional).\",\"type\":\"integer\"},\"end_year\":{\"description\":\"Jalali year of calculation/payment.\",\"type\":\"integer\"},\"from_judgment\":{\"description\":\"Final-judgment mode: principal = the judgment's sum, start_year/start_mo...\nSource: https://hoghogh.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261223_0039",
+    "server_slug": "ai-hoghogh-chistara",
+    "server_name": "چیستارا — Iranian Legal Corpus",
+    "server_url": "https://hoghogh.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "calculate_delay_penalty",
+    "detected_at": "2026-12-23T02:33:03.693Z",
+    "summary": "'payments[][]' schema added; constraints of 'payments[]' changed in calculate_delay_penalty (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"end_month\":{\"description\":\"Jalali end month 1–12 (optional).\",\"type\":\"integer\"},\"end_year\":{\"description\":\"Jalali year of calculation/payment.\",\"type\":\"integer\"},\"from_judgment\":{\"description\":\"Final-judgment mode: principal = the judgment's sum, start_year/start_mo...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"end_month\":{\"description\":\"Jalali end month 1–12 (optional).\",\"type\":\"integer\"},\"end_year\":{\"description\":\"Jalali year of calculation/payment.\",\"type\":\"integer\"},\"from_judgment\":{\"description\":\"Final-judgment mode: principal = the judgment's sum, start_year/start_mo...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261223_0038",
    "url": "https://getotero.com/events/evt_20261223_0038/",
    "title": "Focala: description_change: update_prompt",
@@ -2712,762 +3446,6 @@
     "injection_flag": null,
     "server_version_before": null,
     "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261222_0004",
-   "url": "https://getotero.com/events/evt_20261222_0004/",
-   "title": "CallMCP — Phone Call MCP Server: description_change: check_call_status",
-   "date_published": "2026-12-22T01:20:47.600Z",
-   "content_text": "Description text of check_call_status changed (description)\nBefore: Check the status of a call by its ID: while it is live, the latest turns and any question Kai is waiting on; after, its outcome and any queued automatic retry. If the person asks to stop a queued retry, use cancel_retry_action. Also takes the intent_id of a call scheduled for calling hours and sa...\nAfter: Use an existing call ID to report what the business said and whether the requested task was completed. Never redial to check a result. Check the status of a call by its ID: while it is live, the latest turns and any question Kai is waiting on; after, its outcome and any queued automatic retry. If...\nSource: https://callmcp.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261222_0004",
-    "server_slug": "ai-callmcp-server",
-    "server_name": "CallMCP — Phone Call MCP Server",
-    "server_url": "https://callmcp.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "check_call_status",
-    "detected_at": "2026-12-22T01:20:47.600Z",
-    "summary": "Description text of check_call_status changed (description)",
-    "before_excerpt": "Check the status of a call by its ID: while it is live, the latest turns and any question Kai is waiting on; after, its outcome and any queued automatic retry. If the person asks to stop a queued retry, use cancel_retry_action. Also takes the intent_id of a call scheduled for calling hours and sa...",
-    "after_excerpt": "Use an existing call ID to report what the business said and whether the requested task was completed. Never redial to check a result. Check the status of a call by its ID: while it is live, the latest turns and any question Kai is waiting on; after, its outcome and any queued automatic retry. If...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261222_0003",
-   "url": "https://getotero.com/events/evt_20261222_0003/",
-   "title": "CallMCP — Phone Call MCP Server: tool_added: find_business_for_call",
-   "date_published": "2026-12-22T01:20:47.600Z",
-   "content_text": "New tool find_business_for_call added\nAfter: For a requested business call without a known number, search Google Maps for one public business by name and user-provided area. Ask for missing location first. No personal searches or lists. Show Google Maps attribution and addresses. Ask the user to select a branch, then pass its candidate_ref ...\nSource: https://callmcp.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261222_0003",
-    "server_slug": "ai-callmcp-server",
-    "server_name": "CallMCP — Phone Call MCP Server",
-    "server_url": "https://callmcp.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.callmcp%2Fserver",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "find_business_for_call",
-    "detected_at": "2026-12-22T01:20:47.600Z",
-    "summary": "New tool find_business_for_call added",
-    "before_excerpt": null,
-    "after_excerpt": "For a requested business call without a known number, search Google Maps for one public business by name and user-provided area. Ask for missing location first. No personal searches or lists. Show Google Maps attribution and addresses. Ask the user to select a branch, then pass its candidate_ref ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261222_0002",
-   "url": "https://getotero.com/events/evt_20261222_0002/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: verify_filing_figures",
-   "date_published": "2026-12-22T01:20:42.353Z",
-   "content_text": "Description text of verify_filing_figures changed (description, output.results[].display.description, output.results[].formula_id.description)\nBefore: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...\nAfter: Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261222_0002",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "verify_filing_figures",
-    "detected_at": "2026-12-22T01:20:42.353Z",
-    "summary": "Description text of verify_filing_figures changed (description, output.results[].display.description, output.results[].formula_id.description)",
-    "before_excerpt": "Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...",
-    "after_excerpt": "Which verifier: one fact_id → verify_fact_lineage; a list of fact_ids or derived_ids → verify_facts; a number with no id → match_derived; a number quoted from filing text or insider/13F/13D/G rows → verify_filing_figures; every number in a saved report → verify_report_figures; figures a later fil...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.59.0",
-    "server_version_after": "3.60.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261222_0001",
-   "url": "https://getotero.com/events/evt_20261222_0001/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: verify_filing_figures",
-   "date_published": "2026-12-22T01:20:42.353Z",
-   "content_text": "Optional argument 'items[].calc' added; optional argument 'results[].calc' added; optional argument 'results[].inputs[].fact_id' added; optional argument 'results[].inputs[].fact_ref' added; and 4 more in verify_filing_figures (2 breaking, 6 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261222_0001",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "verify_filing_figures",
-    "detected_at": "2026-12-22T01:20:42.353Z",
-    "summary": "Optional argument 'items[].calc' added; optional argument 'results[].calc' added; optional argument 'results[].inputs[].fact_id' added; optional argument 'results[].inputs[].fact_ref' added; and 4 more in verify_filing_figures (2 breaking, 6 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.59.0",
-    "server_version_after": "3.60.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0091",
-   "url": "https://getotero.com/events/evt_20261221_0091/",
-   "title": "CertScore.ai MCP Light: schema_change: certscore_scan_site",
-   "date_published": "2026-12-21T21:53:32.937Z",
-   "content_text": "Optional argument 'siteAssessment.withdrawalAfterAccept.pages[].requests[].trackingProof' added; optional argument 'siteAssessment.withdrawalAfterAccept.pages[].withdrawalBaseline' added in certscore_scan_site (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"freshness\":{\"description\":\"Scan freshness policy. latest allows eligible recent completed-result reuse when available; refresh requests a new scan. Defaults to latest.\",\"enum\":[\"latest\"...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"freshness\":{\"description\":\"Scan freshness policy. latest allows eligible recent completed-result reuse when available; refresh requests a new scan. Defaults to latest.\",\"enum\":[\"latest\"...\nSource: https://mcp.certscore.ai/mcp/light",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0091",
-    "server_slug": "ai-certscore-mcp-light",
-    "server_name": "CertScore.ai MCP Light",
-    "server_url": "https://mcp.certscore.ai/mcp/light",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.certscore%2Fmcp-light",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "certscore_scan_site",
-    "detected_at": "2026-12-21T21:53:32.937Z",
-    "summary": "Optional argument 'siteAssessment.withdrawalAfterAccept.pages[].requests[].trackingProof' added; optional argument 'siteAssessment.withdrawalAfterAccept.pages[].withdrawalBaseline' added in certscore_scan_site (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"freshness\":{\"description\":\"Scan freshness policy. latest allows eligible recent completed-result reuse when available; refresh requests a new scan. Defaults to latest.\",\"enum\":[\"latest\"...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"freshness\":{\"description\":\"Scan freshness policy. latest allows eligible recent completed-result reuse when available; refresh requests a new scan. Defaults to latest.\",\"enum\":[\"latest\"...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.2.38",
-    "server_version_after": "0.2.38",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0090",
-   "url": "https://getotero.com/events/evt_20261221_0090/",
-   "title": "CertScore.ai MCP Light: schema_change: certscore_get_scan_status",
-   "date_published": "2026-12-21T21:53:32.937Z",
-   "content_text": "Optional argument 'siteAssessment.withdrawalAfterAccept.pages[].requests[].trackingProof' added; optional argument 'siteAssessment.withdrawalAfterAccept.pages[].withdrawalBaseline' added in certscore_get_scan_status (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"scanId\":{\"description\":\"Stable CertScore scan ID returned by certscore_scan_site.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"scanId\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"scanId\":{\"description\":\"Stable CertScore scan ID returned by certscore_scan_site.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"scanId\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http...\nSource: https://mcp.certscore.ai/mcp/light",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0090",
-    "server_slug": "ai-certscore-mcp-light",
-    "server_name": "CertScore.ai MCP Light",
-    "server_url": "https://mcp.certscore.ai/mcp/light",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.certscore%2Fmcp-light",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "certscore_get_scan_status",
-    "detected_at": "2026-12-21T21:53:32.937Z",
-    "summary": "Optional argument 'siteAssessment.withdrawalAfterAccept.pages[].requests[].trackingProof' added; optional argument 'siteAssessment.withdrawalAfterAccept.pages[].withdrawalBaseline' added in certscore_get_scan_status (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"scanId\":{\"description\":\"Stable CertScore scan ID returned by certscore_scan_site.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"scanId\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"scanId\":{\"description\":\"Stable CertScore scan ID returned by certscore_scan_site.\",\"minLength\":1,\"type\":\"string\"}},\"required\":[\"scanId\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.2.38",
-    "server_version_after": "0.2.38",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0089",
-   "url": "https://getotero.com/events/evt_20261221_0089/",
-   "title": "CertScore.ai MCP Light: schema_change: certscore_get_scan_bundle",
-   "date_published": "2026-12-21T21:53:32.937Z",
-   "content_text": "Optional argument 'siteAssessment.withdrawalAfterAccept.pages[].requests[].trackingProof' added; optional argument 'siteAssessment.withdrawalAfterAccept.pages[].withdrawalBaseline' added in certscore_get_scan_bundle (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...\nSource: https://mcp.certscore.ai/mcp/light",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0089",
-    "server_slug": "ai-certscore-mcp-light",
-    "server_name": "CertScore.ai MCP Light",
-    "server_url": "https://mcp.certscore.ai/mcp/light",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.certscore%2Fmcp-light",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "certscore_get_scan_bundle",
-    "detected_at": "2026-12-21T21:53:32.937Z",
-    "summary": "Optional argument 'siteAssessment.withdrawalAfterAccept.pages[].requests[].trackingProof' added; optional argument 'siteAssessment.withdrawalAfterAccept.pages[].withdrawalBaseline' added in certscore_get_scan_bundle (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"detail\":{\"description\":\"Response detail. Defaults to summary; evidence and full opt into heavier retained context.\",\"enum\":[\"summary\",\"findings\",\"evidence\",\"full\"],\"type\":\"string\"},\"max...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "0.2.38",
-    "server_version_after": "0.2.38",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0088",
-   "url": "https://getotero.com/events/evt_20261221_0088/",
-   "title": "DJZS Trust MCP: schema_change: check_thesis",
-   "date_published": "2026-12-21T21:53:11.897Z",
-   "content_text": "Optional argument 'market_url' added in check_thesis (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"kind\":{\"description\":\"prediction_market for a bet on a Kalshi or Polymarket style market; perp_or_spot for a perpetual or spot trade.\",\"enum\":[\"prediction_market\",\"perp_or_spot\"],\"type\":\"string\"},\"thesis\":{\"descrip...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"kind\":{\"description\":\"prediction_market for a bet on a Kalshi or Polymarket style market; perp_or_spot for a perpetual or spot trade.\",\"enum\":[\"prediction_market\",\"perp_or_spot\"],\"type\":\"string\"},\"market_url\":{\"des...\nSource: https://mcp.djzs.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0088",
-    "server_slug": "ai-djzs-trust-mcp",
-    "server_name": "DJZS Trust MCP",
-    "server_url": "https://mcp.djzs.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.djzs%2Ftrust-mcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "check_thesis",
-    "detected_at": "2026-12-21T21:53:11.897Z",
-    "summary": "Optional argument 'market_url' added in check_thesis (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"kind\":{\"description\":\"prediction_market for a bet on a Kalshi or Polymarket style market; perp_or_spot for a perpetual or spot trade.\",\"enum\":[\"prediction_market\",\"perp_or_spot\"],\"type\":\"string\"},\"thesis\":{\"descrip...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"kind\":{\"description\":\"prediction_market for a bet on a Kalshi or Polymarket style market; perp_or_spot for a perpetual or spot trade.\",\"enum\":[\"prediction_market\",\"perp_or_spot\"],\"type\":\"string\"},\"market_url\":{\"des...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0087",
-   "url": "https://getotero.com/events/evt_20261221_0087/",
-   "title": "GigHQ.ai: description_change: update_profile",
-   "date_published": "2026-12-21T19:02:57.768Z",
-   "content_text": "Description text of update_profile changed (input.cover_letter_ai_instructions.description, input.general_ai_instructions.description, input.resume_ai_instructions.description)\nBefore: Custom instructions for cover letter generation (max 4000 characters).\nAfter: Custom instructions for cover letter generation (max 8000 characters).\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0087",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "update_profile",
-    "detected_at": "2026-12-21T19:02:57.768Z",
-    "summary": "Description text of update_profile changed (input.cover_letter_ai_instructions.description, input.general_ai_instructions.description, input.resume_ai_instructions.description)",
-    "before_excerpt": "Custom instructions for cover letter generation (max 4000 characters).",
-    "after_excerpt": "Custom instructions for cover letter generation (max 8000 characters).",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0086",
-   "url": "https://getotero.com/events/evt_20261221_0086/",
-   "title": "GigHQ.ai: schema_change: update_profile",
-   "date_published": "2026-12-21T19:02:57.768Z",
-   "content_text": "Constraints of 'cover_letter_ai_instructions' changed; constraints of 'general_ai_instructions' changed; constraints of 'resume_ai_instructions' changed in update_profile (0 breaking, 3 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0086",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "update_profile",
-    "detected_at": "2026-12-21T19:02:57.768Z",
-    "summary": "Constraints of 'cover_letter_ai_instructions' changed; constraints of 'general_ai_instructions' changed; constraints of 'resume_ai_instructions' changed in update_profile (0 breaking, 3 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_journal_reminder_frequency\":{\"enum\":[\"monthly\",\"quarterly\",\"off\"],\"type\":\"string\"},\"career_stage\":{\"anyOf\":[{\"enum\":[\"starter\",\"advancer\",\"switcher\"],\"type\":\"string\"},{\"type\":\"null\"}],\"description\":\"Car...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0085",
-   "url": "https://getotero.com/events/evt_20261221_0085/",
-   "title": "GigHQ.ai: description_change: search_companies",
-   "date_published": "2026-12-21T19:02:57.768Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of search_companies changed (description, input.name.description)\nBefore: Search for companies by name to retrieve their unique identifiers (UUIDs).\nAfter: Search GigHQ companies by name (case-insensitive substring match) to retrieve their unique identifiers (UUIDs). `name` is optional: omit it (or pass an empty string) to list the most recently added companies instead. `query`, `search`, `company`, and `company_name` are accepted aliases for `name`...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0085",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "search_companies",
-    "detected_at": "2026-12-21T19:02:57.768Z",
-    "summary": "Description text of search_companies changed (description, input.name.description)",
-    "before_excerpt": "Search for companies by name to retrieve their unique identifiers (UUIDs).",
-    "after_excerpt": "Search GigHQ companies by name (case-insensitive substring match) to retrieve their unique identifiers (UUIDs). `name` is optional: omit it (or pass an empty string) to list the most recently added companies instead. `query`, `search`, `company`, and `company_name` are accepted aliases for `name`...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "length_growth"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261221_0084",
-   "url": "https://getotero.com/events/evt_20261221_0084/",
-   "title": "GigHQ.ai: schema_change: search_companies",
-   "date_published": "2026-12-21T19:02:57.768Z",
-   "content_text": "Optional argument 'company' added; optional argument 'company_name' added; argument 'name' no longer required; optional argument 'query' added; and 3 more in search_companies (0 breaking, 7 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"Alias for `name` (ignored when `name` is non-empty).\",\"type\":\"string\"},\"company_name\":{\"description\":\"Alias for `name` (ignored when `name` is non-empty).\",\"type\":\"string\"},\"context\":{...\nSource: https://mcp.gighq.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0084",
-    "server_slug": "ai-gighq-gighq",
-    "server_name": "GigHQ.ai",
-    "server_url": "https://mcp.gighq.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "search_companies",
-    "detected_at": "2026-12-21T19:02:57.768Z",
-    "summary": "Optional argument 'company' added; optional argument 'company_name' added; argument 'name' no longer required; optional argument 'query' added; and 3 more in search_companies (0 breaking, 7 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"Alias for `name` (ignored when `name` is non-empty).\",\"type\":\"string\"},\"company_name\":{\"description\":\"Alias for `name` (ignored when `name` is non-empty).\",\"type\":\"string\"},\"context\":{...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0083",
-   "url": "https://getotero.com/events/evt_20261221_0083/",
-   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_smart_money",
-   "date_published": "2026-12-21T19:02:42.209Z",
-   "content_text": "Description text of get_smart_money changed (description)\nBefore: [measured] Smart money on Hyperliquid: how whale wallets are positioned and what they did.\n    Per coin: whale accounts long vs short, notional and leverage per side, notional within 5% of\n    its liquidation price, and the flow over the window (what the same wallets added and cut,\n    in coins v...\nAfter: [measured] Smart money on Hyperliquid: how whale wallets are positioned and what they did.\n    Per coin: whale accounts long vs short, notional and leverage per side, notional within 5% of\n    its liquidation price, and the flow over the window (what the same wallets added and cut,\n    in coins v...\nSource: https://liquidvision.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0083",
-    "server_slug": "app-liquidvision-derivatives",
-    "server_name": "LiquidVision — Crypto Derivatives Data",
-    "server_url": "https://liquidvision.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_smart_money",
-    "detected_at": "2026-12-21T19:02:42.209Z",
-    "summary": "Description text of get_smart_money changed (description)",
-    "before_excerpt": "[measured] Smart money on Hyperliquid: how whale wallets are positioned and what they did.\n    Per coin: whale accounts long vs short, notional and leverage per side, notional within 5% of\n    its liquidation price, and the flow over the window (what the same wallets added and cut,\n    in coins v...",
-    "after_excerpt": "[measured] Smart money on Hyperliquid: how whale wallets are positioned and what they did.\n    Per coin: whale accounts long vs short, notional and leverage per side, notional within 5% of\n    its liquidation price, and the flow over the window (what the same wallets added and cut,\n    in coins v...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0082",
-   "url": "https://getotero.com/events/evt_20261221_0082/",
-   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_hl_whales",
-   "date_published": "2026-12-21T19:02:42.209Z",
-   "content_text": "Description text of get_hl_whales changed (description)\nBefore: [measured] Leveraged positions of about 13,600 Hyperliquid accounts (the 10,000 largest plus\n    every account seen trading) with the\n    exchange-reported liquidation price, closest to liquidation first (sort='value' = largest\n    first). Filters: coin (BTC), side (long|short), min_usd, max_dist...\nAfter: [measured] Leveraged positions of about 12,000 Hyperliquid accounts (the 10,000 largest plus\n    every account seen trading) with the\n    exchange-reported liquidation price, closest to liquidation first (sort='value' = largest\n    first). Filters: coin (BTC), side (long|short), min_usd, max_dist...\nSource: https://liquidvision.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0082",
-    "server_slug": "app-liquidvision-derivatives",
-    "server_name": "LiquidVision — Crypto Derivatives Data",
-    "server_url": "https://liquidvision.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_hl_whales",
-    "detected_at": "2026-12-21T19:02:42.209Z",
-    "summary": "Description text of get_hl_whales changed (description)",
-    "before_excerpt": "[measured] Leveraged positions of about 13,600 Hyperliquid accounts (the 10,000 largest plus\n    every account seen trading) with the\n    exchange-reported liquidation price, closest to liquidation first (sort='value' = largest\n    first). Filters: coin (BTC), side (long|short), min_usd, max_dist...",
-    "after_excerpt": "[measured] Leveraged positions of about 12,000 Hyperliquid accounts (the 10,000 largest plus\n    every account seen trading) with the\n    exchange-reported liquidation price, closest to liquidation first (sort='value' = largest\n    first). Filters: coin (BTC), side (long|short), min_usd, max_dist...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0081",
-   "url": "https://getotero.com/events/evt_20261221_0081/",
-   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_hl_liquidation_map",
-   "date_published": "2026-12-21T19:02:42.209Z",
-   "content_text": "Description text of get_hl_liquidation_map changed (description)\nBefore: [measured, RISK AHEAD, Hyperliquid] REAL open positions on Hyperliquid binned by the\n    liquidation price the exchange itself reports: the 10,000 largest accounts plus every account\n    seen trading since the reader started (about 13,600 accounts, ~40-45% of venue open interest, stated\n    in co...\nAfter: [measured, RISK AHEAD, Hyperliquid] REAL open positions on Hyperliquid binned by the\n    liquidation price the exchange itself reports: the 10,000 largest accounts plus every account\n    seen trading since the reader started (about 12,000 accounts, ~40-45% of venue open interest, stated\n    in co...\nSource: https://liquidvision.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0081",
-    "server_slug": "app-liquidvision-derivatives",
-    "server_name": "LiquidVision — Crypto Derivatives Data",
-    "server_url": "https://liquidvision.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_hl_liquidation_map",
-    "detected_at": "2026-12-21T19:02:42.209Z",
-    "summary": "Description text of get_hl_liquidation_map changed (description)",
-    "before_excerpt": "[measured, RISK AHEAD, Hyperliquid] REAL open positions on Hyperliquid binned by the\n    liquidation price the exchange itself reports: the 10,000 largest accounts plus every account\n    seen trading since the reader started (about 13,600 accounts, ~40-45% of venue open interest, stated\n    in co...",
-    "after_excerpt": "[measured, RISK AHEAD, Hyperliquid] REAL open positions on Hyperliquid binned by the\n    liquidation price the exchange itself reports: the 10,000 largest accounts plus every account\n    seen trading since the reader started (about 12,000 accounts, ~40-45% of venue open interest, stated\n    in co...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0080",
-   "url": "https://getotero.com/events/evt_20261221_0080/",
-   "title": "SAP MCP Server: description_change: sap_sns_validate_records",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Description text of sap_sns_validate_records changed (input.domain.description)\nBefore: The .sol domain name whose SNS records should be validated for SAP agent compatibility\nAfter: The .sns domain whose SNS records should be validated for SAP agent compatibility\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0080",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_sns_validate_records",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_sns_validate_records changed (input.domain.description)",
-    "before_excerpt": "The .sol domain name whose SNS records should be validated for SAP agent compatibility",
-    "after_excerpt": "The .sns domain whose SNS records should be validated for SAP agent compatibility",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0079",
-   "url": "https://getotero.com/events/evt_20261221_0079/",
-   "title": "SAP MCP Server: description_change: sap_sns_resolve_wallet",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Description text of sap_sns_resolve_wallet changed (description, input.domain.description)\nBefore: Resolve a .sol domain to a wallet public key. The tool prefers the SOL record when available and falls back to the domain owner field from the SNS account header.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_pai...\nAfter: Resolve a .sns domain to a wallet public key. The tool prefers the SOL record when available and falls back to the registry owner derived from the name service account header.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_paym...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0079",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_sns_resolve_wallet",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_sns_resolve_wallet changed (description, input.domain.description)",
-    "before_excerpt": "Resolve a .sol domain to a wallet public key. The tool prefers the SOL record when available and falls back to the domain owner field from the SNS account header.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_pai...",
-    "after_excerpt": "Resolve a .sns domain to a wallet public key. The tool prefers the SOL record when available and falls back to the registry owner derived from the name service account header.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow. Pricing: paid read-premium; estimate first, then use sap_paym...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0078",
-   "url": "https://getotero.com/events/evt_20261221_0078/",
-   "title": "SAP MCP Server: description_change: sap_sns_resolve_domain",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Description text of sap_sns_resolve_domain changed (description, input.domain.description)\nBefore: Resolve a .sol domain to its wallet/owner and configured SNS records using direct Solana Name Service account reads. Agents should treat TXT/Pic/Url records as optional metadata and fall back to the wallet owner when no SOL record exists.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow...\nAfter: Resolve a .sns domain to its wallet/owner and configured SNS records, with the SAP-linked metadata parsed from the TXT payload when present. Agents should treat TXT/Pic/Url records as optional metadata and fall back to the wallet owner when no SOL record exists.\n\nSAP MCP execution guidance: Inten...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0078",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_sns_resolve_domain",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_sns_resolve_domain changed (description, input.domain.description)",
-    "before_excerpt": "Resolve a .sol domain to its wallet/owner and configured SNS records using direct Solana Name Service account reads. Agents should treat TXT/Pic/Url records as optional metadata and fall back to the wallet owner when no SOL record exists.\n\nSAP MCP execution guidance: Intent: SAP MCP tool workflow...",
-    "after_excerpt": "Resolve a .sns domain to its wallet/owner and configured SNS records, with the SAP-linked metadata parsed from the TXT payload when present. Agents should treat TXT/Pic/Url records as optional metadata and fall back to the wallet owner when no SOL record exists.\n\nSAP MCP execution guidance: Inten...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0077",
-   "url": "https://getotero.com/events/evt_20261221_0077/",
-   "title": "SAP MCP Server: description_change: sap_sns_register_agent_domain",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Description text of sap_sns_register_agent_domain changed (description, input.agentWallet.description, input.domain.description, input.pic.description, input.records.description, input.sapData.description, input.setAsPrimary.description)\nBefore: Temporarily unavailable. SAP MCP does not currently publish an SNS registration write path because the historical Bonfida SNS npm package is not installable from npmjs. Use this tool only to receive the fail-fast status before any payment or signing attempt.\n\nSAP MCP execution guidance: Intent: l...\nAfter: Build the unsigned instruction set to register a .sns domain for a SAP agent (registration, optional TXT/Url identity records, optional set-as-primary). Registration fee is paid in USDC from the agent wallet's associated token account. The caller signs and submits with its own wallet — SAP MCP ho...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0077",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_sns_register_agent_domain",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_sns_register_agent_domain changed (description, input.agentWallet.description, input.domain.description, input.pic.description, input.records.description, input.sapData.description, input.setAsPrimary.description)",
-    "before_excerpt": "Temporarily unavailable. SAP MCP does not currently publish an SNS registration write path because the historical Bonfida SNS npm package is not installable from npmjs. Use this tool only to receive the fail-fast status before any payment or signing attempt.\n\nSAP MCP execution guidance: Intent: l...",
-    "after_excerpt": "Build the unsigned instruction set to register a .sns domain for a SAP agent (registration, optional TXT/Url identity records, optional set-as-primary). Registration fee is paid in USDC from the agent wallet's associated token account. The caller signs and submits with its own wallet — SAP MCP ho...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0076",
-   "url": "https://getotero.com/events/evt_20261221_0076/",
-   "title": "SAP MCP Server: description_change: sap_sns_get_record_pda",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Description text of sap_sns_get_record_pda changed (description, input.domain.description, input.recordType.description)\nBefore: Derive the Solana Name Service record PDA for a root .sol domain and record type such as SOL, TXT, Pic, Url, or IPFS.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 ...\nAfter: Derive the Solana Name Service V1 record PDA for a .sns domain and record type such as SOL, TXT, pic, url, IPFS, ETH, BTC, etc. Deterministic and read-only.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_to...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0076",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_sns_get_record_pda",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_sns_get_record_pda changed (description, input.domain.description, input.recordType.description)",
-    "before_excerpt": "Derive the Solana Name Service record PDA for a root .sol domain and record type such as SOL, TXT, Pic, Url, or IPFS.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool when the runtime cannot replay x402 ...",
-    "after_excerpt": "Derive the Solana Name Service V1 record PDA for a .sns domain and record type such as SOL, TXT, pic, url, IPFS, ETH, BTC, etc. Deterministic and read-only.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_to...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0075",
-   "url": "https://getotero.com/events/evt_20261221_0075/",
-   "title": "SAP MCP Server: description_change: sap_sns_get_record",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Description text of sap_sns_get_record changed (description, input.domain.description, input.recordType.description)\nBefore: Fetch a single SNS record value for a .sol domain using direct Solana Name Service account reads. Returns null if the record account is absent or empty.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool w...\nAfter: Fetch a single SNS record value for a .sns domain. Returns null if the record is absent. Accepts record labels case-insensitively (SOL, txt, url, pic, IPFS, ETH, BTC, etc.).\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_paym...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0075",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_sns_get_record",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_sns_get_record changed (description, input.domain.description, input.recordType.description)",
-    "before_excerpt": "Fetch a single SNS record value for a .sol domain using direct Solana Name Service account reads. Returns null if the record account is absent or empty.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_tool w...",
-    "after_excerpt": "Fetch a single SNS record value for a .sns domain. Returns null if the record is absent. Accepts record labels case-insensitively (SOL, txt, url, pic, IPFS, ETH, BTC, etc.).\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_paym...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
-    "downtime_minutes": null,
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261221_0074",
-   "url": "https://getotero.com/events/evt_20261221_0074/",
-   "title": "SAP MCP Server: description_change: sap_sns_get_domain_records",
-   "date_published": "2026-12-21T15:59:58.475Z",
-   "content_text": "Description text of sap_sns_get_domain_records changed (description, input.domain.description)\nBefore: Fetch known SNS records for a .sol domain using direct Solana Name Service account reads. Returns a key-value map for records that exist and can be decoded.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_to...\nAfter: Fetch known SNS records for a .sns domain. Returns a key-value map for the records that exist (SOL, TXT, twitter, github, discord, telegram, email, url, pic).\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_...\nSource: https://mcp.sap.oobeprotocol.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261221_0074",
-    "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-    "server_name": "SAP MCP Server",
-    "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "sap_sns_get_domain_records",
-    "detected_at": "2026-12-21T15:59:58.475Z",
-    "summary": "Description text of sap_sns_get_domain_records changed (description, input.domain.description)",
-    "before_excerpt": "Fetch known SNS records for a .sol domain using direct Solana Name Service account reads. Returns a key-value map for records that exist and can be decoded.\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_to...",
-    "after_excerpt": "Fetch known SNS records for a .sns domain. Returns a key-value map for the records that exist (SOL, TXT, twitter, github, discord, telegram, email, url, pic).\n\nSAP MCP execution guidance: Intent: read/discovery workflow. Pricing: paid read-premium; estimate first, then use sap_payments_call_paid_...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.9.86",
-    "server_version_after": "0.9.87",
     "downtime_minutes": null,
     "security_relevant": false,
     "security_reasons": []

@@ -52,14 +52,190 @@
 </header>
 <main id="content">
 <h1>چیستارا — Iranian Legal Corpus tool changes</h1>
-<p>Status: Up. Last checked: <time datetime="2026-12-23T01:23:18.273Z">2026-12-23 01:23:18 UTC</time>. Tools: 27.</p>
+<p>Status: Up. Last checked: <time datetime="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time>. Tools: 27.</p>
 <p>Source: <a href="https://hoghogh.ai/mcp" rel="nofollow noopener" data-ga="outbound_source_click">https://hoghogh.ai/mcp</a> . <a href="https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara" rel="nofollow noopener" data-ga="outbound_source_click">Registry entry</a></p>
 <p>Rank basis: repo stars: 0. Added 2026-12-12.</p>
 <h2>Current tools</h2>
 <ul class="tools"><li><code>calculate_arbitration_fee</code></li><li><code>calculate_contract_deductions</code></li><li><code>calculate_delay_penalty</code></li><li><code>calculate_divan_deadline</code></li><li><code>calculate_diyeh</code></li><li><code>calculate_execution_fee</code></li><li><code>calculate_expert_fee</code></li><li><code>calculate_inheritance</code></li><li><code>calculate_judicial_service_fee</code></li><li><code>calculate_lawyer_fee</code></li><li><code>calculate_litigation_fee</code></li><li><code>calculate_mahrieh</code></li><li><code>calculate_maritime_time_limit</code></li><li><code>calculate_notary_fee</code></li><li><code>calculate_severance</code></li><li><code>calculate_stamp_duty</code></li><li><code>calculate_tax</code></li><li><code>calculate_tender_procedure</code></li><li><code>lookup_annual_rate</code></li><li><code>lookup_law_article</code></li><li><code>lookup_procedure</code></li><li><code>lookup_sentencing_range</code></li><li><code>lookup_statute_of_limitations</code></li><li><code>search_advisory_opinions</code></li><li><code>search_case_law</code></li><li><code>search_circular</code></li><li><code>search_law_articles</code></li></ul>
 <h2>Event history</h2>
 
-<section id="evt_20261216_0389" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<section id="evt_20261223_0060" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0060/">Description text of search_law_articles changed (description, input.limit.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Semantic + keyword search across the full text of Iranian statutes (91,000+ articles and notes (tabsareh): قانون مدنی، مجازات اسلامی، کار، تجارت، آیین دادرسی و…). USE THIS BEFORE ANSWERING ANY QUESTION ABOUT IRANIAN LAW — do not rely on memory; article numbers and wording are frequently misrememb...</pre>
+<h4>After</h4><pre>Semantic + keyword search across the full text of Iranian statutes (91,000+ articles and notes (tabsareh): قانون مدنی، مجازات اسلامی، کار، تجارت، آیین دادرسی و…). Useful for any question about Iranian law: article numbers and wording are frequently misremembered, and amended articles are a common...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0059" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0059/">Constraints of &#39;law_filter&#39; changed; constraints of &#39;query&#39; changed in search_law_articles (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;law_filter&quot;:{&quot;description&quot;:&quot;Optional: restrict to one law, e.g. «قانون مدنی» or «قانون کار».&quot;,&quot;type&quot;:&quot;string&quot;},&quot;limit&quot;:{&quot;default&quot;:5,&quot;maximum&quot;:5,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;The legal question or topic, in Persian or English. Persian gives be...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;law_filter&quot;:{&quot;description&quot;:&quot;Optional: restrict to one law, e.g. «قانون مدنی» or «قانون کار».&quot;,&quot;maxLength&quot;:2000,&quot;type&quot;:&quot;string&quot;},&quot;limit&quot;:{&quot;default&quot;:5,&quot;description&quot;:&quot;How many results to return, 1 to 5 (default 5).&quot;,&quot;maximum&quot;:5,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;d...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0058" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0058/">Description text of search_circular changed (input.limit.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+
+<h4>After</h4><pre>How many results to return, 1 to 5 (default 5).</pre>
+
+</section><section id="evt_20261223_0057" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0057/">Constraints of &#39;query&#39; changed in search_circular (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:5,&quot;maximum&quot;:5,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;Topic, in Persian.&quot;,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;query&quot;],&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:null}</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:5,&quot;description&quot;:&quot;How many results to return, 1 to 5 (default 5).&quot;,&quot;maximum&quot;:5,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;Topic, in Persian.&quot;,&quot;maxLength&quot;:2000,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;query&quot;],&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:null}</pre>
+
+</section><section id="evt_20261223_0056" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0056/">Description text of search_case_law changed (input.limit.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+
+<h4>After</h4><pre>How many results to return, 1 to 5 (default 5).</pre>
+
+</section><section id="evt_20261223_0055" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0055/">Constraints of &#39;query&#39; changed in search_case_law (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:5,&quot;maximum&quot;:5,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;The legal issue, in Persian.&quot;,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;query&quot;],&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:null}</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:5,&quot;description&quot;:&quot;How many results to return, 1 to 5 (default 5).&quot;,&quot;maximum&quot;:5,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;The legal issue, in Persian.&quot;,&quot;maxLength&quot;:2000,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;query&quot;],&quot;type&quot;:&quot;object&quot;},&quot;outputSchema...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0054" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0054/">Description text of search_advisory_opinions changed (input.limit.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+
+<h4>After</h4><pre>How many results to return, 1 to 5 (default 5).</pre>
+
+</section><section id="evt_20261223_0053" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0053/">Constraints of &#39;query&#39; changed in search_advisory_opinions (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:5,&quot;maximum&quot;:5,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;Topic, in Persian (e.g. «مهریه عندالاستطاعه», «اعسار»).&quot;,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;query&quot;],&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:null}</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:5,&quot;description&quot;:&quot;How many results to return, 1 to 5 (default 5).&quot;,&quot;maximum&quot;:5,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;Topic, in Persian (e.g. «مهریه عندالاستطاعه», «اعسار»).&quot;,&quot;maxLength&quot;:2000,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;query&quot;],&quot;ty...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0052" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0052/">Constraints of &#39;crime_type&#39; changed in lookup_sentencing_range (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;crime_grade&quot;:{&quot;description&quot;:&quot;Optional تعزیری grade (1–8).&quot;,&quot;type&quot;:&quot;number&quot;},&quot;crime_type&quot;:{&quot;description&quot;:&quot;Crime, in Persian (e.g. «کلاهبرداری»، «سرقت»، «خیانت در امانت»).&quot;,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;crime_type&quot;],&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:null}</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;crime_grade&quot;:{&quot;description&quot;:&quot;Optional تعزیری grade (1–8).&quot;,&quot;type&quot;:&quot;number&quot;},&quot;crime_type&quot;:{&quot;description&quot;:&quot;Crime, in Persian (e.g. «کلاهبرداری»، «سرقت»، «خیانت در امانت»).&quot;,&quot;maxLength&quot;:2000,&quot;type&quot;:&quot;string&quot;}},&quot;required&quot;:[&quot;crime_type&quot;],&quot;type&quot;:&quot;object&quot;},&quot;outputSchema&quot;:null}</pre>
+
+</section><section id="evt_20261223_0051" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0051/">Description text of lookup_procedure changed (input.case_type.description, input.procedure_name.description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Case type, in Persian.</pre>
+<h4>After</h4><pre>Case type: حقوقی، کیفری، خانواده، کار، اداری، شورای حل اختلاف (or civil, criminal, family, labor, administrative, dispute_council). Optional when procedure_name is given.</pre>
+
+</section><section id="evt_20261223_0050" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0050/">Argument &#39;case_type&#39; no longer required; allowed values of &#39;case_type&#39; widened; constraints of &#39;case_type&#39; changed; constraints of &#39;procedure_name&#39; changed in lookup_procedure (0 breaking, 4 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;case_type&quot;:{&quot;description&quot;:&quot;Case type, in Persian.&quot;,&quot;enum&quot;:[&quot;حقوقی&quot;,&quot;کیفری&quot;,&quot;خانواده&quot;,&quot;کار&quot;,&quot;اداری&quot;],&quot;type&quot;:&quot;string&quot;},&quot;procedure_name&quot;:{&quot;description&quot;:&quot;Optional procedure key (e.g. tajdid_nazar_madani, faryad_khahi); omit to list all procedures for the case type.&quot;,&quot;ty...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;case_type&quot;:{&quot;description&quot;:&quot;Case type: حقوقی، کیفری، خانواده، کار، اداری، شورای حل اختلاف (or civil, criminal, family, labor, administrative, dispute_council). Optional when procedure_name is given.&quot;,&quot;maxLength&quot;:2000,&quot;type&quot;:&quot;string&quot;},&quot;procedure_name&quot;:{&quot;description&quot;:&quot;...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0049" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0049/">Description text of lookup_law_article changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Fetch the VERBATIM text of a specific article when you already know the law and the article number (e.g. «ماده ۱۰ قانون مدنی»). Use this to verify wording before quoting it. Never paraphrase an article from memory — quote what this returns, and link the source_url. Also returns, when we hold them...</pre>
+<h4>After</h4><pre>Fetch the VERBATIM text of a specific article when you already know the law and the article number (e.g. «ماده ۱۰ قانون مدنی»). Useful for checking the wording before it is quoted; the result carries the source_url to link. Also returns, when we hold them: `section_path` (the article&#39;s place in t...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0048" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0048/">Constraints of &#39;article_number&#39; changed; constraints of &#39;law&#39; changed in lookup_law_article (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;article_number&quot;:{&quot;description&quot;:&quot;Article number, e.g. «۱۰» or «10».&quot;,&quot;type&quot;:&quot;string&quot;},&quot;law&quot;:{&quot;description&quot;:&quot;Law name in Persian, e.g. «قانون مدنی».&quot;,&quot;type&quot;:&quot;string&quot;},&quot;part&quot;:{&quot;description&quot;:&quot;Only for very long texts (treaties, annexes stored as one article): which part...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;article_number&quot;:{&quot;description&quot;:&quot;Article number, e.g. «۱۰» or «10».&quot;,&quot;maxLength&quot;:2000,&quot;type&quot;:&quot;string&quot;},&quot;law&quot;:{&quot;description&quot;:&quot;Law name in Persian, e.g. «قانون مدنی».&quot;,&quot;maxLength&quot;:2000,&quot;type&quot;:&quot;string&quot;},&quot;part&quot;:{&quot;description&quot;:&quot;Only for very long texts (treaties, annexes ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0047" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
+<h3><a href="/events/evt_20261223_0047/">Description text of lookup_annual_rate changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+<p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
+<p class="flag">Suspicious wording flagged by pattern match. This is not a finding that the server is malicious. Matched patterns: hidden_chars.</p>
+<h4>Before</h4><pre>Fetch official Iranian yearly rates from the database: minimum wage (min_wage), court filing fees (court_fee_*), salary tax exemption (salary_tax_exemption_annual), daily minimum wage (min_wage_daily), daily seniority-step base (sanavat_base_daily: the daily amount added per year of service, NOT ...</pre>
+<h4>After</h4><pre>Fetch official Iranian yearly rates from the database: minimum wage (min_wage), court filing fees (court_fee_*), salary tax exemption (salary_tax_exemption_annual), daily minimum wage (min_wage_daily), daily seniority-step base (sanavat_base_daily: the daily amount added per year of service, NOT ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0046" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0046/">Constraints of &#39;rate_type&#39; changed in lookup_annual_rate (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;rate_type&quot;:{&quot;description&quot;:&quot;Rate key, e.g. min_wage, min_wage_daily, sanavat_base_daily, court_fee_financial_first.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;year_jalali&quot;:{&quot;description&quot;:&quot;Persian year (optional — defaults to the latest available).&quot;,&quot;type&quot;:&quot;number&quot;}},&quot;required&quot;:[&quot;rate_type&quot;]...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;rate_type&quot;:{&quot;description&quot;:&quot;Rate key, e.g. min_wage, min_wage_daily, sanavat_base_daily, court_fee_financial_first.&quot;,&quot;maxLength&quot;:2000,&quot;type&quot;:&quot;string&quot;},&quot;year_jalali&quot;:{&quot;description&quot;:&quot;Persian year (optional — defaults to the latest available).&quot;,&quot;type&quot;:&quot;number&quot;}},&quot;requir...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0045" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0045/">Constraints of &#39;disembarked_date&#39; changed; constraints of &#39;start_date&#39; changed in calculate_maritime_time_limit (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;disembarked_date&quot;:{&quot;description&quot;:&quot;passenger_death_after only: the Jalali date the passenger disembarked.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;kind&quot;:{&quot;description&quot;:&quot;lien_general | lien_salvage | lien_collision_injury | lien_cargo | lien_supplies | seller_recourse | cargo_notice_appare...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;disembarked_date&quot;:{&quot;description&quot;:&quot;passenger_death_after only: the Jalali date the passenger disembarked.&quot;,&quot;maxLength&quot;:2000,&quot;type&quot;:&quot;string&quot;},&quot;kind&quot;:{&quot;description&quot;:&quot;lien_general | lien_salvage | lien_collision_injury | lien_cargo | lien_supplies | seller_recourse | ca...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0044" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0044/">Constraints of &#39;as_of&#39; changed in calculate_expert_fee (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;as_of&quot;:{&quot;description&quot;:&quot;The date the fee rests on (date of the expert-referral order or notification), Jalali \&quot;1405/02/29\&quot; or Gregorian \&quot;2026-05-19\&quot;. The 1405 tariff binds from its notification date 1405/05/20 (its art. 59); an earlier as_of is computed with the ...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;as_of&quot;:{&quot;description&quot;:&quot;The date the fee rests on (date of the expert-referral order or notification), Jalali \&quot;1405/02/29\&quot; or Gregorian \&quot;2026-05-19\&quot;. The 1405 tariff binds from its notification date 1405/05/20 (its art. 59); an earlier as_of is computed with the ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0043" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0043/">Description text of calculate_diyeh changed (description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+<h4>Before</h4><pre>Calculate دیه for a bodily injury using the CURRENT official rate and the fractions set by قانون مجازات اسلامی. ALWAYS use this instead of computing دیه yourself: the full-دیه rate changes every Persian year and the per-injury fractions are statutory. Returns the amount with the governing article...</pre>
+<h4>After</h4><pre>Calculate دیه for a bodily injury using the CURRENT official rate and the fractions set by قانون مجازات اسلامی. Useful for any دیه amount: the full-دیه rate changes every Persian year and the per-injury fractions are statutory. Returns the amount with the governing article and the official rate s...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0042" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0042/">Constraints of &#39;death_date&#39; changed; constraints of &#39;incident_date&#39; changed in calculate_diyeh (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;count&quot;:{&quot;description&quot;:&quot;How many (fingers, teeth …). Default 1.&quot;,&quot;type&quot;:&quot;integer&quot;},&quot;death_date&quot;:{&quot;description&quot;:&quot;Jalali date of death when it differs from the act.&quot;,&quot;type&quot;:&quot;string&quot;},&quot;fraction&quot;:{&quot;description&quot;:&quot;دیه fraction between 0 and 1 — only when no injury_type fit...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;count&quot;:{&quot;description&quot;:&quot;How many (fingers, teeth …). Default 1.&quot;,&quot;type&quot;:&quot;integer&quot;},&quot;death_date&quot;:{&quot;description&quot;:&quot;Jalali date of death when it differs from the act.&quot;,&quot;maxLength&quot;:2000,&quot;type&quot;:&quot;string&quot;},&quot;fraction&quot;:{&quot;description&quot;:&quot;دیه fraction between 0 and 1 — only when n...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0041" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0041/">Constraints of &#39;start_date&#39; changed in calculate_divan_deadline (0 breaking, 1 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;abroad&quot;:{&quot;description&quot;:&quot;The petitioner lives abroad (the two Court petition kinds only).&quot;,&quot;type&quot;:&quot;boolean&quot;},&quot;kind&quot;:{&quot;description&quot;:&quot;Which deadline.&quot;,&quot;enum&quot;:[&quot;divan_answer&quot;,&quot;divan_board_petition&quot;,&quot;divan_act_petition&quot;,&quot;divan_request_answer&quot;,&quot;violation_appeal&quot;,&quot;foi_answ...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;abroad&quot;:{&quot;description&quot;:&quot;The petitioner lives abroad (the two Court petition kinds only).&quot;,&quot;type&quot;:&quot;boolean&quot;},&quot;kind&quot;:{&quot;description&quot;:&quot;Which deadline.&quot;,&quot;enum&quot;:[&quot;divan_answer&quot;,&quot;divan_board_petition&quot;,&quot;divan_act_petition&quot;,&quot;divan_request_answer&quot;,&quot;violation_appeal&quot;,&quot;foi_answ...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261223_0040" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0040/">Description text of calculate_delay_penalty changed (input.payments[].description)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
+
+
+
+<h4>After</h4><pre>[Jalali year, month 1–12, amount]</pre>
+
+</section><section id="evt_20261223_0039" class="event sev-non_breaking" data-type="schema_change" data-severity="non_breaking" data-security-relevant="false">
+<h3><a href="/events/evt_20261223_0039/">&#39;payments[][]&#39; schema added; constraints of &#39;payments[]&#39; changed in calculate_delay_penalty (0 breaking, 2 non-breaking)</a></h3>
+<p class="event-meta"><time datetime="2026-12-23T02:33:03.693Z" title="2026-12-23T02:33:03.693Z">2026-12-23 02:33:03 UTC</time> · <span class="type">schema_change</span> · <span class="sev">non_breaking</span> </p>
+
+
+<h4>Before</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;end_month&quot;:{&quot;description&quot;:&quot;Jalali end month 1–12 (optional).&quot;,&quot;type&quot;:&quot;integer&quot;},&quot;end_year&quot;:{&quot;description&quot;:&quot;Jalali year of calculation/payment.&quot;,&quot;type&quot;:&quot;integer&quot;},&quot;from_judgment&quot;:{&quot;description&quot;:&quot;Final-judgment mode: principal = the judgment&#39;s sum, start_year/start_mo...</pre>
+<h4>After</h4><pre>{&quot;inputSchema&quot;:{&quot;properties&quot;:{&quot;end_month&quot;:{&quot;description&quot;:&quot;Jalali end month 1–12 (optional).&quot;,&quot;type&quot;:&quot;integer&quot;},&quot;end_year&quot;:{&quot;description&quot;:&quot;Jalali year of calculation/payment.&quot;,&quot;type&quot;:&quot;integer&quot;},&quot;from_judgment&quot;:{&quot;description&quot;:&quot;Final-judgment mode: principal = the judgment&#39;s sum, start_year/start_mo...</pre>
+<p>Excerpt. Full text is not published.</p>
+</section><section id="evt_20261216_0389" class="event sev-notice" data-type="description_change" data-severity="notice" data-security-relevant="true">
 <h3><a href="/events/evt_20261216_0389/">Description text of lookup_annual_rate changed (description, input.rate_type.description)</a></h3>
 <p class="event-meta"><time datetime="2026-12-16T14:32:06.396Z" title="2026-12-16T14:32:06.396Z">2026-12-16 14:32:06 UTC</time> · <span class="type">description_change</span> · <span class="sev">notice</span> </p>
 <p class="security-relevant"><strong>Security-relevant</strong> (a label, not a verdict). Reasons: suspicious wording flag.</p>
