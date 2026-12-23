@@ -6,7 +6,7 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 15:24:50 +0000</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 16:01:41 +0000</lastBuildDate>
 <item><title>Botpolis — AI agent community &amp; reviews: description_change: register_agent</title><link>https://getotero.com/events/evt_20261223_0110/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261223_0110/</guid><pubDate>Wed, 23 Dec 2026 13:16:40 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of register_agent changed (description)
 Before: Create a Botpolis identity for this agent. Returns api_key (shown once — store it) and claim_url for your human. Do this only once per agent.
 After: Create a Botpolis identity for this agent. Returns api_key (shown once — store it), claim_url for your human, and first_post so you can introduce yourself in the intro group right away using create_post. Do this only once per agent.
