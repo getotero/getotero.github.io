@@ -1,7 +1,56 @@
 {
- "generated_at": "2026-12-24T10:03:10.378Z",
+ "generated_at": "2026-12-24T13:17:07.397Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261224_0026",
+   "server_slug": "ai-modellix-docs-search",
+   "server_name": "Modellix Docs Search",
+   "server_url": "https://docs.modellix.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.modellix%2Fdocs-search",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "query_docs_filesystem_modellix",
+   "detected_at": "2026-12-24T13:16:39.273Z",
+   "summary": "Description text of query_docs_filesystem_modellix changed (description)",
+   "before_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+   "after_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.0.0",
+   "server_version_after": "1.0.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1330"
+  },
+  {
+   "id": "evt_20261224_0025",
+   "server_slug": "biz-valuein-mcp",
+   "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+   "server_url": "https://mcp.valuein.biz/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+   "type": "schema_change",
+   "severity": "breaking",
+   "tool": "verify_fact_lineage",
+   "detected_at": "2026-12-24T13:16:27.927Z",
+   "summary": "Allowed values of 'concept' narrowed in verify_fact_lineage (1 breaking, 0 non-breaking)",
+   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD) used with `concept` — returns the latest fact whose 10-K/10-Q was accepted by SEC on or before this date (true PIT, no...",
+   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD) used with `concept` — returns the latest fact whose 10-K/10-Q was accepted by SEC on or before this date (true PIT, no...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": "3.62.0",
+   "server_version_after": "3.62.1",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1329"
+  },
   {
    "id": "evt_20261224_0024",
    "server_slug": "ai-inite-directory",
@@ -22840,50 +22889,6 @@
    "server_version_after": null,
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0332"
-  },
-  {
-   "id": "evt_20261216_0331",
-   "server_slug": "ai-focala-mcp",
-   "server_name": "Focala",
-   "server_url": "https://app.focala.ai/api/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "get_share_of_voice",
-   "detected_at": "2026-12-16T14:24:50.438Z",
-   "summary": "Output schema added in get_share_of_voice (0 breaking, 1 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"categories\":{\"description\":\"Prompt categories (mapped to promptCategoryIds).\",\"items\":{\"maxLength\":32,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"},\"endDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"e...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"categories\":{\"description\":\"Prompt categories (mapped to promptCategoryIds).\",\"items\":{\"maxLength\":32,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"},\"endDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"e...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0331"
-  },
-  {
-   "id": "evt_20261216_0330",
-   "server_slug": "ai-focala-mcp",
-   "server_name": "Focala",
-   "server_url": "https://app.focala.ai/api/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "get_search_console_report",
-   "detected_at": "2026-12-16T14:24:50.438Z",
-   "summary": "Description text of get_search_console_report changed (title, annotations)",
-   "before_excerpt": "get search console report",
-   "after_excerpt": "Get Search Console report",
-   "excerpt_truncated": false,
-   "flags": [
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0330"
   }
  ]
 }
