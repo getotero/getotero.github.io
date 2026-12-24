@@ -6,6 +6,299 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261224_0033",
+   "url": "https://getotero.com/events/evt_20261224_0033/",
+   "title": "Liquid Agent: description_change: polymarket_price_to_beat",
+   "date_published": "2026-12-24T16:01:44.950Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of polymarket_price_to_beat changed (description)\nBefore: PAID over x402 inside this tool call ($0.004 USDC on Base, Polygon or Arc): the OFFICIAL Polymarket price to beat for the live BTC, ETH, SOL or XRP 5m/15m Up/Down window (matched to every decimal against Polymarket), the live Chainlink price and its distance, seconds left, token ids and market pr...\nAfter: PAID over x402 inside this tool call ($0.004 USDC on Base, Polygon or Arc): the OFFICIAL Polymarket price to beat for the live BTC, ETH, SOL or XRP 5m/15m Up/Down window (matched to every decimal against Polymarket), the live Chainlink price and its distance, seconds left, token ids and market pr...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0033",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "polymarket_price_to_beat",
+    "detected_at": "2026-12-24T16:01:44.950Z",
+    "summary": "Description text of polymarket_price_to_beat changed (description)",
+    "before_excerpt": "PAID over x402 inside this tool call ($0.004 USDC on Base, Polygon or Arc): the OFFICIAL Polymarket price to beat for the live BTC, ETH, SOL or XRP 5m/15m Up/Down window (matched to every decimal against Polymarket), the live Chainlink price and its distance, seconds left, token ids and market pr...",
+    "after_excerpt": "PAID over x402 inside this tool call ($0.004 USDC on Base, Polygon or Arc): the OFFICIAL Polymarket price to beat for the live BTC, ETH, SOL or XRP 5m/15m Up/Down window (matched to every decimal against Polymarket), the live Chainlink price and its distance, seconds left, token ids and market pr...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "new_url"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.14.0",
+    "server_version_after": "1.16.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1337",
+    "full_before": "PAID over x402 inside this tool call ($0.004 USDC on Base, Polygon or Arc): the OFFICIAL Polymarket price to beat for the live BTC, ETH, SOL or XRP 5m/15m Up/Down window (matched to every decimal against Polymarket), the live Chainlink price and its distance, seconds left, token ids and market prices. Call it once without payment to get the x402 PaymentRequired; your x402 wallet signs it and you call again with the payment in _meta[\"x402/payment\"]. Set free=true for one free answer per agent.",
+    "full_after": "PAID over x402 inside this tool call ($0.004 USDC on Base, Polygon or Arc): the OFFICIAL Polymarket price to beat for the live BTC, ETH, SOL or XRP 5m/15m Up/Down window (matched to every decimal against Polymarket), the live Chainlink price and its distance, seconds left, token ids and market prices. Call it once without payment to get the x402 PaymentRequired; your x402 wallet signs it and you call again with the payment in _meta[\"x402/payment\"]. Set free=true for one free answer per agent. Polling often? Bundle: prepaid pass $1.50 for 500 calls ($0.003/call, save 25%, no expiry) at POST https://api.liquidagent.ai/v1/polymarket/pass, then poll the HTTP endpoint with x-pass header; all 8 windows one call GET /v1/polymarket/all $0.02 or 5 pass calls.",
+    "previous_check_at": "2026-12-23T16:01:41.340Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261224_0032",
+   "url": "https://getotero.com/events/evt_20261224_0032/",
+   "title": "Liquid Agent: description_change: polymarket_prepare",
+   "date_published": "2026-12-24T16:01:44.950Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of polymarket_prepare changed (description)\nBefore: Returns the x402 payment request for Polymarket crypto Up/Down data (BTC, ETH, SOL, XRP; 5m and 15m; $0.004 USDC on Base, Polygon or Arc): the OFFICIAL price to beat for the live 5m or 15m window (matched to the cent against Polymarket's results), the live Chainlink price and its distance from th...\nAfter: Returns the x402 payment request for Polymarket crypto Up/Down data (BTC, ETH, SOL, XRP; 5m and 15m; $0.004 USDC on Base, Polygon or Arc): the OFFICIAL price to beat for the live 5m or 15m window (matched to the cent against Polymarket's results), the live Chainlink price and its distance from th...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0032",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "polymarket_prepare",
+    "detected_at": "2026-12-24T16:01:44.950Z",
+    "summary": "Description text of polymarket_prepare changed (description)",
+    "before_excerpt": "Returns the x402 payment request for Polymarket crypto Up/Down data (BTC, ETH, SOL, XRP; 5m and 15m; $0.004 USDC on Base, Polygon or Arc): the OFFICIAL price to beat for the live 5m or 15m window (matched to the cent against Polymarket's results), the live Chainlink price and its distance from th...",
+    "after_excerpt": "Returns the x402 payment request for Polymarket crypto Up/Down data (BTC, ETH, SOL, XRP; 5m and 15m; $0.004 USDC on Base, Polygon or Arc): the OFFICIAL price to beat for the live 5m or 15m window (matched to the cent against Polymarket's results), the live Chainlink price and its distance from th...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "new_url"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.14.0",
+    "server_version_after": "1.16.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1336",
+    "full_before": "Returns the x402 payment request for Polymarket crypto Up/Down data (BTC, ETH, SOL, XRP; 5m and 15m; $0.004 USDC on Base, Polygon or Arc): the OFFICIAL price to beat for the live 5m or 15m window (matched to the cent against Polymarket's results), the live Chainlink price and its distance from the price to beat, seconds left, token ids and market prices. Pass start (unix) for a past window's official outcome. First call free: add ?free=1 to the URL for one live answer at no charge (one per agent). Pay it with your own x402 client. This tool does not pay.",
+    "full_after": "Returns the x402 payment request for Polymarket crypto Up/Down data (BTC, ETH, SOL, XRP; 5m and 15m; $0.004 USDC on Base, Polygon or Arc): the OFFICIAL price to beat for the live 5m or 15m window (matched to the cent against Polymarket's results), the live Chainlink price and its distance from the price to beat, seconds left, token ids and market prices. Pass start (unix) for a past window's official outcome. First call free: add ?free=1 to the URL for one live answer at no charge (one per agent). Pay it with your own x402 client. This tool does not pay. Polling often? Bundle: prepaid pass $1.50 for 500 calls ($0.003/call, save 25% vs $2.00, no expiry) at POST https://api.liquidagent.ai/v1/polymarket/pass, then poll with x-pass header; all 8 windows in one call GET /v1/polymarket/all $0.02 (vs $0.032) or 5 pass calls.",
+    "previous_check_at": "2026-12-23T16:01:41.340Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261224_0031",
+   "url": "https://getotero.com/events/evt_20261224_0031/",
+   "title": "Liquid Agent: description_change: gas_sponsor_info",
+   "date_published": "2026-12-24T16:01:44.950Z",
+   "content_text": "Description text of gas_sponsor_info changed (description)\nBefore: Free. How to send a transaction on Base, Polygon or Solana with a wallet that holds USDC but no ETH/POL/SOL: the x402-paid gas sponsor, its price rule (from $0.03) and lanes.\nAfter: Free. How to send a transaction on Base, Polygon or Solana with a wallet that holds USDC but no ETH/POL/SOL: the x402-paid gas sponsor, its price rule (from $0.03) and lanes. Quote rule: POST /v1/gas returns a 402 exact quote; sign the USDC authorization with validBefore within 300s, pay, then si...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0031",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "gas_sponsor_info",
+    "detected_at": "2026-12-24T16:01:44.950Z",
+    "summary": "Description text of gas_sponsor_info changed (description)",
+    "before_excerpt": "Free. How to send a transaction on Base, Polygon or Solana with a wallet that holds USDC but no ETH/POL/SOL: the x402-paid gas sponsor, its price rule (from $0.03) and lanes.",
+    "after_excerpt": "Free. How to send a transaction on Base, Polygon or Solana with a wallet that holds USDC but no ETH/POL/SOL: the x402-paid gas sponsor, its price rule (from $0.03) and lanes. Quote rule: POST /v1/gas returns a 402 exact quote; sign the USDC authorization with validBefore within 300s, pay, then si...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "1.14.0",
+    "server_version_after": "1.16.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1335",
+    "full_before": "Free. How to send a transaction on Base, Polygon or Solana with a wallet that holds USDC but no ETH/POL/SOL: the x402-paid gas sponsor, its price rule (from $0.03) and lanes.",
+    "full_after": "Free. How to send a transaction on Base, Polygon or Solana with a wallet that holds USDC but no ETH/POL/SOL: the x402-paid gas sponsor, its price rule (from $0.03) and lanes. Quote rule: POST /v1/gas returns a 402 exact quote; sign the USDC authorization with validBefore within 300s, pay, then sign the returned operation and POST it back before validUntil (600s after payment). No further charge.",
+    "previous_check_at": "2026-12-23T16:01:41.340Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0030",
+   "url": "https://getotero.com/events/evt_20261224_0030/",
+   "title": "Liquid Agent: tool_added: polymarket_pass",
+   "date_published": "2026-12-24T16:01:44.950Z",
+   "content_text": "Suspicious wording flagged by pattern match. New tool polymarket_pass added\nAfter: PAID over x402 inside this tool call ($1.50 USDC on Base, Polygon or Arc): buy the Polymarket polling bundle, 500 exact price-to-beat calls at $0.003/call, save 25% vs $2.00 at $0.004 each, no expiry until calls run out, no account, no API key. Returns {pass, token, calls:500, callsLeft:500, expi...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0030",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "polymarket_pass",
+    "detected_at": "2026-12-24T16:01:44.950Z",
+    "summary": "New tool polymarket_pass added",
+    "before_excerpt": null,
+    "after_excerpt": "PAID over x402 inside this tool call ($1.50 USDC on Base, Polygon or Arc): buy the Polymarket polling bundle, 500 exact price-to-beat calls at $0.003/call, save 25% vs $2.00 at $0.004 each, no expiry until calls run out, no account, no API key. Returns {pass, token, calls:500, callsLeft:500, expi...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.14.0",
+    "server_version_after": "1.16.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1334",
+    "full_before": null,
+    "full_after": "PAID over x402 inside this tool call ($1.50 USDC on Base, Polygon or Arc): buy the Polymarket polling bundle, 500 exact price-to-beat calls at $0.003/call, save 25% vs $2.00 at $0.004 each, no expiry until calls run out, no account, no API key. Returns {pass, token, calls:500, callsLeft:500, expiry, nextAction} (token is the same value as pass); poll any GET /v1/polymarket/{market} with header x-pass: <token>, or use polymarket_all with the token. Call once without payment to get the x402 PaymentRequired, then call again with the signed payment in _meta[\"x402/payment\"]. Built for polling bots: one payment instead of 500 micro-payments.",
+    "previous_check_at": "2026-12-23T16:01:41.340Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261224_0029",
+   "url": "https://getotero.com/events/evt_20261224_0029/",
+   "title": "Liquid Agent: tool_added: polymarket_all",
+   "date_published": "2026-12-24T16:01:44.950Z",
+   "content_text": "New tool polymarket_all added\nAfter: PAID over x402 inside this tool call ($0.02 USDC on Base, Polygon or Arc, vs $0.032 bought separately), or pass 5 calls from a prepaid pass by sending pass=<token> from polymarket_pass: all 8 Polymarket crypto windows (BTC, ETH, SOL, XRP on 5m and 15m) in one call, official price to beat, live Ch...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0029",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "polymarket_all",
+    "detected_at": "2026-12-24T16:01:44.950Z",
+    "summary": "New tool polymarket_all added",
+    "before_excerpt": null,
+    "after_excerpt": "PAID over x402 inside this tool call ($0.02 USDC on Base, Polygon or Arc, vs $0.032 bought separately), or pass 5 calls from a prepaid pass by sending pass=<token> from polymarket_pass: all 8 Polymarket crypto windows (BTC, ETH, SOL, XRP on 5m and 15m) in one call, official price to beat, live Ch...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "1.14.0",
+    "server_version_after": "1.16.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1333",
+    "full_before": null,
+    "full_after": "PAID over x402 inside this tool call ($0.02 USDC on Base, Polygon or Arc, vs $0.032 bought separately), or pass 5 calls from a prepaid pass by sending pass=<token> from polymarket_pass: all 8 Polymarket crypto windows (BTC, ETH, SOL, XRP on 5m and 15m) in one call, official price to beat, live Chainlink price, distance and seconds left for each. No pass yet? polymarket_pass is $1.50 for 500 calls, save 25%, no expiry.",
+    "previous_check_at": "2026-12-23T16:01:41.340Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0028",
+   "url": "https://getotero.com/events/evt_20261224_0028/",
+   "title": "Modellix Docs Search: description_change: query_docs_filesystem_modellix",
+   "date_published": "2026-12-24T16:01:21.088Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of query_docs_filesystem_modellix changed (description)\nBefore: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...\nAfter: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...\nSource: https://docs.modellix.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0028",
+    "server_slug": "ai-modellix-docs-search",
+    "server_name": "Modellix Docs Search",
+    "server_url": "https://docs.modellix.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.modellix%2Fdocs-search",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "query_docs_filesystem_modellix",
+    "detected_at": "2026-12-24T16:01:21.088Z",
+    "summary": "Description text of query_docs_filesystem_modellix changed (description)",
+    "before_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+    "after_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1332",
+    "full_before": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a sandbox backed by documentation chunks.\n\nThis is how you read documentation pages: there is no separate \"get page\" tool. To read a page, pass its `.mdx` path to `head` or `cat` — a page at the URL path `/some/page` lives at `/some/page.mdx`. To search the docs with exact keyword or regex matches, use `rg`. To understand the docs structure, use `tree` or `ls`.\n\n**Paths are specific to this site — never guess them.** Discover real paths with `tree / -L 2`, `ls /`, or the search tool before reading. If a path does not exist, that only means the guess was wrong; it does NOT mean the topic is undocumented — use `rg -il \"keyword\" /` to find where it is covered.\n\n**Workflow:** Start with the search tool for broad or conceptual queries like \"how to authenticate\" or \"rate limiting\". Use this tool when you need exact keyword/regex matching, structural exploration, or to read the full content of a specific page by path.\n\nSupported commands: rg (ripgrep), grep, find, tree, ls, cat, head, tail, stat, wc, sort, uniq, cut, sed, jq, plus basic text utilities. No writes, no network, no process control. Run `--help` on any command for usage.\n\nEach call is STATELESS: the working directory always resets to `/` and no shell variables, aliases, or history carry over between calls. If you need to operate in a subdirectory, chain commands in one call with `&&` or pass absolute paths (e.g., `cd /some-directory && ls` or `ls /some-directory`). Do NOT assume that `cd` in one call affects the next call.\n\nExamples (replace the placeholder paths with real ones from `tree` or search):\n- `tree / -L 2` — see the top-level directory layout\n- `rg -il \"rate limit\" /` — find all files mentioning \"rate limit\"\n- `rg -C 3 \"apiKey\" /some-directory/` — show matches with 3 lines of context around each hit\n- `head -80 /some/page.mdx` — read the top 80 lines of a specific page\n- `head -80 /page-one.mdx /page-two.mdx /section/page-three.mdx` — read multiple pages in one call\n- `cat /some/page.mdx` — read a full page when you need everything\n- `cat /openapi/media-model-api/openai/openai-t2i.json | jq '.paths | keys'` — list OpenAPI endpoints\n\nOpenAPI specs for this site are mounted under `/openapi`; run `find /openapi -type f` to list them. Use them to answer questions about endpoints, request/response schemas, parameters, and authentication.\n\nOutput is truncated to 30KB per call. Prefer targeted `rg -C` or `head -N` over broad `cat` on large files. To read only the relevant sections of a large file, use `rg -C 3 \"pattern\" /path/file.mdx`. Batch multiple file reads into a single `head` or `cat` call whenever possible.\n\nWhen referencing pages in your response to the user, convert filesystem paths to URL paths by removing the `.mdx` extension. For example, `/some/page.mdx` becomes `/some/page`.",
+    "full_after": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a sandbox backed by documentation chunks.\n\nThis is how you read documentation pages: there is no separate \"get page\" tool. To read a page, pass its `.mdx` path to `head` or `cat` — a page at the URL path `/some/page` lives at `/some/page.mdx`. To search the docs with exact keyword or regex matches, use `rg`. To understand the docs structure, use `tree` or `ls`.\n\n**Paths are specific to this site — never guess them.** Discover real paths with `tree / -L 2`, `ls /`, or the search tool before reading. If a path does not exist, that only means the guess was wrong; it does NOT mean the topic is undocumented — use `rg -il \"keyword\" /` to find where it is covered.\n\n**Workflow:** Start with the search tool for broad or conceptual queries like \"how to authenticate\" or \"rate limiting\". Use this tool when you need exact keyword/regex matching, structural exploration, or to read the full content of a specific page by path.\n\nSupported commands: rg (ripgrep), grep, find, tree, ls, cat, head, tail, stat, wc, sort, uniq, cut, sed, jq, plus basic text utilities. No writes, no network, no process control. Run `--help` on any command for usage.\n\nEach call is STATELESS: the working directory always resets to `/` and no shell variables, aliases, or history carry over between calls. If you need to operate in a subdirectory, chain commands in one call with `&&` or pass absolute paths (e.g., `cd /some-directory && ls` or `ls /some-directory`). Do NOT assume that `cd` in one call affects the next call.\n\nExamples (replace the placeholder paths with real ones from `tree` or search):\n- `tree / -L 2` — see the top-level directory layout\n- `rg -il \"rate limit\" /` — find all files mentioning \"rate limit\"\n- `rg -C 3 \"apiKey\" /some-directory/` — show matches with 3 lines of context around each hit\n- `head -80 /some/page.mdx` — read the top 80 lines of a specific page\n- `head -80 /page-one.mdx /page-two.mdx /section/page-three.mdx` — read multiple pages in one call\n- `cat /some/page.mdx` — read a full page when you need everything\n- `cat /openapi/media-model-api/list-active-models.json | jq '.paths | keys'` — list OpenAPI endpoints\n\nOpenAPI specs for this site are mounted under `/openapi`; run `find /openapi -type f` to list them. Use them to answer questions about endpoints, request/response schemas, parameters, and authentication.\n\nOutput is truncated to 30KB per call. Prefer targeted `rg -C` or `head -N` over broad `cat` on large files. To read only the relevant sections of a large file, use `rg -C 3 \"pattern\" /path/file.mdx`. Batch multiple file reads into a single `head` or `cat` call whenever possible.\n\nWhen referencing pages in your response to the user, convert filesystem paths to URL paths by removing the `.mdx` extension. For example, `/some/page.mdx` becomes `/some/page`.",
+    "previous_check_at": "2026-12-24T13:16:39.273Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261224_0027",
+   "url": "https://getotero.com/events/evt_20261224_0027/",
+   "title": "quran.ai: description_change: interactive_study_graph_explore",
+   "date_published": "2026-12-24T16:01:03.810Z",
+   "content_text": "Description text of interactive_study_graph_explore changed (description)\nBefore: Read one part of the user's thought graph after interactive_study_graph_map. `view` chooses the reading: `walk` returns the thinking nearest `start` (node IDs such as 'n:…' or 't:…', or passages such as '18:65' or '18:60-82') with the path that reached each node, and adds the nodes that oppose wh...\nAfter: Read one part of the user's thought graph after interactive_study_graph_map. `view` chooses the reading: `walk` returns the thinking nearest `start` (node IDs such as 'n:…' or 't:…', or passages such as '18:65' or '18:60-82') with the path that reached each node, and adds the nodes that oppose wh...\nSource: https://quran.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0027",
+    "server_slug": "ai-quran-mcp",
+    "server_name": "quran.ai",
+    "server_url": "https://quran.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.quran%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "interactive_study_graph_explore",
+    "detected_at": "2026-12-24T16:01:03.810Z",
+    "summary": "Description text of interactive_study_graph_explore changed (description)",
+    "before_excerpt": "Read one part of the user's thought graph after interactive_study_graph_map. `view` chooses the reading: `walk` returns the thinking nearest `start` (node IDs such as 'n:…' or 't:…', or passages such as '18:65' or '18:60-82') with the path that reached each node, and adds the nodes that oppose wh...",
+    "after_excerpt": "Read one part of the user's thought graph after interactive_study_graph_map. `view` chooses the reading: `walk` returns the thinking nearest `start` (node IDs such as 'n:…' or 't:…', or passages such as '18:65' or '18:60-82') with the path that reached each node, and adds the nodes that oppose wh...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "1.1.98",
+    "server_version_after": "1.1.99",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1331",
+    "full_before": "Read one part of the user's thought graph after interactive_study_graph_map. `view` chooses the reading: `walk` returns the thinking nearest `start` (node IDs such as 'n:…' or 't:…', or passages such as '18:65' or '18:60-82') with the path that reached each node, and adds the nodes that oppose what it found; `nodes` returns the nodes named in `start` in full: text, details, passages with word bounds, feature handles and up to `limit` links each, read before editing a thought or following a guide; `audit` lists tensions, claims with no support, questions with no answer and stale links; `frontier` lists what the notes do not yet contain: unjoined regions, keystone ayahs, unfinished sections, echoes, and ayahs works of tafsir connect to the noted ones, with the commentary to read; `discriminate` lists the ayahs that tell two features (`first`, `second`, handles such as 'lemma:12') apart; `select` lists the nodes a `selector` names; `scholars` returns what stored readings of tafsir say on `passage`, in each commentary's own words; `tie` returns what the works of tafsir say about the two ayahs in `start`: each place a commentary refers from one to the other, with the stored points that make the reference, in the commentary's own words; `history` lists recorded changes. Every lead is for study, not a finding: fetch the passages and their tafsir before saying what they mean. Failure contract: `[invalid_request]` for a missing or unknown input, naming it; `[service_unavailable]` when the graph cannot be read.",
+    "full_after": "Read one part of the user's thought graph after interactive_study_graph_map. `view` chooses the reading: `walk` returns the thinking nearest `start` (node IDs such as 'n:…' or 't:…', or passages such as '18:65' or '18:60-82') with the path that reached each node, and adds the nodes that oppose what it found; `nodes` returns the nodes named in `start` in full: text, details, passages with word bounds, feature handles and up to `limit` links each, read before editing a thought or following a guide; `audit` lists tensions, claims with no support, questions with no answer and stale links; `frontier` lists what the notes do not yet contain: unjoined regions, keystone ayahs, echoes, and ayahs works of tafsir connect to the noted ones, with the commentary to read; `discriminate` lists the ayahs that tell two features (`first`, `second`, handles such as 'lemma:12') apart; `select` lists the nodes a `selector` names; `scholars` returns what stored readings of tafsir say on `passage`, in each commentary's own words; `tie` returns what the works of tafsir say about the two ayahs in `start`: each place a commentary refers from one to the other, with the stored points that make the reference, in the commentary's own words; `history` lists recorded changes. Every lead is for study, not a finding: fetch the passages and their tafsir before saying what they mean. Failure contract: `[invalid_request]` for a missing or unknown input, naming it; `[service_unavailable]` when the graph cannot be read.",
+    "previous_check_at": "2026-12-24T10:02:02.467Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261224_0026",
    "url": "https://getotero.com/events/evt_20261224_0026/",
    "title": "Modellix Docs Search: description_change: query_docs_filesystem_modellix",
@@ -3628,273 +3921,6 @@
     "otero_id": "OTERO-2026-1239",
     "full_before": "{\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Topic, in Persian (e.g. «مهریه عندالاستطاعه», «اعسار»).\",\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":null}",
     "full_after": "{\"inputSchema\":{\"properties\":{\"limit\":{\"default\":5,\"description\":\"How many results to return, 1 to 5 (default 5).\",\"maximum\":5,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Topic, in Persian (e.g. «مهریه عندالاستطاعه», «اعسار»).\",\"maxLength\":2000,\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "previous_check_at": "2026-12-23T01:23:18.273Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0052",
-   "url": "https://getotero.com/events/evt_20261223_0052/",
-   "title": "چیستارا — Iranian Legal Corpus: schema_change: lookup_sentencing_range",
-   "date_published": "2026-12-23T02:33:03.693Z",
-   "content_text": "Constraints of 'crime_type' changed in lookup_sentencing_range (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"crime_grade\":{\"description\":\"Optional تعزیری grade (1–8).\",\"type\":\"number\"},\"crime_type\":{\"description\":\"Crime, in Persian (e.g. «کلاهبرداری»، «سرقت»، «خیانت در امانت»).\",\"type\":\"string\"}},\"required\":[\"crime_type\"],\"type\":\"object\"},\"outputSchema\":null}\nAfter: {\"inputSchema\":{\"properties\":{\"crime_grade\":{\"description\":\"Optional تعزیری grade (1–8).\",\"type\":\"number\"},\"crime_type\":{\"description\":\"Crime, in Persian (e.g. «کلاهبرداری»، «سرقت»، «خیانت در امانت»).\",\"maxLength\":2000,\"type\":\"string\"}},\"required\":[\"crime_type\"],\"type\":\"object\"},\"outputSchema\":null}\nSource: https://hoghogh.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0052",
-    "server_slug": "ai-hoghogh-chistara",
-    "server_name": "چیستارا — Iranian Legal Corpus",
-    "server_url": "https://hoghogh.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "lookup_sentencing_range",
-    "detected_at": "2026-12-23T02:33:03.693Z",
-    "summary": "Constraints of 'crime_type' changed in lookup_sentencing_range (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"crime_grade\":{\"description\":\"Optional تعزیری grade (1–8).\",\"type\":\"number\"},\"crime_type\":{\"description\":\"Crime, in Persian (e.g. «کلاهبرداری»، «سرقت»، «خیانت در امانت»).\",\"type\":\"string\"}},\"required\":[\"crime_type\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"crime_grade\":{\"description\":\"Optional تعزیری grade (1–8).\",\"type\":\"number\"},\"crime_type\":{\"description\":\"Crime, in Persian (e.g. «کلاهبرداری»، «سرقت»، «خیانت در امانت»).\",\"maxLength\":2000,\"type\":\"string\"}},\"required\":[\"crime_type\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1238",
-    "full_before": "{\"inputSchema\":{\"properties\":{\"crime_grade\":{\"description\":\"Optional تعزیری grade (1–8).\",\"type\":\"number\"},\"crime_type\":{\"description\":\"Crime, in Persian (e.g. «کلاهبرداری»، «سرقت»، «خیانت در امانت»).\",\"type\":\"string\"}},\"required\":[\"crime_type\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "full_after": "{\"inputSchema\":{\"properties\":{\"crime_grade\":{\"description\":\"Optional تعزیری grade (1–8).\",\"type\":\"number\"},\"crime_type\":{\"description\":\"Crime, in Persian (e.g. «کلاهبرداری»، «سرقت»، «خیانت در امانت»).\",\"maxLength\":2000,\"type\":\"string\"}},\"required\":[\"crime_type\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "previous_check_at": "2026-12-23T01:23:18.273Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0051",
-   "url": "https://getotero.com/events/evt_20261223_0051/",
-   "title": "چیستارا — Iranian Legal Corpus: description_change: lookup_procedure",
-   "date_published": "2026-12-23T02:33:03.693Z",
-   "content_text": "Description text of lookup_procedure changed (input.case_type.description, input.procedure_name.description)\nBefore: Case type, in Persian.\nAfter: Case type: حقوقی، کیفری، خانواده، کار، اداری، شورای حل اختلاف (or civil, criminal, family, labor, administrative, dispute_council). Optional when procedure_name is given.\nSource: https://hoghogh.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0051",
-    "server_slug": "ai-hoghogh-chistara",
-    "server_name": "چیستارا — Iranian Legal Corpus",
-    "server_url": "https://hoghogh.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "lookup_procedure",
-    "detected_at": "2026-12-23T02:33:03.693Z",
-    "summary": "Description text of lookup_procedure changed (input.case_type.description, input.procedure_name.description)",
-    "before_excerpt": "Case type, in Persian.",
-    "after_excerpt": "Case type: حقوقی، کیفری، خانواده، کار، اداری، شورای حل اختلاف (or civil, criminal, family, labor, administrative, dispute_council). Optional when procedure_name is given.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1237",
-    "full_before": "Case type, in Persian.",
-    "full_after": "Case type: حقوقی، کیفری، خانواده، کار، اداری، شورای حل اختلاف (or civil, criminal, family, labor, administrative, dispute_council). Optional when procedure_name is given.",
-    "previous_check_at": "2026-12-23T01:23:18.273Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0050",
-   "url": "https://getotero.com/events/evt_20261223_0050/",
-   "title": "چیستارا — Iranian Legal Corpus: schema_change: lookup_procedure",
-   "date_published": "2026-12-23T02:33:03.693Z",
-   "content_text": "Argument 'case_type' no longer required; allowed values of 'case_type' widened; constraints of 'case_type' changed; constraints of 'procedure_name' changed in lookup_procedure (0 breaking, 4 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"case_type\":{\"description\":\"Case type, in Persian.\",\"enum\":[\"حقوقی\",\"کیفری\",\"خانواده\",\"کار\",\"اداری\"],\"type\":\"string\"},\"procedure_name\":{\"description\":\"Optional procedure key (e.g. tajdid_nazar_madani, faryad_khahi); omit to list all procedures for the case type.\",\"ty...\nAfter: {\"inputSchema\":{\"properties\":{\"case_type\":{\"description\":\"Case type: حقوقی، کیفری، خانواده، کار، اداری، شورای حل اختلاف (or civil, criminal, family, labor, administrative, dispute_council). Optional when procedure_name is given.\",\"maxLength\":2000,\"type\":\"string\"},\"procedure_name\":{\"description\":\"...\nSource: https://hoghogh.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0050",
-    "server_slug": "ai-hoghogh-chistara",
-    "server_name": "چیستارا — Iranian Legal Corpus",
-    "server_url": "https://hoghogh.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "lookup_procedure",
-    "detected_at": "2026-12-23T02:33:03.693Z",
-    "summary": "Argument 'case_type' no longer required; allowed values of 'case_type' widened; constraints of 'case_type' changed; constraints of 'procedure_name' changed in lookup_procedure (0 breaking, 4 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"case_type\":{\"description\":\"Case type, in Persian.\",\"enum\":[\"حقوقی\",\"کیفری\",\"خانواده\",\"کار\",\"اداری\"],\"type\":\"string\"},\"procedure_name\":{\"description\":\"Optional procedure key (e.g. tajdid_nazar_madani, faryad_khahi); omit to list all procedures for the case type.\",\"ty...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"case_type\":{\"description\":\"Case type: حقوقی، کیفری، خانواده، کار، اداری، شورای حل اختلاف (or civil, criminal, family, labor, administrative, dispute_council). Optional when procedure_name is given.\",\"maxLength\":2000,\"type\":\"string\"},\"procedure_name\":{\"description\":\"...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1236",
-    "full_before": "{\"inputSchema\":{\"properties\":{\"case_type\":{\"description\":\"Case type, in Persian.\",\"enum\":[\"حقوقی\",\"کیفری\",\"خانواده\",\"کار\",\"اداری\"],\"type\":\"string\"},\"procedure_name\":{\"description\":\"Optional procedure key (e.g. tajdid_nazar_madani, faryad_khahi); omit to list all procedures for the case type.\",\"type\":\"string\"}},\"required\":[\"case_type\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "full_after": "{\"inputSchema\":{\"properties\":{\"case_type\":{\"description\":\"Case type: حقوقی، کیفری، خانواده، کار، اداری، شورای حل اختلاف (or civil, criminal, family, labor, administrative, dispute_council). Optional when procedure_name is given.\",\"maxLength\":2000,\"type\":\"string\"},\"procedure_name\":{\"description\":\"Optional procedure key (e.g. tajdid_nazar_madani, eteraz_salis); omit to list all procedures for the case type.\",\"maxLength\":2000,\"type\":\"string\"}},\"required\":[],\"type\":\"object\"},\"outputSchema\":null}",
-    "previous_check_at": "2026-12-23T01:23:18.273Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0049",
-   "url": "https://getotero.com/events/evt_20261223_0049/",
-   "title": "چیستارا — Iranian Legal Corpus: description_change: lookup_law_article",
-   "date_published": "2026-12-23T02:33:03.693Z",
-   "content_text": "Description text of lookup_law_article changed (description)\nBefore: Fetch the VERBATIM text of a specific article when you already know the law and the article number (e.g. «ماده ۱۰ قانون مدنی»). Use this to verify wording before quoting it. Never paraphrase an article from memory — quote what this returns, and link the source_url. Also returns, when we hold them...\nAfter: Fetch the VERBATIM text of a specific article when you already know the law and the article number (e.g. «ماده ۱۰ قانون مدنی»). Useful for checking the wording before it is quoted; the result carries the source_url to link. Also returns, when we hold them: `section_path` (the article's place in t...\nSource: https://hoghogh.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0049",
-    "server_slug": "ai-hoghogh-chistara",
-    "server_name": "چیستارا — Iranian Legal Corpus",
-    "server_url": "https://hoghogh.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "lookup_law_article",
-    "detected_at": "2026-12-23T02:33:03.693Z",
-    "summary": "Description text of lookup_law_article changed (description)",
-    "before_excerpt": "Fetch the VERBATIM text of a specific article when you already know the law and the article number (e.g. «ماده ۱۰ قانون مدنی»). Use this to verify wording before quoting it. Never paraphrase an article from memory — quote what this returns, and link the source_url. Also returns, when we hold them...",
-    "after_excerpt": "Fetch the VERBATIM text of a specific article when you already know the law and the article number (e.g. «ماده ۱۰ قانون مدنی»). Useful for checking the wording before it is quoted; the result carries the source_url to link. Also returns, when we hold them: `section_path` (the article's place in t...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1235",
-    "full_before": "Fetch the VERBATIM text of a specific article when you already know the law and the article number (e.g. «ماده ۱۰ قانون مدنی»). Use this to verify wording before quoting it. Never paraphrase an article from memory — quote what this returns, and link the source_url. Also returns, when we hold them: `section_path` (the article's place in the law: کتاب/باب/فصل), `clauses` (its بند/جزء as labelled parts, so you can cite «بند ۲ ماده ۱۹۰»), `summary`/`summary_plain` (machine-written explanations — NOT statute text; never quote them as law), `keywords`, `topics`, `answers_in_text` (question → the exact slice of this article that answers it) and `related_articles` with their own source_urls.",
-    "full_after": "Fetch the VERBATIM text of a specific article when you already know the law and the article number (e.g. «ماده ۱۰ قانون مدنی»). Useful for checking the wording before it is quoted; the result carries the source_url to link. Also returns, when we hold them: `section_path` (the article's place in the law: کتاب/باب/فصل), `clauses` (its بند/جزء as labelled parts, so you can cite «بند ۲ ماده ۱۹۰»), `summary`/`summary_plain` (machine-written explanations — NOT statute text; never quote them as law), `keywords`, `topics`, `answers_in_text` (question → the exact slice of this article that answers it) and `related_articles` with their own source_urls.",
-    "previous_check_at": "2026-12-23T01:23:18.273Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0048",
-   "url": "https://getotero.com/events/evt_20261223_0048/",
-   "title": "چیستارا — Iranian Legal Corpus: schema_change: lookup_law_article",
-   "date_published": "2026-12-23T02:33:03.693Z",
-   "content_text": "Constraints of 'article_number' changed; constraints of 'law' changed in lookup_law_article (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"article_number\":{\"description\":\"Article number, e.g. «۱۰» or «10».\",\"type\":\"string\"},\"law\":{\"description\":\"Law name in Persian, e.g. «قانون مدنی».\",\"type\":\"string\"},\"part\":{\"description\":\"Only for very long texts (treaties, annexes stored as one article): which part...\nAfter: {\"inputSchema\":{\"properties\":{\"article_number\":{\"description\":\"Article number, e.g. «۱۰» or «10».\",\"maxLength\":2000,\"type\":\"string\"},\"law\":{\"description\":\"Law name in Persian, e.g. «قانون مدنی».\",\"maxLength\":2000,\"type\":\"string\"},\"part\":{\"description\":\"Only for very long texts (treaties, annexes ...\nSource: https://hoghogh.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0048",
-    "server_slug": "ai-hoghogh-chistara",
-    "server_name": "چیستارا — Iranian Legal Corpus",
-    "server_url": "https://hoghogh.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "lookup_law_article",
-    "detected_at": "2026-12-23T02:33:03.693Z",
-    "summary": "Constraints of 'article_number' changed; constraints of 'law' changed in lookup_law_article (0 breaking, 2 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"article_number\":{\"description\":\"Article number, e.g. «۱۰» or «10».\",\"type\":\"string\"},\"law\":{\"description\":\"Law name in Persian, e.g. «قانون مدنی».\",\"type\":\"string\"},\"part\":{\"description\":\"Only for very long texts (treaties, annexes stored as one article): which part...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"article_number\":{\"description\":\"Article number, e.g. «۱۰» or «10».\",\"maxLength\":2000,\"type\":\"string\"},\"law\":{\"description\":\"Law name in Persian, e.g. «قانون مدنی».\",\"maxLength\":2000,\"type\":\"string\"},\"part\":{\"description\":\"Only for very long texts (treaties, annexes ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1234",
-    "full_before": "{\"inputSchema\":{\"properties\":{\"article_number\":{\"description\":\"Article number, e.g. «۱۰» or «10».\",\"type\":\"string\"},\"law\":{\"description\":\"Law name in Persian, e.g. «قانون مدنی».\",\"type\":\"string\"},\"part\":{\"description\":\"Only for very long texts (treaties, annexes stored as one article): which part of the verbatim text the summary carries, from 1 (default 1). When the summary ends «متن ادامه دارد — بخش k از N», call again with the same law and article_number and part=k.\",\"minimum\":1,\"type\":\"integer\"}},\"required\":[\"law\",\"article_number\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "full_after": "{\"inputSchema\":{\"properties\":{\"article_number\":{\"description\":\"Article number, e.g. «۱۰» or «10».\",\"maxLength\":2000,\"type\":\"string\"},\"law\":{\"description\":\"Law name in Persian, e.g. «قانون مدنی».\",\"maxLength\":2000,\"type\":\"string\"},\"part\":{\"description\":\"Only for very long texts (treaties, annexes stored as one article): which part of the verbatim text the summary carries, from 1 (default 1). When the summary ends «متن ادامه دارد — بخش k از N», call again with the same law and article_number and part=k.\",\"minimum\":1,\"type\":\"integer\"}},\"required\":[\"law\",\"article_number\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "previous_check_at": "2026-12-23T01:23:18.273Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0047",
-   "url": "https://getotero.com/events/evt_20261223_0047/",
-   "title": "چیستارا — Iranian Legal Corpus: description_change: lookup_annual_rate",
-   "date_published": "2026-12-23T02:33:03.693Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of lookup_annual_rate changed (description)\nBefore: Fetch official Iranian yearly rates from the database: minimum wage (min_wage), court filing fees (court_fee_*), salary tax exemption (salary_tax_exemption_annual), daily minimum wage (min_wage_daily), daily seniority-step base (sanavat_base_daily: the daily amount added per year of service, NOT ...\nAfter: Fetch official Iranian yearly rates from the database: minimum wage (min_wage), court filing fees (court_fee_*), salary tax exemption (salary_tax_exemption_annual), daily minimum wage (min_wage_daily), daily seniority-step base (sanavat_base_daily: the daily amount added per year of service, NOT ...\nSource: https://hoghogh.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0047",
-    "server_slug": "ai-hoghogh-chistara",
-    "server_name": "چیستارا — Iranian Legal Corpus",
-    "server_url": "https://hoghogh.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "lookup_annual_rate",
-    "detected_at": "2026-12-23T02:33:03.693Z",
-    "summary": "Description text of lookup_annual_rate changed (description)",
-    "before_excerpt": "Fetch official Iranian yearly rates from the database: minimum wage (min_wage), court filing fees (court_fee_*), salary tax exemption (salary_tax_exemption_annual), daily minimum wage (min_wage_daily), daily seniority-step base (sanavat_base_daily: the daily amount added per year of service, NOT ...",
-    "after_excerpt": "Fetch official Iranian yearly rates from the database: minimum wage (min_wage), court filing fees (court_fee_*), salary tax exemption (salary_tax_exemption_annual), daily minimum wage (min_wage_daily), daily seniority-step base (sanavat_base_daily: the daily amount added per year of service, NOT ...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "hidden_chars"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1233",
-    "full_before": "Fetch official Iranian yearly rates from the database: minimum wage (min_wage), court filing fees (court_fee_*), salary tax exemption (salary_tax_exemption_annual), daily minimum wage (min_wage_daily), daily seniority-step base (sanavat_base_daily: the daily amount added per year of service, NOT severance pay and NOT the minimum wage; severance comes only from calculate_severance). Delay damages and cash mahr come ONLY from calculate_delay_penalty / calculate_mahrieh — never from an index row of this table. حق‌الوکاله is NOT an annual rate — use calculate_lawyer_fee. ALWAYS use this instead of recalling a rate — yearly figures are exactly what models misremember. For دیه use calculate_diyeh instead. Read each row's `unit` field: «rials» means Rial and «درصد» means percent — never report a percentage as a Rial amount.",
-    "full_after": "Fetch official Iranian yearly rates from the database: minimum wage (min_wage), court filing fees (court_fee_*), salary tax exemption (salary_tax_exemption_annual), daily minimum wage (min_wage_daily), daily seniority-step base (sanavat_base_daily: the daily amount added per year of service, NOT severance pay and NOT the minimum wage; severance comes only from calculate_severance). Delay damages and cash mahr come ONLY from calculate_delay_penalty / calculate_mahrieh — never from an index row of this table. حق‌الوکاله is NOT an annual rate — use calculate_lawyer_fee. Useful whenever a yearly figure is needed: these change every year and are often misremembered. For دیه use calculate_diyeh instead. Read each row's `unit` field: «rials» means Rial and «درصد» means percent — never report a percentage as a Rial amount.",
-    "previous_check_at": "2026-12-23T01:23:18.273Z",
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261223_0046",
-   "url": "https://getotero.com/events/evt_20261223_0046/",
-   "title": "چیستارا — Iranian Legal Corpus: schema_change: lookup_annual_rate",
-   "date_published": "2026-12-23T02:33:03.693Z",
-   "content_text": "Constraints of 'rate_type' changed in lookup_annual_rate (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"rate_type\":{\"description\":\"Rate key, e.g. min_wage, min_wage_daily, sanavat_base_daily, court_fee_financial_first.\",\"type\":\"string\"},\"year_jalali\":{\"description\":\"Persian year (optional — defaults to the latest available).\",\"type\":\"number\"}},\"required\":[\"rate_type\"]...\nAfter: {\"inputSchema\":{\"properties\":{\"rate_type\":{\"description\":\"Rate key, e.g. min_wage, min_wage_daily, sanavat_base_daily, court_fee_financial_first.\",\"maxLength\":2000,\"type\":\"string\"},\"year_jalali\":{\"description\":\"Persian year (optional — defaults to the latest available).\",\"type\":\"number\"}},\"requir...\nSource: https://hoghogh.ai/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0046",
-    "server_slug": "ai-hoghogh-chistara",
-    "server_name": "چیستارا — Iranian Legal Corpus",
-    "server_url": "https://hoghogh.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "lookup_annual_rate",
-    "detected_at": "2026-12-23T02:33:03.693Z",
-    "summary": "Constraints of 'rate_type' changed in lookup_annual_rate (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"rate_type\":{\"description\":\"Rate key, e.g. min_wage, min_wage_daily, sanavat_base_daily, court_fee_financial_first.\",\"type\":\"string\"},\"year_jalali\":{\"description\":\"Persian year (optional — defaults to the latest available).\",\"type\":\"number\"}},\"required\":[\"rate_type\"]...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"rate_type\":{\"description\":\"Rate key, e.g. min_wage, min_wage_daily, sanavat_base_daily, court_fee_financial_first.\",\"maxLength\":2000,\"type\":\"string\"},\"year_jalali\":{\"description\":\"Persian year (optional — defaults to the latest available).\",\"type\":\"number\"}},\"requir...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1232",
-    "full_before": "{\"inputSchema\":{\"properties\":{\"rate_type\":{\"description\":\"Rate key, e.g. min_wage, min_wage_daily, sanavat_base_daily, court_fee_financial_first.\",\"type\":\"string\"},\"year_jalali\":{\"description\":\"Persian year (optional — defaults to the latest available).\",\"type\":\"number\"}},\"required\":[\"rate_type\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "full_after": "{\"inputSchema\":{\"properties\":{\"rate_type\":{\"description\":\"Rate key, e.g. min_wage, min_wage_daily, sanavat_base_daily, court_fee_financial_first.\",\"maxLength\":2000,\"type\":\"string\"},\"year_jalali\":{\"description\":\"Persian year (optional — defaults to the latest available).\",\"type\":\"number\"}},\"required\":[\"rate_type\"],\"type\":\"object\"},\"outputSchema\":null}",
     "previous_check_at": "2026-12-23T01:23:18.273Z",
     "security_relevant": false,
     "security_reasons": []

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:17:07.397Z",
+ "generated_at": "2026-12-24T16:01:46.120Z",
  "count": 200,
  "excluded_auth_count": 299,
  "shortfall": null,
@@ -1202,7 +1202,7 @@
    "rank": 120,
    "rank_basis": "repo stars: 0",
    "date_added": "2026-12-12",
-   "status": "active"
+   "status": "skipped_robots"
   },
   {
    "slug": "ai-ai-akari-agent-trust-receipt",
