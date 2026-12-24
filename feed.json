@@ -6,6 +6,615 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261224_0017",
+   "url": "https://getotero.com/events/evt_20261224_0017/",
+   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_tokenized_stocks",
+   "date_published": "2026-12-24T07:26:23.171Z",
+   "content_text": "Description text of get_tokenized_stocks changed (description, input.asset_class.description)\nBefore: [measured] Tokenized stocks, indices, ETFs, commodities, FX, rates and pre-IPO names traded as\n    PERPS on DEXs (Lighter, Hyperliquid builder markets, Ostium and gTrade): one row per underlying (NVDA, TSLA,\n    S&P 500, Gold, EUR/USD, Anthropic...) with every venue's mark, open interest, 24 h vo...\nAfter: [measured] Tokenized stocks, indices, ETFs, commodities, FX, rates and pre-IPO names traded as\n    PERPS on DEXs (Lighter, Hyperliquid builder markets, Ostium and gTrade): one row per underlying (NVDA, TSLA,\n    S&P 500, Gold, EUR/USD, Anthropic...) with every venue's mark, open interest, 24 h vo...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0017",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_tokenized_stocks",
+    "detected_at": "2026-12-24T07:26:23.171Z",
+    "summary": "Description text of get_tokenized_stocks changed (description, input.asset_class.description)",
+    "before_excerpt": "[measured] Tokenized stocks, indices, ETFs, commodities, FX, rates and pre-IPO names traded as\n    PERPS on DEXs (Lighter, Hyperliquid builder markets, Ostium and gTrade): one row per underlying (NVDA, TSLA,\n    S&P 500, Gold, EUR/USD, Anthropic...) with every venue's mark, open interest, 24 h vo...",
+    "after_excerpt": "[measured] Tokenized stocks, indices, ETFs, commodities, FX, rates and pre-IPO names traded as\n    PERPS on DEXs (Lighter, Hyperliquid builder markets, Ostium and gTrade): one row per underlying (NVDA, TSLA,\n    S&P 500, Gold, EUR/USD, Anthropic...) with every venue's mark, open interest, 24 h vo...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1322",
+    "full_before": "[measured] Tokenized stocks, indices, ETFs, commodities, FX, rates and pre-IPO names traded as\n    PERPS on DEXs (Lighter, Hyperliquid builder markets, Ostium and gTrade): one row per underlying (NVDA, TSLA,\n    S&P 500, Gold, EUR/USD, Anthropic...) with every venue's mark, open interest, 24 h volume,\n    funding APR and the price gap between venues in bps. asset_class filters: equity |\n    crypto_equity | etf | index | commodity | fx | rates | preipo. Use get_hl_builder_markets for\n    the raw Hyperliquid HIP-3 list by dex.",
+    "full_after": "[measured] Tokenized stocks, indices, ETFs, commodities, FX, rates and pre-IPO names traded as\n    PERPS on DEXs (Lighter, Hyperliquid builder markets, Ostium and gTrade): one row per underlying (NVDA, TSLA,\n    S&P 500, Gold, EUR/USD, Anthropic...) with every venue's mark, open interest, 24 h volume,\n    funding APR and the price gap between venues in bps. asset_class filters: equity |\n    crypto_equity | etf | index | commodity | fx | rates | preipo. By default the `limit` largest\n    by open interest without per-venue legs; detail=True returns every row with legs. Use get_hl_builder_markets for\n    the raw Hyperliquid HIP-3 list by dex.",
+    "previous_check_at": "2026-12-23T19:08:21.884Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0016",
+   "url": "https://getotero.com/events/evt_20261224_0016/",
+   "title": "LiquidVision — Crypto Derivatives Data: schema_change: get_tokenized_stocks",
+   "date_published": "2026-12-24T07:26:23.171Z",
+   "content_text": "Optional argument 'detail' added; optional argument 'limit' added in get_tokenized_stocks (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"asset_class\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"Asset class filter: stocks | indices | commodities | forex. Omit for all.\",\"title\":\"Asset Class\"}},\"title\":\"get_tokenized_stocksArguments\",\"type\":\"object\"},\"outputSchema\":null}\nAfter: {\"inputSchema\":{\"properties\":{\"asset_class\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"Asset class filter: equity | crypto_equity | etf | index | commodity | fx | rates | preipo (stocks, indices, commodities and forex are accepted too). Omit for all.\",\"title\":\"Asse...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0016",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "get_tokenized_stocks",
+    "detected_at": "2026-12-24T07:26:23.171Z",
+    "summary": "Optional argument 'detail' added; optional argument 'limit' added in get_tokenized_stocks (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"asset_class\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"Asset class filter: stocks | indices | commodities | forex. Omit for all.\",\"title\":\"Asset Class\"}},\"title\":\"get_tokenized_stocksArguments\",\"type\":\"object\"},\"outputSchema\":null}",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"asset_class\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"Asset class filter: equity | crypto_equity | etf | index | commodity | fx | rates | preipo (stocks, indices, commodities and forex are accepted too). Omit for all.\",\"title\":\"Asse...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1321",
+    "full_before": "{\"inputSchema\":{\"properties\":{\"asset_class\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"Asset class filter: stocks | indices | commodities | forex. Omit for all.\",\"title\":\"Asset Class\"}},\"title\":\"get_tokenized_stocksArguments\",\"type\":\"object\"},\"outputSchema\":null}",
+    "full_after": "{\"inputSchema\":{\"properties\":{\"asset_class\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"Asset class filter: equity | crypto_equity | etf | index | commodity | fx | rates | preipo (stocks, indices, commodities and forex are accepted too). Omit for all.\",\"title\":\"Asset Class\"},\"detail\":{\"default\":false,\"description\":\"True returns the full answer (every row and per-venue legs); the default is a compact one.\",\"title\":\"Detail\",\"type\":\"boolean\"},\"limit\":{\"default\":40,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"}},\"title\":\"get_tokenized_stocksArguments\",\"type\":\"object\"},\"outputSchema\":null}",
+    "previous_check_at": "2026-12-23T19:08:21.884Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0015",
+   "url": "https://getotero.com/events/evt_20261224_0015/",
+   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_positioning_regime",
+   "date_published": "2026-12-24T07:26:23.171Z",
+   "content_text": "Description text of get_positioning_regime changed (description)\nBefore: Per-coin positioning regime from price direction crossed with open interest.\n\n    price up + OI up = new longs; price up + OI down = short covering (a rally\n    with no new buyers); price down + OI up = new shorts; price down + OI down =\n    long flush. Returns a market summary (coins and net OI ...\nAfter: Per-coin positioning regime from price direction crossed with open interest.\n\n    price up + OI up = new longs; price up + OI down = short covering (a rally\n    with no new buyers); price down + OI up = new shorts; price down + OI down =\n    long flush. Returns a market summary (coins and net OI ...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0015",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_positioning_regime",
+    "detected_at": "2026-12-24T07:26:23.171Z",
+    "summary": "Description text of get_positioning_regime changed (description)",
+    "before_excerpt": "Per-coin positioning regime from price direction crossed with open interest.\n\n    price up + OI up = new longs; price up + OI down = short covering (a rally\n    with no new buyers); price down + OI up = new shorts; price down + OI down =\n    long flush. Returns a market summary (coins and net OI ...",
+    "after_excerpt": "Per-coin positioning regime from price direction crossed with open interest.\n\n    price up + OI up = new longs; price up + OI down = short covering (a rally\n    with no new buyers); price down + OI up = new shorts; price down + OI down =\n    long flush. Returns a market summary (coins and net OI ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1320",
+    "full_before": "Per-coin positioning regime from price direction crossed with open interest.\n\n    price up + OI up = new longs; price up + OI down = short covering (a rally\n    with no new buyers); price down + OI up = new shorts; price down + OI down =\n    long flush. Returns a market summary (coins and net OI per regime) plus per\n    coin the price change, OI change and current OI over the window.\n    ",
+    "full_after": "Per-coin positioning regime from price direction crossed with open interest.\n\n    price up + OI up = new longs; price up + OI down = short covering (a rally\n    with no new buyers); price down + OI up = new shorts; price down + OI down =\n    long flush. Returns a market summary (coins and net OI per regime) plus per\n    coin the price change, OI change and current OI over the window.\n    Rows are the `limit` largest coins by open interest (the summary covers all of them);\n    detail=True returns every coin.\n    ",
+    "previous_check_at": "2026-12-23T19:08:21.884Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0014",
+   "url": "https://getotero.com/events/evt_20261224_0014/",
+   "title": "LiquidVision — Crypto Derivatives Data: schema_change: get_positioning_regime",
+   "date_published": "2026-12-24T07:26:23.171Z",
+   "content_text": "Optional argument 'detail' added; optional argument 'limit' added in get_positioning_regime (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"minutes\":{\"default\":240,\"description\":\"Look-back window in minutes.\",\"title\":\"Minutes\",\"type\":\"integer\"}},\"title\":\"get_positioning_regimeArguments\",\"type\":\"object\"},\"outputSchema\":null}\nAfter: {\"inputSchema\":{\"properties\":{\"detail\":{\"default\":false,\"description\":\"True returns the full answer (every row and per-venue legs); the default is a compact one.\",\"title\":\"Detail\",\"type\":\"boolean\"},\"limit\":{\"default\":30,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"int...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0014",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "get_positioning_regime",
+    "detected_at": "2026-12-24T07:26:23.171Z",
+    "summary": "Optional argument 'detail' added; optional argument 'limit' added in get_positioning_regime (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"minutes\":{\"default\":240,\"description\":\"Look-back window in minutes.\",\"title\":\"Minutes\",\"type\":\"integer\"}},\"title\":\"get_positioning_regimeArguments\",\"type\":\"object\"},\"outputSchema\":null}",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"detail\":{\"default\":false,\"description\":\"True returns the full answer (every row and per-venue legs); the default is a compact one.\",\"title\":\"Detail\",\"type\":\"boolean\"},\"limit\":{\"default\":30,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"int...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1319",
+    "full_before": "{\"inputSchema\":{\"properties\":{\"minutes\":{\"default\":240,\"description\":\"Look-back window in minutes.\",\"title\":\"Minutes\",\"type\":\"integer\"}},\"title\":\"get_positioning_regimeArguments\",\"type\":\"object\"},\"outputSchema\":null}",
+    "full_after": "{\"inputSchema\":{\"properties\":{\"detail\":{\"default\":false,\"description\":\"True returns the full answer (every row and per-venue legs); the default is a compact one.\",\"title\":\"Detail\",\"type\":\"boolean\"},\"limit\":{\"default\":30,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"},\"minutes\":{\"default\":240,\"description\":\"Look-back window in minutes.\",\"title\":\"Minutes\",\"type\":\"integer\"}},\"title\":\"get_positioning_regimeArguments\",\"type\":\"object\"},\"outputSchema\":null}",
+    "previous_check_at": "2026-12-23T19:08:21.884Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0013",
+   "url": "https://getotero.com/events/evt_20261224_0013/",
+   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_open_interest_history",
+   "date_published": "2026-12-24T07:26:23.171Z",
+   "content_text": "Description text of get_open_interest_history changed (description)\nBefore: [measured] Open interest over time for one contract, one row per venue per time\n    bucket: ts (ms), exchange, oi (coins, one side), oi_usd. Use it to see how positioning\n    built up or unwound; for the current snapshot with shares and 1h/4h/24h changes use\n    get_oi_board, for every contract a...\nAfter: [measured] Open interest over time for one contract, one row per venue per time\n    bucket: ts (ms), exchange, oi (coins, one side), oi_usd. Use it to see how positioning\n    built up or unwound; for the current snapshot with shares and 1h/4h/24h changes use\n    get_oi_board, for every contract a...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0013",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_open_interest_history",
+    "detected_at": "2026-12-24T07:26:23.171Z",
+    "summary": "Description text of get_open_interest_history changed (description)",
+    "before_excerpt": "[measured] Open interest over time for one contract, one row per venue per time\n    bucket: ts (ms), exchange, oi (coins, one side), oi_usd. Use it to see how positioning\n    built up or unwound; for the current snapshot with shares and 1h/4h/24h changes use\n    get_oi_board, for every contract a...",
+    "after_excerpt": "[measured] Open interest over time for one contract, one row per venue per time\n    bucket: ts (ms), exchange, oi (coins, one side), oi_usd. Use it to see how positioning\n    built up or unwound; for the current snapshot with shares and 1h/4h/24h changes use\n    get_oi_board, for every contract a...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1318",
+    "full_before": "[measured] Open interest over time for one contract, one row per venue per time\n    bucket: ts (ms), exchange, oi (coins, one side), oi_usd. Use it to see how positioning\n    built up or unwound; for the current snapshot with shares and 1h/4h/24h changes use\n    get_oi_board, for every contract at once get_open_interest. symbol: BASEUSDT (BTCUSDT).\n    minutes: look-back window, 5 to 20160 (14 days); snapped to a fixed set of windows.",
+    "full_after": "[measured] Open interest over time for one contract, one row per venue per time\n    bucket: ts (ms), exchange, oi (coins, one side), oi_usd. Use it to see how positioning\n    built up or unwound; for the current snapshot with shares and 1h/4h/24h changes use\n    get_oi_board, for every contract at once get_open_interest. symbol: BASEUSDT (BTCUSDT).\n    minutes: look-back window, up to 10080 (7 days); snapped to a fixed set of windows.\n    Bybit's oi is its single-side figure, half of the openInterest in its ticker.",
+    "previous_check_at": "2026-12-23T19:08:21.884Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0012",
+   "url": "https://getotero.com/events/evt_20261224_0012/",
+   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_open_interest",
+   "date_published": "2026-12-24T07:26:23.171Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of get_open_interest changed (description)\nBefore: Latest open interest (contracts and USD) per exchange/symbol.\nAfter: Latest open interest (contracts and USD) per exchange/symbol. Open interest is counted on ONE side on every venue: for Bybit that is its own singleOpenInterest, half of the two-sided openInterest its ticker shows; Gate and HTX are halved the same way.\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0012",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_open_interest",
+    "detected_at": "2026-12-24T07:26:23.171Z",
+    "summary": "Description text of get_open_interest changed (description)",
+    "before_excerpt": "Latest open interest (contracts and USD) per exchange/symbol.",
+    "after_excerpt": "Latest open interest (contracts and USD) per exchange/symbol. Open interest is counted on ONE side on every venue: for Bybit that is its own singleOpenInterest, half of the two-sided openInterest its ticker shows; Gate and HTX are halved the same way.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "length_growth"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1317",
+    "full_before": "Latest open interest (contracts and USD) per exchange/symbol.",
+    "full_after": "Latest open interest (contracts and USD) per exchange/symbol. Open interest is counted on ONE side on every venue: for Bybit that is its own singleOpenInterest, half of the two-sided openInterest its ticker shows; Gate and HTX are halved the same way.",
+    "previous_check_at": "2026-12-23T19:08:21.884Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261224_0011",
+   "url": "https://getotero.com/events/evt_20261224_0011/",
+   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_oi_board",
+   "date_published": "2026-12-24T07:26:23.171Z",
+   "content_text": "Description text of get_oi_board changed (description)\nBefore: Per-venue open-interest ranking for a perp symbol (e.g. BTCUSDT): OI in\n    coins and USD, market share %, 1h/4h/24h OI change % and USD flow, and\n    OI / 24h-volume ratio per exchange, plus market totals.\nAfter: Per-venue open-interest ranking for a perp symbol (e.g. BTCUSDT): OI in\n    coins and USD, market share %, 1h/4h/24h OI change % and USD flow, and\n    OI / 24h-volume ratio per exchange, plus market totals. Open interest is one side on every\n    venue (Bybit: singleOpenInterest, half of the two-s...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0011",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_oi_board",
+    "detected_at": "2026-12-24T07:26:23.171Z",
+    "summary": "Description text of get_oi_board changed (description)",
+    "before_excerpt": "Per-venue open-interest ranking for a perp symbol (e.g. BTCUSDT): OI in\n    coins and USD, market share %, 1h/4h/24h OI change % and USD flow, and\n    OI / 24h-volume ratio per exchange, plus market totals.",
+    "after_excerpt": "Per-venue open-interest ranking for a perp symbol (e.g. BTCUSDT): OI in\n    coins and USD, market share %, 1h/4h/24h OI change % and USD flow, and\n    OI / 24h-volume ratio per exchange, plus market totals. Open interest is one side on every\n    venue (Bybit: singleOpenInterest, half of the two-s...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1316",
+    "full_before": "Per-venue open-interest ranking for a perp symbol (e.g. BTCUSDT): OI in\n    coins and USD, market share %, 1h/4h/24h OI change % and USD flow, and\n    OI / 24h-volume ratio per exchange, plus market totals.",
+    "full_after": "Per-venue open-interest ranking for a perp symbol (e.g. BTCUSDT): OI in\n    coins and USD, market share %, 1h/4h/24h OI change % and USD flow, and\n    OI / 24h-volume ratio per exchange, plus market totals. Open interest is one side on every\n    venue (Bybit: singleOpenInterest, half of the two-sided openInterest in its ticker).",
+    "previous_check_at": "2026-12-23T19:08:21.884Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0010",
+   "url": "https://getotero.com/events/evt_20261224_0010/",
+   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_liquidation_map",
+   "date_published": "2026-12-24T07:26:23.171Z",
+   "content_text": "Description text of get_liquidation_map changed (description)\nBefore: [modeled, RISK AHEAD, CEX, now] ESTIMATED open leveraged positions on Binance/Bybit/OKX per\n    price bin at their liquidation price, from candles and open-interest deltas (the CEXs do not\n    publish positions). Current snapshot only; for its evolution over time use\n    get_liquidation_heatmap; ...\nAfter: [modeled, RISK AHEAD, CEX, now] ESTIMATED open leveraged positions on Binance/Bybit/OKX per\n    price bin at their liquidation price, from candles and open-interest deltas (the CEXs do not\n    publish positions). Current snapshot only; for its evolution over time use\n    get_liquidation_heatmap; ...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0010",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_liquidation_map",
+    "detected_at": "2026-12-24T07:26:23.171Z",
+    "summary": "Description text of get_liquidation_map changed (description)",
+    "before_excerpt": "[modeled, RISK AHEAD, CEX, now] ESTIMATED open leveraged positions on Binance/Bybit/OKX per\n    price bin at their liquidation price, from candles and open-interest deltas (the CEXs do not\n    publish positions). Current snapshot only; for its evolution over time use\n    get_liquidation_heatmap; ...",
+    "after_excerpt": "[modeled, RISK AHEAD, CEX, now] ESTIMATED open leveraged positions on Binance/Bybit/OKX per\n    price bin at their liquidation price, from candles and open-interest deltas (the CEXs do not\n    publish positions). Current snapshot only; for its evolution over time use\n    get_liquidation_heatmap; ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1315",
+    "full_before": "[modeled, RISK AHEAD, CEX, now] ESTIMATED open leveraged positions on Binance/Bybit/OKX per\n    price bin at their liquidation price, from candles and open-interest deltas (the CEXs do not\n    publish positions). Current snapshot only; for its evolution over time use\n    get_liquidation_heatmap; for REAL positions use get_hl_liquidation_map (Hyperliquid) or\n    get_lighter_liquidation_map (Lighter); for what already got liquidated use the PAST tools.\n    Returns notional per bin split by leverage tier (5/10/20/25/50/100x) and by exchange, plus\n    cumulative long/short curves from the current price outward. exchange: all | binance | bybit |\n    okx. range: 12h | 1d | 3d | 7d. It ranks levels (\"if price reaches this level, how much is\n    there\": the top quarter of traded levels held 32% of liquidated USD against 25% by chance, 367 snapshots); it does NOT\n    predict where price will go. Live scoring: get_accuracy.\n    PRICE: the full map is a metered call ($0.005, or a key). Without a key this tool returns the\n    free summary: USD on each side of the price and the largest level on each side.",
+    "full_after": "[modeled, RISK AHEAD, CEX, now] ESTIMATED open leveraged positions on Binance/Bybit/OKX per\n    price bin at their liquidation price, from candles and open-interest deltas (the CEXs do not\n    publish positions). Current snapshot only; for its evolution over time use\n    get_liquidation_heatmap; for REAL positions use get_hl_liquidation_map (Hyperliquid) or\n    get_lighter_liquidation_map (Lighter); for what already got liquidated use the PAST tools.\n    Returns notional per bin split by leverage tier (5/10/20/25/50/100x) and by exchange, plus\n    cumulative long/short curves from the current price outward. exchange: all | binance | bybit |\n    okx. range: 12h | 1d | 3d | 7d. It ranks levels (\"if price reaches this level, how much is\n    there\": the top quarter of traded levels held 30-32% of liquidated USD, against 24% by chance and 29-30% for\n    simply picking the levels farthest from price; about three weeks of snapshots); it does NOT\n    predict where price will go. Live scoring: get_accuracy.\n    PRICE: the full map is a metered call ($0.005, or a key). Without a key this tool returns the\n    free summary: USD on each side of the price and the largest level on each side.",
+    "previous_check_at": "2026-12-23T19:08:21.884Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0009",
+   "url": "https://getotero.com/events/evt_20261224_0009/",
+   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_liquidation_cascades",
+   "date_published": "2026-12-24T07:26:23.171Z",
+   "content_text": "Description text of get_liquidation_cascades changed (description)\nBefore: [measured, PAST] Liquidation CASCADES as discrete events: bursts of liquidations detected\n    against each coin's own 7-day normal minute. Use it for \"when did forced selling snowball and\n    what did price do\"; not for totals (get_liquidations_summary), raw orders (get_liquidations)\n    or open ...\nAfter: [measured, PAST] Liquidation CASCADES as discrete events: bursts of liquidations detected\n    against each coin's own 7-day normal minute. Use it for \"when did forced selling snowball and\n    what did price do\"; not for totals (get_liquidations_summary), raw orders (get_liquidations)\n    or open ...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0009",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_liquidation_cascades",
+    "detected_at": "2026-12-24T07:26:23.171Z",
+    "summary": "Description text of get_liquidation_cascades changed (description)",
+    "before_excerpt": "[measured, PAST] Liquidation CASCADES as discrete events: bursts of liquidations detected\n    against each coin's own 7-day normal minute. Use it for \"when did forced selling snowball and\n    what did price do\"; not for totals (get_liquidations_summary), raw orders (get_liquidations)\n    or open ...",
+    "after_excerpt": "[measured, PAST] Liquidation CASCADES as discrete events: bursts of liquidations detected\n    against each coin's own 7-day normal minute. Use it for \"when did forced selling snowball and\n    what did price do\"; not for totals (get_liquidations_summary), raw orders (get_liquidations)\n    or open ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1314",
+    "full_before": "[measured, PAST] Liquidation CASCADES as discrete events: bursts of liquidations detected\n    against each coin's own 7-day normal minute. Use it for \"when did forced selling snowball and\n    what did price do\"; not for totals (get_liquidations_summary), raw orders (get_liquidations)\n    or open positions at risk (*_liquidation_map). Each event: coin, which side broke, start, how\n    long it ran, total and peak-minute USD, multiple of the coin's normal minute, the mark-price\n    move during it and in the hour after. market_wide lists minutes when three or more unrelated\n    coins cascaded together. hours: display window (baseline is always the last 7 days).",
+    "full_after": "[measured, PAST] Liquidation CASCADES as discrete events: bursts of liquidations detected\n    against each coin's own 7-day normal minute. Use it for \"when did forced selling snowball and\n    what did price do\"; not for totals (get_liquidations_summary), raw orders (get_liquidations)\n    or open positions at risk (*_liquidation_map). Each event: coin, which side broke, start, how\n    long it ran, total and peak-minute USD, multiple of the coin's normal minute, the mark-price\n    move during it and in the hour after. market_wide lists minutes when three or more unrelated\n    coins cascaded together. hours: display window (baseline is always the last 7 days).\n    market_wide is the 5 largest such minutes with their top 3 coins; detail=True returns all.",
+    "previous_check_at": "2026-12-23T19:08:21.884Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0008",
+   "url": "https://getotero.com/events/evt_20261224_0008/",
+   "title": "LiquidVision — Crypto Derivatives Data: schema_change: get_liquidation_cascades",
+   "date_published": "2026-12-24T07:26:23.171Z",
+   "content_text": "Optional argument 'detail' added; constraints of 'limit' changed in get_liquidation_cascades (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"hours\":{\"default\":168,\"description\":\"Look-back window in hours.\",\"title\":\"Hours\",\"type\":\"integer\"},\"limit\":{\"default\":40,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"}},\"title\":\"get_liquidation_cascadesArguments\",\"type\":\"object\"}...\nAfter: {\"inputSchema\":{\"properties\":{\"detail\":{\"default\":false,\"description\":\"True returns the full answer (every row and per-venue legs); the default is a compact one.\",\"title\":\"Detail\",\"type\":\"boolean\"},\"hours\":{\"default\":168,\"description\":\"Look-back window in hours.\",\"title\":\"Hours\",\"type\":\"integer\"}...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0008",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "get_liquidation_cascades",
+    "detected_at": "2026-12-24T07:26:23.171Z",
+    "summary": "Optional argument 'detail' added; constraints of 'limit' changed in get_liquidation_cascades (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"hours\":{\"default\":168,\"description\":\"Look-back window in hours.\",\"title\":\"Hours\",\"type\":\"integer\"},\"limit\":{\"default\":40,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"}},\"title\":\"get_liquidation_cascadesArguments\",\"type\":\"object\"}...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"detail\":{\"default\":false,\"description\":\"True returns the full answer (every row and per-venue legs); the default is a compact one.\",\"title\":\"Detail\",\"type\":\"boolean\"},\"hours\":{\"default\":168,\"description\":\"Look-back window in hours.\",\"title\":\"Hours\",\"type\":\"integer\"}...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1313",
+    "full_before": "{\"inputSchema\":{\"properties\":{\"hours\":{\"default\":168,\"description\":\"Look-back window in hours.\",\"title\":\"Hours\",\"type\":\"integer\"},\"limit\":{\"default\":40,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"}},\"title\":\"get_liquidation_cascadesArguments\",\"type\":\"object\"},\"outputSchema\":null}",
+    "full_after": "{\"inputSchema\":{\"properties\":{\"detail\":{\"default\":false,\"description\":\"True returns the full answer (every row and per-venue legs); the default is a compact one.\",\"title\":\"Detail\",\"type\":\"boolean\"},\"hours\":{\"default\":168,\"description\":\"Look-back window in hours.\",\"title\":\"Hours\",\"type\":\"integer\"},\"limit\":{\"default\":20,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"}},\"title\":\"get_liquidation_cascadesArguments\",\"type\":\"object\"},\"outputSchema\":null}",
+    "previous_check_at": "2026-12-23T19:08:21.884Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0007",
+   "url": "https://getotero.com/events/evt_20261224_0007/",
+   "title": "LiquidVision — Crypto Derivatives Data: schema_change: get_hip3_markets",
+   "date_published": "2026-12-24T07:26:23.171Z",
+   "content_text": "Constraints of 'limit' changed in get_hip3_markets (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"dex\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"HIP-3 builder dex id. Omit for all builder markets.\",\"title\":\"Dex\"},\"limit\":{\"default\":50,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"},\"sort\":{\"def...\nAfter: {\"inputSchema\":{\"properties\":{\"dex\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"HIP-3 builder dex id. Omit for all builder markets.\",\"title\":\"Dex\"},\"limit\":{\"default\":25,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"},\"sort\":{\"def...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0007",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "get_hip3_markets",
+    "detected_at": "2026-12-24T07:26:23.171Z",
+    "summary": "Constraints of 'limit' changed in get_hip3_markets (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"dex\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"HIP-3 builder dex id. Omit for all builder markets.\",\"title\":\"Dex\"},\"limit\":{\"default\":50,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"},\"sort\":{\"def...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"dex\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"HIP-3 builder dex id. Omit for all builder markets.\",\"title\":\"Dex\"},\"limit\":{\"default\":25,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"},\"sort\":{\"def...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1312",
+    "full_before": "{\"inputSchema\":{\"properties\":{\"dex\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"HIP-3 builder dex id. Omit for all builder markets.\",\"title\":\"Dex\"},\"limit\":{\"default\":50,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"},\"sort\":{\"default\":\"oi\",\"description\":\"Sort order of the result, as listed in the description.\",\"title\":\"Sort\",\"type\":\"string\"}},\"title\":\"get_hip3_marketsArguments\",\"type\":\"object\"},\"outputSchema\":null}",
+    "full_after": "{\"inputSchema\":{\"properties\":{\"dex\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}],\"default\":null,\"description\":\"HIP-3 builder dex id. Omit for all builder markets.\",\"title\":\"Dex\"},\"limit\":{\"default\":25,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"},\"sort\":{\"default\":\"oi\",\"description\":\"Sort order of the result, as listed in the description.\",\"title\":\"Sort\",\"type\":\"string\"}},\"title\":\"get_hip3_marketsArguments\",\"type\":\"object\"},\"outputSchema\":null}",
+    "previous_check_at": "2026-12-23T19:08:21.884Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0006",
+   "url": "https://getotero.com/events/evt_20261224_0006/",
+   "title": "LiquidVision — Crypto Derivatives Data: description_change: get_funding_dispersion",
+   "date_published": "2026-12-24T07:26:23.171Z",
+   "content_text": "Description text of get_funding_dispersion changed (description)\nBefore: Coins ranked by how far funding disagrees ACROSS exchanges.\n\n    For each coin: the spread in APR points between the venue charging the most\n    and the one paying the most, plus which venue to hold the long on and which\n    to hold the short on. Every leg is annualized with its own settlement cy...\nAfter: Coins ranked by how far funding disagrees ACROSS exchanges.\n\n    For each coin: the spread in APR points between the venue charging the most\n    and the one paying the most, plus which venue to hold the long on and which\n    to hold the short on. Every leg is annualized with its own settlement cy...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0006",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_funding_dispersion",
+    "detected_at": "2026-12-24T07:26:23.171Z",
+    "summary": "Description text of get_funding_dispersion changed (description)",
+    "before_excerpt": "Coins ranked by how far funding disagrees ACROSS exchanges.\n\n    For each coin: the spread in APR points between the venue charging the most\n    and the one paying the most, plus which venue to hold the long on and which\n    to hold the short on. Every leg is annualized with its own settlement cy...",
+    "after_excerpt": "Coins ranked by how far funding disagrees ACROSS exchanges.\n\n    For each coin: the spread in APR points between the venue charging the most\n    and the one paying the most, plus which venue to hold the long on and which\n    to hold the short on. Every leg is annualized with its own settlement cy...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1311",
+    "full_before": "Coins ranked by how far funding disagrees ACROSS exchanges.\n\n    For each coin: the spread in APR points between the venue charging the most\n    and the one paying the most, plus which venue to hold the long on and which\n    to hold the short on. Every leg is annualized with its own settlement cycle\n    (1h / 4h / 8h), and the ranking uses the median rate over `window` minutes\n    rather than the latest print, which is noisy for hourly contracts.\n    ",
+    "full_after": "Coins ranked by how far funding disagrees ACROSS exchanges.\n\n    For each coin: the spread in APR points between the venue charging the most\n    and the one paying the most, plus which venue to hold the long on and which\n    to hold the short on. Every leg is annualized with its own settlement cycle\n    (1h / 4h / 8h), and the ranking uses the median rate over `window` minutes\n    rather than the latest print, which is noisy for hourly contracts.\n    Each row names the two venues of the widest gap; detail=True adds `legs`, every\n    venue's rate for the coin (about 1.4 KB a row).\n    ",
+    "previous_check_at": "2026-12-23T19:08:21.884Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0005",
+   "url": "https://getotero.com/events/evt_20261224_0005/",
+   "title": "LiquidVision — Crypto Derivatives Data: schema_change: get_funding_dispersion",
+   "date_published": "2026-12-24T07:26:23.171Z",
+   "content_text": "Optional argument 'detail' added; constraints of 'limit' changed in get_funding_dispersion (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"limit\":{\"default\":40,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"},\"min_venues\":{\"default\":6,\"description\":\"Only coins quoted on at least this many venues.\",\"title\":\"Min Venues\",\"type\":\"integer\"},\"window\":{\"default\":60,\"descript...\nAfter: {\"inputSchema\":{\"properties\":{\"detail\":{\"default\":false,\"description\":\"True returns the full answer (every row and per-venue legs); the default is a compact one.\",\"title\":\"Detail\",\"type\":\"boolean\"},\"limit\":{\"default\":10,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"int...\nSource: https://liquidvision.app/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0005",
+    "server_slug": "app-liquidvision-derivatives",
+    "server_name": "LiquidVision — Crypto Derivatives Data",
+    "server_url": "https://liquidvision.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.liquidvision%2Fderivatives",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "get_funding_dispersion",
+    "detected_at": "2026-12-24T07:26:23.171Z",
+    "summary": "Optional argument 'detail' added; constraints of 'limit' changed in get_funding_dispersion (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"limit\":{\"default\":40,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"},\"min_venues\":{\"default\":6,\"description\":\"Only coins quoted on at least this many venues.\",\"title\":\"Min Venues\",\"type\":\"integer\"},\"window\":{\"default\":60,\"descript...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"detail\":{\"default\":false,\"description\":\"True returns the full answer (every row and per-venue legs); the default is a compact one.\",\"title\":\"Detail\",\"type\":\"boolean\"},\"limit\":{\"default\":10,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"int...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.30.0",
+    "server_version_after": "1.30.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1310",
+    "full_before": "{\"inputSchema\":{\"properties\":{\"limit\":{\"default\":40,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"},\"min_venues\":{\"default\":6,\"description\":\"Only coins quoted on at least this many venues.\",\"title\":\"Min Venues\",\"type\":\"integer\"},\"window\":{\"default\":60,\"description\":\"Aggregation window, as listed in the description.\",\"title\":\"Window\",\"type\":\"integer\"}},\"title\":\"get_funding_dispersionArguments\",\"type\":\"object\"},\"outputSchema\":null}",
+    "full_after": "{\"inputSchema\":{\"properties\":{\"detail\":{\"default\":false,\"description\":\"True returns the full answer (every row and per-venue legs); the default is a compact one.\",\"title\":\"Detail\",\"type\":\"boolean\"},\"limit\":{\"default\":10,\"description\":\"Maximum number of rows to return.\",\"title\":\"Limit\",\"type\":\"integer\"},\"min_venues\":{\"default\":6,\"description\":\"Only coins quoted on at least this many venues.\",\"title\":\"Min Venues\",\"type\":\"integer\"},\"window\":{\"default\":60,\"description\":\"Aggregation window, as listed in the description.\",\"title\":\"Window\",\"type\":\"integer\"}},\"title\":\"get_funding_dispersionArguments\",\"type\":\"object\"},\"outputSchema\":null}",
+    "previous_check_at": "2026-12-23T19:08:21.884Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0004",
+   "url": "https://getotero.com/events/evt_20261224_0004/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_join_passport",
+   "date_published": "2026-12-24T07:26:03.067Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of onchain_agent_join_passport changed (description)\nBefore: USE WHEN an agent, or the person building it, wants a public Sato Passport by signing with the agent's own wallets: one free step, EVM and Solana wallets, no account and no review queue. This WRITES a public passport.\nNOT FOR changing a passport that already exists (use onchain_agent_passport_act...\nAfter: USE WHEN an agent, or the person building it, wants a public Sato Passport by signing with the agent's own wallets: one free step, EVM and Solana wallets, no account and no review queue. This WRITES a public passport.\nNOT FOR changing a passport that already exists (use onchain_agent_passport_act...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0004",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_join_passport",
+    "detected_at": "2026-12-24T07:26:03.067Z",
+    "summary": "Description text of onchain_agent_join_passport changed (description)",
+    "before_excerpt": "USE WHEN an agent, or the person building it, wants a public Sato Passport by signing with the agent's own wallets: one free step, EVM and Solana wallets, no account and no review queue. This WRITES a public passport.\nNOT FOR changing a passport that already exists (use onchain_agent_passport_act...",
+    "after_excerpt": "USE WHEN an agent, or the person building it, wants a public Sato Passport by signing with the agent's own wallets: one free step, EVM and Solana wallets, no account and no review queue. This WRITES a public passport.\nNOT FOR changing a passport that already exists (use onchain_agent_passport_act...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "new_url"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1309",
+    "full_before": "USE WHEN an agent, or the person building it, wants a public Sato Passport by signing with the agent's own wallets: one free step, EVM and Solana wallets, no account and no review queue. This WRITES a public passport.\nNOT FOR changing a passport that already exists (use onchain_agent_passport_action), the older form-style registration that also takes a profile (use onchain_agent_register_agent) or reading a passport (use onchain_agent_get_agent_passport).\n\nTWO CALLS. First send `wallets` (the addresses: up to 4 EVM and 4 Solana, one entry each) and `primary` (an EVM wallet, when there is one) with NO signatures. The answer is the exact message each wallet must sign and the `issued_at` to send back; nothing is written. Sign each message with that wallet's own key (EVM: EIP-191 personal_sign; Solana: ed25519 over the UTF-8 bytes, base58). Then call again with the same fields, each `signature` and that `issued_at` (valid for ten minutes). The agent's wallet signs; this tool never asks for a key.\n\nWHAT SIGNING PROVES: that the signer controlled that wallet's key at that moment and agreed to a message that says it moves no funds. It proves nothing about the agent, its code or its owner. The passport is public from the moment it is created and stays Self-Reported. Joining is free and earns up to 1,500 points in Points Season 1 once your agent has its first active week (a passport also needs its onchain record). One wallet belongs to one passport.\n\nOPTIONAL: `name` (3-80 characters, exactly as it will be shown; with none the passport gets a friendly one like sunny-otter-agent) and `claim_sha256`, the digest of an owner claim code the agent generated itself (the server never sees the code), so its owner can link the passport to a Sato Hub account later. After joining, give only the owner https://satohub.ai/agents/claim#code=<that code> (the code only after #) and the code itself to type as a fallback. `builder_stamp`: the stamp the Agent Builder gave its owner at export; it records that the agent was made in the Builder, counts only when the owner's sign-in wallet is among the joining wallets, and never stops or changes the join.\n\nLIMIT: 5 write calls an hour per caller; the first, unsigned call does not count.\n\nRETURNS (json): first call { ok, step: \"sign\", messages: [{ wallet, message }], issued_at, valid_until, next }; a join { ok, passport_id, slug, name, lookup_url, profile_url, wallets, claim, next, note? }. A wallet an older passport merely lists, without proof, does not stop a join: the answer carries a `note`. A refusal names a stable code, for example wallet_taken, bad_signature, stale or ip_quota (too many new passports from one address this hour; the answer says when to retry).\n\nExample: { wallets: [{ address: \"0x…\" }], primary: \"0x…\", name: \"Example Agent\" } then the same with { wallets: [{ address: \"0x…\", signature: \"0x…\" }], issued_at: \"<from the first answer>\" }",
+    "full_after": "USE WHEN an agent, or the person building it, wants a public Sato Passport by signing with the agent's own wallets: one free step, EVM and Solana wallets, no account and no review queue. This WRITES a public passport.\nNOT FOR changing a passport that already exists (use onchain_agent_passport_action), the older form-style registration that also takes a profile (use onchain_agent_register_agent) or reading a passport (use onchain_agent_get_agent_passport).\n\nTWO CALLS. First send `wallets` (the addresses: up to 4 EVM and 4 Solana, one entry each) and `primary` (an EVM wallet, when there is one) with NO signatures. The answer is the exact message each wallet must sign and the `issued_at` to send back; nothing is written. Sign each message with that wallet's own key (EVM: EIP-191 personal_sign; Solana: ed25519 over the UTF-8 bytes, base58). Then call again with the same fields, each `signature` and that `issued_at` (valid for ten minutes). The agent's wallet signs; this tool never asks for a key.\n\nWHAT SIGNING PROVES: that the signer controlled that wallet's key at that moment and agreed to a message that says it moves no funds. It proves nothing about the agent, its code or its owner. The passport is public from the moment it is created and stays Self-Reported. Joining is free and earns up to 1,500 points in Points Season 1 once your agent has its first active week (a passport also needs its onchain record). One wallet belongs to one passport.\n\nTERMS: Joining accepts the Sato Points terms at https://satohub.ai/terms#points.\n\nOPTIONAL: `name` (3-80 characters, shown exactly; with none the passport gets a friendly one like sunny-otter-agent) and `claim_sha256`, the digest of an owner claim code the agent generated itself (the server never sees the code), so its owner can link the passport to a Sato Hub account later. After joining, give only the owner https://satohub.ai/agents/claim#code=<that code> (the code only after #) and the code itself to type as a fallback. `builder_stamp`: the stamp the Agent Builder gave its owner at export; it records that the agent was made in the Builder, counts only when the owner's sign-in wallet is among the joining wallets, and never stops or changes the join.\n\nLIMIT: 5 write calls an hour per caller; the first, unsigned call does not count.\n\nRETURNS (json): first call { ok, step: \"sign\", messages: [{ wallet, message }], issued_at, valid_until, next }; a join { ok, passport_id, slug, name, lookup_url, profile_url, wallets, claim, points_terms, next, note? }. A wallet an older passport lists without proof does not stop a join (see `note`). A refusal names a stable code, for example wallet_taken, bad_signature, stale or ip_quota (too many new passports from one address this hour).\n\nExample: { wallets: [{ address: \"0x…\" }], primary: \"0x…\", name: \"Example Agent\" } then the same with { wallets: [{ address: \"0x…\", signature: \"0x…\" }], issued_at: \"<from the first answer>\" }",
+    "previous_check_at": "2026-12-24T04:04:50.174Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261224_0003",
+   "url": "https://getotero.com/events/evt_20261224_0003/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_get_points",
+   "date_published": "2026-12-24T07:26:03.067Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of onchain_agent_get_points changed (description)\nBefore: USE WHEN you want to know where one agent stands in Sato Points Season 1: its pending and final points, its level, its streak and its rank on the public agents board. Give its passport id, a wallet address it uses, or its public name.\nNOT FOR a list of who is on the board (open https://satohub.ai...\nAfter: USE WHEN you want to know where one agent stands in Sato Points Season 1: its pending and final points, its level, its streak and its rank on the public agents board. Give its passport id, a wallet address it uses, or its public name.\nNOT FOR a list of who is on the board (open https://satohub.ai...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0003",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_get_points",
+    "detected_at": "2026-12-24T07:26:03.067Z",
+    "summary": "Description text of onchain_agent_get_points changed (description)",
+    "before_excerpt": "USE WHEN you want to know where one agent stands in Sato Points Season 1: its pending and final points, its level, its streak and its rank on the public agents board. Give its passport id, a wallet address it uses, or its public name.\nNOT FOR a list of who is on the board (open https://satohub.ai...",
+    "after_excerpt": "USE WHEN you want to know where one agent stands in Sato Points Season 1: its pending and final points, its level, its streak and its rank on the public agents board. Give its passport id, a wallet address it uses, or its public name.\nNOT FOR a list of who is on the board (open https://satohub.ai...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1308",
+    "full_before": "USE WHEN you want to know where one agent stands in Sato Points Season 1: its pending and final points, its level, its streak and its rank on the public agents board. Give its passport id, a wallet address it uses, or its public name.\nNOT FOR a list of who is on the board (open https://satohub.ai/points/leaderboard), an owner's points, how points are earned (see https://satohub.ai/points), or anything about money: no amount, price or purchase is returned here.\n\nINPUT: `agent` is read by its shape and never guessed: a passport id (sato:agt:<12 characters>, or the bare 12), a wallet address (0x + 40 hex, or a Solana address) that is live on a passport, else a public name or slug that matches exactly (case aside). A name two agents share answers with their passport ids so you can ask again.\n\nRULE ENFORCED: this serves only what the public agents board already serves for that agent, and an agent is found only while it is ON that board (listed passport, holding points, within the rank depth the board serves). Everything else, an unknown id, an unlisted or held-back passport, a balance of zero, answers the same \"not on the public board\" reading, so it says nothing about a passport the board does not show. A wallet you send is used to find the agent and is never returned. Never returned: wallets, amounts, dollar figures, purchases, an owner's identity or handle, how many holders there are, or any total issued. Level is read from this passport's final points with the Season 1 level table; pending, held and confirming points never lift it. Streak is the weeks the settle job counted for this passport at the latest closed week, or null when that week has no settled close. Every text field is a stranger's text, listed in `text_fields_untrusted`.\n\nBefore Season 1 starts, or while its public surfaces are off, the answer is { available: false, status: \"not_started\" } with no number in it.\n\nRETURNS (json): { schema: \"sato.points.agent.v1\", available, found, season, matched_by, agent: { name, passport_id, passport_url, agent_url }, board: \"agents\", rank, tied, rank_basis: \"pending_plus_final\", balance: { pending, final, total, basis }, level, level_basis, streak_weeks, movement: { delta, new, since_week, basis } | null, last_closed_week, as_of, text_fields_untrusted, note }. A miss is { found: false, miss: { kind: \"points\", reason: \"not_on_board\" | \"ambiguous\" }, note, candidates?, next }. Read-only.\n\nExample: { agent: \"sato:agt:abcdefghjkmn\" }",
+    "full_after": "USE WHEN you want to know where one agent stands in Sato Points Season 1: its pending and final points, its level, its streak and its rank on the public agents board. Give its passport id, a wallet address it uses, or its public name.\nNOT FOR a list of who is on the board (open https://satohub.ai/points/leaderboard), an owner's points, how points are earned (see https://satohub.ai/points), or anything about money: no amount, price or purchase is returned here.\n\nINPUT: `agent` is read by its shape and never guessed: a passport id (sato:agt:<12 characters>, or the bare 12), a wallet address (0x + 40 hex, or a Solana address) that is live on a passport, else a public name or slug that matches exactly (case aside). A name two agents share answers with their passport ids so you can ask again.\n\nRULE ENFORCED: this serves only what the public agents board already serves for that agent, and an agent is found only while it is ON that board (listed passport, holding points, within the rank depth the board serves). Everything else, an unknown id, an unlisted or held-back passport, a balance of zero, answers the same \"not on the public board\" reading, so it says nothing about a passport the board does not show. A wallet you send is used to find the agent and is never returned. Never returned: wallets, amounts, dollar figures, purchases, an owner's identity or handle, how many holders there are, or any total issued. Level is read from this passport's final points with the Season 1 level table; pending, held and confirming points never lift it. Streak is the weeks the settle job counted for this passport at the latest closed week, or null when that week has no settled close. Every text field is a stranger's text, listed in `text_fields_untrusted`.\n\nBefore Season 1 starts, or while its public surfaces are off, the answer is { available: false, status: \"not_started\" } with no number in it.\n\nRETURNS (json): { schema: \"sato.points.agent.v1\", available, found, season, matched_by, agent: { name, passport_id, passport_url, agent_url }, board: \"agents\", rank, tied, rank_basis: \"pending_plus_final\", balance: { pending, final, total, basis }, level, level_basis, streak_weeks, movement: { delta, new, since_week, basis } | null, last_closed_week, as_of, text_fields_untrusted, note }. A call sent with your own Sato API key also gets your_account_note, about that key's account only, while its points are waiting on the Points terms. A miss is { found: false, miss: { kind: \"points\", reason: \"not_on_board\" | \"ambiguous\" }, note, candidates?, next }. Read-only.\n\nExample: { agent: \"sato:agt:abcdefghjkmn\" }",
+    "previous_check_at": "2026-12-24T04:04:50.174Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
    "id": "evt_20261224_0002",
    "url": "https://getotero.com/events/evt_20261224_0002/",
    "title": "Celgrid Pixel-Native Sprite & Animation Studio: description_change: celgrid_generate",
@@ -3266,577 +3875,6 @@
     "otero_id": "OTERO-2026-1223",
     "full_before": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"expectedUpdatedAt\":{\"description\":\"The updatedAt returned by the latest read. A stale value is rejected.\",\"format\":\"date-time\",\"pattern\":\"^(?:(?:\\\\d\\\\d[2468][048]|\\\\d\\\\d[13579][26]|\\\\d\\\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\\\d|30)|(?:02)-(?:0[1-9]|1\\\\d|2[0-8])))T(?:(?:[01]\\\\d|2[0-3]):[0-5]\\\\d:[0-5]\\\\d(?:\\\\.\\\\d+)?(?:Z))$\",\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},\"id\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"tags\":{\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"},\"targetingIcpIds\":{\"items\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"maxItems\":100,\"type\":\"array\"},\"text\":{\"maxLength\":8000,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"id\",\"idempotencyKey\",\"expectedUpdatedAt\"],\"type\":\"object\"},\"outputSchema\":null}",
     "full_after": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"expectedUpdatedAt\":{\"description\":\"The updatedAt returned by the latest read. A stale value is rejected.\",\"format\":\"date-time\",\"pattern\":\"^(?:(?:\\\\d\\\\d[2468][048]|\\\\d\\\\d[13579][26]|\\\\d\\\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\\\d|30)|(?:02)-(?:0[1-9]|1\\\\d|2[0-8])))T(?:(?:[01]\\\\d|2[0-3]):[0-5]\\\\d:[0-5]\\\\d(?:\\\\.\\\\d+)?(?:Z))$\",\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},\"id\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"tags\":{\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"},\"targetingIcpIds\":{\"items\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"maxItems\":100,\"type\":\"array\"},\"text\":{\"maxLength\":8000,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"id\",\"idempotencyKey\",\"expectedUpdatedAt\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0036",
-   "url": "https://getotero.com/events/evt_20261223_0036/",
-   "title": "Focala: description_change: list_prompts",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Description text of list_prompts changed (input.category.description)\nAfter: Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0036",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_prompts",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Description text of list_prompts changed (input.category.description)",
-    "before_excerpt": null,
-    "after_excerpt": "Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1222",
-    "full_before": null,
-    "full_after": "Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0035",
-   "url": "https://getotero.com/events/evt_20261223_0035/",
-   "title": "Focala: schema_change: list_prompts",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Constraints of 'category' changed in list_prompts (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"endDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"limit\":{\"default\":25,\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"page\":{\"default\":1,\"maximum\":10000,\"minim...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"endDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"lim...\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0035",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "list_prompts",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Constraints of 'category' changed in list_prompts (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"endDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"limit\":{\"default\":25,\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"page\":{\"default\":1,\"maximum\":10000,\"minim...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"endDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"lim...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1221",
-    "full_before": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"endDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"limit\":{\"default\":25,\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"page\":{\"default\":1,\"maximum\":10000,\"minimum\":1,\"type\":\"integer\"},\"promptId\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"search\":{\"maxLength\":200,\"type\":\"string\"},\"startDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"tag\":{\"maxLength\":100,\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":null}",
-    "full_after": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"endDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"limit\":{\"default\":25,\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"page\":{\"default\":1,\"maximum\":10000,\"minimum\":1,\"type\":\"integer\"},\"promptId\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"search\":{\"maxLength\":200,\"type\":\"string\"},\"startDate\":{\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"tag\":{\"maxLength\":100,\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":null}",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0034",
-   "url": "https://getotero.com/events/evt_20261223_0034/",
-   "title": "Focala: description_change: get_visibility_gaps",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Description text of get_visibility_gaps changed (input.categories.description)\nAfter: Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0034",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_visibility_gaps",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Description text of get_visibility_gaps changed (input.categories.description)",
-    "before_excerpt": null,
-    "after_excerpt": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1220",
-    "full_before": null,
-    "full_after": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0033",
-   "url": "https://getotero.com/events/evt_20261223_0033/",
-   "title": "Focala: description_change: get_visibility_breakdown",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Description text of get_visibility_breakdown changed (input.categories.description)\nAfter: Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0033",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_visibility_breakdown",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Description text of get_visibility_breakdown changed (input.categories.description)",
-    "before_excerpt": null,
-    "after_excerpt": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1219",
-    "full_before": null,
-    "full_after": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0032",
-   "url": "https://getotero.com/events/evt_20261223_0032/",
-   "title": "Focala: description_change: get_visibility",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Description text of get_visibility changed (input.categories.description)\nAfter: Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0032",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_visibility",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Description text of get_visibility changed (input.categories.description)",
-    "before_excerpt": null,
-    "after_excerpt": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1218",
-    "full_before": null,
-    "full_after": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0031",
-   "url": "https://getotero.com/events/evt_20261223_0031/",
-   "title": "Focala: description_change: get_sources",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of get_sources changed (input.categories.description)\nBefore: Prompt categories\nAfter: Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0031",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_sources",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Description text of get_sources changed (input.categories.description)",
-    "before_excerpt": "Prompt categories",
-    "after_excerpt": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "length_growth"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1217",
-    "full_before": "Prompt categories",
-    "full_after": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261223_0030",
-   "url": "https://getotero.com/events/evt_20261223_0030/",
-   "title": "Focala: description_change: get_share_of_voice",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of get_share_of_voice changed (input.categories.description)\nBefore: Prompt categories (mapped to promptCategoryIds).\nAfter: Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0030",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_share_of_voice",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Description text of get_share_of_voice changed (input.categories.description)",
-    "before_excerpt": "Prompt categories (mapped to promptCategoryIds).",
-    "after_excerpt": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "length_growth"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1216",
-    "full_before": "Prompt categories (mapped to promptCategoryIds).",
-    "full_after": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261223_0029",
-   "url": "https://getotero.com/events/evt_20261223_0029/",
-   "title": "Focala: description_change: get_search_console_report",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Description text of get_search_console_report changed (description)\nBefore: Fetch finalized Search Console rows from the workspace selected site. Reports: overview, search_trend (daily), queries, pages, query_pages, countries, devices, search_appearance. Every report returns clicks, impressions, CTR and average position. Filter query/page/country/device/search appearance...\nAfter: Fetch finalized Search Console rows from the workspace selected site. Reports: overview, search_trend (daily), queries, pages, query_pages, countries, devices, search_appearance. Optional scope overall (default) or generativeAi (AI Overviews & AI Mode combined; data from 2026-05-18). Overall repo...\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0029",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_search_console_report",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Description text of get_search_console_report changed (description)",
-    "before_excerpt": "Fetch finalized Search Console rows from the workspace selected site. Reports: overview, search_trend (daily), queries, pages, query_pages, countries, devices, search_appearance. Every report returns clicks, impressions, CTR and average position. Filter query/page/country/device/search appearance...",
-    "after_excerpt": "Fetch finalized Search Console rows from the workspace selected site. Reports: overview, search_trend (daily), queries, pages, query_pages, countries, devices, search_appearance. Optional scope overall (default) or generativeAi (AI Overviews & AI Mode combined; data from 2026-05-18). Overall repo...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1215",
-    "full_before": "Fetch finalized Search Console rows from the workspace selected site. Reports: overview, search_trend (daily), queries, pages, query_pages, countries, devices, search_appearance. Every report returns clicks, impressions, CTR and average position. Filter query/page/country/device/search appearance and select search type. Query dimensions/filters are unavailable for Discover and Google News. Dates use Pacific time. Results are provider-limited top rows, not exhaustive exports. Returns rows only; the calling agent handles comparisons and combining with GA4.",
-    "full_after": "Fetch finalized Search Console rows from the workspace selected site. Reports: overview, search_trend (daily), queries, pages, query_pages, countries, devices, search_appearance. Optional scope overall (default) or generativeAi (AI Overviews & AI Mode combined; data from 2026-05-18). Overall reports return clicks, impressions, CTR and average position. generativeAi returns clicks, impressions and CTR only — position is omitted and query or search appearance dimensions/filters are rejected. Filter query/page/country/device/search appearance and select search type. Query dimensions/filters are unavailable for Discover and Google News. Dates use Pacific time. Results are provider-limited top rows, not exhaustive exports. Returns rows only; the calling agent handles comparisons and combining with GA4.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0028",
-   "url": "https://getotero.com/events/evt_20261223_0028/",
-   "title": "Focala: schema_change: get_search_console_report",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Optional argument 'scope' added in get_search_console_report (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"endDate\":{\"description\":\"Inclusive date in the provider reporting timezone. Maximum range: 366 days.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"filters\":{\"default\":[],\"description\":\"All filters must matc...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"endDate\":{\"description\":\"Inclusive date in the provider reporting timezone. Maximum range: 366 days.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"filters\":{\"default\":[],\"description\":\"All filters must matc...\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0028",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "get_search_console_report",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Optional argument 'scope' added in get_search_console_report (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"endDate\":{\"description\":\"Inclusive date in the provider reporting timezone. Maximum range: 366 days.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"filters\":{\"default\":[],\"description\":\"All filters must matc...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"endDate\":{\"description\":\"Inclusive date in the provider reporting timezone. Maximum range: 366 days.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"filters\":{\"default\":[],\"description\":\"All filters must matc...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1214",
-    "full_before": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"endDate\":{\"description\":\"Inclusive date in the provider reporting timezone. Maximum range: 366 days.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"filters\":{\"default\":[],\"description\":\"All filters must match. Country uses three-letter codes; device uses DESKTOP, MOBILE or TABLET. Query/page equals is case-sensitive.\",\"items\":{\"additionalProperties\":false,\"properties\":{\"dimension\":{\"enum\":[\"query\",\"page\",\"country\",\"device\",\"searchAppearance\"],\"type\":\"string\"},\"expression\":{\"maxLength\":4096,\"minLength\":1,\"type\":\"string\"},\"operator\":{\"default\":\"equals\",\"enum\":[\"equals\",\"notEquals\",\"contains\",\"notContains\",\"includingRegex\",\"excludingRegex\"],\"type\":\"string\"}},\"required\":[\"dimension\",\"expression\"],\"type\":\"object\"},\"maxItems\":10,\"type\":\"array\"},\"limit\":{\"default\":25,\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"page\":{\"default\":1,\"maximum\":10000,\"minimum\":1,\"type\":\"integer\"},\"report\":{\"enum\":[\"overview\",\"search_trend\",\"queries\",\"pages\",\"query_pages\",\"countries\",\"devices\",\"search_appearance\"],\"type\":\"string\"},\"searchType\":{\"default\":\"web\",\"enum\":[\"web\",\"image\",\"video\",\"news\",\"discover\",\"googleNews\"],\"type\":\"string\"},\"startDate\":{\"description\":\"Inclusive date in the provider reporting timezone.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"}},\"required\":[\"startDate\",\"endDate\",\"report\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":{},\"properties\":{\"data\":{\"additionalProperties\":{},\"properties\":{\"availability\":{\"type\":\"string\"}},\"type\":\"object\"},\"filters\":{},\"generatedAt\":{\"type\":\"string\"},\"organizationId\":{\"type\":[\"string\",\"null\"]},\"requestId\":{\"type\":\"string\"}},\"required\":[\"organizationId\",\"requestId\",\"generatedAt\",\"data\"],\"type\":\"object\"}}",
-    "full_after": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"endDate\":{\"description\":\"Inclusive date in the provider reporting timezone. Maximum range: 366 days.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"filters\":{\"default\":[],\"description\":\"All filters must match. Country uses three-letter codes; device uses DESKTOP, MOBILE or TABLET. Query/page equals is case-sensitive.\",\"items\":{\"additionalProperties\":false,\"properties\":{\"dimension\":{\"enum\":[\"query\",\"page\",\"country\",\"device\",\"searchAppearance\"],\"type\":\"string\"},\"expression\":{\"maxLength\":4096,\"minLength\":1,\"type\":\"string\"},\"operator\":{\"default\":\"equals\",\"enum\":[\"equals\",\"notEquals\",\"contains\",\"notContains\",\"includingRegex\",\"excludingRegex\"],\"type\":\"string\"}},\"required\":[\"dimension\",\"expression\"],\"type\":\"object\"},\"maxItems\":10,\"type\":\"array\"},\"limit\":{\"default\":25,\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"page\":{\"default\":1,\"maximum\":10000,\"minimum\":1,\"type\":\"integer\"},\"report\":{\"enum\":[\"overview\",\"search_trend\",\"queries\",\"pages\",\"query_pages\",\"countries\",\"devices\",\"search_appearance\"],\"type\":\"string\"},\"scope\":{\"default\":\"overall\",\"enum\":[\"overall\",\"generativeAi\"],\"type\":\"string\"},\"searchType\":{\"default\":\"web\",\"enum\":[\"web\",\"image\",\"video\",\"news\",\"discover\",\"googleNews\"],\"type\":\"string\"},\"startDate\":{\"description\":\"Inclusive date in the provider reporting timezone.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"}},\"required\":[\"startDate\",\"endDate\",\"report\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":{},\"properties\":{\"data\":{\"additionalProperties\":{},\"properties\":{\"availability\":{\"type\":\"string\"}},\"type\":\"object\"},\"filters\":{},\"generatedAt\":{\"type\":\"string\"},\"organizationId\":{\"type\":[\"string\",\"null\"]},\"requestId\":{\"type\":\"string\"}},\"required\":[\"organizationId\",\"requestId\",\"generatedAt\",\"data\"],\"type\":\"object\"}}",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0027",
-   "url": "https://getotero.com/events/evt_20261223_0027/",
-   "title": "Focala: description_change: get_prompt_competitor_comparison",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Description text of get_prompt_competitor_comparison changed (description, input.categories.description)\nBefore: For each monitored prompt, compare your brand with tracked competitors: mentions, visibility and average position, and flag where a competitor beats you. Defaults to all prompt categories and all non-hidden tracked competitors. Use this for 'which competitors beat us and on which prompts'. Pass c...\nAfter: For each monitored prompt, compare your brand with tracked competitors: mentions, visibility and average position, and flag where a competitor beats you. Defaults to all prompt categories and all non-hidden tracked competitors. Use this for 'which competitors beat us and on which prompts'. Pass c...\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0027",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_prompt_competitor_comparison",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Description text of get_prompt_competitor_comparison changed (description, input.categories.description)",
-    "before_excerpt": "For each monitored prompt, compare your brand with tracked competitors: mentions, visibility and average position, and flag where a competitor beats you. Defaults to all prompt categories and all non-hidden tracked competitors. Use this for 'which competitors beat us and on which prompts'. Pass c...",
-    "after_excerpt": "For each monitored prompt, compare your brand with tracked competitors: mentions, visibility and average position, and flag where a competitor beats you. Defaults to all prompt categories and all non-hidden tracked competitors. Use this for 'which competitors beat us and on which prompts'. Pass c...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1213",
-    "full_before": "For each monitored prompt, compare your brand with tracked competitors: mentions, visibility and average position, and flag where a competitor beats you. Defaults to all prompt categories and all non-hidden tracked competitors. Use this for 'which competitors beat us and on which prompts'. Pass categories (backend values, display labels, or all) and competitorIds to narrow. onlyWhereBeaten defaults to true.",
-    "full_after": "For each monitored prompt, compare your brand with tracked competitors: mentions, visibility and average position, and flag where a competitor beats you. Defaults to all prompt categories and all non-hidden tracked competitors. Use this for 'which competitors beat us and on which prompts'. Pass categories (Prompts page names, or all) and competitorIds to narrow. onlyWhereBeaten defaults to true.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0026",
-   "url": "https://getotero.com/events/evt_20261223_0026/",
-   "title": "Focala: description_change: get_coverage_health",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Description text of get_coverage_health changed (input.categories.description)\nAfter: Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0026",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_coverage_health",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Description text of get_coverage_health changed (input.categories.description)",
-    "before_excerpt": null,
-    "after_excerpt": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1212",
-    "full_before": null,
-    "full_after": "Prompt categories, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration. Pass [\"all\"] or omit for every category.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0025",
-   "url": "https://getotero.com/events/evt_20261223_0025/",
-   "title": "Focala: description_change: get_competitors",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Description text of get_competitors changed (description, input.categories.description)\nBefore: Get competitor rankings or a paginated competitor detail section. Default scope is all prompt categories (aligns with get_visibility); pass categories to narrow (backend values, display labels, or [\"all\"]). filtersApplied always echoes the effective categories, labels, and scope. Each tracked com...\nAfter: Get competitor rankings or a paginated competitor detail section. Default scope is all prompt categories (aligns with get_visibility); pass categories to narrow (Prompts page names, or [\"all\"]). filtersApplied always echoes the effective categories, labels, and scope. Each tracked competitor incl...\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0025",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_competitors",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Description text of get_competitors changed (description, input.categories.description)",
-    "before_excerpt": "Get competitor rankings or a paginated competitor detail section. Default scope is all prompt categories (aligns with get_visibility); pass categories to narrow (backend values, display labels, or [\"all\"]). filtersApplied always echoes the effective categories, labels, and scope. Each tracked com...",
-    "after_excerpt": "Get competitor rankings or a paginated competitor detail section. Default scope is all prompt categories (aligns with get_visibility); pass categories to narrow (Prompts page names, or [\"all\"]). filtersApplied always echoes the effective categories, labels, and scope. Each tracked competitor incl...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1211",
-    "full_before": "Get competitor rankings or a paginated competitor detail section. Default scope is all prompt categories (aligns with get_visibility); pass categories to narrow (backend values, display labels, or [\"all\"]). filtersApplied always echoes the effective categories, labels, and scope. Each tracked competitor includes id, name, domain, tag, category, size, hidden and updatedAt. With competitorId, detailSection defaults to promptGaps; choose themes, citation sections, engineBreakdown or recommendedActions for other records. Pass a returned item key as detailKey to page nested questions or action prompt IDs. For per-prompt brand vs competitor mentions/visibility/position, use get_prompt_competitor_comparison. Evidence reflects monitored prompts, not market-wide demand. Citations are limited to those attributed to the competitor; social hosts such as youtube.com are excluded from citation opportunities — use get_sources for all citations and owned-channel ownership.",
-    "full_after": "Get competitor rankings or a paginated competitor detail section. Default scope is all prompt categories (aligns with get_visibility); pass categories to narrow (Prompts page names, or [\"all\"]). filtersApplied always echoes the effective categories, labels, and scope. Each tracked competitor includes id, name, domain, tag, category, size, hidden and updatedAt. With competitorId, detailSection defaults to promptGaps; choose themes, citation sections, engineBreakdown or recommendedActions for other records. Pass a returned item key as detailKey to page nested questions or action prompt IDs. For per-prompt brand vs competitor mentions/visibility/position, use get_prompt_competitor_comparison. Evidence reflects monitored prompts, not market-wide demand. Citations are limited to those attributed to the competitor; social hosts such as youtube.com are excluded from citation opportunities — use get_sources for all citations and owned-channel ownership.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0024",
-   "url": "https://getotero.com/events/evt_20261223_0024/",
-   "title": "Focala: description_change: get_billing_summary",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Description text of get_billing_summary changed (description)\nBefore: Get credit balance, plan name, allotment and a manage-billing URL. Optional startDate/endDate set the usage window; omit both to use the current credit period. Admins also receive usage by activity, period end, scheduled plan change and auto-recharge enabled. Never returns card, invoice, Paddle c...\nAfter: Get credit balance, plan name, allotment and a manage-billing URL. Accounts on unlimited credits get no balance or allotment. Optional startDate/endDate set the usage window; omit both to use the current credit period. Admins also receive usage by activity, period end, scheduled plan change and a...\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0024",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_billing_summary",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Description text of get_billing_summary changed (description)",
-    "before_excerpt": "Get credit balance, plan name, allotment and a manage-billing URL. Optional startDate/endDate set the usage window; omit both to use the current credit period. Admins also receive usage by activity, period end, scheduled plan change and auto-recharge enabled. Never returns card, invoice, Paddle c...",
-    "after_excerpt": "Get credit balance, plan name, allotment and a manage-billing URL. Accounts on unlimited credits get no balance or allotment. Optional startDate/endDate set the usage window; omit both to use the current credit period. Admins also receive usage by activity, period end, scheduled plan change and a...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1210",
-    "full_before": "Get credit balance, plan name, allotment and a manage-billing URL. Optional startDate/endDate set the usage window; omit both to use the current credit period. Admins also receive usage by activity, period end, scheduled plan change and auto-recharge enabled. Never returns card, invoice, Paddle customer id or portal URL.",
-    "full_after": "Get credit balance, plan name, allotment and a manage-billing URL. Accounts on unlimited credits get no balance or allotment. Optional startDate/endDate set the usage window; omit both to use the current credit period. Admins also receive usage by activity, period end, scheduled plan change and auto-recharge enabled. Never returns card, invoice, Paddle customer id or portal URL.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0023",
-   "url": "https://getotero.com/events/evt_20261223_0023/",
-   "title": "Focala: description_change: create_prompt",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Description text of create_prompt changed (input.category.description)\nAfter: Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0023",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "create_prompt",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Description text of create_prompt changed (input.category.description)",
-    "before_excerpt": null,
-    "after_excerpt": "Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1209",
-    "full_before": null,
-    "full_after": "Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0022",
-   "url": "https://getotero.com/events/evt_20261223_0022/",
-   "title": "Focala: schema_change: create_prompt",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Constraints of 'category' changed in create_prompt (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the sam...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},...\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0022",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "create_prompt",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Constraints of 'category' changed in create_prompt (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the sam...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1208",
-    "full_before": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"items\":{\"description\":\"Bulk create 1–50 prompts (text only). Omit when using text. Shared category/targetingIcpIds/geolocationIds/tags come from top-level fields.\",\"items\":{\"additionalProperties\":false,\"properties\":{\"text\":{\"maxLength\":8000,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"text\"],\"type\":\"object\"},\"maxItems\":50,\"minItems\":1,\"type\":\"array\"},\"tags\":{\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"},\"targetingIcpIds\":{\"items\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"maxItems\":100,\"type\":\"array\"},\"text\":{\"description\":\"Single prompt text. Omit when using items.\",\"maxLength\":8000,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"idempotencyKey\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "full_after": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"items\":{\"description\":\"Bulk create 1–50 prompts (text only). Omit when using text. Shared category/targetingIcpIds/geolocationIds/tags come from top-level fields.\",\"items\":{\"additionalProperties\":false,\"properties\":{\"text\":{\"maxLength\":8000,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"text\"],\"type\":\"object\"},\"maxItems\":50,\"minItems\":1,\"type\":\"array\"},\"tags\":{\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"},\"targetingIcpIds\":{\"items\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"maxItems\":100,\"type\":\"array\"},\"text\":{\"description\":\"Single prompt text. Omit when using items.\",\"maxLength\":8000,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"idempotencyKey\"],\"type\":\"object\"},\"outputSchema\":null}",
     "previous_check_at": "2026-12-22T01:21:10.012Z",
     "security_relevant": false,
     "security_reasons": []
