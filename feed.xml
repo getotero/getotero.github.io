@@ -6,7 +6,7 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 01:22:16 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 04:05:31 +0000</lastBuildDate>
 <item><title>Celgrid Pixel-Native Sprite &amp; Animation Studio: description_change: celgrid_generate</title><link>https://getotero.com/events/evt_20261224_0002/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261224_0002/</guid><pubDate>Thu, 24 Dec 2026 01:22:04 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of celgrid_generate changed (description)
 Before: Generate a 1:1 indexed pixel sprite or multi-frame animation (up to 128x128), an isometric building (generation_mode=isometric_building up to 256x256), or a full-bleed level concept / layer decomposition edit (generation_mode=scene up to 320px per side, with scene_edit=clear_background or isolate...
 After: Generate a 1:1 indexed pixel sprite or multi-frame animation (up to 128x128), an isometric building (generation_mode=isometric_building up to 256x256), or a full-bleed level concept / layer decomposition edit (generation_mode=scene up to 640x360 or 360x640, 17 credits at any size; scene_edit=clea...
