@@ -6,6 +6,84 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261224_0002",
+   "url": "https://getotero.com/events/evt_20261224_0002/",
+   "title": "Celgrid Pixel-Native Sprite & Animation Studio: description_change: celgrid_generate",
+   "date_published": "2026-12-24T01:22:04.204Z",
+   "content_text": "Description text of celgrid_generate changed (description)\nBefore: Generate a 1:1 indexed pixel sprite or multi-frame animation (up to 128x128), an isometric building (generation_mode=isometric_building up to 256x256), or a full-bleed level concept / layer decomposition edit (generation_mode=scene up to 320px per side, with scene_edit=clear_background or isolate...\nAfter: Generate a 1:1 indexed pixel sprite or multi-frame animation (up to 128x128), an isometric building (generation_mode=isometric_building up to 256x256), or a full-bleed level concept / layer decomposition edit (generation_mode=scene up to 640x360 or 360x640, 17 credits at any size; scene_edit=clea...\nSource: https://celgrid.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0002",
+    "server_slug": "ai-celgrid-celgrid",
+    "server_name": "Celgrid Pixel-Native Sprite & Animation Studio",
+    "server_url": "https://celgrid.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.celgrid%2Fcelgrid",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "celgrid_generate",
+    "detected_at": "2026-12-24T01:22:04.204Z",
+    "summary": "Description text of celgrid_generate changed (description)",
+    "before_excerpt": "Generate a 1:1 indexed pixel sprite or multi-frame animation (up to 128x128), an isometric building (generation_mode=isometric_building up to 256x256), or a full-bleed level concept / layer decomposition edit (generation_mode=scene up to 320px per side, with scene_edit=clear_background or isolate...",
+    "after_excerpt": "Generate a 1:1 indexed pixel sprite or multi-frame animation (up to 128x128), an isometric building (generation_mode=isometric_building up to 256x256), or a full-bleed level concept / layer decomposition edit (generation_mode=scene up to 640x360 or 360x640, 17 credits at any size; scene_edit=clea...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1307",
+    "full_before": "Generate a 1:1 indexed pixel sprite or multi-frame animation (up to 128x128), an isometric building (generation_mode=isometric_building up to 256x256), or a full-bleed level concept / layer decomposition edit (generation_mode=scene up to 320px per side, with scene_edit=clear_background or isolate_props). Reuse source_asset + frames=4..8 to animate characters or environmental props (waterfalls, torches, banners, crystals, chests). Uses account credits or BYOK.",
+    "full_after": "Generate a 1:1 indexed pixel sprite or multi-frame animation (up to 128x128), an isometric building (generation_mode=isometric_building up to 256x256), or a full-bleed level concept / layer decomposition edit (generation_mode=scene up to 640x360 or 360x640, 17 credits at any size; scene_edit=clear_background or isolate_props up to 320px per side). Reuse source_asset + frames=4..8 to animate characters or environmental props (waterfalls, torches, banners, crystals, chests). Uses account credits or BYOK.",
+    "previous_check_at": "2026-12-23T01:23:09.955Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261224_0001",
+   "url": "https://getotero.com/events/evt_20261224_0001/",
+   "title": "Celgrid Pixel-Native Sprite & Animation Studio: schema_change: celgrid_generate",
+   "date_published": "2026-12-24T01:22:04.204Z",
+   "content_text": "Constraints of 'height' changed; constraints of 'width' changed in celgrid_generate (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"max...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"max...\nSource: https://celgrid.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261224_0001",
+    "server_slug": "ai-celgrid-celgrid",
+    "server_name": "Celgrid Pixel-Native Sprite & Animation Studio",
+    "server_url": "https://celgrid.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.celgrid%2Fcelgrid",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "celgrid_generate",
+    "detected_at": "2026-12-24T01:22:04.204Z",
+    "summary": "Constraints of 'height' changed; constraints of 'width' changed in celgrid_generate (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"max...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"max...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1306",
+    "full_before": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"},\"edit_source\":{\"type\":\"boolean\"},\"extrude\":{\"maximum\":8,\"minimum\":0,\"type\":\"integer\"},\"fps\":{\"maximum\":60,\"minimum\":0.5,\"type\":\"number\"},\"frame_duration_ms\":{\"maximum\":2000,\"minimum\":17,\"type\":\"integer\"},\"frame_notes\":{\"oneOf\":[{\"type\":\"string\"},{\"additionalProperties\":{\"type\":\"string\"},\"type\":\"object\"}]},\"frames\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"},\"generation_mode\":{\"enum\":[\"sprite\",\"tileset\",\"autotile_16\",\"isometric_tile\",\"isometric_building\",\"icon_sheet\",\"vfx\",\"ui_panel\",\"scene\",\"level_concept\"],\"type\":\"string\"},\"height\":{\"maximum\":320,\"minimum\":4,\"type\":\"integer\"},\"layout\":{\"enum\":[\"horizontal\",\"vertical\",\"grid\"],\"type\":\"string\"},\"loop\":{\"type\":\"boolean\"},\"maps\":{\"items\":{\"enum\":[\"diffuse\",\"light\"],\"type\":\"string\"},\"type\":\"array\"},\"max_colors\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"},\"model\":{\"enum\":[\"auto\",\"claude-opus-5-5\",\"claude-sonnet-5-5\",\"claude-fable-5-2\",\"claude-haiku-5-5\"],\"type\":\"string\"},\"motion_strength\":{\"enum\":[\"subtle\",\"normal\",\"strong\"],\"type\":\"string\"},\"movement\":{\"enum\":[\"in_place\",\"travel\"],\"type\":\"string\"},\"outline\":{\"enum\":[\"auto\",\"dark\",\"colored\",\"none\"],\"type\":\"string\"},\"padding\":{\"maximum\":64,\"minimum\":0,\"type\":\"integer\"},\"palette_lock\":{\"oneOf\":[{\"enum\":[\"auto\",\"pico8\",\"sweetie16\",\"endesga16\",\"gameboy\",\"apollo\",\"slso8\",\"boardbound_24\",\"ashen_gothic_24\",\"exofront_scifi_24\",\"metroidvania_32\",\"bit16_dither_16\",\"gbc_dither_8\"],\"type\":\"string\"},{\"properties\":{\"asset_id\":{\"pattern\":\"^[0-9a-f]{12}$\",\"type\":\"string\"}},\"required\":[\"asset_id\"],\"type\":\"object\"},{\"properties\":{\"colors\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"}},\"required\":[\"colors\"],\"type\":\"object\"}]},\"pixel_mask\":{\"items\":{\"pattern\":\"^[.AL]{4,64}$\",\"type\":\"string\"},\"maxItems\":64,\"minItems\":4,\"type\":\"array\"},\"prompt\":{\"type\":\"string\"},\"provider\":{\"enum\":[\"auto\",\"claude\",\"deterministic\"],\"type\":\"string\"},\"quality\":{\"enum\":[\"fast\",\"balanced\",\"studio\"],\"type\":\"string\"},\"reference_image\":{\"properties\":{\"data\":{\"description\":\"Base64 encoded image bytes\",\"type\":\"string\"},\"media_type\":{\"enum\":[\"image/png\",\"image/jpeg\",\"image/webp\",\"image/gif\"],\"type\":\"string\"}},\"required\":[\"media_type\",\"data\"],\"type\":\"object\"},\"references\":{\"additionalProperties\":false,\"properties\":{\"style\":{\"items\":{\"oneOf\":[{\"properties\":{\"data\":{\"description\":\"Base64 encoded image bytes\",\"type\":\"string\"},\"media_type\":{\"enum\":[\"image/png\",\"image/jpeg\",\"image/webp\",\"image/gif\"],\"type\":\"string\"}},\"required\":[\"media_type\",\"data\"],\"type\":\"object\"},{\"properties\":{\"asset_id\":{\"pattern\":\"^[0-9a-f]{12}$\",\"type\":\"string\"},\"frame\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"}},\"required\":[\"asset_id\"],\"type\":\"object\"}]},\"maxItems\":12,\"type\":\"array\"},\"subject\":{\"items\":{\"oneOf\":[{\"properties\":{\"data\":{\"description\":\"Base64 encoded image bytes\",\"type\":\"string\"},\"media_type\":{\"enum\":[\"image/png\",\"image/jpeg\",\"image/webp\",\"image/gif\"],\"type\":\"string\"}},\"required\":[\"media_type\",\"data\"],\"type\":\"object\"},{\"properties\":{\"asset_id\":{\"pattern\":\"^[0-9a-f]{12}$\",\"type\":\"string\"},\"frame\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"}},\"required\":[\"asset_id\"],\"type\":\"object\"}]},\"maxItems\":12,\"type\":\"array\"}},\"type\":\"object\"},\"scene_edit\":{\"enum\":[\"clear_background\",\"isolate_props\",\"edit\"],\"type\":\"string\"},\"source_asset\":{\"type\":\"string\"},\"source_frame\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"},\"title\":{\"type\":\"string\"},\"trim\":{\"type\":\"boolean\"},\"view\":{\"enum\":[\"auto\",\"front\",\"side\",\"back\",\"top\",\"three_quarter\"],\"type\":\"string\"},\"width\":{\"maximum\":320,\"minimum\":4,\"type\":\"integer\"}},\"required\":[],\"type\":\"object\"},\"outputSchema\":null}",
+    "full_after": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"},\"edit_source\":{\"type\":\"boolean\"},\"extrude\":{\"maximum\":8,\"minimum\":0,\"type\":\"integer\"},\"fps\":{\"maximum\":60,\"minimum\":0.5,\"type\":\"number\"},\"frame_duration_ms\":{\"maximum\":2000,\"minimum\":17,\"type\":\"integer\"},\"frame_notes\":{\"oneOf\":[{\"type\":\"string\"},{\"additionalProperties\":{\"type\":\"string\"},\"type\":\"object\"}]},\"frames\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"},\"generation_mode\":{\"enum\":[\"sprite\",\"tileset\",\"autotile_16\",\"isometric_tile\",\"isometric_building\",\"icon_sheet\",\"vfx\",\"ui_panel\",\"scene\",\"level_concept\"],\"type\":\"string\"},\"height\":{\"maximum\":640,\"minimum\":4,\"type\":\"integer\"},\"layout\":{\"enum\":[\"horizontal\",\"vertical\",\"grid\"],\"type\":\"string\"},\"loop\":{\"type\":\"boolean\"},\"maps\":{\"items\":{\"enum\":[\"diffuse\",\"light\"],\"type\":\"string\"},\"type\":\"array\"},\"max_colors\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"},\"model\":{\"enum\":[\"auto\",\"claude-opus-5-5\",\"claude-sonnet-5-5\",\"claude-fable-5-2\",\"claude-haiku-5-5\"],\"type\":\"string\"},\"motion_strength\":{\"enum\":[\"subtle\",\"normal\",\"strong\"],\"type\":\"string\"},\"movement\":{\"enum\":[\"in_place\",\"travel\"],\"type\":\"string\"},\"outline\":{\"enum\":[\"auto\",\"dark\",\"colored\",\"none\"],\"type\":\"string\"},\"padding\":{\"maximum\":64,\"minimum\":0,\"type\":\"integer\"},\"palette_lock\":{\"oneOf\":[{\"enum\":[\"auto\",\"pico8\",\"sweetie16\",\"endesga16\",\"gameboy\",\"apollo\",\"slso8\",\"boardbound_24\",\"ashen_gothic_24\",\"exofront_scifi_24\",\"metroidvania_32\",\"bit16_dither_16\",\"gbc_dither_8\"],\"type\":\"string\"},{\"properties\":{\"asset_id\":{\"pattern\":\"^[0-9a-f]{12}$\",\"type\":\"string\"}},\"required\":[\"asset_id\"],\"type\":\"object\"},{\"properties\":{\"colors\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"}},\"required\":[\"colors\"],\"type\":\"object\"}]},\"pixel_mask\":{\"items\":{\"pattern\":\"^[.AL]{4,64}$\",\"type\":\"string\"},\"maxItems\":64,\"minItems\":4,\"type\":\"array\"},\"prompt\":{\"type\":\"string\"},\"provider\":{\"enum\":[\"auto\",\"claude\",\"deterministic\"],\"type\":\"string\"},\"quality\":{\"enum\":[\"fast\",\"balanced\",\"studio\"],\"type\":\"string\"},\"reference_image\":{\"properties\":{\"data\":{\"description\":\"Base64 encoded image bytes\",\"type\":\"string\"},\"media_type\":{\"enum\":[\"image/png\",\"image/jpeg\",\"image/webp\",\"image/gif\"],\"type\":\"string\"}},\"required\":[\"media_type\",\"data\"],\"type\":\"object\"},\"references\":{\"additionalProperties\":false,\"properties\":{\"style\":{\"items\":{\"oneOf\":[{\"properties\":{\"data\":{\"description\":\"Base64 encoded image bytes\",\"type\":\"string\"},\"media_type\":{\"enum\":[\"image/png\",\"image/jpeg\",\"image/webp\",\"image/gif\"],\"type\":\"string\"}},\"required\":[\"media_type\",\"data\"],\"type\":\"object\"},{\"properties\":{\"asset_id\":{\"pattern\":\"^[0-9a-f]{12}$\",\"type\":\"string\"},\"frame\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"}},\"required\":[\"asset_id\"],\"type\":\"object\"}]},\"maxItems\":12,\"type\":\"array\"},\"subject\":{\"items\":{\"oneOf\":[{\"properties\":{\"data\":{\"description\":\"Base64 encoded image bytes\",\"type\":\"string\"},\"media_type\":{\"enum\":[\"image/png\",\"image/jpeg\",\"image/webp\",\"image/gif\"],\"type\":\"string\"}},\"required\":[\"media_type\",\"data\"],\"type\":\"object\"},{\"properties\":{\"asset_id\":{\"pattern\":\"^[0-9a-f]{12}$\",\"type\":\"string\"},\"frame\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"}},\"required\":[\"asset_id\"],\"type\":\"object\"}]},\"maxItems\":12,\"type\":\"array\"}},\"type\":\"object\"},\"scene_edit\":{\"enum\":[\"clear_background\",\"isolate_props\",\"edit\"],\"type\":\"string\"},\"source_asset\":{\"type\":\"string\"},\"source_frame\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"},\"title\":{\"type\":\"string\"},\"trim\":{\"type\":\"boolean\"},\"view\":{\"enum\":[\"auto\",\"front\",\"side\",\"back\",\"top\",\"three_quarter\"],\"type\":\"string\"},\"width\":{\"maximum\":640,\"minimum\":4,\"type\":\"integer\"}},\"required\":[],\"type\":\"object\"},\"outputSchema\":null}",
+    "previous_check_at": "2026-12-23T01:23:09.955Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261223_0119",
    "url": "https://getotero.com/events/evt_20261223_0119/",
    "title": "Candlefish, Inc.: description_change: instruments_list",
@@ -3759,80 +3837,6 @@
     "otero_id": "OTERO-2026-1208",
     "full_before": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"maxLength\":32,\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"items\":{\"description\":\"Bulk create 1–50 prompts (text only). Omit when using text. Shared category/targetingIcpIds/geolocationIds/tags come from top-level fields.\",\"items\":{\"additionalProperties\":false,\"properties\":{\"text\":{\"maxLength\":8000,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"text\"],\"type\":\"object\"},\"maxItems\":50,\"minItems\":1,\"type\":\"array\"},\"tags\":{\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"},\"targetingIcpIds\":{\"items\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"maxItems\":100,\"type\":\"array\"},\"text\":{\"description\":\"Single prompt text. Omit when using items.\",\"maxLength\":8000,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"idempotencyKey\"],\"type\":\"object\"},\"outputSchema\":null}",
     "full_after": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"geolocationIds\":{\"items\":{\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"items\":{\"description\":\"Bulk create 1–50 prompts (text only). Omit when using text. Shared category/targetingIcpIds/geolocationIds/tags come from top-level fields.\",\"items\":{\"additionalProperties\":false,\"properties\":{\"text\":{\"maxLength\":8000,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"text\"],\"type\":\"object\"},\"maxItems\":50,\"minItems\":1,\"type\":\"array\"},\"tags\":{\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"},\"targetingIcpIds\":{\"items\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"maxItems\":100,\"type\":\"array\"},\"text\":{\"description\":\"Single prompt text. Omit when using items.\",\"maxLength\":8000,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"idempotencyKey\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0021",
-   "url": "https://getotero.com/events/evt_20261223_0021/",
-   "title": "Focala: description_change: bulk_update_prompts",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Description text of bulk_update_prompts changed (input.patch.category.description)\nAfter: Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0021",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "bulk_update_prompts",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Description text of bulk_update_prompts changed (input.patch.category.description)",
-    "before_excerpt": null,
-    "after_excerpt": "Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1207",
-    "full_before": null,
-    "full_after": "Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.",
-    "previous_check_at": "2026-12-22T01:21:10.012Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261223_0020",
-   "url": "https://getotero.com/events/evt_20261223_0020/",
-   "title": "Focala: schema_change: bulk_update_prompts",
-   "date_published": "2026-12-23T01:23:13.534Z",
-   "content_text": "Constraints of 'patch.category' changed in bulk_update_prompts (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"patch...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"patch...\nSource: https://app.focala.ai/api/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261223_0020",
-    "server_slug": "ai-focala-mcp",
-    "server_name": "Focala",
-    "server_url": "https://app.focala.ai/api/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "bulk_update_prompts",
-    "detected_at": "2026-12-23T01:23:13.534Z",
-    "summary": "Constraints of 'patch.category' changed in bulk_update_prompts (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"patch...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"patch...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1206",
-    "full_before": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"patch\":{\"additionalProperties\":false,\"description\":\"Supported fields only. Prompts have no isActive flag (soft-delete via delete_prompts / isDeleted).\",\"properties\":{\"addTags\":{\"description\":\"Tags to add (cap 20 per prompt; over-cap prompts are skipped).\",\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"},\"category\":{\"maxLength\":32,\"type\":\"string\"},\"country\":{\"description\":\"Convenience single country; sets geolocationIds to [country]. Mutually exclusive with geolocationIds.\",\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"geolocationIds\":{\"anyOf\":[{\"items\":{\"description\":\"ISO-3166 alpha-2 country code (stored in geolocationIds).\",\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},{\"type\":\"null\"}],\"description\":\"Replace monitored countries; null clears. Mutually exclusive with country.\"},\"removeTags\":{\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"}},\"type\":\"object\"},\"promptIds\":{\"description\":\"Prompt ids to update (1–100). Missing or deleted ids are skipped.\",\"items\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"maxItems\":100,\"minItems\":1,\"type\":\"array\"}},\"required\":[\"promptIds\",\"patch\",\"idempotencyKey\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "full_after": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"idempotencyKey\":{\"description\":\"Reuse the same UUID when retrying the same write.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"patch\":{\"additionalProperties\":false,\"description\":\"Supported fields only. Prompts have no isActive flag (soft-delete via delete_prompts / isDeleted).\",\"properties\":{\"addTags\":{\"description\":\"Tags to add (cap 20 per prompt; over-cap prompts are skipped).\",\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"},\"category\":{\"description\":\"Prompt category, as named on the Prompts page: Decision, Discovery/Awareness, Campaign, Consideration.\",\"type\":\"string\"},\"country\":{\"description\":\"Convenience single country; sets geolocationIds to [country]. Mutually exclusive with geolocationIds.\",\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"geolocationIds\":{\"anyOf\":[{\"items\":{\"description\":\"ISO-3166 alpha-2 country code (stored in geolocationIds).\",\"pattern\":\"^[A-Z]{2}$\",\"type\":\"string\"},\"maxItems\":50,\"type\":\"array\"},{\"type\":\"null\"}],\"description\":\"Replace monitored countries; null clears. Mutually exclusive with country.\"},\"removeTags\":{\"items\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"maxItems\":20,\"type\":\"array\"}},\"type\":\"object\"},\"promptIds\":{\"description\":\"Prompt ids to update (1–100). Missing or deleted ids are skipped.\",\"items\":{\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12})$\",\"type\":\"string\"},\"maxItems\":100,\"minItems\":1,\"type\":\"array\"}},\"required\":[\"promptIds\",\"patch\",\"idempotencyKey\"],\"type\":\"object\"},\"outputSchema\":null}",
     "previous_check_at": "2026-12-22T01:21:10.012Z",
     "security_relevant": false,
     "security_reasons": []

@@ -1,7 +1,53 @@
 {
- "generated_at": "2026-12-23T21:54:47.665Z",
+ "generated_at": "2026-12-24T01:22:16.501Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261224_0002",
+   "server_slug": "ai-celgrid-celgrid",
+   "server_name": "Celgrid Pixel-Native Sprite & Animation Studio",
+   "server_url": "https://celgrid.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.celgrid%2Fcelgrid",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "celgrid_generate",
+   "detected_at": "2026-12-24T01:22:04.204Z",
+   "summary": "Description text of celgrid_generate changed (description)",
+   "before_excerpt": "Generate a 1:1 indexed pixel sprite or multi-frame animation (up to 128x128), an isometric building (generation_mode=isometric_building up to 256x256), or a full-bleed level concept / layer decomposition edit (generation_mode=scene up to 320px per side, with scene_edit=clear_background or isolate...",
+   "after_excerpt": "Generate a 1:1 indexed pixel sprite or multi-frame animation (up to 128x128), an isometric building (generation_mode=isometric_building up to 256x256), or a full-bleed level concept / layer decomposition edit (generation_mode=scene up to 640x360 or 360x640, 17 credits at any size; scene_edit=clea...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.0.0",
+   "server_version_after": "1.0.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1307"
+  },
+  {
+   "id": "evt_20261224_0001",
+   "server_slug": "ai-celgrid-celgrid",
+   "server_name": "Celgrid Pixel-Native Sprite & Animation Studio",
+   "server_url": "https://celgrid.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.celgrid%2Fcelgrid",
+   "type": "schema_change",
+   "severity": "non_breaking",
+   "tool": "celgrid_generate",
+   "detected_at": "2026-12-24T01:22:04.204Z",
+   "summary": "Constraints of 'height' changed; constraints of 'width' changed in celgrid_generate (0 breaking, 2 non-breaking)",
+   "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"max...",
+   "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"max...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.0.0",
+   "server_version_after": "1.0.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1306"
+  },
   {
    "id": "evt_20261223_0119",
    "server_slug": "ai-candlefish-public",
@@ -22788,48 +22834,6 @@
    "server_version_after": null,
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0308"
-  },
-  {
-   "id": "evt_20261216_0307",
-   "server_slug": "ai-focala-mcp",
-   "server_name": "Focala",
-   "server_url": "https://app.focala.ai/api/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "create_competitors",
-   "detected_at": "2026-12-16T14:24:50.438Z",
-   "summary": "Description text of create_competitors changed (title)",
-   "before_excerpt": "create competitors",
-   "after_excerpt": "Create competitors",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0307"
-  },
-  {
-   "id": "evt_20261216_0306",
-   "server_slug": "ai-focala-mcp",
-   "server_name": "Focala",
-   "server_url": "https://app.focala.ai/api/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "create_audience_profile",
-   "detected_at": "2026-12-16T14:24:50.438Z",
-   "summary": "Description text of create_audience_profile changed (title)",
-   "before_excerpt": "create audience profile",
-   "after_excerpt": "Create audience profile",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0306"
   }
  ]
 }
