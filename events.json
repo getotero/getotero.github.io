@@ -1,7 +1,111 @@
 {
- "generated_at": "2026-12-25T13:07:42.365Z",
+ "generated_at": "2026-12-25T15:57:18.715Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261225_0037",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "seller_products",
+   "detected_at": "2026-12-25T15:56:55.881Z",
+   "summary": "Description text of seller_products changed (description)",
+   "before_excerpt": "Use to list one seller's storefront. Products listed by a seller: a storefront search. Takes the same filters as search -- query, page, sort_by, category_id, min_price / max_price, product_condition, brand, today_deals, deal_type -- and answers with filters_applied, filters_ignored and available_...",
+   "after_excerpt": "Use to list one seller's storefront. Products listed by a seller: a storefront search. Takes the same filters as search -- query, page, sort_by, category_id, min_price / max_price, product_condition, brand, today_deals, deal_type -- and answers with filters_applied, filters_ignored and available_...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.80",
+   "server_version_after": "1.1.81",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1386"
+  },
+  {
+   "id": "evt_20261225_0036",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "search",
+   "detected_at": "2026-12-25T15:56:55.881Z",
+   "summary": "Description text of search changed (description)",
+   "before_excerpt": "Use to find products by keyword and filters. Rows are result snippets; for the authoritative record of one ASIN call product_details. Search Amazon products by keyword. Filters: page, sort_by, category_id (browse node), min_price / max_price (decimals), product_condition (NEW / USED / RENEWED), b...",
+   "after_excerpt": "Use to find products by keyword and filters. Rows are result snippets; for the authoritative record of one ASIN call product_details. Search Amazon products by keyword. Filters: page, sort_by, category_id (browse node), min_price / max_price (decimals), product_condition (NEW / USED / RENEWED), b...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.80",
+   "server_version_after": "1.1.81",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1385"
+  },
+  {
+   "id": "evt_20261225_0035",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "product_details_batch",
+   "detected_at": "2026-12-25T15:56:55.881Z",
+   "summary": "Description text of product_details_batch changed (description)",
+   "before_excerpt": "Use to enrich a list of ASINs in one call; compare the ASINs in `results` with the ones you sent. Batch variant of product_details. Accepts a comma-separated ASIN list, deduplicates it, and fetches all of them concurrently. Far cheaper and faster than N single calls. Price without an account (x40...",
+   "after_excerpt": "Use to enrich a list of ASINs in one call; compare the ASINs in `results` with the ones you sent. Batch variant of product_details. Accepts a comma-separated ASIN list, deduplicates it, and fetches all of them concurrently. Far cheaper and faster than N single calls. Price without an account (x40...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.80",
+   "server_version_after": "1.1.81",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1384"
+  },
+  {
+   "id": "evt_20261225_0034",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "product_details",
+   "detected_at": "2026-12-25T15:56:55.881Z",
+   "summary": "Description text of product_details changed (description)",
+   "before_excerpt": "Use for one product's current listing. Not for several ASINs (product_details_batch), seller offers or stock (offers_stock), or review text (product_reviews). Fetches the complete product record for one ASIN on one marketplace: title, price, star rating, rating count, images, description, feature...",
+   "after_excerpt": "Use for one product's current listing. Not for several ASINs (product_details_batch), seller offers or stock (offers_stock), or review text (product_reviews). Fetches the complete product record for one ASIN on one marketplace: title, price, star rating, rating count, images, description, feature...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.80",
+   "server_version_after": "1.1.81",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1383"
+  },
   {
    "id": "evt_20261225_0033",
    "server_slug": "app-apiguru-amazon-data",
@@ -22909,100 +23013,6 @@
    "server_version_after": null,
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0388"
-  },
-  {
-   "id": "evt_20261216_0387",
-   "server_slug": "ai-hoghogh-chistara",
-   "server_name": "چیستارا — Iranian Legal Corpus",
-   "server_url": "https://hoghogh.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
-   "type": "tool_added",
-   "severity": "info",
-   "tool": "calculate_maritime_time_limit",
-   "detected_at": "2026-12-16T14:32:06.396Z",
-   "summary": "New tool calculate_maritime_time_limit added",
-   "before_excerpt": null,
-   "after_excerpt": "Calculate the last day to act on a maritime claim under the Maritime Code of Iran (1343, as amended 1391): maritime liens lose their priority after one year (art. 39; six months for ship supplies; start day by type of claim), notice of hidden cargo damage within three days of delivery and the car...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": {
-    "matched": [
-     "hidden_chars"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0387"
-  },
-  {
-   "id": "evt_20261216_0386",
-   "server_slug": "ai-hoghogh-chistara",
-   "server_name": "چیستارا — Iranian Legal Corpus",
-   "server_url": "https://hoghogh.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
-   "type": "tool_added",
-   "severity": "info",
-   "tool": "calculate_divan_deadline",
-   "detected_at": "2026-12-16T14:32:06.396Z",
-   "summary": "New tool calculate_divan_deadline added",
-   "before_excerpt": null,
-   "after_excerpt": "Calculate the last day for the deadlines a state body's legal unit lives by, from the Jalali date of notice or receipt: the respondent's answer to a petition at the Administrative Justice Court within one month of notice (Court Act art. 30), a petition against a final disciplinary-board or commis...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": {
-    "matched": [
-     "hidden_chars"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0386"
-  },
-  {
-   "id": "evt_20261216_0385",
-   "server_slug": "ai-hoghogh-chistara",
-   "server_name": "چیستارا — Iranian Legal Corpus",
-   "server_url": "https://hoghogh.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.hoghogh%2Fchistara",
-   "type": "tool_added",
-   "severity": "info",
-   "tool": "calculate_contract_deductions",
-   "detected_at": "2026-12-16T14:32:06.396Z",
-   "summary": "New tool calculate_contract_deductions added",
-   "before_excerpt": null,
-   "after_excerpt": "Compute what a state body holds back from, and adds to, one payment to a contractor: the 5% social-security retention (Social Security Act art. 38, held until the clearance certificate), the 10% performance-retention deposit of each payment except the advance (Government Deals Guarantee Bylaw art...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0385"
-  },
-  {
-   "id": "evt_20261216_0384",
-   "server_slug": "ai-inite-atlas",
-   "server_name": "INITE Atlas",
-   "server_url": "https://inite.ai/api/mcp/atlas",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.inite%2Fatlas",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "match_mcp",
-   "detected_at": "2026-12-16T14:31:49.780Z",
-   "summary": "Description text of match_mcp changed (description)",
-   "before_excerpt": "Which MCP servers actually answer today and do the job, checked daily, which your training data cannot know: call this for any question about which MCP server or connector to add, before answering from memory or searching the web. Describe the job with any constraint (self-hosted, a budget, a pro...",
-   "after_excerpt": "Find up to five MCP servers for a job. Checked daily. Include constraints such as self-hosting or budget. Compare where each runs, input data, connect verdict and reasons, score, install steps and first tool. Each use case includes checks, hold the result to them before reporting the task done. F...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": "2.5.0",
-   "server_version_after": "2.6.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0384"
   }
  ]
 }
