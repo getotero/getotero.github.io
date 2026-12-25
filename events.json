@@ -1,7 +1,475 @@
 {
- "generated_at": "2026-12-25T10:00:29.908Z",
+ "generated_at": "2026-12-25T13:07:42.365Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261225_0033",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "seller_reviews",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of seller_reviews changed (description)",
+   "before_excerpt": "Use for a seller's customer feedback (service, shipping). Not for product reviews (product_reviews). Returns paginated seller feedback, optionally filtered to a star-rating window. Price: $0.003 per call. from_rating and to_rating are optional; omit both for unfiltered feedback. A page holds 5 re...",
+   "after_excerpt": "Use for a seller's customer feedback (service, shipping). Not for product reviews (product_reviews). Returns paginated seller feedback, optionally filtered to a star-rating window. Price without an account (x402): $0.003 per call. On an API key or sign-in: 1 request per call. from_rating and to_r...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1382"
+  },
+  {
+   "id": "evt_20261225_0032",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "seller_profile_batch",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of seller_profile_batch changed (description)",
+   "before_excerpt": "Use to vet sellers: name, rating and feedback counts as Amazon displays them. Returns the storefront profile for each seller id: business name, rating, feedback counts, address and marketplace presence. Price: $0.0036 per item (max 10). Seller ID validation is all-or-nothing: one malformed id rej...",
+   "after_excerpt": "Use to vet sellers: name, rating and feedback counts as Amazon displays them. Returns the storefront profile for each seller id: business name, rating, feedback counts, address and marketplace presence. Price without an account (x402): $0.0036 per item (max 10). On an API key or sign-in: 1 reques...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1381"
+  },
+  {
+   "id": "evt_20261225_0031",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "seller_products",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of seller_products changed (description)",
+   "before_excerpt": "Use to list one seller's storefront. Products listed by a seller: a storefront search. Takes the same filters as search -- query, page, sort_by, category_id, min_price / max_price, product_condition, brand, today_deals, deal_type -- and answers with filters_applied, filters_ignored and available_...",
+   "after_excerpt": "Use to list one seller's storefront. Products listed by a seller: a storefront search. Takes the same filters as search -- query, page, sort_by, category_id, min_price / max_price, product_condition, brand, today_deals, deal_type -- and answers with filters_applied, filters_ignored and available_...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1380"
+  },
+  {
+   "id": "evt_20261225_0030",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "search",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of search changed (description)",
+   "before_excerpt": "Use to find products by keyword and filters. Rows are result snippets; for the authoritative record of one ASIN call product_details. Search Amazon products by keyword. Filters: page, sort_by, category_id (browse node), min_price / max_price (decimals), product_condition (NEW / USED / RENEWED), b...",
+   "after_excerpt": "Use to find products by keyword and filters. Rows are result snippets; for the authoritative record of one ASIN call product_details. Search Amazon products by keyword. Filters: page, sort_by, category_id (browse node), min_price / max_price (decimals), product_condition (NEW / USED / RENEWED), b...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1379"
+  },
+  {
+   "id": "evt_20261225_0029",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "rising_searches",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of rising_searches changed (description)",
+   "before_excerpt": "Use to find what shoppers search for more and more right now: each keyword with its searches per week in the last 4 full weeks against the 8 before, and whether it is new. Not for one keyword's history (keyword_demand). A weekly snapshot of a cross-border search-interest proxy: what shoppers of o...",
+   "after_excerpt": "Use to find what shoppers search for more and more right now: each keyword with its searches per week in the last 4 full weeks against the 8 before, and whether it is new. Not for one keyword's history (keyword_demand). A weekly snapshot of a cross-border search-interest proxy: what shoppers of o...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1378"
+  },
+  {
+   "id": "evt_20261225_0028",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "product_reviews",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of product_reviews changed (description)",
+   "before_excerpt": "Use for what customers say about one product. Not for its full review history (Amazon serves full and star-filtered review lists only to signed-in accounts) or for seller feedback (seller_reviews). Returns the overall rating, rating count, review_histogram (percent of all ratings per star), Amazo...",
+   "after_excerpt": "Use for what customers say about one product. Not for its full review history (Amazon serves full and star-filtered review lists only to signed-in accounts) or for seller feedback (seller_reviews). Returns the overall rating, rating count, review_histogram (percent of all ratings per star), Amazo...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1377"
+  },
+  {
+   "id": "evt_20261225_0027",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "product_details_batch",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of product_details_batch changed (description)",
+   "before_excerpt": "Use to enrich a list of ASINs in one call; compare the ASINs in `results` with the ones you sent. Batch variant of product_details. Accepts a comma-separated ASIN list, deduplicates it, and fetches all of them concurrently. Far cheaper and faster than N single calls. Price: $0.0024 per item (max ...",
+   "after_excerpt": "Use to enrich a list of ASINs in one call; compare the ASINs in `results` with the ones you sent. Batch variant of product_details. Accepts a comma-separated ASIN list, deduplicates it, and fetches all of them concurrently. Far cheaper and faster than N single calls. Price without an account (x40...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1376"
+  },
+  {
+   "id": "evt_20261225_0026",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "product_details",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of product_details changed (description)",
+   "before_excerpt": "Use for one product's current listing. Not for several ASINs (product_details_batch), seller offers or stock (offers_stock), or review text (product_reviews). Fetches the complete product record for one ASIN on one marketplace: title, price, star rating, rating count, images, description, feature...",
+   "after_excerpt": "Use for one product's current listing. Not for several ASINs (product_details_batch), seller offers or stock (offers_stock), or review text (product_reviews). Fetches the complete product record for one ASIN on one marketplace: title, price, star rating, rating count, images, description, feature...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1375"
+  },
+  {
+   "id": "evt_20261225_0025",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "product_demand",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of product_demand changed (description)",
+   "before_excerpt": "Use to see how much attention one ASIN gets month by month in each of five stores. Not for the product's live page (product_details) or its sales. A weekly snapshot of a cross-border search-interest proxy: what shoppers of one cross-border marketplace searched for on Amazon's US, UK, AE, IN and J...",
+   "after_excerpt": "Use to see how much attention one ASIN gets month by month in each of five stores. Not for the product's live page (product_details) or its sales. A weekly snapshot of a cross-border search-interest proxy: what shoppers of one cross-border marketplace searched for on Amazon's US, UK, AE, IN and J...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1374"
+  },
+  {
+   "id": "evt_20261225_0024",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "offers_stock",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of offers_stock changed (description)",
+   "before_excerpt": "Use to compare sellers' current offers and see who holds the buy box, and, with check_inventory, how many units a buyer can add to the cart now. The stock number is not a sales estimate. Not for the listing's own details (product_details). Returns the current offer list per ASIN (seller, price, c...",
+   "after_excerpt": "Use to compare sellers' current offers and see who holds the buy box, and, with check_inventory, how many units a buyer can add to the cart now. The stock number is not a sales estimate. Not for the listing's own details (product_details). Returns the current offer list per ASIN (seller, price, c...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1373"
+  },
+  {
+   "id": "evt_20261225_0023",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "niche_snapshot",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of niche_snapshot changed (description)",
+   "before_excerpt": "Use to size up a product niche for a keyword before choosing products or a price. Not for one product's record (product_details) or for the rows themselves (search). Reads Amazon's search results for the keyword and returns: total results, organic and sponsored rows, price spread (min, quartiles,...",
+   "after_excerpt": "Use to size up a product niche for a keyword before choosing products or a price. Not for one product's record (product_details) or for the rows themselves (search). Reads Amazon's search results for the keyword and returns: total results, organic and sponsored rows, price spread (min, quartiles,...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1372"
+  },
+  {
+   "id": "evt_20261225_0022",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "match_product",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of match_product changed (description)",
+   "before_excerpt": "Use to turn a supplier or catalogue line into an Amazon listing: a product name, a UPC / EAN / GTIN barcode (8, 12, 13 or 14 digits), an ASIN or a product link. Returns the best listing with a 0-1 match_confidence and match_basis (asin, code or title), up to 3 candidates (ASIN, title, brand, pric...",
+   "after_excerpt": "Use to turn a supplier or catalogue line into an Amazon listing: a product name, a UPC / EAN / GTIN barcode (8, 12, 13 or 14 digits), an ASIN or a product link. Returns the best listing with a 0-1 match_confidence and match_basis (asin, code or title), up to 3 candidates (ASIN, title, brand, pric...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1371"
+  },
+  {
+   "id": "evt_20261225_0021",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "keyword_demand",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of keyword_demand changed (description)",
+   "before_excerpt": "Use to see whether interest in a keyword is rising or falling week by week, how it splits across five stores, and which related searches go with it. Not for live search results (search) or a product's sales. A weekly snapshot of a cross-border search-interest proxy: what shoppers of one cross-bor...",
+   "after_excerpt": "Use to see whether interest in a keyword is rising or falling week by week, how it splits across five stores, and which related searches go with it. Not for live search results (search) or a product's sales. A weekly snapshot of a cross-border search-interest proxy: what shoppers of one cross-bor...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1370"
+  },
+  {
+   "id": "evt_20261225_0020",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "deals",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of deals changed (description)",
+   "before_excerpt": "Use for items currently promoted in Amazon's deals feed. Not for one product's price (product_details); for a brand by name use search with brand= and today_deals=true. Returns the current Amazon deals feed: ASIN, title, deal price, list price, discount, deal badge, start/end time and product lin...",
+   "after_excerpt": "Use for items currently promoted in Amazon's deals feed. Not for one product's price (product_details); for a brand by name use search with brand= and today_deals=true. Returns the current Amazon deals feed: ASIN, title, deal price, list price, discount, deal badge, start/end time and product lin...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1369"
+  },
+  {
+   "id": "evt_20261225_0019",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "best_sellers",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "Description text of best_sellers changed (description)",
+   "before_excerpt": "Use for what sells best in a department right now. The rank is Amazon's, not a sales figure. Best-seller rankings for a department of one marketplace, 50 per page. Every answer carries the department it resolved to and how (category_resolution: by slug, name or a fragment of a name, with a hint w...",
+   "after_excerpt": "Use for what sells best in a department right now. The rank is Amazon's, not a sales figure. Best-seller rankings for a department of one marketplace, 50 per page. Every answer carries the department it resolved to and how (category_resolution: by slug, name or a fragment of a name, with a hint w...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1368"
+  },
+  {
+   "id": "evt_20261225_0018",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "price_history",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "New tool price_history added",
+   "before_excerpt": null,
+   "after_excerpt": "The prices Apiguru recorded for a product, one a day, with the\n        lowest, highest, median and latest. Free, with a daily limit; needs the\n        user's Apiguru account (sign-in or API key).\n\n        Use to tell whether today's price is a good one. Not every product is\n        covered and da...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1367"
+  },
+  {
+   "id": "evt_20261225_0017",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "find_products",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "New tool find_products added",
+   "before_excerpt": null,
+   "after_excerpt": "Find Amazon US products by how much they sell, their price, reviews,\n        size and launch date, among more than a million products that show\n        \"bought in past month\". Use for product research; for what a shopper sees\n        for a keyword use search. Free, with a daily limit; needs the u...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1366"
+  },
+  {
+   "id": "evt_20261225_0016",
+   "server_slug": "app-apiguru-amazon-data",
+   "server_name": "Apiguru Amazon Data",
+   "server_url": "https://mcp.apiguru.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.apiguru%2Famazon-data",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "check_profit",
+   "detected_at": "2026-12-25T13:07:18.538Z",
+   "summary": "New tool check_profit added",
+   "before_excerpt": null,
+   "after_excerpt": "Work out what a seller earns per unit on Amazon US: the live price\n        minus Amazon's referral and fulfilment fees, then profit, return on cost\n        (roi_percent) and margin. For 1-20 products. Needs the user's Apiguru\n        account (sign-in or API key).\n\n        Cost: 1 request per prod...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.1.78",
+   "server_version_after": "1.1.80",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1365"
+  },
   {
    "id": "evt_20261225_0015",
    "server_slug": "ai-certscore-mcp-light",
@@ -22535,410 +23003,6 @@
    "server_version_after": "2.6.0",
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0384"
-  },
-  {
-   "id": "evt_20261216_0383",
-   "server_slug": "ai-inite-atlas",
-   "server_name": "INITE Atlas",
-   "server_url": "https://inite.ai/api/mcp/atlas",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.inite%2Fatlas",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "atlas_lookup",
-   "detected_at": "2026-12-16T14:31:49.780Z",
-   "summary": "Description text of atlas_lookup changed (description)",
-   "before_excerpt": "One AI tool from the INITE Atlas, by domain or name: what it does and who it is for, the starting price with its page, the day read and how it moved, how a program reaches it (API docs, a parsed OpenAPI document, an MCP server in the official registry and its tie to the vendor, a status page), wh...",
-   "after_excerpt": "One INITE Atlas tool by name or domain. Dated prices, usage, activity, API, OpenAPI, MCP registry ties, status, data training and certifications. Separates vendor claims from measurements. Use get_project_timeline for releases and find_business for local businesses.",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": "2.5.0",
-   "server_version_after": "2.6.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0383"
-  },
-  {
-   "id": "evt_20261216_0382",
-   "server_slug": "ai-inite-atlas",
-   "server_name": "INITE Atlas",
-   "server_url": "https://inite.ai/api/mcp/atlas",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.inite%2Fatlas",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "atlas_changes",
-   "detected_at": "2026-12-16T14:31:49.780Z",
-   "summary": "Description text of atlas_changes changed (description)",
-   "before_excerpt": "What changed among the tools in the INITE Atlas: prices up or down, free plans added or dropped, OpenAPI specs published, MCP servers listed. Each change was read twice from the vendor's page or the registry; a correction somebody typed in is never the vendor's move. Each list says how many tools...",
-   "after_excerpt": "Twice-read price, free plan, OpenAPI and MCP changes from vendors or registries. Excludes manual corrections. Includes coverage and counts.",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": "2.5.0",
-   "server_version_after": "2.6.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0382"
-  },
-  {
-   "id": "evt_20261216_0381",
-   "server_slug": "ai-inite-atlas",
-   "server_name": "INITE Atlas",
-   "server_url": "https://inite.ai/api/mcp/atlas",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.inite%2Fatlas",
-   "type": "tool_added",
-   "severity": "info",
-   "tool": "get_project_timeline",
-   "detected_at": "2026-12-16T14:31:49.780Z",
-   "summary": "New tool get_project_timeline added",
-   "before_excerpt": null,
-   "after_excerpt": "Dated releases and changelogs with source quotes. Empty means no evidence. Pass next as before for older events.",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": "2.5.0",
-   "server_version_after": "2.6.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0381"
-  },
-  {
-   "id": "evt_20261216_0380",
-   "server_slug": "ai-dreamlit-mcp",
-   "server_name": "Dreamlit",
-   "server_url": "https://mcp.dreamlit.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dreamlit%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "get_recommendations",
-   "detected_at": "2026-12-16T14:25:43.338Z",
-   "summary": "Description text of get_recommendations changed (description)",
-   "before_excerpt": "Side effect: creates a preparation request when no report is ready or refresh is true and the latest report became ready more than 24 hours ago; repeat calls reuse an open request. Pass refresh: true only when the user asks for a new report; when checking on a pending report, call without refresh...",
-   "after_excerpt": "Side effect: creates a preparation request when no report is ready or refresh is true and the latest report became ready more than 24 hours ago; repeat calls reuse an open request. Pass refresh: true only when the user asks for a new report; when checking on a pending report, call without refresh...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "0.3.0",
-   "server_version_after": "0.3.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0380"
-  },
-  {
-   "id": "evt_20261216_0379",
-   "server_slug": "ai-dreamlit-mcp",
-   "server_name": "Dreamlit",
-   "server_url": "https://mcp.dreamlit.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dreamlit%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "get_lifecycle_report",
-   "detected_at": "2026-12-16T14:25:43.338Z",
-   "summary": "Description text of get_lifecycle_report changed (description)",
-   "before_excerpt": "Side effect: creates a preparation request when no report is ready or refresh is true and the latest report became ready more than 24 hours ago; repeat calls reuse an open request. Pass refresh: true only when the user asks for a new report; when checking on a pending report, call without refresh...",
-   "after_excerpt": "Side effect: creates a preparation request when no report is ready or refresh is true and the latest report became ready more than 24 hours ago; repeat calls reuse an open request. Pass refresh: true only when the user asks for a new report; when checking on a pending report, call without refresh...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "0.3.0",
-   "server_version_after": "0.3.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0379"
-  },
-  {
-   "id": "evt_20261216_0378",
-   "server_slug": "ai-dreamlit-mcp",
-   "server_name": "Dreamlit",
-   "server_url": "https://mcp.dreamlit.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dreamlit%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "get_database_role_setup",
-   "detected_at": "2026-12-16T14:25:43.338Z",
-   "summary": "Description text of get_database_role_setup changed (description)",
-   "before_excerpt": "Read-only. Use after the person said yes to connecting a Postgres database that isn't Supabase, including Neon, RDS, Railway and Render. Returns transactional SQL from Dreamlit's shared role builder for a separate dreamlit_app user, with a password placeholder, grants summary and removal link. Pu...",
-   "after_excerpt": "Read-only. Use after the person said yes to connecting a Postgres database that isn't Supabase, including Neon, RDS, Railway and Render. Returns transactional SQL from Dreamlit's shared role builder for a separate dreamlit_app user, with a password placeholder, grants summary and removal link. Pu...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "secret_path"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "0.3.0",
-   "server_version_after": "0.3.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0378"
-  },
-  {
-   "id": "evt_20261216_0377",
-   "server_slug": "ai-dreamlit-mcp",
-   "server_name": "Dreamlit",
-   "server_url": "https://mcp.dreamlit.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dreamlit%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "get_analytics",
-   "detected_at": "2026-12-16T14:25:43.338Z",
-   "summary": "Description text of get_analytics changed (description)",
-   "before_excerpt": "Read-only. Use get_analytics to query raw notification analytics: email and Slack sends and deliveries, email opens, clicks and bounces, overview metrics, per-recipient rows and workflow run rows, with filters, sorting, and cursor pagination. View breakdown with groupBy compares workflows, emails...",
-   "after_excerpt": "Read-only. Use get_analytics to query raw email and Slack analytics: email and Slack sends and deliveries, email opens, clicks and bounces, overview metrics, per-recipient rows and workflow run rows, with filters, sorting, and cursor pagination. View breakdown with groupBy compares workflows, ema...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "0.3.0",
-   "server_version_after": "0.3.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0377"
-  },
-  {
-   "id": "evt_20261216_0376",
-   "server_slug": "ai-dreamlit-mcp",
-   "server_name": "Dreamlit",
-   "server_url": "https://mcp.dreamlit.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dreamlit%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "create_or_update_workflow",
-   "detected_at": "2026-12-16T14:25:43.338Z",
-   "summary": "Description text of create_or_update_workflow changed (description)",
-   "before_excerpt": "Creates a new Dreamlit workflow draft or updates an existing draft from an outcome-oriented natural-language prompt. Use after get_status; use get_workflow_and_preview_url first when editing an existing workflow, then describe the steps to change by what they do, not by step id. Each call continu...",
-   "after_excerpt": "Creates a new Dreamlit workflow draft or updates an existing draft from an outcome-oriented natural-language prompt. Use after get_status; use get_workflow_and_preview_url first when editing an existing workflow, then describe the steps to change by what they do, not by step id. Each call continu...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "0.3.0",
-   "server_version_after": "0.3.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0376"
-  },
-  {
-   "id": "evt_20261216_0375",
-   "server_slug": "ai-dreamlit-mcp",
-   "server_name": "Dreamlit",
-   "server_url": "https://mcp.dreamlit.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dreamlit%2Fmcp",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "create_or_update_workflow",
-   "detected_at": "2026-12-16T14:25:43.338Z",
-   "summary": "Optional argument 'imageIds' added in create_or_update_workflow (0 breaking, 1 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"duplicateFromWorkflowId\":{\"description\":\"Workflow id to copy into a new unpublished draft in the same project. Only valid when creating. Without prompt the copy is instant and uses no AI; with prompt, Dreamlit copi...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"duplicateFromWorkflowId\":{\"description\":\"Workflow id to copy into a new unpublished draft in the same project. Only valid when creating. Without prompt the copy is instant and uses no AI; with prompt, Dreamlit copi...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "0.3.0",
-   "server_version_after": "0.3.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0375"
-  },
-  {
-   "id": "evt_20261216_0374",
-   "server_slug": "ai-dreamlit-mcp",
-   "server_name": "Dreamlit",
-   "server_url": "https://mcp.dreamlit.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dreamlit%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "connect_database",
-   "detected_at": "2026-12-16T14:25:43.338Z",
-   "summary": "Description text of connect_database changed (description)",
-   "before_excerpt": "Side effect: issues a single-use upload link for the project's database login, so the login goes from a shell command straight to Dreamlit and never into this chat. Use after the person said yes to connecting, or for the database page link. Takes only non-secret hints: provider, host, port and da...",
-   "after_excerpt": "Side effect: issues a single-use upload link for the project's database login, so the login goes from a shell command straight to Dreamlit and never into this chat. Use after the person said yes to connecting, or for the database page link. Takes only non-secret hints: provider, host, port and da...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "secret_path"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "0.3.0",
-   "server_version_after": "0.3.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0374"
-  },
-  {
-   "id": "evt_20261216_0373",
-   "server_slug": "ai-dreamlit-mcp",
-   "server_name": "Dreamlit",
-   "server_url": "https://mcp.dreamlit.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dreamlit%2Fmcp",
-   "type": "tool_added",
-   "severity": "info",
-   "tool": "upload_image",
-   "detected_at": "2026-12-16T14:25:43.338Z",
-   "summary": "New tool upload_image added",
-   "before_excerpt": null,
-   "after_excerpt": "Side effect: issues a short-lived upload link, so Dreamlit can see image files you have on disk. Use when an email needs an image you have as a local file (a logo, a product picture), or when a screenshot or design would help Dreamlit understand the request: Dreamlit can't read your disk, and ima...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "0.3.0",
-   "server_version_after": "0.3.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0373"
-  },
-  {
-   "id": "evt_20261216_0372",
-   "server_slug": "ai-focala-mcp",
-   "server_name": "Focala",
-   "server_url": "https://app.focala.ai/api/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "update_workspace_settings",
-   "detected_at": "2026-12-16T14:24:50.438Z",
-   "summary": "Description text of update_workspace_settings changed (title)",
-   "before_excerpt": "update workspace settings",
-   "after_excerpt": "Update workspace settings",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0372"
-  },
-  {
-   "id": "evt_20261216_0371",
-   "server_slug": "ai-focala-mcp",
-   "server_name": "Focala",
-   "server_url": "https://app.focala.ai/api/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "update_tracked_content",
-   "detected_at": "2026-12-16T14:24:50.438Z",
-   "summary": "Description text of update_tracked_content changed (title)",
-   "before_excerpt": "update tracked content",
-   "after_excerpt": "Update tracked content",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0371"
-  },
-  {
-   "id": "evt_20261216_0370",
-   "server_slug": "ai-focala-mcp",
-   "server_name": "Focala",
-   "server_url": "https://app.focala.ai/api/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "update_task",
-   "detected_at": "2026-12-16T14:24:50.438Z",
-   "summary": "Description text of update_task changed (title)",
-   "before_excerpt": "update task",
-   "after_excerpt": "Update task",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0370"
-  },
-  {
-   "id": "evt_20261216_0369",
-   "server_slug": "ai-focala-mcp",
-   "server_name": "Focala",
-   "server_url": "https://app.focala.ai/api/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "update_prompt",
-   "detected_at": "2026-12-16T14:24:50.438Z",
-   "summary": "Description text of update_prompt changed (title)",
-   "before_excerpt": "update prompt",
-   "after_excerpt": "Update prompt",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0369"
-  },
-  {
-   "id": "evt_20261216_0368",
-   "server_slug": "ai-focala-mcp",
-   "server_name": "Focala",
-   "server_url": "https://app.focala.ai/api/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "update_owned_channel",
-   "detected_at": "2026-12-16T14:24:50.438Z",
-   "summary": "Description text of update_owned_channel changed (title)",
-   "before_excerpt": "update owned channel",
-   "after_excerpt": "Update owned channel",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0368"
-  },
-  {
-   "id": "evt_20261216_0367",
-   "server_slug": "ai-focala-mcp",
-   "server_name": "Focala",
-   "server_url": "https://app.focala.ai/api/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "update_focus_area",
-   "detected_at": "2026-12-16T14:24:50.438Z",
-   "summary": "Description text of update_focus_area changed (title)",
-   "before_excerpt": "update focus area",
-   "after_excerpt": "Update focus area",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0367"
-  },
-  {
-   "id": "evt_20261216_0366",
-   "server_slug": "ai-focala-mcp",
-   "server_name": "Focala",
-   "server_url": "https://app.focala.ai/api/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "update_content_guidelines",
-   "detected_at": "2026-12-16T14:24:50.438Z",
-   "summary": "Description text of update_content_guidelines changed (title)",
-   "before_excerpt": "update content guidelines",
-   "after_excerpt": "Update content guidelines",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0366"
   }
  ]
 }
