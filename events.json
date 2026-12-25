@@ -1,7 +1,28 @@
 {
- "generated_at": "2026-12-25T01:22:57.077Z",
+ "generated_at": "2026-12-25T04:06:32.043Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261225_0001",
+   "server_slug": "app-toolsnap-toolsnap-mcp",
+   "server_name": "ToolSnap MCP",
+   "server_url": "https://mcp.toolsnap.app/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.toolsnap%2Ftoolsnap-mcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "screenshot_url",
+   "detected_at": "2026-12-25T04:06:10.541Z",
+   "summary": "Description text of screenshot_url changed (description, input.fullPage.description)",
+   "before_excerpt": "Screenshot a page → public image URL. $0.04/call. Paid: calling without a payment payload returns a structured 402 with payment options — that response is the documented behavior, not a failure.",
+   "after_excerpt": "Screenshot a page remotely → public image URL, kept ~24h. Blocks ads/cookie banners. No localhost/logins. $0.04/call. Paid: calling without a payment payload returns a structured 402 with payment options — that response is the documented behavior, not a failure.",
+   "excerpt_truncated": false,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1350"
+  },
   {
    "id": "evt_20261224_0045",
    "server_slug": "ai-quran-mcp",
@@ -22895,27 +22916,6 @@
    "server_version_after": null,
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0352"
-  },
-  {
-   "id": "evt_20261216_0351",
-   "server_slug": "ai-focala-mcp",
-   "server_name": "Focala",
-   "server_url": "https://app.focala.ai/api/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.focala%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "list_prompt_suggestions",
-   "detected_at": "2026-12-16T14:24:50.438Z",
-   "summary": "Description text of list_prompt_suggestions changed (title)",
-   "before_excerpt": "list prompt suggestions",
-   "after_excerpt": "List prompt suggestions",
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0351"
   }
  ]
 }

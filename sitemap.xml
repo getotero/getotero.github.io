@@ -28,6 +28,7 @@
 <url><loc>https://getotero.com/feed/page/25/</loc></url>
 <url><loc>https://getotero.com/feed/page/26/</loc></url>
 <url><loc>https://getotero.com/feed/page/27/</loc></url>
+<url><loc>https://getotero.com/feed/page/28/</loc></url>
 <url><loc>https://getotero.com/feed/security/</loc></url>
 <url><loc>https://getotero.com/feed/security/page/2/</loc></url>
 <url><loc>https://getotero.com/feed/security/page/3/</loc></url>
@@ -236,6 +237,7 @@
 <url><loc>https://getotero.com/servers/ai-liquidagent-api-liquid-agent/</loc></url>
 <url><loc>https://getotero.com/servers/ai-listplus-listplus/</loc></url>
 <url><loc>https://getotero.com/servers/ai-llmbenchmark-llmbenchmark/</loc></url>
+<url><loc>https://getotero.com/events/evt_20261225_0001/</loc></url>
 <url><loc>https://getotero.com/events/evt_20261224_0045/</loc></url>
 <url><loc>https://getotero.com/events/evt_20261224_0044/</loc></url>
 <url><loc>https://getotero.com/events/evt_20261224_0043/</loc></url>
@@ -1613,6 +1615,7 @@
 <url><loc>https://getotero.com/changes/page/25/</loc></url>
 <url><loc>https://getotero.com/changes/page/26/</loc></url>
 <url><loc>https://getotero.com/changes/page/27/</loc></url>
+<url><loc>https://getotero.com/changes/OTERO-2026-1350/</loc></url>
 <url><loc>https://getotero.com/changes/OTERO-2026-1349/</loc></url>
 <url><loc>https://getotero.com/changes/OTERO-2026-1348/</loc></url>
 <url><loc>https://getotero.com/changes/OTERO-2026-1347/</loc></url>
