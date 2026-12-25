@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T19:01:00.163Z",
+ "generated_at": "2026-12-25T21:51:06.966Z",
  "count": 200,
  "excluded_auth_count": 299,
  "shortfall": null,
@@ -1342,7 +1342,7 @@
    "rank": 134,
    "rank_basis": "repo stars: 0",
    "date_added": "2026-12-12",
-   "status": "active"
+   "status": "skipped_robots"
   },
   {
    "slug": "ai-calaf-seeds",
