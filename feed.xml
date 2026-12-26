@@ -6,7 +6,7 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 01:19:07 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 04:00:14 +0000</lastBuildDate>
 <item><title>AI SDR Kit by Zevari: description_change: campaigns_v2_list</title><link>https://getotero.com/events/evt_20261226_0001/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261226_0001/</guid><pubDate>Sat, 26 Dec 2026 01:18:42 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of campaigns_v2_list changed (description)
 Before: Campaign V2. Executable steps: connect, message, email_send, view_profile, like_post, comment_on_post, inmail, react_post_comment. MCP tools never send directly; Zevari sends due steps after enroll + approval and send safety checks. scheduled is not sent. List v2 campaigns for the active workspac...
 After: Campaign V2. Executable steps: connect, message, email_send, view_profile, like_post, comment_on_post, inmail, react_post_comment. MCP tools never send directly; Zevari sends due steps after enroll + approval and send safety checks. scheduled is not sent. List v2 campaigns for the active workspac...
