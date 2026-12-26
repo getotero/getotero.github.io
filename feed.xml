@@ -6,7 +6,7 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 21:48:29 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 22:36:47 +0000</lastBuildDate>
 <item><title>Focala: description_change: list_recommendations</title><link>https://getotero.com/events/evt_20261226_0046/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261226_0046/</guid><pubDate>Sat, 26 Dec 2026 21:48:20 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of list_recommendations changed (description)
 Before: List existing recommendations with reasoning, evidence and priority. Impact scores are prioritization estimates, not measured lift.
 After: List existing recommendations with reasoning, evidence and priority. Impact scores are prioritization estimates, not measured lift. linkedPriorityPrompts counts the starred Priority prompts an active content, refresh or outreach recommendation helps; pass sortBy=priorityLinked to list those first.
