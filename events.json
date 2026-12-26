@@ -1,7 +1,28 @@
 {
- "generated_at": "2026-12-25T21:51:06.966Z",
+ "generated_at": "2026-12-26T01:19:07.886Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261226_0001",
+   "server_slug": "ai-zevari-ai-sdr-kit",
+   "server_name": "AI SDR Kit by Zevari",
+   "server_url": "https://kit.zevari.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.zevari%2Fai-sdr-kit",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "campaigns_v2_list",
+   "detected_at": "2026-12-26T01:18:42.135Z",
+   "summary": "Description text of campaigns_v2_list changed (description)",
+   "before_excerpt": "Campaign V2. Executable steps: connect, message, email_send, view_profile, like_post, comment_on_post, inmail, react_post_comment. MCP tools never send directly; Zevari sends due steps after enroll + approval and send safety checks. scheduled is not sent. List v2 campaigns for the active workspac...",
+   "after_excerpt": "Campaign V2. Executable steps: connect, message, email_send, view_profile, like_post, comment_on_post, inmail, react_post_comment. MCP tools never send directly; Zevari sends due steps after enroll + approval and send safety checks. scheduled is not sent. List v2 campaigns for the active workspac...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1525"
+  },
   {
    "id": "evt_20261225_0175",
    "server_slug": "ai-certscore-mcp-light",
@@ -22778,27 +22799,6 @@
    "server_version_after": null,
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0527"
-  },
-  {
-   "id": "evt_20261218_0025",
-   "server_slug": "ai-deepsieve-deepsieve",
-   "server_name": "DeepSieve",
-   "server_url": "https://deepsieve.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
-   "type": "tool_removed",
-   "severity": "breaking",
-   "tool": "get_knowledge_usage",
-   "detected_at": "2026-12-18T01:14:56.110Z",
-   "summary": "Tool get_knowledge_usage removed",
-   "before_excerpt": "How each of a Blueprint's knowledge entries was used across its most recent started runs\n(`runs`, default 20, at most 50). Per entry: one `state`, and the figures behind it.\n`decided`: code decided on a cell because of it. `in_scope_no_decision`: prompts carried\nit and nothing it governs needed d...",
-   "after_excerpt": null,
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0526"
   }
  ]
 }

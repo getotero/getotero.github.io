@@ -6,6 +6,43 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261226_0001",
+   "url": "https://getotero.com/events/evt_20261226_0001/",
+   "title": "AI SDR Kit by Zevari: description_change: campaigns_v2_list",
+   "date_published": "2026-12-26T01:18:42.135Z",
+   "content_text": "Description text of campaigns_v2_list changed (description)\nBefore: Campaign V2. Executable steps: connect, message, email_send, view_profile, like_post, comment_on_post, inmail, react_post_comment. MCP tools never send directly; Zevari sends due steps after enroll + approval and send safety checks. scheduled is not sent. List v2 campaigns for the active workspac...\nAfter: Campaign V2. Executable steps: connect, message, email_send, view_profile, like_post, comment_on_post, inmail, react_post_comment. MCP tools never send directly; Zevari sends due steps after enroll + approval and send safety checks. scheduled is not sent. List v2 campaigns for the active workspac...\nSource: https://kit.zevari.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261226_0001",
+    "server_slug": "ai-zevari-ai-sdr-kit",
+    "server_name": "AI SDR Kit by Zevari",
+    "server_url": "https://kit.zevari.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.zevari%2Fai-sdr-kit",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "campaigns_v2_list",
+    "detected_at": "2026-12-26T01:18:42.135Z",
+    "summary": "Description text of campaigns_v2_list changed (description)",
+    "before_excerpt": "Campaign V2. Executable steps: connect, message, email_send, view_profile, like_post, comment_on_post, inmail, react_post_comment. MCP tools never send directly; Zevari sends due steps after enroll + approval and send safety checks. scheduled is not sent. List v2 campaigns for the active workspac...",
+    "after_excerpt": "Campaign V2. Executable steps: connect, message, email_send, view_profile, like_post, comment_on_post, inmail, react_post_comment. MCP tools never send directly; Zevari sends due steps after enroll + approval and send safety checks. scheduled is not sent. List v2 campaigns for the active workspac...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1525",
+    "full_before": "Campaign V2. Executable steps: connect, message, email_send, view_profile, like_post, comment_on_post, inmail, react_post_comment. MCP tools never send directly; Zevari sends due steps after enroll + approval and send safety checks. scheduled is not sent. List v2 campaigns for the active workspace + LinkedIn account (id, name, status, lead counts, written_by). Archived campaigns are hidden unless include_archived=true. Zevari delivers every campaign message; written_by says who composed it (your_ai, zevari, or together). A send attributed to Zevari does not mean Zevari wrote the text.",
+    "full_after": "Campaign V2. Executable steps: connect, message, email_send, view_profile, like_post, comment_on_post, inmail, react_post_comment. MCP tools never send directly; Zevari sends due steps after enroll + approval and send safety checks. scheduled is not sent. List v2 campaigns for the active workspace + LinkedIn account (id, name, status, lead counts, written_by). Archived campaigns are hidden unless include_archived=true; include_archived=true also returns archived campaigns of LinkedIn accounts no longer in this workspace (read-only). Zevari delivers every campaign message; written_by says who composed it (your_ai, zevari, or together). A send attributed to Zevari does not mean Zevari wrote the text.",
+    "previous_check_at": "2026-12-25T04:06:07.432Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261225_0175",
    "url": "https://getotero.com/events/evt_20261225_0175/",
    "title": "CertScore.ai MCP Light: description_change: certscore_get_report_evidence_page",
@@ -3689,43 +3726,6 @@
     "otero_id": "OTERO-2026-1426",
     "full_before": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"field\":{\"description\":\"Body field named in that argument's description, such as tracks.\",\"type\":\"string\"},\"tool\":{\"description\":\"Tool whose argument the tool list abbreviates, such as validate_composition.\",\"type\":\"string\"}},\"required\":[\"tool\",\"field\"],\"type\":\"object\"},\"outputSchema\":null}",
     "full_after": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"field\":{\"description\":\"Body field named in that argument's description, such as tracks.\",\"type\":\"string\"},\"tool\":{\"description\":\"Tool whose argument the tool list abbreviates, such as validate_composition.\",\"type\":\"string\"}},\"required\":[\"tool\",\"field\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "previous_check_at": "2026-12-25T04:05:59.516Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261225_0076",
-   "url": "https://getotero.com/events/evt_20261225_0076/",
-   "title": "CueFrame: description_change: describe_composition_ops",
-   "date_published": "2026-12-25T21:50:33.152Z",
-   "content_text": "Description text of describe_composition_ops changed (description, input.type.description)\nBefore: Discover the exact CompositionOp vocabulary accepted by apply_composition. Omit type for a compact list of operation names and descriptions; pass type for only that operation's JSON Schema. Read this before authoring edits or captions.\nAfter: Omit type to list available composition operations. Pass an operation name for its exact apply_composition JSON Schema.\nSource: https://api.cueframe.ai/v1/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261225_0076",
-    "server_slug": "ai-cueframe-cueframe",
-    "server_name": "CueFrame",
-    "server_url": "https://api.cueframe.ai/v1/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.cueframe%2Fcueframe",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "describe_composition_ops",
-    "detected_at": "2026-12-25T21:50:33.152Z",
-    "summary": "Description text of describe_composition_ops changed (description, input.type.description)",
-    "before_excerpt": "Discover the exact CompositionOp vocabulary accepted by apply_composition. Omit type for a compact list of operation names and descriptions; pass type for only that operation's JSON Schema. Read this before authoring edits or captions.",
-    "after_excerpt": "Omit type to list available composition operations. Pass an operation name for its exact apply_composition JSON Schema.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.13.4-ea20261031.1",
-    "server_version_after": "0.14.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1425",
-    "full_before": "Discover the exact CompositionOp vocabulary accepted by apply_composition. Omit type for a compact list of operation names and descriptions; pass type for only that operation's JSON Schema. Read this before authoring edits or captions.",
-    "full_after": "Omit type to list available composition operations. Pass an operation name for its exact apply_composition JSON Schema.",
     "previous_check_at": "2026-12-25T04:05:59.516Z",
     "security_relevant": false,
     "security_reasons": []
