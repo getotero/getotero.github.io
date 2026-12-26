@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:48:00.957Z",
+ "generated_at": "2026-12-26T18:59:13.845Z",
  "count": 200,
  "excluded_auth_count": 299,
  "shortfall": null,
@@ -1022,7 +1022,7 @@
    "rank": 102,
    "rank_basis": "repo stars: 1",
    "date_added": "2026-12-12",
-   "status": "active"
+   "status": "skipped_robots"
   },
   {
    "slug": "app-liquidvision-derivatives",

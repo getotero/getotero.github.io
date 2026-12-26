@@ -1,7 +1,30 @@
 {
- "generated_at": "2026-12-26T15:48:00.957Z",
+ "generated_at": "2026-12-26T18:59:13.845Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261226_0024",
+   "server_slug": "au-com-markhe-deals",
+   "server_name": "Markhe Deals",
+   "server_url": "https://markhe.com.au/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=au.com.markhe%2Fdeals",
+   "type": "schema_change",
+   "severity": "non_breaking",
+   "tool": "search_deals",
+   "detected_at": "2026-12-26T18:58:51.212Z",
+   "summary": "Optional argument 'closest_for' added in search_deals (0 breaking, 1 non-breaking)",
+   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"category\":{\"description\":\"Product category; leave out to search all\",\"enum\":[\"clothing\",\"shoes\",\"beauty\",\"accessories\"],\"type\":\"string\"},\"gender\":{\"description\":\"Who the item is for; leave out to search all\",\"...",
+   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"category\":{\"description\":\"Product category; leave out to search all\",\"enum\":[\"clothing\",\"shoes\",\"beauty\",\"accessories\"],\"type\":\"string\"},\"gender\":{\"description\":\"Who the item is for; leave out to search all\",\"...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.0.0",
+   "server_version_after": "1.0.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1548"
+  },
   {
    "id": "evt_20261226_0023",
    "server_slug": "ai-analyticslegends-sap-analytics",
@@ -22817,27 +22840,6 @@
    "server_version_after": null,
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0550"
-  },
-  {
-   "id": "evt_20261218_0048",
-   "server_slug": "ai-deepsieve-deepsieve",
-   "server_name": "DeepSieve",
-   "server_url": "https://deepsieve.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
-   "type": "tool_removed",
-   "severity": "breaking",
-   "tool": "list_reports",
-   "detected_at": "2026-12-18T01:14:56.110Z",
-   "summary": "Tool list_reports removed",
-   "before_excerpt": "Saved custom reports (curated cross-run views): id, name, config.\n\nblueprint_id: which Blueprint (the ids list_blueprints returns). Omitted:\nyour ambient Blueprint, and the result's `blueprint` names the one used.",
-   "after_excerpt": null,
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0549"
   }
  ]
 }
