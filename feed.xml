@@ -6,7 +6,7 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Sat, 26 Dec 2026 09:53:05 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 13:02:32 +0000</lastBuildDate>
 <item><title>Celgrid Pixel-Native Sprite &amp; Animation Studio: description_change: celgrid_generate</title><link>https://getotero.com/events/evt_20261226_0008/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261226_0008/</guid><pubDate>Sat, 26 Dec 2026 09:52:55 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of celgrid_generate changed (input.model.description)
 After: Send claude-sonnet-5-5, the Studio&#39;s own default, unless the user or the project sets another. Without a model claude-fable-5-2 draws, at about four times the credits.
 Source: https://celgrid.ai/mcp</description></item>
