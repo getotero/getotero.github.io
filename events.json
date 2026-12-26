@@ -1,7 +1,30 @@
 {
- "generated_at": "2026-12-26T07:15:31.938Z",
+ "generated_at": "2026-12-26T09:53:05.999Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261226_0008",
+   "server_slug": "ai-celgrid-celgrid",
+   "server_name": "Celgrid Pixel-Native Sprite & Animation Studio",
+   "server_url": "https://celgrid.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.celgrid%2Fcelgrid",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "celgrid_generate",
+   "detected_at": "2026-12-26T09:52:55.703Z",
+   "summary": "Description text of celgrid_generate changed (input.model.description)",
+   "before_excerpt": null,
+   "after_excerpt": "Send claude-sonnet-5-5, the Studio's own default, unless the user or the project sets another. Without a model claude-fable-5-2 draws, at about four times the credits.",
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.0.0",
+   "server_version_after": "1.0.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1532"
+  },
   {
    "id": "evt_20261226_0007",
    "server_slug": "ai-bankrolled-agent-hub",
@@ -22793,27 +22816,6 @@
    "server_version_after": null,
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0534"
-  },
-  {
-   "id": "evt_20261218_0032",
-   "server_slug": "ai-deepsieve-deepsieve",
-   "server_name": "DeepSieve",
-   "server_url": "https://deepsieve.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
-   "type": "tool_removed",
-   "severity": "breaking",
-   "tool": "get_public_listing_record",
-   "detected_at": "2026-12-18T01:14:56.110Z",
-   "summary": "Tool get_public_listing_record removed",
-   "before_excerpt": "One record of a public preview: its public `cells`, with the same `source_url`,\n`sourced_as_of` and `verdict` as get_public_listing, `indexable`, and the `disclaimer`\nand `licence` to show with it. record_slug comes from get_public_listing's `records`.\nNeeds no subscription and no scope.",
-   "after_excerpt": null,
-   "excerpt_truncated": false,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0533"
   }
  ]
 }

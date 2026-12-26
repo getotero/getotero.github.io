@@ -6,6 +6,45 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261226_0008",
+   "url": "https://getotero.com/events/evt_20261226_0008/",
+   "title": "Celgrid Pixel-Native Sprite & Animation Studio: description_change: celgrid_generate",
+   "date_published": "2026-12-26T09:52:55.703Z",
+   "content_text": "Description text of celgrid_generate changed (input.model.description)\nAfter: Send claude-sonnet-5-5, the Studio's own default, unless the user or the project sets another. Without a model claude-fable-5-2 draws, at about four times the credits.\nSource: https://celgrid.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261226_0008",
+    "server_slug": "ai-celgrid-celgrid",
+    "server_name": "Celgrid Pixel-Native Sprite & Animation Studio",
+    "server_url": "https://celgrid.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.celgrid%2Fcelgrid",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "celgrid_generate",
+    "detected_at": "2026-12-26T09:52:55.703Z",
+    "summary": "Description text of celgrid_generate changed (input.model.description)",
+    "before_excerpt": null,
+    "after_excerpt": "Send claude-sonnet-5-5, the Studio's own default, unless the user or the project sets another. Without a model claude-fable-5-2 draws, at about four times the credits.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1532",
+    "full_before": null,
+    "full_after": "Send claude-sonnet-5-5, the Studio's own default, unless the user or the project sets another. Without a model claude-fable-5-2 draws, at about four times the credits.",
+    "previous_check_at": "2026-12-26T04:00:02.410Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261226_0007",
    "url": "https://getotero.com/events/evt_20261226_0007/",
    "title": "Bankrolled.ai Agent Hub: tool_added: changes_list",
@@ -3707,43 +3746,6 @@
     "otero_id": "OTERO-2026-1433",
     "full_before": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"runId\":{\"description\":\"runId (path).\",\"type\":\"string\"}},\"required\":[\"runId\"],\"type\":\"object\"},\"outputSchema\":null}",
     "full_after": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"runId\":{\"description\":\"runId (path).\",\"type\":\"string\"}},\"required\":[\"runId\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "previous_check_at": "2026-12-25T04:05:59.516Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261225_0083",
-   "url": "https://getotero.com/events/evt_20261225_0083/",
-   "title": "CueFrame: schema_change: editorial_findings_list",
-   "date_published": "2026-12-25T21:50:33.152Z",
-   "content_text": "Constraints of input changed in editorial_findings_list (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"cursor\":{\"minLength\":1,\"type\":\"string\"},\"limit\":{\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"runId\":{\"description\":\"runId (path).\",\"type\":\"string\"}},\"required\":[\"runId\"],\"type\":\"object\"},\"outputSchema\":null}\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"cursor\":{\"minLength\":1,\"type\":\"string\"},\"limit\":{\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"runId\":{\"description\":\"runId (path).\",\"type\":\"string\"}},\"required\":[\"runId\"],\"type\":\"o...\nSource: https://api.cueframe.ai/v1/mcp",
-   "tags": [
-    "schema_change",
-    "non_breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261225_0083",
-    "server_slug": "ai-cueframe-cueframe",
-    "server_name": "CueFrame",
-    "server_url": "https://api.cueframe.ai/v1/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.cueframe%2Fcueframe",
-    "type": "schema_change",
-    "severity": "non_breaking",
-    "tool": "editorial_findings_list",
-    "detected_at": "2026-12-25T21:50:33.152Z",
-    "summary": "Constraints of input changed in editorial_findings_list (0 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"cursor\":{\"minLength\":1,\"type\":\"string\"},\"limit\":{\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"runId\":{\"description\":\"runId (path).\",\"type\":\"string\"}},\"required\":[\"runId\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"cursor\":{\"minLength\":1,\"type\":\"string\"},\"limit\":{\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"runId\":{\"description\":\"runId (path).\",\"type\":\"string\"}},\"required\":[\"runId\"],\"type\":\"o...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.13.4-ea20261031.1",
-    "server_version_after": "0.14.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1432",
-    "full_before": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"cursor\":{\"minLength\":1,\"type\":\"string\"},\"limit\":{\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"runId\":{\"description\":\"runId (path).\",\"type\":\"string\"}},\"required\":[\"runId\"],\"type\":\"object\"},\"outputSchema\":null}",
-    "full_after": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"cursor\":{\"minLength\":1,\"type\":\"string\"},\"limit\":{\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"runId\":{\"description\":\"runId (path).\",\"type\":\"string\"}},\"required\":[\"runId\"],\"type\":\"object\"},\"outputSchema\":null}",
     "previous_check_at": "2026-12-25T04:05:59.516Z",
     "security_relevant": false,
     "security_reasons": []
