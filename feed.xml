@@ -6,7 +6,7 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Mon, 28 Dec 2026 02:52:48 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 03:05:07 +0000</lastBuildDate>
 <item><title>Celgrid Pixel-Native Sprite &amp; Animation Studio: description_change: celgrid_generate</title><link>https://getotero.com/events/evt_20261228_0007/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261228_0007/</guid><pubDate>Mon, 28 Dec 2026 02:52:37 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of celgrid_generate changed (input.model.description, input.quality.description)
 Before: Send claude-sonnet-5-5, the Studio&#39;s own default, unless the user or the project sets another. Without a model claude-fable-5-2 draws, at about four times the credits.
 After: Send claude-sonnet-5-5, the Studio&#39;s own default, unless the user or the project sets another. When neither model nor quality is named, stills from 32x32 up and 5 to 8 frame animations of 32 to 47 px use claude-sonnet-5-5 with studio. Otherwise claude-fable-5-2 draws, at about four times the cred...
