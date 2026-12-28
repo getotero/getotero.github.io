@@ -1,7 +1,49 @@
 {
- "generated_at": "2026-12-28T03:11:45.886Z",
+ "generated_at": "2026-12-28T04:15:04.595Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261228_0009",
+   "server_slug": "biz-valuein-mcp",
+   "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+   "server_url": "https://mcp.valuein.biz/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "list_filing_forms",
+   "detected_at": "2026-12-28T04:14:27.489Z",
+   "summary": "Description text of list_filing_forms changed (description)",
+   "before_excerpt": "Which SEC form types each of up to 200 companies filed in the last N months (default 24), as a count per form, in one call. Use it to offer only the forms a set of companies actually files; amendments count toward their base form. A company that could not be read is `readable: false` with a `reas...",
+   "after_excerpt": "Which SEC form types each of up to 200 companies filed in the last N months, as a count per form. Use it to offer only the forms companies actually file; amendments count as their base form. An unread company is `readable: false` with a `reason` (`unknown_ticker`, `not_on_plan`, `unresolved`: pas...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": "3.66.0",
+   "server_version_after": "3.67.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1679"
+  },
+  {
+   "id": "evt_20261228_0008",
+   "server_slug": "biz-valuein-mcp",
+   "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+   "server_url": "https://mcp.valuein.biz/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+   "type": "schema_change",
+   "severity": "non_breaking",
+   "tool": "list_filing_forms",
+   "detected_at": "2026-12-28T04:14:27.489Z",
+   "summary": "Optional argument 'include_ownership' added; optional argument 'companies[].ownership_days' added; optional argument 'ownership_note' added in list_filing_forms (0 breaking, 3 non-breaking)",
+   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"months\":{\"default\":24,\"description\":\"Look-back window in months. Defaults to 24.\",\"maximum\":60,\"minimum\":1,\"type\":\"integer\"},\"tickers\":{\"description\":\"Tickers or CIKs, at most 200....",
+   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"include_ownership\":{\"default\":false,\"description\":\"Also count Forms 3, 4, 5, 144, SC 13D and SC 13G, and the days with one (`ownership_days`). Institutional plan, at most 25 compan...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": "3.66.0",
+   "server_version_after": "3.67.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1678"
+  },
   {
    "id": "evt_20261228_0007",
    "server_slug": "ai-celgrid-celgrid",
@@ -22637,52 +22679,6 @@
    "server_version_after": "0.3.0",
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0681"
-  },
-  {
-   "id": "evt_20261219_0013",
-   "server_slug": "ai-dreamlit-mcp",
-   "server_name": "Dreamlit",
-   "server_url": "https://mcp.dreamlit.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dreamlit%2Fmcp",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "get_recommendations",
-   "detected_at": "2026-12-19T03:55:39.514Z",
-   "summary": "Constraints of 'result' changed in get_recommendations (0 breaking, 1 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"projectId\":{\"description\":\"Project id. Optional when a personal token pins the project or exactly one project is available in the approved workspace.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"projectId\":{\"description\":\"Project id. Optional when a personal token pins the project or exactly one project is available in the approved workspace.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "0.3.0",
-   "server_version_after": "0.3.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0680"
-  },
-  {
-   "id": "evt_20261219_0012",
-   "server_slug": "ai-dreamlit-mcp",
-   "server_name": "Dreamlit",
-   "server_url": "https://mcp.dreamlit.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.dreamlit%2Fmcp",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "get_lifecycle_report",
-   "detected_at": "2026-12-19T03:55:39.514Z",
-   "summary": "Constraints of 'result' changed in get_lifecycle_report (0 breaking, 1 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"projectId\":{\"description\":\"Project id. Optional when a personal token pins the project or exactly one project is available in the approved workspace.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"projectId\":{\"description\":\"Project id. Optional when a personal token pins the project or exactly one project is available in the approved workspace.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "0.3.0",
-   "server_version_after": "0.3.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0679"
   }
  ]
 }
