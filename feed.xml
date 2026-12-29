@@ -6,7 +6,17 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 05:10:51 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 07:38:00 +0000</lastBuildDate>
+<item><title>AI SDR Kit by Zevari: description_change: actions_request_bulk_confirmation</title><link>https://getotero.com/events/evt_20261229_0031/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261229_0031/</guid><pubDate>Tue, 29 Dec 2026 07:37:35 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of actions_request_bulk_confirmation changed (description)
+Before: Stage multiple destructive actions under one approval URL. PREFER THIS over actions_request_confirmation when you have ≥2 outbound write actions to stage in this turn — the user reviews and approves all items in one click instead of opening N separate links. Allowlisted child action_types: linked...
+After: Stage multiple destructive actions under one approval. PREFER THIS over actions_request_confirmation when you have ≥2 outbound write actions to stage in this turn — the user reviews and approves all items once instead of N separate times. When every action could be approved in chat on its own and...
+Source: https://kit.zevari.ai/mcp</description></item>
+<item><title>Sato Hub: Build Onchain &amp; Crypto Agents: description_change: onchain_agent_get_trend</title><link>https://getotero.com/events/evt_20261229_0030/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261229_0030/</guid><pubDate>Tue, 29 Dec 2026 07:37:18 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of onchain_agent_get_trend changed (description)
+Before: USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub&#39;s own weekly (or daily) chain reads, each point with its date, value, sample_size and method.
+NOT...
+After: USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub&#39;s own weekly (or daily) chain reads, each point with its date, value, sample_size and method.
+NOT...
+Source: https://satohub.ai/api/mcp</description></item>
 <item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: description_change: run_backtest</title><link>https://getotero.com/events/evt_20261229_0029/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261229_0029/</guid><pubDate>Tue, 29 Dec 2026 05:10:13 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of run_backtest changed (description)
 Before: A small sanity-check backtest: up to 10 tickers × 12 dates, filings only, no prices. On each date it keeps the tickers in the survivorship-free point-in-time universe (one not yet listed or already delisted is dropped, not an error) and returns their trailing-twelve-month margins, plus what the n...
 After: A small sanity-check backtest: up to 10 tickers × 12 dates, filings only, no prices. On each date it keeps the tickers in the survivorship-free point-in-time universe (one not yet listed or already delisted is dropped, not an error) and returns their trailing-twelve-month margins, plus what the n...
@@ -387,13 +397,5 @@ Source: https://analyticslegends.ai/mcp</description></item>
 Before: ISO alpha-2.
 After: ISO code or name.
 Source: https://analyticslegends.ai/mcp</description></item>
-<item><title>AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks &amp; KYB MCP: description_change: search_academic_papers</title><link>https://getotero.com/events/evt_20261228_0051/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261228_0051/</guid><pubDate>Mon, 28 Dec 2026 19:07:15 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Description text of search_academic_papers changed (description, title, annotations, input.source.description)
-Before: Search peer-reviewed scientific publications and preprints across OpenAlex and arXiv with titles, authors, publication years, citation counts, DOIs, abstracts, and open-access links.
-After: Search peer-reviewed scientific publications and preprints across Global Scholarly Corpus and arXiv with titles, authors, publication years, citation counts, DOIs, abstracts, and open-access links.
-Source: https://mcp.agentapigate.ai/mcp</description></item>
-<item><title>AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks &amp; KYB MCP: schema_change: search_academic_papers</title><link>https://getotero.com/events/evt_20261228_0050/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261228_0050/</guid><pubDate>Mon, 28 Dec 2026 19:07:15 +0000</pubDate><category>schema_change</category><category>breaking</category><description>Allowed values of &#39;source&#39; narrowed; constraints of &#39;source&#39; changed in search_academic_papers (1 breaking, 1 non-breaking)
-Before: {&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:10,&quot;description&quot;:&quot;Maximum number of papers to return (1-25)&quot;,&quot;maximum&quot;:25,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;Academic research topic, paper title, or method query (e.g. \&quot;retrieval augmented generatio...
-After: {&quot;inputSchema&quot;:{&quot;additionalProperties&quot;:false,&quot;properties&quot;:{&quot;limit&quot;:{&quot;default&quot;:10,&quot;description&quot;:&quot;Maximum number of papers to return (1-25)&quot;,&quot;maximum&quot;:25,&quot;minimum&quot;:1,&quot;type&quot;:&quot;integer&quot;},&quot;query&quot;:{&quot;description&quot;:&quot;Academic research topic, paper title, or method query (e.g. \&quot;retrieval augmented generatio...
-Source: https://mcp.agentapigate.ai/mcp</description></item>
 </channel>
 </rss>

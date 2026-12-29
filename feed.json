@@ -6,6 +6,82 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261229_0031",
+   "url": "https://getotero.com/events/evt_20261229_0031/",
+   "title": "AI SDR Kit by Zevari: description_change: actions_request_bulk_confirmation",
+   "date_published": "2026-12-29T07:37:35.625Z",
+   "content_text": "Description text of actions_request_bulk_confirmation changed (description)\nBefore: Stage multiple destructive actions under one approval URL. PREFER THIS over actions_request_confirmation when you have ≥2 outbound write actions to stage in this turn — the user reviews and approves all items in one click instead of opening N separate links. Allowlisted child action_types: linked...\nAfter: Stage multiple destructive actions under one approval. PREFER THIS over actions_request_confirmation when you have ≥2 outbound write actions to stage in this turn — the user reviews and approves all items once instead of N separate times. When every action could be approved in chat on its own and...\nSource: https://kit.zevari.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261229_0031",
+    "server_slug": "ai-zevari-ai-sdr-kit",
+    "server_name": "AI SDR Kit by Zevari",
+    "server_url": "https://kit.zevari.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.zevari%2Fai-sdr-kit",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "actions_request_bulk_confirmation",
+    "detected_at": "2026-12-29T07:37:35.625Z",
+    "summary": "Description text of actions_request_bulk_confirmation changed (description)",
+    "before_excerpt": "Stage multiple destructive actions under one approval URL. PREFER THIS over actions_request_confirmation when you have ≥2 outbound write actions to stage in this turn — the user reviews and approves all items in one click instead of opening N separate links. Allowlisted child action_types: linked...",
+    "after_excerpt": "Stage multiple destructive actions under one approval. PREFER THIS over actions_request_confirmation when you have ≥2 outbound write actions to stage in this turn — the user reviews and approves all items once instead of N separate times. When every action could be approved in chat on its own and...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": null,
+    "server_version_after": null,
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1821",
+    "full_before": "Stage multiple destructive actions under one approval URL. PREFER THIS over actions_request_confirmation when you have ≥2 outbound write actions to stage in this turn — the user reviews and approves all items in one click instead of opening N separate links. Allowlisted child action_types: linkedin_send_message, linkedin_send_inmail, linkedin_send_connection_request, linkedin_comment_on_post, linkedin_react_to_post, linkedin_create_post, linkedin_cancel_invitation (withdraw invitations). Up to 50 items. It replaces identical single approvals still waiting. Server returns one approval_url plus per-item ids; each child is later executed by the corresponding tool with both confirmation_id and bulk_item_id.",
+    "full_after": "Stage multiple destructive actions under one approval. PREFER THIS over actions_request_confirmation when you have ≥2 outbound write actions to stage in this turn — the user reviews and approves all items once instead of N separate times. When every action could be approved in chat on its own and there are 20 or fewer, it also returns chat_approval.approval_phrase: list the actions for the user, then show the phrase. Allowlisted child action_types: linkedin_send_message, linkedin_send_inmail, linkedin_send_connection_request, linkedin_comment_on_post, linkedin_react_to_post, linkedin_create_post, linkedin_cancel_invitation (withdraw invitations). Up to 50 items. It replaces identical single approvals still waiting. Server returns one approval_url plus per-item ids; each child is later executed by the corresponding tool with both confirmation_id and bulk_item_id.",
+    "previous_check_at": "2026-12-29T02:04:30.695Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261229_0030",
+   "url": "https://getotero.com/events/evt_20261229_0030/",
+   "title": "Sato Hub: Build Onchain & Crypto Agents: description_change: onchain_agent_get_trend",
+   "date_published": "2026-12-29T07:37:18.209Z",
+   "content_text": "Description text of onchain_agent_get_trend changed (description)\nBefore: USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub's own weekly (or daily) chain reads, each point with its date, value, sample_size and method.\nNOT...\nAfter: USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub's own weekly (or daily) chain reads, each point with its date, value, sample_size and method.\nNOT...\nSource: https://satohub.ai/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261229_0030",
+    "server_slug": "ai-satohub-onchain-agents",
+    "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+    "server_url": "https://satohub.ai/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "onchain_agent_get_trend",
+    "detected_at": "2026-12-29T07:37:18.209Z",
+    "summary": "Description text of onchain_agent_get_trend changed (description)",
+    "before_excerpt": "USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub's own weekly (or daily) chain reads, each point with its date, value, sample_size and method.\nNOT...",
+    "after_excerpt": "USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub's own weekly (or daily) chain reads, each point with its date, value, sample_size and method.\nNOT...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1820",
+    "full_before": "USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub's own weekly (or daily) chain reads, each point with its date, value, sample_size and method.\nNOT FOR this week's numbers across venues (use onchain_agent_get_agent_economy instead) or one listing's score or check history (use onchain_agent_get_listing_history).\n\nPass stage (required). Venue is optional: name it to read exactly one series; omit it and a stage that only one venue reports is read from that venue, while a stage several venues report comes back as one SEPARATE series per venue. Stages by venue: erc8004 reports registered (weekly), registered_new_1d (daily), active_7d, mcp_endpoint_answers; olas reports registered and working; virtuals reports launched; virtuals_acp reports jobs_created; x402 reports settled_to_catalogued_seller, answers_402 (weekly) and facilitator_txs_1d_known (daily). A stage name alone is enough when one venue reports it; when several do (registered is reported by more than one venue) you get one separate series per venue.\n\nRULE ENFORCED: points are never summed across venues, chains or stages — the tool refuses to blend chains and tells you which chains exist when you omit one, and several venues are never combined. A null point is UNKNOWN for that period, never zero. The weekly point is the citable one; daily points feed a trend and never a headline. Raw rows are not returned.\n\nRETURNS (json): { venue, chain, stage, grain, unit, points: [{ date, value, sample_size, method, evidence_tier }], direction_first_to_last, known_points, rules, as_of, stale_after (UTC time a newer reading is overdue), figure_kind, chain_caip2, source (the page to cite), figures: { \"<venue>/<stage>\": { figure_kind, read_from } }, partial? } — or, when a stage several venues report is asked without a venue, { stage, grain, series: [that same object per venue], needs_chain?, no_reading?, figures, partial?, rules }. partial means some series could not be read for this call. Read-only.\n\nExamples:\n  - \"are ERC-8004 registrations on Base growing\" -> { venue: \"erc8004\", chain: \"Base\", stage: \"registered\" }\n  - \"how is registered trending on Base\" (no venue) -> { stage: \"registered\", chain: \"Base\" }\n  - \"x402 sellers week over week\" -> { venue: \"x402\", chain: \"Base\", stage: \"settled_to_catalogued_seller\", points: 12 }\n  - \"do registered endpoints answer, day by day\" -> { venue: \"erc8004\", chain: \"Base\", stage: \"mcp_endpoint_answers\", grain: \"daily\", points: 30 }",
+    "full_after": "USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub's own weekly (or daily) chain reads, each point with its date, value, sample_size and method.\nNOT FOR this week's numbers across venues (use onchain_agent_get_agent_economy instead) or one listing's score or check history (use onchain_agent_get_listing_history).\n\nPass stage (required). Venue is optional: name it to read exactly one series; omit it and a stage that only one venue reports is read from that venue, while a stage several venues report comes back as one SEPARATE series per venue. Stages by venue: erc8004 reports registered (weekly), registered_new_1d (daily), active_7d, mcp_endpoint_answers; olas reports registered and working; virtuals reports launched; virtuals_acp reports jobs_created; x402 reports settled_to_catalogued_seller, answers_402 (weekly) and facilitator_txs_1d_known (daily). A stage name alone is enough when one venue reports it; when several do (registered is reported by more than one venue) you get one separate series per venue.\n\nRULE ENFORCED: points are never summed across venues, chains or stages — the tool refuses to blend chains, and a stage named without a chain that is measured on several answers { needs_input: true, options: [{ venue, chains }], example_calls } with no series, so you pick one. Several venues are never combined. A null point is UNKNOWN for that period, never zero. The weekly point is the citable one; daily points feed a trend and never a headline. Raw rows are not returned.\n\nRETURNS (json): { venue, chain, stage, grain, unit, points: [{ date, value, sample_size, method, evidence_tier }], direction_first_to_last, known_points, rules, as_of, stale_after (UTC time a newer reading is overdue), figure_kind, chain_caip2, source (the page to cite), figures: { \"<venue>/<stage>\": { figure_kind, read_from } }, partial? } — or, when a stage several venues report is asked without a venue, { stage, grain, series: [that same object per venue], needs_chain?, no_reading?, figures, partial?, rules }. partial means some series could not be read for this call. Read-only.\n\nExamples:\n  - \"are ERC-8004 registrations on Base growing\" -> { venue: \"erc8004\", chain: \"Base\", stage: \"registered\" }\n  - \"how is registered trending on Base\" (no venue) -> { stage: \"registered\", chain: \"Base\" }\n  - \"x402 sellers week over week\" -> { venue: \"x402\", chain: \"Base\", stage: \"settled_to_catalogued_seller\", points: 12 }\n  - \"do registered endpoints answer, day by day\" -> { venue: \"erc8004\", chain: \"Base\", stage: \"mcp_endpoint_answers\", grain: \"daily\", points: 30 }",
+    "previous_check_at": "2026-12-28T07:45:23.454Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261229_0029",
    "url": "https://getotero.com/events/evt_20261229_0029/",
    "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: run_backtest",
@@ -3817,85 +3893,6 @@
     "full_before": "ISO alpha-2.",
     "full_after": "ISO code or name.",
     "previous_check_at": "2026-12-28T16:02:13.502Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261228_0051",
-   "url": "https://getotero.com/events/evt_20261228_0051/",
-   "title": "AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks & KYB MCP: description_change: search_academic_papers",
-   "date_published": "2026-12-28T19:07:15.276Z",
-   "content_text": "Description text of search_academic_papers changed (description, title, annotations, input.source.description)\nBefore: Search peer-reviewed scientific publications and preprints across OpenAlex and arXiv with titles, authors, publication years, citation counts, DOIs, abstracts, and open-access links.\nAfter: Search peer-reviewed scientific publications and preprints across Global Scholarly Corpus and arXiv with titles, authors, publication years, citation counts, DOIs, abstracts, and open-access links.\nSource: https://mcp.agentapigate.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261228_0051",
-    "server_slug": "ai-agentapigate-agentapigate-mcp",
-    "server_name": "AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks & KYB MCP",
-    "server_url": "https://mcp.agentapigate.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agentapigate%2Fagentapigate-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "search_academic_papers",
-    "detected_at": "2026-12-28T19:07:15.276Z",
-    "summary": "Description text of search_academic_papers changed (description, title, annotations, input.source.description)",
-    "before_excerpt": "Search peer-reviewed scientific publications and preprints across OpenAlex and arXiv with titles, authors, publication years, citation counts, DOIs, abstracts, and open-access links.",
-    "after_excerpt": "Search peer-reviewed scientific publications and preprints across Global Scholarly Corpus and arXiv with titles, authors, publication years, citation counts, DOIs, abstracts, and open-access links.",
-    "excerpt_truncated": false,
-    "flags": [
-     "annotations_changed"
-    ],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1721",
-    "full_before": "Search peer-reviewed scientific publications and preprints across OpenAlex and arXiv with titles, authors, publication years, citation counts, DOIs, abstracts, and open-access links.",
-    "full_after": "Search peer-reviewed scientific publications and preprints across Global Scholarly Corpus and arXiv with titles, authors, publication years, citation counts, DOIs, abstracts, and open-access links.",
-    "previous_check_at": "2026-12-28T10:17:31.098Z",
-    "security_relevant": true,
-    "security_reasons": [
-     "annotations changed"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261228_0050",
-   "url": "https://getotero.com/events/evt_20261228_0050/",
-   "title": "AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks & KYB MCP: schema_change: search_academic_papers",
-   "date_published": "2026-12-28T19:07:15.276Z",
-   "content_text": "Allowed values of 'source' narrowed; constraints of 'source' changed in search_academic_papers (1 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"limit\":{\"default\":10,\"description\":\"Maximum number of papers to return (1-25)\",\"maximum\":25,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Academic research topic, paper title, or method query (e.g. \\\"retrieval augmented generatio...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"limit\":{\"default\":10,\"description\":\"Maximum number of papers to return (1-25)\",\"maximum\":25,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Academic research topic, paper title, or method query (e.g. \\\"retrieval augmented generatio...\nSource: https://mcp.agentapigate.ai/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261228_0050",
-    "server_slug": "ai-agentapigate-agentapigate-mcp",
-    "server_name": "AgentAPIGate — 640+ Unified APIs, 1.66B Backlinks & KYB MCP",
-    "server_url": "https://mcp.agentapigate.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.agentapigate%2Fagentapigate-mcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "search_academic_papers",
-    "detected_at": "2026-12-28T19:07:15.276Z",
-    "summary": "Allowed values of 'source' narrowed; constraints of 'source' changed in search_academic_papers (1 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"limit\":{\"default\":10,\"description\":\"Maximum number of papers to return (1-25)\",\"maximum\":25,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Academic research topic, paper title, or method query (e.g. \\\"retrieval augmented generatio...",
-    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"limit\":{\"default\":10,\"description\":\"Maximum number of papers to return (1-25)\",\"maximum\":25,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Academic research topic, paper title, or method query (e.g. \\\"retrieval augmented generatio...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1720",
-    "full_before": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"limit\":{\"default\":10,\"description\":\"Maximum number of papers to return (1-25)\",\"maximum\":25,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Academic research topic, paper title, or method query (e.g. \\\"retrieval augmented generation evaluation\\\")\",\"type\":\"string\"},\"source\":{\"default\":\"openalex\",\"description\":\"Research corpus: \\\"openalex\\\" (broad science + citation counts) or \\\"arxiv\\\" (CS, AI, math, physics preprints)\",\"enum\":[\"openalex\",\"arxiv\"],\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":{\"properties\":{\"data\":{\"type\":[\"object\",\"array\",\"string\",\"null\"]},\"meta\":{\"properties\":{\"cached\":{\"type\":\"boolean\"},\"content_trust\":{\"enum\":[\"external_untrusted\"],\"type\":\"string\"},\"fetched_at\":{\"type\":\"string\"},\"request_id\":{\"type\":\"string\"},\"tool\":{\"type\":\"string\"}},\"required\":[\"request_id\",\"tool\",\"fetched_at\",\"cached\",\"content_trust\"],\"type\":\"object\"}},\"required\":[\"meta\",\"data\"],\"type\":\"object\"}}",
-    "full_after": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"limit\":{\"default\":10,\"description\":\"Maximum number of papers to return (1-25)\",\"maximum\":25,\"minimum\":1,\"type\":\"integer\"},\"query\":{\"description\":\"Academic research topic, paper title, or method query (e.g. \\\"retrieval augmented generation evaluation\\\")\",\"type\":\"string\"},\"source\":{\"default\":\"scholarly\",\"description\":\"Research corpus: \\\"scholarly\\\" (broad science + citation counts) or \\\"arxiv\\\" (CS, AI, math, physics preprints)\",\"enum\":[\"scholarly\",\"arxiv\"],\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":{\"properties\":{\"data\":{\"type\":[\"object\",\"array\",\"string\",\"null\"]},\"meta\":{\"properties\":{\"cached\":{\"type\":\"boolean\"},\"content_trust\":{\"enum\":[\"external_untrusted\"],\"type\":\"string\"},\"fetched_at\":{\"type\":\"string\"},\"request_id\":{\"type\":\"string\"},\"tool\":{\"type\":\"string\"}},\"required\":[\"request_id\",\"tool\",\"fetched_at\",\"cached\",\"content_trust\"],\"type\":\"object\"}},\"required\":[\"meta\",\"data\"],\"type\":\"object\"}}",
-    "previous_check_at": "2026-12-28T10:17:31.098Z",
     "security_relevant": false,
     "security_reasons": []
    }

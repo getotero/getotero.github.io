@@ -1,7 +1,51 @@
 {
- "generated_at": "2026-12-29T05:10:51.746Z",
+ "generated_at": "2026-12-29T07:38:00.799Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261229_0031",
+   "server_slug": "ai-zevari-ai-sdr-kit",
+   "server_name": "AI SDR Kit by Zevari",
+   "server_url": "https://kit.zevari.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.zevari%2Fai-sdr-kit",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "actions_request_bulk_confirmation",
+   "detected_at": "2026-12-29T07:37:35.625Z",
+   "summary": "Description text of actions_request_bulk_confirmation changed (description)",
+   "before_excerpt": "Stage multiple destructive actions under one approval URL. PREFER THIS over actions_request_confirmation when you have ≥2 outbound write actions to stage in this turn — the user reviews and approves all items in one click instead of opening N separate links. Allowlisted child action_types: linked...",
+   "after_excerpt": "Stage multiple destructive actions under one approval. PREFER THIS over actions_request_confirmation when you have ≥2 outbound write actions to stage in this turn — the user reviews and approves all items once instead of N separate times. When every action could be approved in chat on its own and...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1821"
+  },
+  {
+   "id": "evt_20261229_0030",
+   "server_slug": "ai-satohub-onchain-agents",
+   "server_name": "Sato Hub: Build Onchain & Crypto Agents",
+   "server_url": "https://satohub.ai/api/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.satohub%2Fonchain-agents",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "onchain_agent_get_trend",
+   "detected_at": "2026-12-29T07:37:18.209Z",
+   "summary": "Description text of onchain_agent_get_trend changed (description)",
+   "before_excerpt": "USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub's own weekly (or daily) chain reads, each point with its date, value, sample_size and method.\nNOT...",
+   "after_excerpt": "USE WHEN the question is whether a measurement is going up or down (ANSWERS ONE QUESTION). Returns a bounded series (at most 30 points, default 8) for ONE venue, ONE chain and ONE stage from Sato Hub's own weekly (or daily) chain reads, each point with its date, value, sample_size and method.\nNOT...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "0.1.0",
+   "server_version_after": "0.1.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1820"
+  },
   {
    "id": "evt_20261229_0029",
    "server_slug": "biz-valuein-mcp",
@@ -22491,54 +22535,6 @@
    "server_version_after": "1.27.0",
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0823"
-  },
-  {
-   "id": "evt_20261220_0084",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "get_email_domain",
-   "detected_at": "2026-12-20T03:55:06.554Z",
-   "summary": "Description text of get_email_domain changed (annotations)",
-   "before_excerpt": null,
-   "after_excerpt": "{\"readOnlyHint\":true}",
-   "excerpt_truncated": false,
-   "flags": [
-    "version_unchanged",
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0822"
-  },
-  {
-   "id": "evt_20261220_0083",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "get_disk",
-   "detected_at": "2026-12-20T03:55:06.554Z",
-   "summary": "Description text of get_disk changed (annotations)",
-   "before_excerpt": null,
-   "after_excerpt": "{\"readOnlyHint\":true}",
-   "excerpt_truncated": false,
-   "flags": [
-    "version_unchanged",
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0821"
   }
  ]
 }
