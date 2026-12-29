@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T16:02:54.314Z",
+ "generated_at": "2026-12-29T19:11:32.584Z",
  "count": 200,
  "excluded_auth_count": 299,
  "shortfall": null,
@@ -1272,7 +1272,7 @@
    "rank": 127,
    "rank_basis": "repo stars: 0",
    "date_added": "2026-12-12",
-   "status": "active"
+   "status": "skipped_robots"
   },
   {
    "slug": "ai-autoposter-autoposter",
