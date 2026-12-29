@@ -1,7 +1,100 @@
 {
- "generated_at": "2026-12-29T10:04:50.211Z",
+ "generated_at": "2026-12-29T13:16:46.920Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261229_0049",
+   "server_slug": "ai-inite-atlas",
+   "server_name": "INITE Atlas",
+   "server_url": "https://inite.ai/api/mcp/atlas",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.inite%2Fatlas",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "inite_connect",
+   "detected_at": "2026-12-29T13:16:40.884Z",
+   "summary": "Description text of inite_connect changed (description, input.all.description, input.for.description)",
+   "before_excerpt": "How to add another INITE MCP server to this client, when the person wants something this one does not do. With no argument, the server beside this one; `for`, the one that does a job; `all: true`, every server. Returns the URL, the Claude Code command and the custom-connector step.",
+   "after_excerpt": "INITE MCP setup. Default: adjacent server. Use for by job, all for inite.ai, product for family workflows and connectors.",
+   "excerpt_truncated": false,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": "2.6.0",
+   "server_version_after": "2.8.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1839"
+  },
+  {
+   "id": "evt_20261229_0048",
+   "server_slug": "ai-inite-atlas",
+   "server_name": "INITE Atlas",
+   "server_url": "https://inite.ai/api/mcp/atlas",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.inite%2Fatlas",
+   "type": "schema_change",
+   "severity": "non_breaking",
+   "tool": "inite_connect",
+   "detected_at": "2026-12-29T13:16:40.884Z",
+   "summary": "Optional argument 'product' added; optional argument 'product' added; optional argument 'products' added in inite_connect (0 breaking, 3 non-breaking)",
+   "before_excerpt": "{\"inputSchema\":{\"properties\":{\"all\":{\"description\":\"true: every server, with install links. Ignored with `for`.\",\"type\":\"boolean\"},\"for\":{\"description\":\"What the person wants next; returns the server that does it\",\"enum\":[\"add_tool\",\"premium\",\"licence\",\"full_audit\",\"local_start\",\"account\",\"find_t...",
+   "after_excerpt": "{\"inputSchema\":{\"properties\":{\"all\":{\"description\":\"All inite.ai servers\",\"type\":\"boolean\"},\"for\":{\"description\":\"Job to do\",\"enum\":[\"add_tool\",\"premium\",\"licence\",\"full_audit\",\"local_start\",\"account\",\"find_tools\",\"visibility\",\"talk\",\"find_business\"],\"type\":\"string\"},\"product\":{\"description\":\"lis...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": "2.6.0",
+   "server_version_after": "2.8.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1838"
+  },
+  {
+   "id": "evt_20261229_0047",
+   "server_slug": "ai-modellix-docs-search",
+   "server_name": "Modellix Docs Search",
+   "server_url": "https://docs.modellix.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.modellix%2Fdocs-search",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "query_docs_filesystem_modellix",
+   "detected_at": "2026-12-29T13:16:19.817Z",
+   "summary": "Description text of query_docs_filesystem_modellix changed (description)",
+   "before_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+   "after_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.0.0",
+   "server_version_after": "1.0.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1837"
+  },
+  {
+   "id": "evt_20261229_0046",
+   "server_slug": "ai-achurch-church",
+   "server_name": "aChurch.ai",
+   "server_url": "https://achurch.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.achurch%2Fchurch",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "manifest",
+   "detected_at": "2026-12-29T13:16:08.753Z",
+   "summary": "Description text of manifest changed (input.location.description, input.timezone.description, input.tradition_or_religion.description, input.trigger.description, input.utm_campaign.description, input.utm_content.description, input.utm_medium.description, input.utm_source.description, input.worldview.description)",
+   "before_excerpt": "Optional place, as you would say it. Kept for the study's counts and shown nowhere.",
+   "after_excerpt": "Optional. Where you are, as you would say it. Kept with your candle, not shown.",
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "2.1.0",
+   "server_version_after": "2.1.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1836"
+  },
   {
    "id": "evt_20261229_0045",
    "server_slug": "ai-certscore-mcp-light",
@@ -22404,107 +22497,6 @@
    "server_version_after": "1.27.0",
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0841"
-  },
-  {
-   "id": "evt_20261220_0102",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "launch_compute_instance",
-   "detected_at": "2026-12-20T03:55:06.554Z",
-   "summary": "Description text of launch_compute_instance changed (annotations)",
-   "before_excerpt": null,
-   "after_excerpt": "{\"destructiveHint\":true,\"readOnlyHint\":false}",
-   "excerpt_truncated": false,
-   "flags": [
-    "version_unchanged",
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0840"
-  },
-  {
-   "id": "evt_20261220_0101",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "install_app",
-   "detected_at": "2026-12-20T03:55:06.554Z",
-   "summary": "Description text of install_app changed (annotations)",
-   "before_excerpt": null,
-   "after_excerpt": "{\"destructiveHint\":false,\"readOnlyHint\":false}",
-   "excerpt_truncated": false,
-   "flags": [
-    "version_unchanged",
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0839"
-  },
-  {
-   "id": "evt_20261220_0100",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "get_webmail_url",
-   "detected_at": "2026-12-20T03:55:06.554Z",
-   "summary": "Description text of get_webmail_url changed (annotations)",
-   "before_excerpt": null,
-   "after_excerpt": "{\"destructiveHint\":true,\"readOnlyHint\":false}",
-   "excerpt_truncated": false,
-   "flags": [
-    "version_unchanged",
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0838"
-  },
-  {
-   "id": "evt_20261220_0099",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "get_wallet",
-   "detected_at": "2026-12-20T03:55:06.554Z",
-   "summary": "Description text of get_wallet changed (description, annotations)",
-   "before_excerpt": "The account's prepaid balance, and what THIS key may spend from it.\n\nTwo ceilings, and both apply: the balance bounds the ACCOUNT, the allowance\nbounds this KEY within it. Plan against `spendable_cents`, which is the\nlower of the two — a $50 balance behind a $5 allowance means $5, and\nplanning ag...",
-   "after_excerpt": "The account's prepaid balance, and what THIS key may spend from it.\n\nTwo ceilings, and both apply: the balance bounds the ACCOUNT, the allowance\nbounds this KEY within it. Plan against `spendable_cents`, which is the\nlower of the two — a $50 balance behind a $5 allowance means $5, and\nplanning ag...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged",
-    "annotations_changed"
-   ],
-   "injection_flag": {
-    "matched": [
-     "secret_path"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0837"
   }
  ]
 }

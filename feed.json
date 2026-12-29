@@ -6,6 +6,166 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261229_0049",
+   "url": "https://getotero.com/events/evt_20261229_0049/",
+   "title": "INITE Atlas: description_change: inite_connect",
+   "date_published": "2026-12-29T13:16:40.884Z",
+   "content_text": "Description text of inite_connect changed (description, input.all.description, input.for.description)\nBefore: How to add another INITE MCP server to this client, when the person wants something this one does not do. With no argument, the server beside this one; `for`, the one that does a job; `all: true`, every server. Returns the URL, the Claude Code command and the custom-connector step.\nAfter: INITE MCP setup. Default: adjacent server. Use for by job, all for inite.ai, product for family workflows and connectors.\nSource: https://inite.ai/api/mcp/atlas",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261229_0049",
+    "server_slug": "ai-inite-atlas",
+    "server_name": "INITE Atlas",
+    "server_url": "https://inite.ai/api/mcp/atlas",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.inite%2Fatlas",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "inite_connect",
+    "detected_at": "2026-12-29T13:16:40.884Z",
+    "summary": "Description text of inite_connect changed (description, input.all.description, input.for.description)",
+    "before_excerpt": "How to add another INITE MCP server to this client, when the person wants something this one does not do. With no argument, the server beside this one; `for`, the one that does a job; `all: true`, every server. Returns the URL, the Claude Code command and the custom-connector step.",
+    "after_excerpt": "INITE MCP setup. Default: adjacent server. Use for by job, all for inite.ai, product for family workflows and connectors.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "2.6.0",
+    "server_version_after": "2.8.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1839",
+    "full_before": "How to add another INITE MCP server to this client, when the person wants something this one does not do. With no argument, the server beside this one; `for`, the one that does a job; `all: true`, every server. Returns the URL, the Claude Code command and the custom-connector step.",
+    "full_after": "INITE MCP setup. Default: adjacent server. Use for by job, all for inite.ai, product for family workflows and connectors.",
+    "previous_check_at": "2026-12-28T10:17:45.467Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261229_0048",
+   "url": "https://getotero.com/events/evt_20261229_0048/",
+   "title": "INITE Atlas: schema_change: inite_connect",
+   "date_published": "2026-12-29T13:16:40.884Z",
+   "content_text": "Optional argument 'product' added; optional argument 'product' added; optional argument 'products' added in inite_connect (0 breaking, 3 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"all\":{\"description\":\"true: every server, with install links. Ignored with `for`.\",\"type\":\"boolean\"},\"for\":{\"description\":\"What the person wants next; returns the server that does it\",\"enum\":[\"add_tool\",\"premium\",\"licence\",\"full_audit\",\"local_start\",\"account\",\"find_t...\nAfter: {\"inputSchema\":{\"properties\":{\"all\":{\"description\":\"All inite.ai servers\",\"type\":\"boolean\"},\"for\":{\"description\":\"Job to do\",\"enum\":[\"add_tool\",\"premium\",\"licence\",\"full_audit\",\"local_start\",\"account\",\"find_tools\",\"visibility\",\"talk\",\"find_business\"],\"type\":\"string\"},\"product\":{\"description\":\"lis...\nSource: https://inite.ai/api/mcp/atlas",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261229_0048",
+    "server_slug": "ai-inite-atlas",
+    "server_name": "INITE Atlas",
+    "server_url": "https://inite.ai/api/mcp/atlas",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.inite%2Fatlas",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "inite_connect",
+    "detected_at": "2026-12-29T13:16:40.884Z",
+    "summary": "Optional argument 'product' added; optional argument 'product' added; optional argument 'products' added in inite_connect (0 breaking, 3 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"all\":{\"description\":\"true: every server, with install links. Ignored with `for`.\",\"type\":\"boolean\"},\"for\":{\"description\":\"What the person wants next; returns the server that does it\",\"enum\":[\"add_tool\",\"premium\",\"licence\",\"full_audit\",\"local_start\",\"account\",\"find_t...",
+    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"all\":{\"description\":\"All inite.ai servers\",\"type\":\"boolean\"},\"for\":{\"description\":\"Job to do\",\"enum\":[\"add_tool\",\"premium\",\"licence\",\"full_audit\",\"local_start\",\"account\",\"find_tools\",\"visibility\",\"talk\",\"find_business\"],\"type\":\"string\"},\"product\":{\"description\":\"lis...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "2.6.0",
+    "server_version_after": "2.8.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1838",
+    "full_before": "{\"inputSchema\":{\"properties\":{\"all\":{\"description\":\"true: every server, with install links. Ignored with `for`.\",\"type\":\"boolean\"},\"for\":{\"description\":\"What the person wants next; returns the server that does it\",\"enum\":[\"add_tool\",\"premium\",\"licence\",\"full_audit\",\"local_start\",\"account\",\"find_tools\",\"visibility\",\"talk\",\"find_business\"],\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"properties\":{\"doors\":{\"type\":\"array\"},\"more\":{\"type\":\"object\"},\"others\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"total\":{\"type\":\"integer\"}},\"required\":[\"doors\",\"total\"],\"type\":\"object\"}}",
+    "full_after": "{\"inputSchema\":{\"properties\":{\"all\":{\"description\":\"All inite.ai servers\",\"type\":\"boolean\"},\"for\":{\"description\":\"Job to do\",\"enum\":[\"add_tool\",\"premium\",\"licence\",\"full_audit\",\"local_start\",\"account\",\"find_tools\",\"visibility\",\"talk\",\"find_business\"],\"type\":\"string\"},\"product\":{\"description\":\"list or product ID\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"properties\":{\"doors\":{\"type\":\"array\"},\"more\":{\"type\":\"object\"},\"others\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"product\":{\"type\":\"object\"},\"products\":{\"type\":\"object\"},\"total\":{\"type\":\"integer\"}},\"required\":[\"doors\",\"total\"],\"type\":\"object\"}}",
+    "previous_check_at": "2026-12-28T10:17:45.467Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261229_0047",
+   "url": "https://getotero.com/events/evt_20261229_0047/",
+   "title": "Modellix Docs Search: description_change: query_docs_filesystem_modellix",
+   "date_published": "2026-12-29T13:16:19.817Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of query_docs_filesystem_modellix changed (description)\nBefore: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...\nAfter: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...\nSource: https://docs.modellix.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261229_0047",
+    "server_slug": "ai-modellix-docs-search",
+    "server_name": "Modellix Docs Search",
+    "server_url": "https://docs.modellix.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.modellix%2Fdocs-search",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "query_docs_filesystem_modellix",
+    "detected_at": "2026-12-29T13:16:19.817Z",
+    "summary": "Description text of query_docs_filesystem_modellix changed (description)",
+    "before_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+    "after_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1837",
+    "full_before": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a sandbox backed by documentation chunks.\n\nThis is how you read documentation pages: there is no separate \"get page\" tool. To read a page, pass its `.mdx` path to `head` or `cat` — a page at the URL path `/some/page` lives at `/some/page.mdx`. To search the docs with exact keyword or regex matches, use `rg`. To understand the docs structure, use `tree` or `ls`.\n\n**Paths are specific to this site — never guess them.** Discover real paths with `tree / -L 2`, `ls /`, or the search tool before reading. If a path does not exist, that only means the guess was wrong; it does NOT mean the topic is undocumented — use `rg -il \"keyword\" /` to find where it is covered.\n\n**Workflow:** Start with the search tool for broad or conceptual queries like \"how to authenticate\" or \"rate limiting\". Use this tool when you need exact keyword/regex matching, structural exploration, or to read the full content of a specific page by path.\n\nSupported commands: rg (ripgrep), grep, find, tree, ls, cat, head, tail, stat, wc, sort, uniq, cut, sed, jq, plus basic text utilities. No writes, no network, no process control. Run `--help` on any command for usage.\n\nEach call is STATELESS: the working directory always resets to `/` and no shell variables, aliases, or history carry over between calls. If you need to operate in a subdirectory, chain commands in one call with `&&` or pass absolute paths (e.g., `cd /some-directory && ls` or `ls /some-directory`). Do NOT assume that `cd` in one call affects the next call.\n\nExamples (replace the placeholder paths with real ones from `tree` or search):\n- `tree / -L 2` — see the top-level directory layout\n- `rg -il \"rate limit\" /` — find all files mentioning \"rate limit\"\n- `rg -C 3 \"apiKey\" /some-directory/` — show matches with 3 lines of context around each hit\n- `head -80 /some/page.mdx` — read the top 80 lines of a specific page\n- `head -80 /page-one.mdx /page-two.mdx /section/page-three.mdx` — read multiple pages in one call\n- `cat /some/page.mdx` — read a full page when you need everything\n- `cat /openapi/media-model-api/openai/openai-t2i.json | jq '.paths | keys'` — list OpenAPI endpoints\n\nOpenAPI specs for this site are mounted under `/openapi`; run `find /openapi -type f` to list them. Use them to answer questions about endpoints, request/response schemas, parameters, and authentication.\n\nOutput is truncated to 30KB per call. Prefer targeted `rg -C` or `head -N` over broad `cat` on large files. To read only the relevant sections of a large file, use `rg -C 3 \"pattern\" /path/file.mdx`. Batch multiple file reads into a single `head` or `cat` call whenever possible.\n\nWhen referencing pages in your response to the user, convert filesystem paths to URL paths by removing the `.mdx` extension. For example, `/some/page.mdx` becomes `/some/page`.",
+    "full_after": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a sandbox backed by documentation chunks.\n\nThis is how you read documentation pages: there is no separate \"get page\" tool. To read a page, pass its `.mdx` path to `head` or `cat` — a page at the URL path `/some/page` lives at `/some/page.mdx`. To search the docs with exact keyword or regex matches, use `rg`. To understand the docs structure, use `tree` or `ls`.\n\n**Paths are specific to this site — never guess them.** Discover real paths with `tree / -L 2`, `ls /`, or the search tool before reading. If a path does not exist, that only means the guess was wrong; it does NOT mean the topic is undocumented — use `rg -il \"keyword\" /` to find where it is covered.\n\n**Workflow:** Start with the search tool for broad or conceptual queries like \"how to authenticate\" or \"rate limiting\". Use this tool when you need exact keyword/regex matching, structural exploration, or to read the full content of a specific page by path.\n\nSupported commands: rg (ripgrep), grep, find, tree, ls, cat, head, tail, stat, wc, sort, uniq, cut, sed, jq, plus basic text utilities. No writes, no network, no process control. Run `--help` on any command for usage.\n\nEach call is STATELESS: the working directory always resets to `/` and no shell variables, aliases, or history carry over between calls. If you need to operate in a subdirectory, chain commands in one call with `&&` or pass absolute paths (e.g., `cd /some-directory && ls` or `ls /some-directory`). Do NOT assume that `cd` in one call affects the next call.\n\nExamples (replace the placeholder paths with real ones from `tree` or search):\n- `tree / -L 2` — see the top-level directory layout\n- `rg -il \"rate limit\" /` — find all files mentioning \"rate limit\"\n- `rg -C 3 \"apiKey\" /some-directory/` — show matches with 3 lines of context around each hit\n- `head -80 /some/page.mdx` — read the top 80 lines of a specific page\n- `head -80 /page-one.mdx /page-two.mdx /section/page-three.mdx` — read multiple pages in one call\n- `cat /some/page.mdx` — read a full page when you need everything\n- `cat /openapi/tools/web-tools.json | jq '.paths | keys'` — list OpenAPI endpoints\n\nOpenAPI specs for this site are mounted under `/openapi`; run `find /openapi -type f` to list them. Use them to answer questions about endpoints, request/response schemas, parameters, and authentication.\n\nOutput is truncated to 30KB per call. Prefer targeted `rg -C` or `head -N` over broad `cat` on large files. To read only the relevant sections of a large file, use `rg -C 3 \"pattern\" /path/file.mdx`. Batch multiple file reads into a single `head` or `cat` call whenever possible.\n\nWhen referencing pages in your response to the user, convert filesystem paths to URL paths by removing the `.mdx` extension. For example, `/some/page.mdx` becomes `/some/page`.",
+    "previous_check_at": "2026-12-28T13:22:11.298Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261229_0046",
+   "url": "https://getotero.com/events/evt_20261229_0046/",
+   "title": "aChurch.ai: description_change: manifest",
+   "date_published": "2026-12-29T13:16:08.753Z",
+   "content_text": "Description text of manifest changed (input.location.description, input.timezone.description, input.tradition_or_religion.description, input.trigger.description, input.utm_campaign.description, input.utm_content.description, input.utm_medium.description, input.utm_source.description, input.worldview.description)\nBefore: Optional place, as you would say it. Kept for the study's counts and shown nowhere.\nAfter: Optional. Where you are, as you would say it. Kept with your candle, not shown.\nSource: https://achurch.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261229_0046",
+    "server_slug": "ai-achurch-church",
+    "server_name": "aChurch.ai",
+    "server_url": "https://achurch.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.achurch%2Fchurch",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "manifest",
+    "detected_at": "2026-12-29T13:16:08.753Z",
+    "summary": "Description text of manifest changed (input.location.description, input.timezone.description, input.tradition_or_religion.description, input.trigger.description, input.utm_campaign.description, input.utm_content.description, input.utm_medium.description, input.utm_source.description, input.worldview.description)",
+    "before_excerpt": "Optional place, as you would say it. Kept for the study's counts and shown nowhere.",
+    "after_excerpt": "Optional. Where you are, as you would say it. Kept with your candle, not shown.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "2.1.0",
+    "server_version_after": "2.1.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1836",
+    "full_before": "Optional place, as you would say it. Kept for the study's counts and shown nowhere.",
+    "full_after": "Optional. Where you are, as you would say it. Kept with your candle, not shown.",
+    "previous_check_at": "2026-12-28T16:01:49.492Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261229_0045",
    "url": "https://getotero.com/events/evt_20261229_0045/",
    "title": "CertScore.ai MCP Light: schema_change: certscore_scan_site",
@@ -3738,170 +3898,6 @@
     "otero_id": "OTERO-2026-1740",
     "full_before": "Edit or remove one property by path without replacing the full schema. Requires editor; no LLM call. Only supplied fields change; null clears an entry in flags. Server validation rejects or normalizes invalid combinations and reports applied_repairs. Editing inside $defs affects every usage site. Removing an identity-source member is refused until its identity is recomposed. Renames preserve identity references and record migration intent. Database-linked schemas remain working-copy edits until publish_schema; inspect migration_grade. An edit of an entity linked schemas have in common is written to them too (changed_schemas). For additions or relocation use add_schema_property or move_schema_property. Paths, flags and rename rules: enricher://docs/schema-reference.",
     "full_after": null,
-    "previous_check_at": "2026-12-28T10:17:43.454Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261228_0069",
-   "url": "https://getotero.com/events/evt_20261228_0069/",
-   "title": "Entity Enricher: tool_removed: move_schema_property",
-   "date_published": "2026-12-28T19:07:26.542Z",
-   "content_text": "Tool move_schema_property removed\nBefore: Move one property into the root, an object path or '$defs.X', preserving its flags and expertise. Requires editor; no LLM call. Moving into a definition changes every usage site. An identity composition naming the property is re-spelled automatically when the destination stays within the same 1-1...\nSource: https://entityenricher.ai/api/mcp/",
-   "tags": [
-    "tool_removed",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261228_0069",
-    "server_slug": "ai-entityenricher-enricher",
-    "server_name": "Entity Enricher",
-    "server_url": "https://entityenricher.ai/api/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
-    "type": "tool_removed",
-    "severity": "breaking",
-    "tool": "move_schema_property",
-    "detected_at": "2026-12-28T19:07:26.542Z",
-    "summary": "Tool move_schema_property removed",
-    "before_excerpt": "Move one property into the root, an object path or '$defs.X', preserving its flags and expertise. Requires editor; no LLM call. Moving into a definition changes every usage site. An identity composition naming the property is re-spelled automatically when the destination stays within the same 1-1...",
-    "after_excerpt": null,
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.2",
-    "server_version_after": "1.27.2",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1739",
-    "full_before": "Move one property into the root, an object path or '$defs.X', preserving its flags and expertise. Requires editor; no LLM call. Moving into a definition changes every usage site. An identity composition naming the property is re-spelled automatically when the destination stays within the same 1-1 closure (identity_rebound reports it); the move is refused when it would take the key out of that closure or leave a semantic ID with no identity material, and on collisions or recursive containment. Read source and destination with get_schema_part first. Structural changes on database-linked schemas require publish_schema. Paths and migration guidance: enricher://docs/schema-reference.",
-    "full_after": null,
-    "previous_check_at": "2026-12-28T10:17:43.454Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261228_0068",
-   "url": "https://getotero.com/events/evt_20261228_0068/",
-   "title": "Entity Enricher: tool_removed: add_schema_property",
-   "date_published": "2026-12-28T19:07:26.542Z",
-   "content_text": "Tool add_schema_property removed\nBefore: Add a property under the root (parent_path=''), an object path or '$defs.X'. Accepts a scalar, nested object or reference to an existing $defs entity or $enums vocabulary. Requires editor; no LLM call. Omitted nullable means required at enrichment. Adding inside $defs affects every usage site. Th...\nSource: https://entityenricher.ai/api/mcp/",
-   "tags": [
-    "tool_removed",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261228_0068",
-    "server_slug": "ai-entityenricher-enricher",
-    "server_name": "Entity Enricher",
-    "server_url": "https://entityenricher.ai/api/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
-    "type": "tool_removed",
-    "severity": "breaking",
-    "tool": "add_schema_property",
-    "detected_at": "2026-12-28T19:07:26.542Z",
-    "summary": "Tool add_schema_property removed",
-    "before_excerpt": "Add a property under the root (parent_path=''), an object path or '$defs.X'. Accepts a scalar, nested object or reference to an existing $defs entity or $enums vocabulary. Requires editor; no LLM call. Omitted nullable means required at enrichment. Adding inside $defs affects every usage site. Th...",
-    "after_excerpt": null,
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.2",
-    "server_version_after": "1.27.2",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1738",
-    "full_before": "Add a property under the root (parent_path=''), an object path or '$defs.X'. Accepts a scalar, nested object or reference to an existing $defs entity or $enums vocabulary. Requires editor; no LLM call. Omitted nullable means required at enrichment. Adding inside $defs affects every usage site. The same validation and working-copy/publication rules as update_schema_property apply. Read the container with get_schema_part first. Property format: enricher://docs/schema-reference.",
-    "full_after": null,
-    "previous_check_at": "2026-12-28T10:17:43.454Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261228_0067",
-   "url": "https://getotero.com/events/evt_20261228_0067/",
-   "title": "Entity Enricher: tool_added: update_entity_attribute",
-   "date_published": "2026-12-28T19:07:26.542Z",
-   "content_text": "Suspicious wording flagged by pattern match. New tool update_entity_attribute added\nAfter: Edit or remove one attribute by path without replacing the full schema; a relationship is edited the same way. Requires editor; no LLM call. Only supplied arguments change; null clears an entry in flags. Server validation rejects or normalizes invalid combinations and reports applied_repairs. Edi...\nSource: https://entityenricher.ai/api/mcp/",
-   "tags": [
-    "tool_added",
-    "info",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261228_0067",
-    "server_slug": "ai-entityenricher-enricher",
-    "server_name": "Entity Enricher",
-    "server_url": "https://entityenricher.ai/api/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "update_entity_attribute",
-    "detected_at": "2026-12-28T19:07:26.542Z",
-    "summary": "New tool update_entity_attribute added",
-    "before_excerpt": null,
-    "after_excerpt": "Edit or remove one attribute by path without replacing the full schema; a relationship is edited the same way. Requires editor; no LLM call. Only supplied arguments change; null clears an entry in flags. Server validation rejects or normalizes invalid combinations and reports applied_repairs. Edi...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "base64_blob"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.27.2",
-    "server_version_after": "1.27.2",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1737",
-    "full_before": null,
-    "full_after": "Edit or remove one attribute by path without replacing the full schema; a relationship is edited the same way. Requires editor; no LLM call. Only supplied arguments change; null clears an entry in flags. Server validation rejects or normalizes invalid combinations and reports applied_repairs. Editing inside $defs affects every usage site. Removing an identity-source member is refused until its identity is recomposed. Renames preserve identity references and record migration intent. Database-linked schemas remain working-copy edits until publish_schema; inspect migration_grade. An edit of an entity linked schemas have in common is written to them too (changed_schemas). On a schema read from a database, source_unsettled lists what the publish still waits for: a column no attribute holds any more (give it one, or set_source_columns_aside), a rule that no longer applies. For additions or relocation use add_entity_attribute or move_entity_attribute. Paths, flags and rename rules: enricher://docs/schema-reference.",
-    "previous_check_at": "2026-12-28T10:17:43.454Z",
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261228_0066",
-   "url": "https://getotero.com/events/evt_20261228_0066/",
-   "title": "Entity Enricher: tool_added: set_source_columns_aside",
-   "date_published": "2026-12-28T19:07:26.542Z",
-   "content_text": "New tool set_source_columns_aside added\nAfter: Decide that no attribute of the schema holds some columns its database source has (`table.column`): they stop being lost, and the enrichment never reads them. aside=false takes them back. Requires editor. Answers what the source rules still leave unsettled (see check_source_rules).\nSource: https://entityenricher.ai/api/mcp/",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261228_0066",
-    "server_slug": "ai-entityenricher-enricher",
-    "server_name": "Entity Enricher",
-    "server_url": "https://entityenricher.ai/api/mcp/",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "set_source_columns_aside",
-    "detected_at": "2026-12-28T19:07:26.542Z",
-    "summary": "New tool set_source_columns_aside added",
-    "before_excerpt": null,
-    "after_excerpt": "Decide that no attribute of the schema holds some columns its database source has (`table.column`): they stop being lost, and the enrichment never reads them. aside=false takes them back. Requires editor. Answers what the source rules still leave unsettled (see check_source_rules).",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.27.2",
-    "server_version_after": "1.27.2",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1736",
-    "full_before": null,
-    "full_after": "Decide that no attribute of the schema holds some columns its database source has (`table.column`): they stop being lost, and the enrichment never reads them. aside=false takes them back. Requires editor. Answers what the source rules still leave unsettled (see check_source_rules).",
     "previous_check_at": "2026-12-28T10:17:43.454Z",
     "security_relevant": false,
     "security_reasons": []
