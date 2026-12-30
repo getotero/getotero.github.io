@@ -1,7 +1,35 @@
 {
- "generated_at": "2026-12-30T04:09:00.138Z",
+ "generated_at": "2026-12-30T07:26:41.918Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261230_0002",
+   "server_slug": "ai-modellix-docs-search",
+   "server_name": "Modellix Docs Search",
+   "server_url": "https://docs.modellix.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.modellix%2Fdocs-search",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "query_docs_filesystem_modellix",
+   "detected_at": "2026-12-30T07:26:15.961Z",
+   "summary": "Description text of query_docs_filesystem_modellix changed (description)",
+   "before_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+   "after_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.0.0",
+   "server_version_after": "1.0.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1892"
+  },
   {
    "id": "evt_20261230_0001",
    "server_slug": "ai-bankrolled-agent-hub",
@@ -22378,30 +22406,6 @@
    "server_version_after": "1.27.0",
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0894"
-  },
-  {
-   "id": "evt_20261220_0155",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "request_api_key",
-   "detected_at": "2026-12-20T03:55:06.554Z",
-   "summary": "Description text of request_api_key changed (annotations)",
-   "before_excerpt": null,
-   "after_excerpt": "{\"destructiveHint\":false,\"readOnlyHint\":false}",
-   "excerpt_truncated": false,
-   "flags": [
-    "version_unchanged",
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0893"
   }
  ]
 }
