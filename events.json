@@ -1,7 +1,33 @@
 {
- "generated_at": "2026-12-30T01:19:47.646Z",
+ "generated_at": "2026-12-30T04:09:00.138Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261230_0001",
+   "server_slug": "ai-bankrolled-agent-hub",
+   "server_name": "Bankrolled.ai Agent Hub",
+   "server_url": "https://bankrolled.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.bankrolled%2Fagent-hub",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "remittance_check",
+   "detected_at": "2026-12-30T04:08:44.239Z",
+   "summary": "Description text of remittance_check changed (description)",
+   "before_excerpt": "What lands if you send £200 from the UK or US$200 from the US to Ghana, Kenya, Bangladesh, Nigeria, the Philippines, Pakistan or India, according to the dated snapshot tables published in Bankrolled corridor guides (Wise and Instarem, payout to a bank account). Each row carries provider, fee, rat...",
+   "after_excerpt": "What lands if you send £200 from the UK or US$200 from the US to Ghana, Kenya, Bangladesh, Nigeria, the Philippines, Pakistan or India, according to dated snapshots captured from Wise's public price endpoint (Wise only; payout to a bank account). The 30 Dec 2026 Wise figures were captured directl...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": {
+    "matched": [
+     "new_url"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1891"
+  },
   {
    "id": "evt_20261229_0100",
    "server_slug": "ai-foreverlearning-conversations",
@@ -22376,30 +22402,6 @@
    "server_version_after": "1.27.0",
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0893"
-  },
-  {
-   "id": "evt_20261220_0154",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "reply_support_ticket",
-   "detected_at": "2026-12-20T03:55:06.554Z",
-   "summary": "Description text of reply_support_ticket changed (annotations)",
-   "before_excerpt": null,
-   "after_excerpt": "{\"destructiveHint\":false,\"readOnlyHint\":false}",
-   "excerpt_truncated": false,
-   "flags": [
-    "version_unchanged",
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0892"
   }
  ]
 }
