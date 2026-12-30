@@ -6,7 +6,7 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Tue, 29 Dec 2026 21:56:03 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 01:19:47 +0000</lastBuildDate>
 <item><title>Conversations API: description_change: conversations_guide</title><link>https://getotero.com/events/evt_20261229_0100/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261229_0100/</guid><pubDate>Tue, 29 Dec 2026 21:55:55 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of conversations_guide changed (description)
 Before: Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.24), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit&#39;s finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...
 After: Read the Conversations API integration guide (snapshot of 2026-12-29, conversations-mcp 0.1.25), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit&#39;s finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...
