@@ -6,6 +6,123 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261230_0005",
+   "url": "https://getotero.com/events/evt_20261230_0005/",
+   "title": "Analytics Legends — SAP AI & Analytics MCP Server: description_change: query_knowledge_graph",
+   "date_published": "2026-12-30T10:01:08.552Z",
+   "content_text": "Description text of query_knowledge_graph changed (description, input.node_type.description)\nBefore: Relations between concepts, Academy modules, studies and vendors: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.\nAfter: Relations of concepts, modules, studies, vendors, challenges: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.\nSource: https://analyticslegends.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261230_0005",
+    "server_slug": "ai-analyticslegends-sap-analytics",
+    "server_name": "Analytics Legends — SAP AI & Analytics MCP Server",
+    "server_url": "https://analyticslegends.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.analyticslegends%2Fsap-analytics",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "query_knowledge_graph",
+    "detected_at": "2026-12-30T10:01:08.552Z",
+    "summary": "Description text of query_knowledge_graph changed (description, input.node_type.description)",
+    "before_excerpt": "Relations between concepts, Academy modules, studies and vendors: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.",
+    "after_excerpt": "Relations of concepts, modules, studies, vendors, challenges: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.2.1",
+    "server_version_after": "1.2.1",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1895",
+    "full_before": "Relations between concepts, Academy modules, studies and vendors: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.",
+    "full_after": "Relations of concepts, modules, studies, vendors, challenges: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.",
+    "previous_check_at": "2026-12-29T19:11:13.210Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261230_0004",
+   "url": "https://getotero.com/events/evt_20261230_0004/",
+   "title": "Analytics Legends — SAP AI & Analytics MCP Server: description_change: get_sap_client_profile",
+   "date_published": "2026-12-30T10:01:08.552Z",
+   "content_text": "Description text of get_sap_client_profile changed (description)\nBefore: One SAP end-customer's profile (products in use, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.\nAfter: One tracked organisation's profile (status, products, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.\nSource: https://analyticslegends.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261230_0004",
+    "server_slug": "ai-analyticslegends-sap-analytics",
+    "server_name": "Analytics Legends — SAP AI & Analytics MCP Server",
+    "server_url": "https://analyticslegends.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.analyticslegends%2Fsap-analytics",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_sap_client_profile",
+    "detected_at": "2026-12-30T10:01:08.552Z",
+    "summary": "Description text of get_sap_client_profile changed (description)",
+    "before_excerpt": "One SAP end-customer's profile (products in use, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.",
+    "after_excerpt": "One tracked organisation's profile (status, products, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.2.1",
+    "server_version_after": "1.2.1",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1894",
+    "full_before": "One SAP end-customer's profile (products in use, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.",
+    "full_after": "One tracked organisation's profile (status, products, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.",
+    "previous_check_at": "2026-12-29T19:11:13.210Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261230_0003",
+   "url": "https://getotero.com/events/evt_20261230_0003/",
+   "title": "Analytics Legends — SAP AI & Analytics MCP Server: description_change: find_sap_clients",
+   "date_published": "2026-12-30T10:01:08.552Z",
+   "content_text": "Description text of find_sap_clients changed (description)\nBefore: Search the SAP END-CUSTOMER corpus (companies that run SAP); each row says its verification status. Paid: Legend or Business Pass key.\nAfter: Search tracked organisations. SAP client only if status is 'verified' (public source: use, choice or contract); else SAP use is unproven. Paid: Legend or Business Pass key.\nSource: https://analyticslegends.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261230_0003",
+    "server_slug": "ai-analyticslegends-sap-analytics",
+    "server_name": "Analytics Legends — SAP AI & Analytics MCP Server",
+    "server_url": "https://analyticslegends.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.analyticslegends%2Fsap-analytics",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "find_sap_clients",
+    "detected_at": "2026-12-30T10:01:08.552Z",
+    "summary": "Description text of find_sap_clients changed (description)",
+    "before_excerpt": "Search the SAP END-CUSTOMER corpus (companies that run SAP); each row says its verification status. Paid: Legend or Business Pass key.",
+    "after_excerpt": "Search tracked organisations. SAP client only if status is 'verified' (public source: use, choice or contract); else SAP use is unproven. Paid: Legend or Business Pass key.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.2.1",
+    "server_version_after": "1.2.1",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1893",
+    "full_before": "Search the SAP END-CUSTOMER corpus (companies that run SAP); each row says its verification status. Paid: Legend or Business Pass key.",
+    "full_after": "Search tracked organisations. SAP client only if status is 'verified' (public source: use, choice or contract); else SAP use is unproven. Paid: Legend or Business Pass key.",
+    "previous_check_at": "2026-12-29T19:11:13.210Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261230_0002",
    "url": "https://getotero.com/events/evt_20261230_0002/",
    "title": "Modellix Docs Search: description_change: query_docs_filesystem_modellix",
@@ -3750,117 +3867,6 @@
     "full_before": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"Ordered list of child actions to bundle under one approval URL. Server assigns item_ids; AI-supplied ids are ignored.\",\"items\":{\"additionalProperties\":false,\"properties\":{\"action_type\":{\"description\":\"Child action_type. Must be in the v1 bulk allowlist.\",\"enum\":[\"linkedin_send_message\",\"linkedin_send_inmail\",\"linkedin_send_connection_request\",\"linkedin_comment_on_post\",\"linkedin_react_to_post\",\"linkedin_create_post\"],\"type\":\"string\"},\"content_policy_override\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"kind\":{\"enum\":[\"literal\",\"token\",\"rule\"],\"type\":\"string\"},\"value\":{\"type\":\"string\"}},\"required\":[\"kind\",\"value\"],\"type\":\"object\"},\"type\":\"array\"},\"payload\":{\"additionalProperties\":{\"additionalProperties\":true},\"description\":\"Per-item payload using the underlying tool's input schema. linkedin_send_connection_request accepts identifier, provider aliases, saved lead IDs, public identifiers, and profile URLs; Zevari canonicalizes each child before approval. Comment/reaction postId values are resolved to the post's social_id before approval.\",\"type\":\"object\"}},\"required\":[\"action_type\",\"payload\"],\"type\":\"object\"},\"type\":\"array\"}},\"required\":[\"items\"],\"type\":\"object\"},\"outputSchema\":null}",
     "full_after": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"Ordered list of child actions to bundle under one approval URL. Server assigns item_ids; AI-supplied ids are ignored.\",\"items\":{\"additionalProperties\":false,\"properties\":{\"action_type\":{\"description\":\"Child action_type. Must be in the v1 bulk allowlist.\",\"enum\":[\"linkedin_send_message\",\"linkedin_send_inmail\",\"linkedin_send_connection_request\",\"linkedin_comment_on_post\",\"linkedin_react_to_post\",\"linkedin_create_post\",\"linkedin_cancel_invitation\"],\"type\":\"string\"},\"content_policy_override\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"kind\":{\"enum\":[\"literal\",\"token\",\"rule\"],\"type\":\"string\"},\"value\":{\"type\":\"string\"}},\"required\":[\"kind\",\"value\"],\"type\":\"object\"},\"type\":\"array\"},\"payload\":{\"additionalProperties\":{\"additionalProperties\":true},\"description\":\"Per-item payload using the underlying tool's input schema. linkedin_send_connection_request accepts identifier, provider aliases, saved lead IDs, public identifiers, and profile URLs; Zevari canonicalizes each child before approval. Comment/reaction postId values are resolved to the post's social_id before approval.\",\"type\":\"object\"}},\"required\":[\"action_type\",\"payload\"],\"type\":\"object\"},\"type\":\"array\"}},\"required\":[\"items\"],\"type\":\"object\"},\"outputSchema\":null}",
     "previous_check_at": "2026-12-28T01:28:11.112Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261229_0005",
-   "url": "https://getotero.com/events/evt_20261229_0005/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: screen_universe",
-   "date_published": "2026-12-29T02:04:16.855Z",
-   "content_text": "Description text of screen_universe changed (description, input.as_of_date.description, input.exclude_outliers.description, input.offset.description, input.sort_by.description, input.ticker.description, output.data.description)\nBefore: Rank companies by cross-sectional factor scores: ROE, margins, revenue growth, free cash flow to assets, debt to equity, asset turnover, current ratio and Piotroski F-score, each with a percentile rank (1.0 best). `composite_rank` (the default sort) is a multi-factor shortcut; sort by one `*_rank...\nAfter: Find and rank companies across the whole market. `filters` sets limits on the figures (growth over 1 to 10 years, margins, returns, debt, share count, sales), all to be met; `screen` counts how many fit and how many lack a figure. Each stands on its latest annual report known that day. Ranks comp...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261229_0005",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "screen_universe",
-    "detected_at": "2026-12-29T02:04:16.855Z",
-    "summary": "Description text of screen_universe changed (description, input.as_of_date.description, input.exclude_outliers.description, input.offset.description, input.sort_by.description, input.ticker.description, output.data.description)",
-    "before_excerpt": "Rank companies by cross-sectional factor scores: ROE, margins, revenue growth, free cash flow to assets, debt to equity, asset turnover, current ratio and Piotroski F-score, each with a percentile rank (1.0 best). `composite_rank` (the default sort) is a multi-factor shortcut; sort by one `*_rank...",
-    "after_excerpt": "Find and rank companies across the whole market. `filters` sets limits on the figures (growth over 1 to 10 years, margins, returns, debt, share count, sales), all to be met; `screen` counts how many fit and how many lack a figure. Each stands on its latest annual report known that day. Ranks comp...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.69.0",
-    "server_version_after": "3.70.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1795",
-    "full_before": "Rank companies by cross-sectional factor scores: ROE, margins, revenue growth, free cash flow to assets, debt to equity, asset turnover, current ratio and Piotroski F-score, each with a percentile rank (1.0 best). `composite_rank` (the default sort) is a multi-factor shortcut; sort by one `*_rank` for a single factor. Pass `ticker` to see one company's profile. Use it to compare across companies; for one company over time use `get_financial_ratios`. `as_of_date` screens the companies listed on that date, survivorship-free; delisted companies are left out of a full screen, and `exclude_outliers` drops shell companies with implausible factors. `sector` is SIC-derived. Plan: every plan; without sign-in it ranks the companies its coverage includes.",
-    "full_after": "Find and rank companies across the whole market. `filters` sets limits on the figures (growth over 1 to 10 years, margins, returns, debt, share count, sales), all to be met; `screen` counts how many fit and how many lack a figure. Each stands on its latest annual report known that day. Ranks compare the companies listed then: `_sector_rank` within its sector, `_rank` in the market, 1.0 best, null when it cannot be ranked. `ten_year_middle` is a ratio's median. `as_of_date` screens what was listed and filed by then, survivorship-free, with what became of each company (`afterwards`). One company over time: `get_financial_ratios`; a limit on price: take the companies that fit to `compute_price_multiples`. Plan: every plan; without sign-in it screens its coverage.",
-    "previous_check_at": "2026-12-28T13:22:01.602Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261229_0004",
-   "url": "https://getotero.com/events/evt_20261229_0004/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: screen_universe",
-   "date_published": "2026-12-29T02:04:16.855Z",
-   "content_text": "Optional argument 'filters' added; allowed values of 'sort_by' widened; required argument 'basis' added; optional argument 'ranked_among' added; and 1 more in screen_universe (1 breaking, 4 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD). When set, the screen is reconstructed as of this date via factor_scores.accepted_at — each entity ranked at its lates...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD): the companies listed then on what they had filed by then, zero look-ahead, survivorship-free. Each row then carries `...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261229_0004",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "screen_universe",
-    "detected_at": "2026-12-29T02:04:16.855Z",
-    "summary": "Optional argument 'filters' added; allowed values of 'sort_by' widened; required argument 'basis' added; optional argument 'ranked_among' added; and 1 more in screen_universe (1 breaking, 4 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD). When set, the screen is reconstructed as of this date via factor_scores.accepted_at — each entity ranked at its lates...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD): the companies listed then on what they had filed by then, zero look-ahead, survivorship-free. Each row then carries `...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.69.0",
-    "server_version_after": "3.70.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1794",
-    "full_before": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD). When set, the screen is reconstructed as of this date via factor_scores.accepted_at — each entity ranked at its latest-knowable period, zero look-ahead, survivorship-free. Omit for the latest snapshot.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"exclude_outliers\":{\"default\":false,\"description\":\"Optional data-quality guard (default false). When true, additionally drops rows with implausible raw factor values (non-finite, or e.g. asset_turnover > 50x, |FCF/assets| > 10) from shell companies with near-zero denominators. Rows that do not join to a company (null symbol) are ALWAYS omitted in full-universe mode, regardless of this flag.\",\"type\":\"boolean\"},\"limit\":{\"default\":25,\"description\":\"Number of results to return (1-100). Defaults to 25.\",\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"offset\":{\"default\":0,\"description\":\"Zero-based row offset for paging within the requested `limit` window. At most 250 rows are inlined per call; if the response carries a `truncation` envelope, pass its `next_offset` here. Defaults to 0.\",\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"sector\":{\"description\":\"Filter to a specific sector (case-insensitive partial match). E.g. 'Technology', 'Healthcare'.\",\"maxLength\":64,\"minLength\":1,\"type\":\"string\"},\"sort_by\":{\"default\":\"composite_rank\",\"description\":\"Which factor rank to sort by (see the enum). Defaults to composite_rank. An unrecognized column is rejected with INVALID_ARGUMENT (no silent fallback).\",\"enum\":[\"roe_rank\",\"gross_margin_rank\",\"operating_margin_rank\",\"net_profit_margin_rank\",\"revenue_growth_yoy_rank\",\"fcf_to_assets_rank\",\"debt_to_equity_rank\",\"asset_turnover_rank\",\"current_ratio_rank\",\"piotroski_f_score_rank\",\"composite_rank\"],\"type\":\"string\"},\"ticker\":{\"description\":\"If provided, show only this ticker's factor scores (single-entity mode). Omit to screen the full universe.\",\"maxLength\":10,\"minLength\":1,\"pattern\":\"^[A-Za-z0-9.\\\\-]+$\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"as_of_date\":{\"description\":\"Present only when a point-in-time as_of_date was supplied\",\"type\":\"string\"},\"data\":{\"description\":\"Ranked factor-score rows for the screened universe\",\"items\":{\"additionalProperties\":{},\"properties\":{},\"type\":\"object\"},\"type\":\"array\"},\"lineage\":{\"description\":\"Provenance for pipeline-derived values (ratio.parquet / factor_scores.parquet): source table + pipeline computed_at, plus a pointer to the tools that return filing-level lineage. NOT point-in-time (recomputed on each pipeline run).\",\"properties\":{\"computed_at\":{\"type\":\"string\"},\"derivation\":{\"examples\":[\"pipeline_computed\"],\"type\":\"string\"},\"note\":{\"type\":\"string\"},\"pit_safe\":{\"type\":\"boolean\"},\"source_table\":{\"type\":\"string\"},\"verify_with\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"}},\"required\":[\"source_table\",\"derivation\",\"pit_safe\",\"note\",\"verify_with\"],\"type\":\"object\"},\"note\":{\"type\":\"string\"},\"pit_safe\":{\"description\":\"Present (and true) only when as_of_date was supplied — the screen was filtered by factor_scores.accepted_at with zero look-ahead\",\"type\":\"boolean\"},\"plan\":{\"description\":\"Caller's data plan used to scope the screen\",\"type\":\"string\"},\"results_returned\":{\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"sector_filter\":{\"description\":\"Present only when a sector filter was applied\",\"type\":\"string\"},\"sort_by\":{\"type\":\"string\"},\"ticker\":{\"description\":\"Present only when a single-ticker lookup was requested\",\"type\":\"string\"},\"truncation\":{\"description\":\"Present only when the inline-row cap withheld rows. Page with `next_offset` (keep the same `limit`) or pull the full set via get_compute_ready_stream.\",\"properties\":{\"hint\":{\"type\":\"string\"},\"next_offset\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"returned\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"total_available\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"truncated\":{\"examples\":[true],\"type\":\"boolean\"}},\"required\":[\"truncated\",\"returned\",\"total_available\",\"next_offset\",\"hint\"],\"type\":\"object\"}},\"required\":[\"_meta\",\"plan\",\"sort_by\",\"results_returned\",\"data\"],\"type\":\"object\"}}",
-    "full_after": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"as_of_date\":{\"description\":\"Point-in-time cutoff (YYYY-MM-DD): the companies listed then on what they had filed by then, zero look-ahead, survivorship-free. Each row then carries `afterwards`. Omit for today.\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"exclude_outliers\":{\"default\":false,\"description\":\"Also drop companies with implausible figures (asset_turnover > 50x, |FCF/assets| > 10), shells with near-zero denominators.\",\"type\":\"boolean\"},\"filters\":{\"description\":\"Limits a company must ALL meet, each with `min`, `max` or both, e.g. [{\\\"metric\\\":\\\"return_on_equity\\\",\\\"min\\\":0.15},{\\\"metric\\\":\\\"debt_to_equity\\\",\\\"max\\\":0.5}]. A company without a figure does not meet its limit and is counted. With `ticker` the company is returned either way, with `fits`.\",\"items\":{\"properties\":{\"max\":{\"description\":\"At most this value.\",\"type\":\"number\"},\"metric\":{\"description\":\"The figure. Growth, margins and returns are fractions (0.15 = 15%), `_3y`/`_5y`/`_10y` growth is a year; `roic_10y_low` is the lowest of ten years; `retention_ratio` is the profit not paid out; `share_growth_3y` below 0 means buybacks; `revenue` and `fcf` are US dollars. A metric this snapshot does not hold is refused with the list of those it does.\",\"enum\":[\"revenue_cagr_1y\",\"revenue_growth_yoy\",\"revenue_cagr_3y\",\"revenue_cagr_5y\",\"revenue_cagr_10y\",\"eps_cagr_5y\",\"assets_minus_ebitda_growth\",\"share_growth_3y\",\"gross_profit_margin\",\"gross_margin\",\"operating_margin\",\"net_margin\",\"net_profit_margin\",\"fcf_margin\",\"fcf_to_assets\",\"roic\",\"roic_10y_low\",\"return_on_equity\",\"roe\",\"retention_ratio\",\"asset_turnover\",\"debt_to_equity\",\"net_debt_to_ebitda\",\"interest_coverage\",\"current_ratio\",\"piotroski_f_score\",\"revenue\",\"fcf\"],\"type\":\"string\"},\"min\":{\"description\":\"At least this value.\",\"type\":\"number\"}},\"required\":[\"metric\"],\"type\":\"object\"},\"maxItems\":10,\"minItems\":1,\"type\":\"array\"},\"limit\":{\"default\":25,\"description\":\"Number of results to return (1-100). Defaults to 25.\",\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"offset\":{\"default\":0,\"description\":\"Zero-based position in the ranked list where this page starts; `limit` is the page size. While companies remain the response carries `truncation`: pass its `next_offset` here. Defaults to 0.\",\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"sector\":{\"description\":\"Filter to a specific sector (case-insensitive partial match). E.g. 'Technology', 'Healthcare'.\",\"maxLength\":64,\"minLength\":1,\"type\":\"string\"},\"sort_by\":{\"default\":\"composite_rank\",\"description\":\"The rank to sort by, best first. `composite_rank` (default) is the equal-weight average of a company's market ranks, `composite_sector_rank` of its sector ranks. A company without the rank comes last.\",\"enum\":[\"roe_rank\",\"gross_margin_rank\",\"operating_margin_rank\",\"net_profit_margin_rank\",\"revenue_growth_yoy_rank\",\"fcf_to_assets_rank\",\"debt_to_equity_rank\",\"asset_turnover_rank\",\"current_ratio_rank\",\"piotroski_f_score_rank\",\"composite_rank\",\"composite_sector_rank\"],\"type\":\"string\"},\"ticker\":{\"description\":\"Show only this company; omit to screen the full universe.\",\"maxLength\":10,\"minLength\":1,\"pattern\":\"^[A-Za-z0-9.\\\\-]+$\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"as_of_date\":{\"description\":\"Present only when a point-in-time as_of_date was supplied\",\"type\":\"string\"},\"basis\":{\"description\":\"What every company stands on, in words.\",\"type\":\"string\"},\"data\":{\"description\":\"One row per company: its figures, its ranks (0 to 1, 1.0 best; null is no rank, and `no_rank` says why there is no composite) and, for a ratio in `filters` or `sort_by` or with `ticker`, `ten_year_middle`: its median over up to ten fiscal years, with the lowest and highest one, null with fewer than 7. With `filters`, `limit_values` holds the figure per limited metric. With `as_of_date`, `afterwards` says what became of the company since, as known today: `status` (listed, acquired, bankrupt, delisted), `on` (the day), `by` (the buyer) and `bankruptcy_on` for a company still listed that went through one. It comes from filed events, and is for judging a past screen, never for choosing in it.\",\"items\":{\"additionalProperties\":{},\"properties\":{},\"type\":\"object\"},\"type\":\"array\"},\"lineage\":{\"description\":\"Provenance for pipeline-derived values (ratio.parquet / factor_scores.parquet): source table + pipeline computed_at, plus a pointer to the tools that return filing-level lineage. NOT point-in-time (recomputed on each pipeline run).\",\"properties\":{\"computed_at\":{\"type\":\"string\"},\"derivation\":{\"examples\":[\"pipeline_computed\"],\"type\":\"string\"},\"note\":{\"type\":\"string\"},\"pit_safe\":{\"type\":\"boolean\"},\"source_table\":{\"type\":\"string\"},\"verify_with\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"}},\"required\":[\"source_table\",\"derivation\",\"pit_safe\",\"note\",\"verify_with\"],\"type\":\"object\"},\"note\":{\"type\":\"string\"},\"pit_safe\":{\"description\":\"Present (and true) only when as_of_date was supplied — the screen was filtered by factor_scores.accepted_at with zero look-ahead\",\"type\":\"boolean\"},\"plan\":{\"description\":\"Caller's data plan used to scope the screen\",\"type\":\"string\"},\"ranked_among\":{\"description\":\"How many companies the ranks compare: in the market, and in each sector on this page. A sector, limit or page never moves a rank.\",\"properties\":{\"market\":{\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"sectors\":{\"additionalProperties\":{\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"}},\"required\":[\"market\",\"sectors\"],\"type\":\"object\"},\"results_returned\":{\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"screen\":{\"description\":\"Present only with `filters`.\",\"properties\":{\"companies\":{\"description\":\"Companies judged: listed on the day, with an annual report recent enough, in the sector asked for.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"fit\":{\"description\":\"Companies that meet every limit; `data` pages through them.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"limits\":{\"items\":{\"properties\":{\"fit\":{\"description\":\"Companies that meet this limit on its own.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"max\":{\"type\":\"number\"},\"metric\":{\"type\":\"string\"},\"min\":{\"type\":\"number\"},\"no_figure\":{\"description\":\"Companies without this figure: never met, never treated as zero.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"other_currency\":{\"description\":\"Limits in dollars only: companies whose amounts are filed in another currency, so never met.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"unit\":{\"description\":\"share = a fraction, 0.15 is 15%.\",\"examples\":[\"share\",\"times\",\"score\",\"usd\"],\"type\":\"string\"}},\"required\":[\"metric\",\"unit\",\"fit\",\"no_figure\"],\"type\":\"object\"},\"type\":\"array\"},\"other_currency_companies\":{\"description\":\"Companies that meet every other limit and are left out only because a dollar limit cannot be compared with their currency; the first 20.\",\"items\":{\"properties\":{\"currency\":{\"type\":[\"string\",\"null\"]},\"name\":{\"type\":\"string\"},\"symbol\":{\"type\":\"string\"}},\"required\":[\"symbol\",\"name\",\"currency\"],\"type\":\"object\"},\"type\":\"array\"},\"undecided\":{\"description\":\"Companies that meet every limit they have a figure for and lack at least one figure. Not in `data`.\",\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"}},\"required\":[\"companies\",\"fit\",\"undecided\",\"limits\"],\"type\":\"object\"},\"sector_filter\":{\"description\":\"Present only when a sector filter was applied\",\"type\":\"string\"},\"sort_by\":{\"type\":\"string\"},\"ticker\":{\"description\":\"Present only when a single-ticker lookup was requested\",\"type\":\"string\"},\"truncation\":{\"description\":\"Present only when the inline-row cap withheld rows. Page with `next_offset` (keep the same `limit`) or pull the full set via get_compute_ready_stream.\",\"properties\":{\"hint\":{\"type\":\"string\"},\"next_offset\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"returned\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"total_available\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"truncated\":{\"examples\":[true],\"type\":\"boolean\"}},\"required\":[\"truncated\",\"returned\",\"total_available\",\"next_offset\",\"hint\"],\"type\":\"object\"}},\"required\":[\"_meta\",\"plan\",\"sort_by\",\"basis\",\"results_returned\",\"data\"],\"type\":\"object\"}}",
-    "previous_check_at": "2026-12-28T13:22:01.602Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261229_0003",
-   "url": "https://getotero.com/events/evt_20261229_0003/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: get_peer_comparables",
-   "date_published": "2026-12-29T02:04:16.855Z",
-   "content_text": "Description text of get_peer_comparables changed (description, input.as_of_date.description, input.categories.description, input.limit.description, input.period_end_before.description, output.data.description, output.peers_omitted_no_data.description)\nBefore: Ratios for a company and up to 10 of its closest peers by SIC code, side by side: profitability, liquidity, leverage, efficiency, per-share, owner earnings and price-free reference values (TTM when available). Use it to benchmark one company; for a market-wide ranking use `screen_universe`. Peers...\nAfter: Ratios for a company and up to 10 of its closest peers over the same twelve months: profitability, liquidity, leverage, efficiency, per-share, owner earnings and price-free reference values. To rank a market use `screen_universe`. The table stands on the newest quarter all have reported; a compan...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261229_0003",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_peer_comparables",
-    "detected_at": "2026-12-29T02:04:16.855Z",
-    "summary": "Description text of get_peer_comparables changed (description, input.as_of_date.description, input.categories.description, input.limit.description, input.period_end_before.description, output.data.description, output.peers_omitted_no_data.description)",
-    "before_excerpt": "Ratios for a company and up to 10 of its closest peers by SIC code, side by side: profitability, liquidity, leverage, efficiency, per-share, owner earnings and price-free reference values (TTM when available). Use it to benchmark one company; for a market-wide ranking use `screen_universe`. Peers...",
-    "after_excerpt": "Ratios for a company and up to 10 of its closest peers over the same twelve months: profitability, liquidity, leverage, efficiency, per-share, owner earnings and price-free reference values. To rank a market use `screen_universe`. The table stands on the newest quarter all have reported; a compan...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.69.0",
-    "server_version_after": "3.70.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1793",
-    "full_before": "Ratios for a company and up to 10 of its closest peers by SIC code, side by side: profitability, liquidity, leverage, efficiency, per-share, owner earnings and price-free reference values (TTM when available). Use it to benchmark one company; for a market-wide ranking use `screen_universe`. Peers share the company's SIC industry, the closest match first; `peer_universe: \"sp500_sector\"` compares against S&P 500 members in the same sector instead. Without `as_of_date` peers are companies listed today; with it, companies listed on that date (delisted ones included) and figures known by then (`_meta.pit_safe`). A peer with no figures is counted in `peers_omitted_no_data`. Plan: every plan; without sign-in it compares within its coverage.",
-    "full_after": "Ratios for a company and up to 10 of its closest peers over the same twelve months: profitability, liquidity, leverage, efficiency, per-share, owner earnings and price-free reference values. To rank a market use `screen_universe`. The table stands on the newest quarter all have reported; a company without it keeps its own last twelve months, marked with its dates. Peers share the SIC industry, the closest match first, or with `peer_universe: \"sp500_sector\"` the S&P 500 sector. With `as_of_date`: the companies listed and the figures known that day (`_meta.pit_safe`). A peer with no figures is counted in `peers_omitted_no_data`. Plan: every plan; without sign-in it compares within its coverage.",
-    "previous_check_at": "2026-12-28T13:22:01.602Z",
     "security_relevant": false,
     "security_reasons": []
    }

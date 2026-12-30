@@ -1,7 +1,76 @@
 {
- "generated_at": "2026-12-30T07:26:41.918Z",
+ "generated_at": "2026-12-30T10:01:24.620Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261230_0005",
+   "server_slug": "ai-analyticslegends-sap-analytics",
+   "server_name": "Analytics Legends — SAP AI & Analytics MCP Server",
+   "server_url": "https://analyticslegends.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.analyticslegends%2Fsap-analytics",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "query_knowledge_graph",
+   "detected_at": "2026-12-30T10:01:08.552Z",
+   "summary": "Description text of query_knowledge_graph changed (description, input.node_type.description)",
+   "before_excerpt": "Relations between concepts, Academy modules, studies and vendors: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.",
+   "after_excerpt": "Relations of concepts, modules, studies, vendors, challenges: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.",
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.2.1",
+   "server_version_after": "1.2.1",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1895"
+  },
+  {
+   "id": "evt_20261230_0004",
+   "server_slug": "ai-analyticslegends-sap-analytics",
+   "server_name": "Analytics Legends — SAP AI & Analytics MCP Server",
+   "server_url": "https://analyticslegends.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.analyticslegends%2Fsap-analytics",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "get_sap_client_profile",
+   "detected_at": "2026-12-30T10:01:08.552Z",
+   "summary": "Description text of get_sap_client_profile changed (description)",
+   "before_excerpt": "One SAP end-customer's profile (products in use, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.",
+   "after_excerpt": "One tracked organisation's profile (status, products, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.",
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.2.1",
+   "server_version_after": "1.2.1",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1894"
+  },
+  {
+   "id": "evt_20261230_0003",
+   "server_slug": "ai-analyticslegends-sap-analytics",
+   "server_name": "Analytics Legends — SAP AI & Analytics MCP Server",
+   "server_url": "https://analyticslegends.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.analyticslegends%2Fsap-analytics",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "find_sap_clients",
+   "detected_at": "2026-12-30T10:01:08.552Z",
+   "summary": "Description text of find_sap_clients changed (description)",
+   "before_excerpt": "Search the SAP END-CUSTOMER corpus (companies that run SAP); each row says its verification status. Paid: Legend or Business Pass key.",
+   "after_excerpt": "Search tracked organisations. SAP client only if status is 'verified' (public source: use, choice or contract); else SAP use is unproven. Paid: Legend or Business Pass key.",
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.2.1",
+   "server_version_after": "1.2.1",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1893"
+  },
   {
    "id": "evt_20261230_0002",
    "server_slug": "ai-modellix-docs-search",
@@ -22334,78 +22403,6 @@
    "server_version_after": "1.27.0",
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0897"
-  },
-  {
-   "id": "evt_20261220_0158",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "reset_mailbox_password",
-   "detected_at": "2026-12-20T03:55:06.554Z",
-   "summary": "Description text of reset_mailbox_password changed (annotations)",
-   "before_excerpt": null,
-   "after_excerpt": "{\"destructiveHint\":true,\"readOnlyHint\":false}",
-   "excerpt_truncated": false,
-   "flags": [
-    "version_unchanged",
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0896"
-  },
-  {
-   "id": "evt_20261220_0157",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "reset_email_mailbox_password",
-   "detected_at": "2026-12-20T03:55:06.554Z",
-   "summary": "Description text of reset_email_mailbox_password changed (annotations)",
-   "before_excerpt": null,
-   "after_excerpt": "{\"destructiveHint\":true,\"readOnlyHint\":false}",
-   "excerpt_truncated": false,
-   "flags": [
-    "version_unchanged",
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0895"
-  },
-  {
-   "id": "evt_20261220_0156",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "resend_registrant_verification",
-   "detected_at": "2026-12-20T03:55:06.554Z",
-   "summary": "Description text of resend_registrant_verification changed (annotations)",
-   "before_excerpt": null,
-   "after_excerpt": "{\"destructiveHint\":false,\"readOnlyHint\":false}",
-   "excerpt_truncated": false,
-   "flags": [
-    "version_unchanged",
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0894"
   }
  ]
 }
