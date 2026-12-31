@@ -1,7 +1,224 @@
 {
- "generated_at": "2026-12-31T16:01:08.805Z",
+ "generated_at": "2026-12-31T19:01:20.545Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261231_0043",
+   "server_slug": "ai-entityenricher-enricher",
+   "server_name": "Entity Enricher",
+   "server_url": "https://entityenricher.ai/api/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "nest_schema_region",
+   "detected_at": "2026-12-31T19:01:14.312Z",
+   "summary": "Description text of nest_schema_region changed (description)",
+   "before_excerpt": "Materialize an entity region from get_schema's x-entityMap. Ordinary flat members (e.g. product_id, product_name on an order line) move into a new object named after the region, regions hanging from it move along (nest them in turn inside the new object), pairing facts stay on the host, and the m...",
+   "after_excerpt": "Materialize an entity region from get_schema's x-entityMap. Ordinary flat members (e.g. product_id, product_name on an order line) move into a new object named after the region, regions hanging from it move along (nest them in turn inside the new object), pairing facts stay on the host, and the m...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.27.2",
+   "server_version_after": "1.27.2",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-2019"
+  },
+  {
+   "id": "evt_20261231_0042",
+   "server_slug": "ai-entityenricher-enricher",
+   "server_name": "Entity Enricher",
+   "server_url": "https://entityenricher.ai/api/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "link_database_sync",
+   "detected_at": "2026-12-31T19:01:14.312Z",
+   "summary": "Description text of link_database_sync changed (description)",
+   "before_excerpt": "Make a database connected without a schema (create_database_sync with no schema_id) the destination of a saved schema and the schemas linked to it. The database keeps its tables: the schema's table and column names (db_name, key_columns, owner_key_columns, technical_columns) are checked against t...",
+   "after_excerpt": "Make a database connected without a schema (create_database_sync with no schema_id) the destination of a saved schema and the schemas linked to it. The database keeps its tables: the schema's table and column names (db_name, key_columns, owner_key_columns, technical_columns) are checked against t...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.27.2",
+   "server_version_after": "1.27.2",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-2018"
+  },
+  {
+   "id": "evt_20261231_0041",
+   "server_slug": "ai-entityenricher-enricher",
+   "server_name": "Entity Enricher",
+   "server_url": "https://entityenricher.ai/api/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "get_schema_part",
+   "detected_at": "2026-12-31T19:01:14.312Z",
+   "summary": "Description text of get_schema_part changed (description)",
+   "before_excerpt": "Read only the schema fragment needed for an edit. Omit path for the root/type index; use '$defs.X' or '$enums.X' for a definition, an object path for its subtree, or a leaf path (an attribute or a relationship) for its card: `attribute` and `relations`. Dot-separated paths use '[]' for array item...",
+   "after_excerpt": "Read only the schema fragment needed for an edit. Omit path for the root/type index; use '$defs.X' or '$enums.X' for a definition, an object path for its subtree, or a leaf path (an attribute or a relationship) for its card: `attribute` and `relations`. Dot-separated paths use '[]' for array item...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.27.2",
+   "server_version_after": "1.27.2",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-2017"
+  },
+  {
+   "id": "evt_20261231_0040",
+   "server_slug": "ai-entityenricher-enricher",
+   "server_name": "Entity Enricher",
+   "server_url": "https://entityenricher.ai/api/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "get_database_setup_instructions",
+   "detected_at": "2026-12-31T19:01:14.312Z",
+   "summary": "Description text of get_database_setup_instructions changed (description)",
+   "before_excerpt": "Return non-secret install, browser-confirmed pairing and run instructions for an ee-Database Sync client. Requires owner and a sync-enabled plan; no LLM call and no credential is issued or exposed to the MCP client. Run pair_command on the intended host of the user database: the CLI opens verific...",
+   "after_excerpt": "Return non-secret install, pairing and run instructions for the ee-database client of a Database Sync. Requires owner and a sync-enabled plan; no LLM call and no credential is issued or exposed to the MCP client. Run pair_command on the intended host of the user database: the CLI prints a code, o...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.27.2",
+   "server_version_after": "1.27.2",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-2016"
+  },
+  {
+   "id": "evt_20261231_0039",
+   "server_slug": "ai-entityenricher-enricher",
+   "server_name": "Entity Enricher",
+   "server_url": "https://entityenricher.ai/api/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "create_schema_from_sample",
+   "detected_at": "2026-12-31T19:01:14.312Z",
+   "summary": "Description text of create_schema_from_sample changed (input.sample_record_id.description)",
+   "before_excerpt": "UUID of a successful sample_generation record. Its stored sample(s) are used when entity_samples is omitted, and its linked attachments are inherited when attachment_ids is omitted.",
+   "after_excerpt": "UUID of a successful sample_generation record. Its stored sample(s) are used when entity_samples is omitted, and its linked attachments are inherited when attachment_ids is omitted. What its request states of the entities binds the generation's judgements: which attributes identify one, which val...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.27.2",
+   "server_version_after": "1.27.2",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-2015"
+  },
+  {
+   "id": "evt_20261231_0038",
+   "server_slug": "ai-entityenricher-enricher",
+   "server_name": "Entity Enricher",
+   "server_url": "https://entityenricher.ai/api/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "create_schema_from_database",
+   "detected_at": "2026-12-31T19:01:14.312Z",
+   "summary": "Description text of create_schema_from_database changed (description)",
+   "before_excerpt": "Generate and auto-save a schema from the tables and rows of a database the organization connected (create_database_sync without schema_id), read through its running ee-database client: at most 20 rows a table, chosen to show a value in every column that holds one (result.database_sample), and the...",
+   "after_excerpt": "Generate and auto-save a schema from the tables and rows of a database the organization connected (create_database_sync without schema_id), read through its running ee-database client: at most 20 rows a table, chosen to show a value in every column that holds one (result.database_sample), and the...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.27.2",
+   "server_version_after": "1.27.2",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-2014"
+  },
+  {
+   "id": "evt_20261231_0037",
+   "server_slug": "ai-entityenricher-enricher",
+   "server_name": "Entity Enricher",
+   "server_url": "https://entityenricher.ai/api/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
+   "type": "schema_change",
+   "severity": "non_breaking",
+   "tool": "create_schema_from_database",
+   "detected_at": "2026-12-31T19:01:14.312Z",
+   "summary": "Optional argument 'link_database' added; optional argument 'replace_linked_schemas' added in create_schema_from_database (0 breaking, 2 non-breaking)",
+   "before_excerpt": "{\"inputSchema\":{\"properties\":{\"database_id\":{\"description\":\"Database Sync UUID whose client reads the database.\",\"title\":\"Database Id\",\"type\":\"string\"},\"detect_multilingual\":{\"default\":true,\"description\":\"true (default): text whose value changes with the language (prose, labels each language has ...",
+   "after_excerpt": "{\"inputSchema\":{\"properties\":{\"database_id\":{\"description\":\"Database Sync UUID whose client reads the database.\",\"title\":\"Database Id\",\"type\":\"string\"},\"detect_multilingual\":{\"default\":true,\"description\":\"true (default): text whose value changes with the language (prose, labels each language has ...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.27.2",
+   "server_version_after": "1.27.2",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-2013"
+  },
+  {
+   "id": "evt_20261231_0036",
+   "server_slug": "ai-entityenricher-enricher",
+   "server_name": "Entity Enricher",
+   "server_url": "https://entityenricher.ai/api/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "create_database_sync",
+   "detected_at": "2026-12-31T19:01:14.312Z",
+   "summary": "Description text of create_database_sync changed (description, input.target_host.description)",
+   "before_excerpt": "Create a Database Sync for a saved schema: relational synchronization to PostgreSQL or SQL Server — or, without schema_id, connect a database the user already has (#263): its client reads its tables (create_schema_from_database, a batch source) and nothing is written to it until link_database_syn...",
+   "after_excerpt": "Create a Database Sync for a saved schema: relational synchronization to PostgreSQL or SQL Server — or, without schema_id, connect a database the user already has (#263): its client reads its tables (create_schema_from_database, a batch source) and nothing is written to it until link_database_syn...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.27.2",
+   "server_version_after": "1.27.2",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-2012"
+  },
+  {
+   "id": "evt_20261231_0035",
+   "server_slug": "ai-entityenricher-enricher",
+   "server_name": "Entity Enricher",
+   "server_url": "https://entityenricher.ai/api/mcp/",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.entityenricher%2Fenricher",
+   "type": "tool_added",
+   "severity": "info",
+   "tool": "confirm_database_pairing",
+   "detected_at": "2026-12-31T19:01:14.312Z",
+   "summary": "New tool confirm_database_pairing added",
+   "before_excerpt": null,
+   "after_excerpt": "Confirm the pairing an ee-database client is waiting on, in place of the browser confirmation page. Requires owner and a sync-enabled plan; no LLM call. `ee-database pair` (pair_command of get_database_setup_instructions) prints a code and waits up to 10 minutes: give that code and the Database S...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.27.2",
+   "server_version_after": "1.27.2",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-2011"
+  },
   {
    "id": "evt_20261231_0034",
    "server_slug": "ai-listplus-listplus",
@@ -22103,213 +22320,6 @@
    "server_version_after": "1.0.0",
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-1021"
-  },
-  {
-   "id": "evt_20261220_0282",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "list_certifications",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in list_certifications (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1020"
-  },
-  {
-   "id": "evt_20261220_0281",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "list_career_entries",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in list_career_entries (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"compact\":{\"description\":\"If true, return the compact list (same as fields='compact'): uuid, title, type, entry_date, experience_id, tags, and metrics, with no description.\",\"type\":\"boolean\"},\"context\":{\"description...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"compact\":{\"description\":\"If true, return the compact list (same as fields='compact'): uuid, title, type, entry_date, experience_id, tags, and metrics, with no description.\",\"type\":\"boolean\"},\"context\":{\"descri...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1019"
-  },
-  {
-   "id": "evt_20261220_0280",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "get_started",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in get_started (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1018"
-  },
-  {
-   "id": "evt_20261220_0279",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "get_recent_applications",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of output changed in get_recent_applications (0 breaking, 1 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...",
-   "after_excerpt": "{\"inputSchema\":{\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, emails, or other personal details.\",\"type\":\"string\"},\"con...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1017"
-  },
-  {
-   "id": "evt_20261220_0278",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "get_profile",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in get_profile (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1016"
-  },
-  {
-   "id": "evt_20261220_0277",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "get_job_fit_evidence",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in get_job_fit_evidence (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_uuid\":{\"description\":\"UUID of the saved GigHQ job application.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_uuid\":{\"description\":\"UUID of the saved GigHQ job application.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1015"
-  },
-  {
-   "id": "evt_20261220_0276",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "get_job_details",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in get_job_details (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1014"
-  },
-  {
-   "id": "evt_20261220_0275",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "get_job_application",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in get_job_application (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1013"
-  },
-  {
-   "id": "evt_20261220_0274",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "get_contact",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in get_contact (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, s...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"contact_id\":{\"description\":\"UUID of the contact.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by ro...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1012"
   }
  ]
 }
