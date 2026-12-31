@@ -6,6 +6,45 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261231_0026",
+   "url": "https://getotero.com/events/evt_20261231_0026/",
+   "title": "Celgrid Pixel-Native Sprite & Animation Studio: description_change: celgrid_revise",
+   "date_published": "2026-12-31T10:01:44.489Z",
+   "content_text": "Description text of celgrid_revise changed (description)\nBefore: Repair one exposure or draw and insert its next pose. Frame numbers start at 1. The original remains in the library.\nAfter: Repair one exposure or draw and insert its next pose. Frame numbers start at 1. The original remains in the library. A still of 30 to 128 px is painted again with the change you describe, for 5 credits; send a pixel_mask to change only those pixels for less.\nSource: https://celgrid.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0026",
+    "server_slug": "ai-celgrid-celgrid",
+    "server_name": "Celgrid Pixel-Native Sprite & Animation Studio",
+    "server_url": "https://celgrid.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.celgrid%2Fcelgrid",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "celgrid_revise",
+    "detected_at": "2026-12-31T10:01:44.489Z",
+    "summary": "Description text of celgrid_revise changed (description)",
+    "before_excerpt": "Repair one exposure or draw and insert its next pose. Frame numbers start at 1. The original remains in the library.",
+    "after_excerpt": "Repair one exposure or draw and insert its next pose. Frame numbers start at 1. The original remains in the library. A still of 30 to 128 px is painted again with the change you describe, for 5 credits; send a pixel_mask to change only those pixels for less.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-2002",
+    "full_before": "Repair one exposure or draw and insert its next pose. Frame numbers start at 1. The original remains in the library.",
+    "full_after": "Repair one exposure or draw and insert its next pose. Frame numbers start at 1. The original remains in the library. A still of 30 to 128 px is painted again with the change you describe, for 5 credits; send a pixel_mask to change only those pixels for less.",
+    "previous_check_at": "2026-12-31T07:29:41.756Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261231_0025",
    "url": "https://getotero.com/events/evt_20261231_0025/",
    "title": "Watchfire by 1Alexander: description_change: get_visibility",
@@ -3771,45 +3810,6 @@
     "otero_id": "OTERO-2026-1903",
     "full_before": null,
     "full_after": "Check if a vik.bio handle (the name in vik.bio/<handle>) is free before creating a page. Handles are 2-30 lowercase letters, digits, - and _. If it is taken, suggest other handles to the user, for example with the person's name or a word from their work. Requires pages:read. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0012",
-   "url": "https://getotero.com/events/evt_20261230_0012/",
-   "title": "AiVikings.ai: tool_added: check_vikbio_domain",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool check_vikbio_domain added\nAfter: Check the custom domain of a vik.bio page: whether its DNS records are found and the address is secured. domainStatus is none, pending (waiting for DNS), securing or active (working). Each check also moves the set-up forward, so check again later if it is still pending. Requires pages:read. If th...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0012",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "check_vikbio_domain",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool check_vikbio_domain added",
-    "before_excerpt": null,
-    "after_excerpt": "Check the custom domain of a vik.bio page: whether its DNS records are found and the address is secured. domainStatus is none, pending (waiting for DNS), securing or active (working). Each check also moves the set-up forward, so check again later if it is still pending. Requires pages:read. If th...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1902",
-    "full_before": null,
-    "full_after": "Check the custom domain of a vik.bio page: whether its DNS records are found and the address is secured. domainStatus is none, pending (waiting for DNS), securing or active (working). Each check also moves the set-up forward, so check again later if it is still pending. Requires pages:read. If the request can't be done, the result is ok: false with an error to pass on to the user.",
     "previous_check_at": "2026-12-29T13:16:31.195Z",
     "security_relevant": false,
     "security_reasons": []

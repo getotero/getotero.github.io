@@ -6,7 +6,11 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 07:29:54 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 10:01:55 +0000</lastBuildDate>
+<item><title>Celgrid Pixel-Native Sprite &amp; Animation Studio: description_change: celgrid_revise</title><link>https://getotero.com/events/evt_20261231_0026/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261231_0026/</guid><pubDate>Thu, 31 Dec 2026 10:01:44 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of celgrid_revise changed (description)
+Before: Repair one exposure or draw and insert its next pose. Frame numbers start at 1. The original remains in the library.
+After: Repair one exposure or draw and insert its next pose. Frame numbers start at 1. The original remains in the library. A still of 30 to 128 px is painted again with the change you describe, for 5 credits; send a pixel_mask to change only those pixels for less.
+Source: https://celgrid.ai/mcp</description></item>
 <item><title>Watchfire by 1Alexander: description_change: get_visibility</title><link>https://getotero.com/events/evt_20261231_0025/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261231_0025/</guid><pubDate>Thu, 31 Dec 2026 07:29:36 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of get_visibility changed (description)
 Before: Summarize non-branded visibility and brand knowledge from saved answers. Return weekly mention rates, ranking, changes where prompt coverage matches, and share of voice by engine, overall, and per competitor.
 After: Summarize non-branded visibility and brand knowledge from saved answers. Return weekly mention rates, ranking, changes where prompt coverage matches, and share of voice by engine, overall, and per competitor. Set per_prompt_limit to add a weekly breakdown per prompt.
@@ -366,9 +370,6 @@ After: Show a vik.bio page on the customer&#39;s own domain, for example www.exa
 Source: https://mcp.aivikings.ai/mcp</description></item>
 <item><title>AiVikings.ai: tool_added: check_vikbio_handle</title><link>https://getotero.com/events/evt_20261230_0013/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261230_0013/</guid><pubDate>Wed, 30 Dec 2026 13:13:22 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool check_vikbio_handle added
 After: Check if a vik.bio handle (the name in vik.bio/&lt;handle&gt;) is free before creating a page. Handles are 2-30 lowercase letters, digits, - and _. If it is taken, suggest other handles to the user, for example with the person&#39;s name or a word from their work. Requires pages:read. If the request can&#39;t ...
-Source: https://mcp.aivikings.ai/mcp</description></item>
-<item><title>AiVikings.ai: tool_added: check_vikbio_domain</title><link>https://getotero.com/events/evt_20261230_0012/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261230_0012/</guid><pubDate>Wed, 30 Dec 2026 13:13:22 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool check_vikbio_domain added
-After: Check the custom domain of a vik.bio page: whether its DNS records are found and the address is secured. domainStatus is none, pending (waiting for DNS), securing or active (working). Each check also moves the set-up forward, so check again later if it is still pending. Requires pages:read. If th...
 Source: https://mcp.aivikings.ai/mcp</description></item>
 </channel>
 </rss>
