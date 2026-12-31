@@ -1,7 +1,100 @@
 {
- "generated_at": "2026-12-31T10:01:55.285Z",
+ "generated_at": "2026-12-31T13:12:00.234Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261231_0030",
+   "server_slug": "ai-celgrid-celgrid",
+   "server_name": "Celgrid Pixel-Native Sprite & Animation Studio",
+   "server_url": "https://celgrid.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.celgrid%2Fcelgrid",
+   "type": "schema_change",
+   "severity": "non_breaking",
+   "tool": "celgrid_generate",
+   "detected_at": "2026-12-31T13:11:49.325Z",
+   "summary": "Optional argument 'goes_with' added in celgrid_generate (0 breaking, 1 non-breaking)",
+   "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"max...",
+   "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"max...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "1.0.0",
+   "server_version_after": "1.0.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-2006"
+  },
+  {
+   "id": "evt_20261231_0029",
+   "server_slug": "ai-modellix-docs-search",
+   "server_name": "Modellix Docs Search",
+   "server_url": "https://docs.modellix.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.modellix%2Fdocs-search",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "query_docs_filesystem_modellix",
+   "detected_at": "2026-12-31T13:11:37.382Z",
+   "summary": "Description text of query_docs_filesystem_modellix changed (description)",
+   "before_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+   "after_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.0.0",
+   "server_version_after": "1.0.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-2005"
+  },
+  {
+   "id": "evt_20261231_0028",
+   "server_slug": "biz-valuein-mcp",
+   "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+   "server_url": "https://mcp.valuein.biz/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "verify_filing_figures",
+   "detected_at": "2026-12-31T13:11:29.049Z",
+   "summary": "Description text of verify_filing_figures changed (input.items[].prose_after.description, input.items[].prose_before.description, input.items[].token.description)",
+   "before_excerpt": "The prose right after the figure (e.g. \" decline\", \" lower\"): read the same way as prose_before.",
+   "after_excerpt": "The prose right after the figure (e.g. \" decline\"): read the same way.",
+   "excerpt_truncated": false,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": "3.78.0",
+   "server_version_after": "3.79.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-2004"
+  },
+  {
+   "id": "evt_20261231_0027",
+   "server_slug": "biz-valuein-mcp",
+   "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+   "server_url": "https://mcp.valuein.biz/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+   "type": "schema_change",
+   "severity": "non_breaking",
+   "tool": "verify_filing_figures",
+   "detected_at": "2026-12-31T13:11:29.049Z",
+   "summary": "Optional argument 'lines' added; optional argument 'results[].lines' added in verify_filing_figures (0 breaking, 2 non-breaking)",
+   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...",
+   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": "3.78.0",
+   "server_version_after": "3.79.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-2003"
+  },
   {
    "id": "evt_20261231_0026",
    "server_slug": "ai-celgrid-celgrid",
@@ -22225,98 +22318,6 @@
    "server_version_after": "1.0.0",
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-1008"
-  },
-  {
-   "id": "evt_20261220_0269",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "generate_career_compass",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in generate_career_compass (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"career_stage\":{\"description\":\"The user's career stage, if known: 'Career Starter', 'Experienced Professional', or 'Career Switcher' ('Career Advancer', the former name of 'Experienced Professional', is still accept...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"career_stage\":{\"description\":\"The user's career stage, if known: 'Career Starter', 'Experienced Professional', or 'Career Switcher' ('Career Advancer', the former name of 'Experienced Professional', is still a...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1007"
-  },
-  {
-   "id": "evt_20261220_0268",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "find_job_application",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in find_job_application (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company\":{\"description\":\"Company name to match (case-insensitive substring).\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analyt...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company\":{\"description\":\"Company name to match (case-insensitive substring).\",\"minLength\":1,\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's a...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1006"
-  },
-  {
-   "id": "evt_20261220_0267",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "export_career_backup",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in export_career_backup (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1005"
-  },
-  {
-   "id": "evt_20261220_0266",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "delete_profile_section_item",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in delete_profile_section_item (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, email...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Describe people and things by role, such as \\\"a customer\\\". Do not quote the user or include names, ...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1004"
   }
  ]
 }

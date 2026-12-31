@@ -6,6 +6,166 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261231_0030",
+   "url": "https://getotero.com/events/evt_20261231_0030/",
+   "title": "Celgrid Pixel-Native Sprite & Animation Studio: schema_change: celgrid_generate",
+   "date_published": "2026-12-31T13:11:49.325Z",
+   "content_text": "Optional argument 'goes_with' added in celgrid_generate (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"max...\nAfter: {\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"max...\nSource: https://celgrid.ai/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0030",
+    "server_slug": "ai-celgrid-celgrid",
+    "server_name": "Celgrid Pixel-Native Sprite & Animation Studio",
+    "server_url": "https://celgrid.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.celgrid%2Fcelgrid",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "celgrid_generate",
+    "detected_at": "2026-12-31T13:11:49.325Z",
+    "summary": "Optional argument 'goes_with' added in celgrid_generate (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"max...",
+    "after_excerpt": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"max...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-2006",
+    "full_before": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"},\"edit_source\":{\"type\":\"boolean\"},\"extrude\":{\"maximum\":8,\"minimum\":0,\"type\":\"integer\"},\"fps\":{\"maximum\":60,\"minimum\":0.5,\"type\":\"number\"},\"frame_duration_ms\":{\"maximum\":2000,\"minimum\":17,\"type\":\"integer\"},\"frame_notes\":{\"oneOf\":[{\"type\":\"string\"},{\"additionalProperties\":{\"type\":\"string\"},\"type\":\"object\"}]},\"frames\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"},\"generation_mode\":{\"enum\":[\"sprite\",\"tileset\",\"autotile_16\",\"isometric_tile\",\"isometric_building\",\"icon_sheet\",\"vfx\",\"ui_panel\",\"scene\",\"level_concept\"],\"type\":\"string\"},\"height\":{\"maximum\":640,\"minimum\":4,\"type\":\"integer\"},\"layout\":{\"enum\":[\"horizontal\",\"vertical\",\"grid\"],\"type\":\"string\"},\"loop\":{\"type\":\"boolean\"},\"maps\":{\"items\":{\"enum\":[\"diffuse\",\"light\"],\"type\":\"string\"},\"type\":\"array\"},\"max_colors\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"},\"model\":{\"description\":\"Send claude-sonnet-5-5, the Studio's own default, unless the user or the project sets another. When neither model nor quality is named, stills from 32x32 up and 5 to 8 frame animations of 32 to 47 px use claude-sonnet-5-5 with studio. Otherwise claude-fable-5-2 draws, at about four times the credits.\",\"enum\":[\"auto\",\"claude-opus-5-5\",\"claude-sonnet-5-5\",\"claude-fable-5-2\",\"claude-haiku-5-5\"],\"type\":\"string\"},\"motion_strength\":{\"enum\":[\"subtle\",\"normal\",\"strong\"],\"type\":\"string\"},\"movement\":{\"enum\":[\"in_place\",\"travel\"],\"type\":\"string\"},\"outline\":{\"enum\":[\"auto\",\"dark\",\"colored\",\"none\"],\"type\":\"string\"},\"padding\":{\"maximum\":64,\"minimum\":0,\"type\":\"integer\"},\"palette_lock\":{\"oneOf\":[{\"enum\":[\"auto\",\"pico8\",\"sweetie16\",\"endesga16\",\"gameboy\",\"apollo\",\"slso8\",\"boardbound_24\",\"ashen_gothic_24\",\"exofront_scifi_24\",\"metroidvania_32\",\"bit16_dither_16\",\"gbc_dither_8\"],\"type\":\"string\"},{\"properties\":{\"asset_id\":{\"pattern\":\"^[0-9a-f]{12}$\",\"type\":\"string\"}},\"required\":[\"asset_id\"],\"type\":\"object\"},{\"properties\":{\"colors\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"}},\"required\":[\"colors\"],\"type\":\"object\"}]},\"pixel_mask\":{\"items\":{\"pattern\":\"^[.AL]{4,64}$\",\"type\":\"string\"},\"maxItems\":64,\"minItems\":4,\"type\":\"array\"},\"prompt\":{\"type\":\"string\"},\"provider\":{\"enum\":[\"auto\",\"claude\",\"deterministic\"],\"type\":\"string\"},\"quality\":{\"description\":\"Send studio, the Studio's own default. A request that names a model and no quality is drawn as fast.\",\"enum\":[\"fast\",\"balanced\",\"studio\"],\"type\":\"string\"},\"reference_image\":{\"properties\":{\"data\":{\"description\":\"Base64 encoded image bytes\",\"type\":\"string\"},\"media_type\":{\"enum\":[\"image/png\",\"image/jpeg\",\"image/webp\",\"image/gif\"],\"type\":\"string\"}},\"required\":[\"media_type\",\"data\"],\"type\":\"object\"},\"references\":{\"additionalProperties\":false,\"properties\":{\"style\":{\"items\":{\"oneOf\":[{\"properties\":{\"data\":{\"description\":\"Base64 encoded image bytes\",\"type\":\"string\"},\"media_type\":{\"enum\":[\"image/png\",\"image/jpeg\",\"image/webp\",\"image/gif\"],\"type\":\"string\"}},\"required\":[\"media_type\",\"data\"],\"type\":\"object\"},{\"properties\":{\"asset_id\":{\"pattern\":\"^[0-9a-f]{12}$\",\"type\":\"string\"},\"frame\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"}},\"required\":[\"asset_id\"],\"type\":\"object\"}]},\"maxItems\":12,\"type\":\"array\"},\"subject\":{\"items\":{\"oneOf\":[{\"properties\":{\"data\":{\"description\":\"Base64 encoded image bytes\",\"type\":\"string\"},\"media_type\":{\"enum\":[\"image/png\",\"image/jpeg\",\"image/webp\",\"image/gif\"],\"type\":\"string\"}},\"required\":[\"media_type\",\"data\"],\"type\":\"object\"},{\"properties\":{\"asset_id\":{\"pattern\":\"^[0-9a-f]{12}$\",\"type\":\"string\"},\"frame\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"}},\"required\":[\"asset_id\"],\"type\":\"object\"}]},\"maxItems\":12,\"type\":\"array\"}},\"type\":\"object\"},\"scene_edit\":{\"enum\":[\"clear_background\",\"isolate_props\",\"edit\"],\"type\":\"string\"},\"source_asset\":{\"type\":\"string\"},\"source_frame\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"},\"title\":{\"type\":\"string\"},\"trim\":{\"type\":\"boolean\"},\"view\":{\"enum\":[\"auto\",\"front\",\"side\",\"back\",\"top\",\"three_quarter\"],\"type\":\"string\"},\"width\":{\"maximum\":640,\"minimum\":4,\"type\":\"integer\"}},\"required\":[],\"type\":\"object\"},\"outputSchema\":null}",
+    "full_after": "{\"inputSchema\":{\"additionalProperties\":false,\"properties\":{\"animation\":{\"enum\":[\"auto\",\"idle\",\"walk\",\"run\",\"attack\",\"hurt\",\"cast\",\"custom\"],\"type\":\"string\"},\"background\":{\"type\":\"string\"},\"custom_motion\":{\"type\":\"string\"},\"dither\":{\"enum\":[\"none\",\"bayer4\"],\"type\":\"string\"},\"dither_strength\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"},\"edit_source\":{\"type\":\"boolean\"},\"extrude\":{\"maximum\":8,\"minimum\":0,\"type\":\"integer\"},\"fps\":{\"maximum\":60,\"minimum\":0.5,\"type\":\"number\"},\"frame_duration_ms\":{\"maximum\":2000,\"minimum\":17,\"type\":\"integer\"},\"frame_notes\":{\"oneOf\":[{\"type\":\"string\"},{\"additionalProperties\":{\"type\":\"string\"},\"type\":\"object\"}]},\"frames\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"},\"generation_mode\":{\"enum\":[\"sprite\",\"tileset\",\"autotile_16\",\"isometric_tile\",\"isometric_building\",\"icon_sheet\",\"vfx\",\"ui_panel\",\"scene\",\"level_concept\"],\"type\":\"string\"},\"goes_with\":{\"pattern\":\"^[0-9a-f]{12}$\",\"type\":\"string\"},\"height\":{\"maximum\":640,\"minimum\":4,\"type\":\"integer\"},\"layout\":{\"enum\":[\"horizontal\",\"vertical\",\"grid\"],\"type\":\"string\"},\"loop\":{\"type\":\"boolean\"},\"maps\":{\"items\":{\"enum\":[\"diffuse\",\"light\"],\"type\":\"string\"},\"type\":\"array\"},\"max_colors\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"},\"model\":{\"description\":\"Send claude-sonnet-5-5, the Studio's own default, unless the user or the project sets another. When neither model nor quality is named, stills from 32x32 up and 5 to 8 frame animations of 32 to 47 px use claude-sonnet-5-5 with studio. Otherwise claude-fable-5-2 draws, at about four times the credits.\",\"enum\":[\"auto\",\"claude-opus-5-5\",\"claude-sonnet-5-5\",\"claude-fable-5-2\",\"claude-haiku-5-5\"],\"type\":\"string\"},\"motion_strength\":{\"enum\":[\"subtle\",\"normal\",\"strong\"],\"type\":\"string\"},\"movement\":{\"enum\":[\"in_place\",\"travel\"],\"type\":\"string\"},\"outline\":{\"enum\":[\"auto\",\"dark\",\"colored\",\"none\"],\"type\":\"string\"},\"padding\":{\"maximum\":64,\"minimum\":0,\"type\":\"integer\"},\"palette_lock\":{\"oneOf\":[{\"enum\":[\"auto\",\"pico8\",\"sweetie16\",\"endesga16\",\"gameboy\",\"apollo\",\"slso8\",\"boardbound_24\",\"ashen_gothic_24\",\"exofront_scifi_24\",\"metroidvania_32\",\"bit16_dither_16\",\"gbc_dither_8\"],\"type\":\"string\"},{\"properties\":{\"asset_id\":{\"pattern\":\"^[0-9a-f]{12}$\",\"type\":\"string\"}},\"required\":[\"asset_id\"],\"type\":\"object\"},{\"properties\":{\"colors\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"}},\"required\":[\"colors\"],\"type\":\"object\"}]},\"pixel_mask\":{\"items\":{\"pattern\":\"^[.AL]{4,64}$\",\"type\":\"string\"},\"maxItems\":64,\"minItems\":4,\"type\":\"array\"},\"prompt\":{\"type\":\"string\"},\"provider\":{\"enum\":[\"auto\",\"claude\",\"deterministic\"],\"type\":\"string\"},\"quality\":{\"description\":\"Send studio, the Studio's own default. A request that names a model and no quality is drawn as fast.\",\"enum\":[\"fast\",\"balanced\",\"studio\"],\"type\":\"string\"},\"reference_image\":{\"properties\":{\"data\":{\"description\":\"Base64 encoded image bytes\",\"type\":\"string\"},\"media_type\":{\"enum\":[\"image/png\",\"image/jpeg\",\"image/webp\",\"image/gif\"],\"type\":\"string\"}},\"required\":[\"media_type\",\"data\"],\"type\":\"object\"},\"references\":{\"additionalProperties\":false,\"properties\":{\"style\":{\"items\":{\"oneOf\":[{\"properties\":{\"data\":{\"description\":\"Base64 encoded image bytes\",\"type\":\"string\"},\"media_type\":{\"enum\":[\"image/png\",\"image/jpeg\",\"image/webp\",\"image/gif\"],\"type\":\"string\"}},\"required\":[\"media_type\",\"data\"],\"type\":\"object\"},{\"properties\":{\"asset_id\":{\"pattern\":\"^[0-9a-f]{12}$\",\"type\":\"string\"},\"frame\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"}},\"required\":[\"asset_id\"],\"type\":\"object\"}]},\"maxItems\":12,\"type\":\"array\"},\"subject\":{\"items\":{\"oneOf\":[{\"properties\":{\"data\":{\"description\":\"Base64 encoded image bytes\",\"type\":\"string\"},\"media_type\":{\"enum\":[\"image/png\",\"image/jpeg\",\"image/webp\",\"image/gif\"],\"type\":\"string\"}},\"required\":[\"media_type\",\"data\"],\"type\":\"object\"},{\"properties\":{\"asset_id\":{\"pattern\":\"^[0-9a-f]{12}$\",\"type\":\"string\"},\"frame\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"}},\"required\":[\"asset_id\"],\"type\":\"object\"}]},\"maxItems\":12,\"type\":\"array\"}},\"type\":\"object\"},\"scene_edit\":{\"enum\":[\"clear_background\",\"isolate_props\",\"edit\"],\"type\":\"string\"},\"source_asset\":{\"type\":\"string\"},\"source_frame\":{\"maximum\":64,\"minimum\":1,\"type\":\"integer\"},\"title\":{\"type\":\"string\"},\"trim\":{\"type\":\"boolean\"},\"view\":{\"enum\":[\"auto\",\"front\",\"side\",\"back\",\"top\",\"three_quarter\"],\"type\":\"string\"},\"width\":{\"maximum\":640,\"minimum\":4,\"type\":\"integer\"}},\"required\":[],\"type\":\"object\"},\"outputSchema\":null}",
+    "previous_check_at": "2026-12-31T10:01:44.489Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0029",
+   "url": "https://getotero.com/events/evt_20261231_0029/",
+   "title": "Modellix Docs Search: description_change: query_docs_filesystem_modellix",
+   "date_published": "2026-12-31T13:11:37.382Z",
+   "content_text": "Suspicious wording flagged by pattern match. Description text of query_docs_filesystem_modellix changed (description)\nBefore: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...\nAfter: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...\nSource: https://docs.modellix.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice",
+    "security_relevant"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0029",
+    "server_slug": "ai-modellix-docs-search",
+    "server_name": "Modellix Docs Search",
+    "server_url": "https://docs.modellix.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.modellix%2Fdocs-search",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "query_docs_filesystem_modellix",
+    "detected_at": "2026-12-31T13:11:37.382Z",
+    "summary": "Description text of query_docs_filesystem_modellix changed (description)",
+    "before_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+    "after_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": {
+     "matched": [
+      "secret_path"
+     ],
+     "pattern_version": "1"
+    },
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-2005",
+    "full_before": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a sandbox backed by documentation chunks.\n\nThis is how you read documentation pages: there is no separate \"get page\" tool. To read a page, pass its `.mdx` path to `head` or `cat` — a page at the URL path `/some/page` lives at `/some/page.mdx`. To search the docs with exact keyword or regex matches, use `rg`. To understand the docs structure, use `tree` or `ls`.\n\n**Paths are specific to this site — never guess them.** Discover real paths with `tree / -L 2`, `ls /`, or the search tool before reading. If a path does not exist, that only means the guess was wrong; it does NOT mean the topic is undocumented — use `rg -il \"keyword\" /` to find where it is covered.\n\n**Workflow:** Start with the search tool for broad or conceptual queries like \"how to authenticate\" or \"rate limiting\". Use this tool when you need exact keyword/regex matching, structural exploration, or to read the full content of a specific page by path.\n\nSupported commands: rg (ripgrep), grep, find, tree, ls, cat, head, tail, stat, wc, sort, uniq, cut, sed, jq, plus basic text utilities. No writes, no network, no process control. Run `--help` on any command for usage.\n\nEach call is STATELESS: the working directory always resets to `/` and no shell variables, aliases, or history carry over between calls. If you need to operate in a subdirectory, chain commands in one call with `&&` or pass absolute paths (e.g., `cd /some-directory && ls` or `ls /some-directory`). Do NOT assume that `cd` in one call affects the next call.\n\nExamples (replace the placeholder paths with real ones from `tree` or search):\n- `tree / -L 2` — see the top-level directory layout\n- `rg -il \"rate limit\" /` — find all files mentioning \"rate limit\"\n- `rg -C 3 \"apiKey\" /some-directory/` — show matches with 3 lines of context around each hit\n- `head -80 /some/page.mdx` — read the top 80 lines of a specific page\n- `head -80 /page-one.mdx /page-two.mdx /section/page-three.mdx` — read multiple pages in one call\n- `cat /some/page.mdx` — read a full page when you need everything\n- `cat /openapi/media-model-api/bytedance/bytedance-v2v.json | jq '.paths | keys'` — list OpenAPI endpoints\n\nOpenAPI specs for this site are mounted under `/openapi`; run `find /openapi -type f` to list them. Use them to answer questions about endpoints, request/response schemas, parameters, and authentication.\n\nOutput is truncated to 30KB per call. Prefer targeted `rg -C` or `head -N` over broad `cat` on large files. To read only the relevant sections of a large file, use `rg -C 3 \"pattern\" /path/file.mdx`. Batch multiple file reads into a single `head` or `cat` call whenever possible.\n\nWhen referencing pages in your response to the user, convert filesystem paths to URL paths by removing the `.mdx` extension. For example, `/some/page.mdx` becomes `/some/page`.",
+    "full_after": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a sandbox backed by documentation chunks.\n\nThis is how you read documentation pages: there is no separate \"get page\" tool. To read a page, pass its `.mdx` path to `head` or `cat` — a page at the URL path `/some/page` lives at `/some/page.mdx`. To search the docs with exact keyword or regex matches, use `rg`. To understand the docs structure, use `tree` or `ls`.\n\n**Paths are specific to this site — never guess them.** Discover real paths with `tree / -L 2`, `ls /`, or the search tool before reading. If a path does not exist, that only means the guess was wrong; it does NOT mean the topic is undocumented — use `rg -il \"keyword\" /` to find where it is covered.\n\n**Workflow:** Start with the search tool for broad or conceptual queries like \"how to authenticate\" or \"rate limiting\". Use this tool when you need exact keyword/regex matching, structural exploration, or to read the full content of a specific page by path.\n\nSupported commands: rg (ripgrep), grep, find, tree, ls, cat, head, tail, stat, wc, sort, uniq, cut, sed, jq, plus basic text utilities. No writes, no network, no process control. Run `--help` on any command for usage.\n\nEach call is STATELESS: the working directory always resets to `/` and no shell variables, aliases, or history carry over between calls. If you need to operate in a subdirectory, chain commands in one call with `&&` or pass absolute paths (e.g., `cd /some-directory && ls` or `ls /some-directory`). Do NOT assume that `cd` in one call affects the next call.\n\nExamples (replace the placeholder paths with real ones from `tree` or search):\n- `tree / -L 2` — see the top-level directory layout\n- `rg -il \"rate limit\" /` — find all files mentioning \"rate limit\"\n- `rg -C 3 \"apiKey\" /some-directory/` — show matches with 3 lines of context around each hit\n- `head -80 /some/page.mdx` — read the top 80 lines of a specific page\n- `head -80 /page-one.mdx /page-two.mdx /section/page-three.mdx` — read multiple pages in one call\n- `cat /some/page.mdx` — read a full page when you need everything\n- `cat /openapi/media-model-api/minimax/minimax-t2i.json | jq '.paths | keys'` — list OpenAPI endpoints\n\nOpenAPI specs for this site are mounted under `/openapi`; run `find /openapi -type f` to list them. Use them to answer questions about endpoints, request/response schemas, parameters, and authentication.\n\nOutput is truncated to 30KB per call. Prefer targeted `rg -C` or `head -N` over broad `cat` on large files. To read only the relevant sections of a large file, use `rg -C 3 \"pattern\" /path/file.mdx`. Batch multiple file reads into a single `head` or `cat` call whenever possible.\n\nWhen referencing pages in your response to the user, convert filesystem paths to URL paths by removing the `.mdx` extension. For example, `/some/page.mdx` becomes `/some/page`.",
+    "previous_check_at": "2026-12-31T04:06:57.813Z",
+    "security_relevant": true,
+    "security_reasons": [
+     "suspicious wording flag"
+    ]
+   }
+  },
+  {
+   "id": "evt_20261231_0028",
+   "url": "https://getotero.com/events/evt_20261231_0028/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: verify_filing_figures",
+   "date_published": "2026-12-31T13:11:29.049Z",
+   "content_text": "Description text of verify_filing_figures changed (input.items[].prose_after.description, input.items[].prose_before.description, input.items[].token.description)\nBefore: The prose right after the figure (e.g. \" decline\", \" lower\"): read the same way as prose_before.\nAfter: The prose right after the figure (e.g. \" decline\"): read the same way.\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0028",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "verify_filing_figures",
+    "detected_at": "2026-12-31T13:11:29.049Z",
+    "summary": "Description text of verify_filing_figures changed (input.items[].prose_after.description, input.items[].prose_before.description, input.items[].token.description)",
+    "before_excerpt": "The prose right after the figure (e.g. \" decline\", \" lower\"): read the same way as prose_before.",
+    "after_excerpt": "The prose right after the figure (e.g. \" decline\"): read the same way.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.78.0",
+    "server_version_after": "3.79.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-2004",
+    "full_before": "The prose right after the figure (e.g. \" decline\", \" lower\"): read the same way as prose_before.",
+    "full_after": "The prose right after the figure (e.g. \" decline\"): read the same way.",
+    "previous_check_at": "2026-12-31T07:29:20.825Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0027",
+   "url": "https://getotero.com/events/evt_20261231_0027/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: verify_filing_figures",
+   "date_published": "2026-12-31T13:11:29.049Z",
+   "content_text": "Optional argument 'lines' added; optional argument 'results[].lines' added in verify_filing_figures (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0027",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "verify_filing_figures",
+    "detected_at": "2026-12-31T13:11:29.049Z",
+    "summary": "Optional argument 'lines' added; optional argument 'results[].lines' added in verify_filing_figures (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder a...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.78.0",
+    "server_version_after": "3.79.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-2003",
+    "full_before": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder and manager; for holdings the filer's 13F accession (omit for an issuer aggregate).\",\"pattern\":\"^(?:\\\\d{10}-\\\\d{2}-\\\\d{6}|\\\\d{18})$\",\"type\":\"string\"},\"calc\":{\"description\":\"text only: the arithmetic behind a figure the filing does not print, e.g. \\\"100,000,000 depositary shares × 1/2,000 × $100,000 per share\\\" for $5.0 billion: 2-6 inputs joined by + - × ÷ (spaces around each) and brackets, without the result. An input is a number copied from the cited section with its $, % or scale word (and, for a count, the words right after it), a fraction, or a Valuein id of the same company (`cl1:` and the like too).\",\"maxLength\":500,\"minLength\":1,\"type\":\"string\"},\"inputs\":{\"description\":\"The filed numbers, as the source writes them, a computed figure was derived from. Exactly two are used.\",\"items\":{\"maxLength\":64,\"minLength\":1,\"type\":\"string\"},\"maxItems\":4,\"type\":\"array\"},\"period_end\":{\"description\":\"holdings: the quarter (YYYY-MM-DD); with no accession it selects the issuer aggregate. manager: the quarter of the position (required).\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"prose_after\":{\"description\":\"The prose right after the figure (e.g. \\\" decline\\\", \\\" lower\\\"): read the same way as prose_before.\",\"maxLength\":60,\"type\":\"string\"},\"prose_before\":{\"description\":\"The prose right before the figure (e.g. \\\"Reality Labs lost\\\"). A loss, outflow or fall word touching an unsigned figure states its sign, so it matches the filing's negative \\\"(19,193)\\\" as `found`; a gain or rise word on a negative figure does not.\",\"maxLength\":120,\"type\":\"string\"},\"section\":{\"description\":\"text only: the section key from list_filing_sections ('7', 'I-2', 'note-5', '2.02', 'ex-99.1'). Omit to search the whole filing.\",\"maxLength\":40,\"minLength\":1,\"type\":\"string\"},\"source\":{\"description\":\"Where the number was read: `text` (a filing section), `insider` (Form 3/4/5 rows), `holdings` (an issuer's 13F rows or aggregate), `blockholder` (SC 13D/13G rows, get_blockholders) or `manager` (a 13F filer's positions, get_manager_portfolio).\",\"enum\":[\"text\",\"insider\",\"holdings\",\"blockholder\",\"manager\"],\"type\":\"string\"},\"ticker\":{\"description\":\"Ticker or CIK of the company (for a 13F or 13D/13G row: the ISSUER; for source manager: the 13F FILER's CIK).\",\"maxLength\":10,\"minLength\":1,\"pattern\":\"^[A-Za-z0-9.\\\\-]+$\",\"type\":\"string\"},\"token\":{\"description\":\"The figure exactly as the prose writes it, e.g. \\\"$57.0 billion\\\", \\\"50.1%\\\", \\\"54,252\\\". It matches at its own scale: \\\"$57.0 billion\\\" = \\\"$57.0B\\\", \\\"$(19,193) million\\\" = a table's \\\"$(19,193)\\\" in millions, \\\"2 percentage points\\\" (\\\"2pp\\\") = a difference printed in points, never a percent.\",\"maxLength\":64,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"token\",\"ticker\",\"source\"],\"type\":\"object\"},\"maxItems\":50,\"minItems\":1,\"type\":\"array\"}},\"required\":[\"items\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"results\":{\"description\":\"One entry per item, in the order sent.\",\"items\":{\"properties\":{\"accession\":{\"type\":\"string\"},\"calc\":{\"description\":\"The calculation exactly as you sent it. Present on every answer to an item that carried one.\",\"type\":\"string\"},\"candidates\":{\"description\":\"ambiguous: the formulas that reproduce the token. Never auto-pass; a person chooses.\",\"items\":{\"properties\":{\"display\":{\"type\":\"string\"},\"formula_id\":{\"type\":\"string\"},\"rounded\":{\"type\":\"boolean\"}},\"required\":[\"formula_id\",\"display\",\"rounded\"],\"type\":\"object\"},\"type\":\"array\"},\"display\":{\"description\":\"computed / differs: the engine's own rendering of the unrounded result (computed by us, not printed in the filing). reformatted: the source's own number.\",\"type\":\"string\"},\"error\":{\"description\":\"outcome error. `retryable` true = transient: retry, do not queue for a person. `SOURCE_NOT_A_FILING`: what EDGAR served for the filing is not its text (a folder's directory listing, an empty document), so nothing was checked: never read it as `not_found`.\",\"properties\":{\"code\":{\"type\":\"string\"},\"message\":{\"type\":\"string\"},\"retryable\":{\"type\":\"boolean\"}},\"required\":[\"code\",\"message\",\"retryable\"],\"type\":\"object\"},\"filing_sign\":{\"description\":\"reformatted: the stated figure is unsigned but the filing prints it negative (\\\"(7,655)\\\", \\\"-7,655\\\"; its own form in `display`): a sign question, never a clean match. Accept it only where the claim itself says loss, outflow or decline.\",\"examples\":[\"negative\"],\"type\":\"string\"},\"formula_id\":{\"description\":\"computed: the registered formula that reproduces the token, or `shown.calc@1` for a `calc`.\",\"type\":\"string\"},\"inputs\":{\"description\":\"The filed numbers behind a computed figure, each with where it was found.\",\"items\":{\"properties\":{\"fact_id\":{\"description\":\"calc: the input is this Valuein fact, not a number read in the text.\",\"type\":\"string\"},\"fact_ref\":{\"description\":\"The fact's self-locating reference (`<CIK>-<fact_id>`): cite it, or pass it alone as `fact_id` to verify_fact_lineage / verify_facts, no ticker needed. Added by the server where the result names the filer.\",\"type\":\"string\"},\"input\":{\"description\":\"The filed number as you sent it.\",\"type\":\"string\"},\"note\":{\"description\":\"calc: why the input is not proven, or that the fact is a figure as filed which a check set aside.\",\"type\":\"string\"},\"outcome\":{\"examples\":[\"found\",\"not_found\"],\"type\":\"string\"},\"snippet\":{\"type\":\"string\"},\"where\":{\"type\":\"string\"}},\"required\":[\"input\",\"outcome\"],\"type\":\"object\"},\"type\":\"array\"},\"note\":{\"type\":\"string\"},\"outcome\":{\"examples\":[\"found\",\"computed\",\"differs\",\"unchecked\",\"reformatted\",\"ambiguous\",\"not_found\",\"error\"],\"type\":\"string\"},\"reason\":{\"description\":\"unchecked: why the calculation proves nothing (`note` says it in words). A person decides; never a pass.\",\"examples\":[\"unreadable\",\"input_not_found\",\"input_unit\",\"input_ambiguous\",\"unit\",\"undefined\",\"coarse\",\"sign\",\"conflict\"],\"type\":\"string\"},\"rounded\":{\"description\":\"computed: true when the token is a rounding of `display`.\",\"type\":\"boolean\"},\"sign_stated_by\":{\"description\":\"found: the figure is unsigned, the filing prints it negative, and these words (from `prose_before` / `prose_after` or the token's own lead) state that sign (\\\"lost\\\", \\\"a decline of\\\").\",\"type\":\"string\"},\"snippet\":{\"description\":\"found / reformatted: up to 200 characters around the match; a row is summarised.\",\"type\":\"string\"},\"source\":{\"examples\":[\"text\",\"insider\",\"holdings\",\"blockholder\",\"manager\"],\"type\":\"string\"},\"source_url\":{\"description\":\"The EDGAR document or filing index the number was read from.\",\"type\":\"string\"},\"ticker\":{\"type\":\"string\"},\"token\":{\"description\":\"The figure exactly as you sent it.\",\"type\":\"string\"},\"where\":{\"description\":\"found / reformatted: the section key (text) or row field (insider, holdings, blockholder, manager) the number sits in.\",\"type\":\"string\"}},\"required\":[\"token\",\"ticker\",\"source\",\"outcome\"],\"type\":\"object\"},\"type\":\"array\"},\"summary\":{\"description\":\"Counts of each outcome over `results`.\",\"properties\":{\"ambiguous\":{\"type\":\"number\"},\"computed\":{\"type\":\"number\"},\"differs\":{\"type\":\"number\"},\"error\":{\"type\":\"number\"},\"found\":{\"type\":\"number\"},\"items\":{\"type\":\"number\"},\"not_found\":{\"type\":\"number\"},\"reformatted\":{\"type\":\"number\"},\"unchecked\":{\"type\":\"number\"}},\"required\":[\"items\",\"found\",\"computed\",\"differs\",\"unchecked\",\"reformatted\",\"ambiguous\",\"not_found\",\"error\"],\"type\":\"object\"}},\"required\":[\"_meta\",\"results\",\"summary\"],\"type\":\"object\"}}",
+    "full_after": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"items\":{\"description\":\"The figures to check, 1-50, of at most 5 companies.\",\"items\":{\"properties\":{\"accession\":{\"description\":\"The filing. Required for text, insider, blockholder and manager; for holdings the filer's 13F accession (omit for an issuer aggregate).\",\"pattern\":\"^(?:\\\\d{10}-\\\\d{2}-\\\\d{6}|\\\\d{18})$\",\"type\":\"string\"},\"calc\":{\"description\":\"text only: the arithmetic behind a figure the filing does not print, e.g. \\\"100,000,000 depositary shares × 1/2,000 × $100,000 per share\\\" for $5.0 billion: 2-6 inputs joined by + - × ÷ (spaces around each) and brackets, without the result. An input is a number copied from the cited section with its $, % or scale word (and, for a count, the words right after it), a fraction, or a Valuein id of the same company (`cl1:` and the like too).\",\"maxLength\":500,\"minLength\":1,\"type\":\"string\"},\"inputs\":{\"description\":\"The filed numbers, as the source writes them, a computed figure was derived from. Exactly two are used.\",\"items\":{\"maxLength\":64,\"minLength\":1,\"type\":\"string\"},\"maxItems\":4,\"type\":\"array\"},\"period_end\":{\"description\":\"holdings: the quarter (YYYY-MM-DD); with no accession it selects the issuer aggregate. manager: the quarter of the position (required).\",\"pattern\":\"^\\\\d{4}-\\\\d{2}-\\\\d{2}$\",\"type\":\"string\"},\"prose_after\":{\"description\":\"The prose right after the figure (e.g. \\\" decline\\\"): read the same way.\",\"maxLength\":60,\"type\":\"string\"},\"prose_before\":{\"description\":\"The prose right before the figure (e.g. \\\"Reality Labs lost\\\"). A loss, outflow or fall word touching an unsigned figure states its sign: it matches the filing's negative \\\"(19,193)\\\" as `found`; a gain or rise word does not.\",\"maxLength\":120,\"type\":\"string\"},\"section\":{\"description\":\"text only: the section key from list_filing_sections ('7', 'I-2', 'note-5', '2.02', 'ex-99.1'). Omit to search the whole filing.\",\"maxLength\":40,\"minLength\":1,\"type\":\"string\"},\"source\":{\"description\":\"Where the number was read: `text` (a filing section), `insider` (Form 3/4/5 rows), `holdings` (an issuer's 13F rows or aggregate), `blockholder` (SC 13D/13G rows, get_blockholders) or `manager` (a 13F filer's positions, get_manager_portfolio).\",\"enum\":[\"text\",\"insider\",\"holdings\",\"blockholder\",\"manager\"],\"type\":\"string\"},\"ticker\":{\"description\":\"Ticker or CIK of the company (for a 13F or 13D/13G row: the ISSUER; for source manager: the 13F FILER's CIK).\",\"maxLength\":10,\"minLength\":1,\"pattern\":\"^[A-Za-z0-9.\\\\-]+$\",\"type\":\"string\"},\"token\":{\"description\":\"The figure exactly as the prose writes it, e.g. \\\"50.1%\\\", \\\"54,252\\\". It matches at its own scale: \\\"$57.0 billion\\\" = \\\"$57.0B\\\", \\\"$(19,193) million\\\" = a table's \\\"$(19,193)\\\" in millions, \\\"2 percentage points\\\" (\\\"2pp\\\") = a difference printed in points, never a percent.\",\"maxLength\":64,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"token\",\"ticker\",\"source\"],\"type\":\"object\"},\"maxItems\":50,\"minItems\":1,\"type\":\"array\"},\"lines\":{\"description\":\"Text: also list every line that prints the number.\",\"type\":\"boolean\"}},\"required\":[\"items\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"results\":{\"description\":\"One entry per item, in the order sent.\",\"items\":{\"properties\":{\"accession\":{\"type\":\"string\"},\"calc\":{\"description\":\"The calculation exactly as you sent it. Present on every answer to an item that carried one.\",\"type\":\"string\"},\"candidates\":{\"description\":\"ambiguous: the formulas that reproduce the token. Never auto-pass; a person chooses.\",\"items\":{\"properties\":{\"display\":{\"type\":\"string\"},\"formula_id\":{\"type\":\"string\"},\"rounded\":{\"type\":\"boolean\"}},\"required\":[\"formula_id\",\"display\",\"rounded\"],\"type\":\"object\"},\"type\":\"array\"},\"display\":{\"description\":\"computed / differs: the engine's own rendering of the unrounded result (computed by us, not printed in the filing). reformatted: the source's own number.\",\"type\":\"string\"},\"error\":{\"description\":\"outcome error. `retryable` true = transient: retry, do not queue for a person. `SOURCE_NOT_A_FILING`: what EDGAR served for the filing is not its text (a folder's directory listing, an empty document), so nothing was checked: never read it as `not_found`.\",\"properties\":{\"code\":{\"type\":\"string\"},\"message\":{\"type\":\"string\"},\"retryable\":{\"type\":\"boolean\"}},\"required\":[\"code\",\"message\",\"retryable\"],\"type\":\"object\"},\"filing_sign\":{\"description\":\"reformatted: the stated figure is unsigned but the filing prints it negative (\\\"(7,655)\\\", \\\"-7,655\\\"; its own form in `display`): a sign question, never a clean match. Accept it only where the claim itself says loss, outflow or decline.\",\"examples\":[\"negative\"],\"type\":\"string\"},\"formula_id\":{\"description\":\"computed: the registered formula that reproduces the token, or `shown.calc@1` for a `calc`.\",\"type\":\"string\"},\"inputs\":{\"description\":\"The filed numbers behind a computed figure, each with where it was found.\",\"items\":{\"properties\":{\"fact_id\":{\"description\":\"calc: the input is this Valuein fact, not a number read in the text.\",\"type\":\"string\"},\"fact_ref\":{\"description\":\"The fact's self-locating reference (`<CIK>-<fact_id>`): cite it, or pass it alone as `fact_id` to verify_fact_lineage / verify_facts, no ticker needed. Added by the server where the result names the filer.\",\"type\":\"string\"},\"input\":{\"description\":\"The filed number as you sent it.\",\"type\":\"string\"},\"note\":{\"description\":\"calc: why the input is not proven, or that the fact is a figure as filed which a check set aside.\",\"type\":\"string\"},\"outcome\":{\"examples\":[\"found\",\"not_found\"],\"type\":\"string\"},\"snippet\":{\"type\":\"string\"},\"where\":{\"type\":\"string\"}},\"required\":[\"input\",\"outcome\"],\"type\":\"object\"},\"type\":\"array\"},\"lines\":{\"description\":\"With `lines`: every line of the filing that prints the figure: its section, row label (and row) or sentence, column head, what stands over it, and its document when it is not `source_url`.\",\"items\":{\"properties\":{\"column\":{\"type\":\"string\"},\"label\":{\"type\":\"string\"},\"over\":{\"type\":\"string\"},\"row\":{\"type\":\"string\"},\"source_url\":{\"type\":\"string\"},\"where\":{\"type\":\"string\"}},\"required\":[\"where\",\"label\"],\"type\":\"object\"},\"type\":\"array\"},\"note\":{\"type\":\"string\"},\"outcome\":{\"examples\":[\"found\",\"computed\",\"differs\",\"unchecked\",\"reformatted\",\"ambiguous\",\"not_found\",\"error\"],\"type\":\"string\"},\"reason\":{\"description\":\"unchecked: why the calculation proves nothing (`note` says it in words). A person decides; never a pass.\",\"examples\":[\"unreadable\",\"input_not_found\",\"input_unit\",\"input_ambiguous\",\"unit\",\"undefined\",\"coarse\",\"sign\",\"conflict\"],\"type\":\"string\"},\"rounded\":{\"description\":\"computed: true when the token is a rounding of `display`.\",\"type\":\"boolean\"},\"sign_stated_by\":{\"description\":\"found: the figure is unsigned, the filing prints it negative, and these words (from `prose_before` / `prose_after` or the token's own lead) state that sign (\\\"lost\\\", \\\"a decline of\\\").\",\"type\":\"string\"},\"snippet\":{\"description\":\"found / reformatted: up to 200 characters around the match; a row is summarised.\",\"type\":\"string\"},\"source\":{\"examples\":[\"text\",\"insider\",\"holdings\",\"blockholder\",\"manager\"],\"type\":\"string\"},\"source_url\":{\"description\":\"The EDGAR document or filing index the number was read from.\",\"type\":\"string\"},\"ticker\":{\"type\":\"string\"},\"token\":{\"description\":\"The figure exactly as you sent it.\",\"type\":\"string\"},\"where\":{\"description\":\"found / reformatted: the section key (text) or row field (insider, holdings, blockholder, manager) the number sits in.\",\"type\":\"string\"}},\"required\":[\"token\",\"ticker\",\"source\",\"outcome\"],\"type\":\"object\"},\"type\":\"array\"},\"summary\":{\"description\":\"Counts of each outcome over `results`.\",\"properties\":{\"ambiguous\":{\"type\":\"number\"},\"computed\":{\"type\":\"number\"},\"differs\":{\"type\":\"number\"},\"error\":{\"type\":\"number\"},\"found\":{\"type\":\"number\"},\"items\":{\"type\":\"number\"},\"not_found\":{\"type\":\"number\"},\"reformatted\":{\"type\":\"number\"},\"unchecked\":{\"type\":\"number\"}},\"required\":[\"items\",\"found\",\"computed\",\"differs\",\"unchecked\",\"reformatted\",\"ambiguous\",\"not_found\",\"error\"],\"type\":\"object\"}},\"required\":[\"_meta\",\"results\",\"summary\"],\"type\":\"object\"}}",
+    "previous_check_at": "2026-12-31T07:29:20.825Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261231_0026",
    "url": "https://getotero.com/events/evt_20261231_0026/",
    "title": "Celgrid Pixel-Native Sprite & Animation Studio: description_change: celgrid_revise",
@@ -3654,162 +3814,6 @@
     "otero_id": "OTERO-2026-1907",
     "full_before": null,
     "full_after": "Stop showing a vik.bio page on the customer's own domain. The page stays at vik.bio/<handle>; the domain stops opening it (also the bare domain, if vik.bio forwarded it). If the domain uses AIvikings DNS and the key has dns:write, only the DNS records connect_vikbio_domain added are removed; other records stay, also ones that were there before with the same content (records_kept). Otherwise the answer lists them in records_to_remove for the user. Ask the user first and send confirm: true only after their yes. Safe to call again. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0016",
-   "url": "https://getotero.com/events/evt_20261230_0016/",
-   "title": "AiVikings.ai: tool_added: delete_vikbio_page",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool delete_vikbio_page added\nAfter: Delete a vik.bio page for good: its address, links, documents and stats are gone and it can't be undone. Only the page's owner can do it. Ask the user first and send confirm: true only after their yes. If the page is on the customer's own domain, the DNS records connect_vikbio_domain added are re...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0016",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "delete_vikbio_page",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool delete_vikbio_page added",
-    "before_excerpt": null,
-    "after_excerpt": "Delete a vik.bio page for good: its address, links, documents and stats are gone and it can't be undone. Only the page's owner can do it. Ask the user first and send confirm: true only after their yes. If the page is on the customer's own domain, the DNS records connect_vikbio_domain added are re...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1906",
-    "full_before": null,
-    "full_after": "Delete a vik.bio page for good: its address, links, documents and stats are gone and it can't be undone. Only the page's owner can do it. Ask the user first and send confirm: true only after their yes. If the page is on the customer's own domain, the DNS records connect_vikbio_domain added are removed first (when the domain uses AIvikings DNS and the key has dns:write); records that were there before stay (records_kept). Otherwise the answer lists them in records_to_remove for the user. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0015",
-   "url": "https://getotero.com/events/evt_20261230_0015/",
-   "title": "AiVikings.ai: tool_added: create_vikbio_page",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool create_vikbio_page added\nAfter: Create a vik.bio page with everything in one call: all or nothing, so if one field is wrong no page is made. Call check_vikbio_handle first. Goes live at once and is public: this tool can't make a draft or a preview link, so first show the user what will be on the page and get their yes. From a C...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0015",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "create_vikbio_page",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool create_vikbio_page added",
-    "before_excerpt": null,
-    "after_excerpt": "Create a vik.bio page with everything in one call: all or nothing, so if one field is wrong no page is made. Call check_vikbio_handle first. Goes live at once and is public: this tool can't make a draft or a preview link, so first show the user what will be on the page and get their yes. From a C...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1905",
-    "full_before": null,
-    "full_after": "Create a vik.bio page with everything in one call: all or nothing, so if one field is wrong no page is made. Call check_vikbio_handle first. Goes live at once and is public: this tool can't make a draft or a preview link, so first show the user what will be on the page and get their yes. From a CV or profile: jobs become entries of an experience block, projects entries of a projects block, skills and education text blocks, LinkedIn, GitHub and similar go in socials (network to handle or address), websites become links. An empty title on an experience or projects block shows a standard heading in the page's language. Leave out private details: home address, birth date, NIC or passport number, and a phone number the user did not ask to show. Never ask the user to upload a CV or photo to a public address; a photo is added by the user in the page editor (editUrl). name is up to 60 characters, bio up to 280. entity_type is person or organization; lang is en, da, sv, nb, fi, de, nl, fr, es, it, pt or pl; theme is light, dark or a hex background colour; accent is a hex colour. items uses vik.bio's own format, in page order: a link is {\"type\": \"link\", \"title\", \"url\"}; a block is a link with kind text (title = heading, body), quote (body, title = who said it), work (title, body, url), event, experience or projects; experience and projects have entries [{title, org, place, start, end, now, url, body}], where start and end are YYYY or YYYY-MM and now: true means still there (leave end out). A collection is {\"type\": \"collection\", \"title\", \"links\": [...]}. Limits: 50 links and blocks per page, 20 collections, 20 entries per block; per entry title and org 100 characters, place 80, body 600; body 2000 for text and event, 600 for quote, 300 for work. Pictures can't be sent in items: the user adds them in the page editor (editUrl). The answer has the page with its url, editUrl and the saved items with their ids. If the page was already made (for example by an earlier call that got no answer), the answer has already_existed: true and nothing new is made. Limits per customer: 5 new pages a day, 10 pages in total. Requires pages:write. When you show the user a page, tell them they can also sign in at vik.bio with the email of their AIvikings account and edit it in the browser, and give them the page's editUrl. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0014",
-   "url": "https://getotero.com/events/evt_20261230_0014/",
-   "title": "AiVikings.ai: tool_added: connect_vikbio_domain",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool connect_vikbio_domain added\nAfter: Show a vik.bio page on the customer's own domain, for example www.example.com. domain is the domain without www (example.com); subdomain is www (default; vik.bio then also forwards example.com to it) or links (links.example.com, the bare domain is left as it is). If the domain is registered here ...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0014",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "connect_vikbio_domain",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool connect_vikbio_domain added",
-    "before_excerpt": null,
-    "after_excerpt": "Show a vik.bio page on the customer's own domain, for example www.example.com. domain is the domain without www (example.com); subdomain is www (default; vik.bio then also forwards example.com to it) or links (links.example.com, the bare domain is left as it is). If the domain is registered here ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1904",
-    "full_before": null,
-    "full_after": "Show a vik.bio page on the customer's own domain, for example www.example.com. domain is the domain without www (example.com); subdomain is www (default; vik.bio then also forwards example.com to it) or links (links.example.com, the bare domain is left as it is). If the domain is registered here and uses AIvikings DNS, the DNS records are added for the user; otherwise the answer lists the records to add at the domain's DNS provider. The address works once DNS has spread and vik.bio has secured it, from a few minutes up to a few hours; check it with check_vikbio_domain. A page has one domain: if it already has another, the answer asks for replace_page_domain: true; then the records added for vik.bio on the old domain are removed too, or listed in old_domain.records_to_remove when they can't be removed here. If records in the zone are in the way (another address on the same name), the answer lists them and asks for replace_dns_records: true; if the user wants to keep them, use subdomain links instead. Ask the user before sending either. Mail and TXT records are never changed. Safe to call again. Requires pages:write and dns:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0013",
-   "url": "https://getotero.com/events/evt_20261230_0013/",
-   "title": "AiVikings.ai: tool_added: check_vikbio_handle",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool check_vikbio_handle added\nAfter: Check if a vik.bio handle (the name in vik.bio/<handle>) is free before creating a page. Handles are 2-30 lowercase letters, digits, - and _. If it is taken, suggest other handles to the user, for example with the person's name or a word from their work. Requires pages:read. If the request can't ...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0013",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "check_vikbio_handle",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool check_vikbio_handle added",
-    "before_excerpt": null,
-    "after_excerpt": "Check if a vik.bio handle (the name in vik.bio/<handle>) is free before creating a page. Handles are 2-30 lowercase letters, digits, - and _. If it is taken, suggest other handles to the user, for example with the person's name or a word from their work. Requires pages:read. If the request can't ...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1903",
-    "full_before": null,
-    "full_after": "Check if a vik.bio handle (the name in vik.bio/<handle>) is free before creating a page. Handles are 2-30 lowercase letters, digits, - and _. If it is taken, suggest other handles to the user, for example with the person's name or a word from their work. Requires pages:read. If the request can't be done, the result is ok: false with an error to pass on to the user.",
     "previous_check_at": "2026-12-29T13:16:31.195Z",
     "security_relevant": false,
     "security_reasons": []
