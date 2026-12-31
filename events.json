@@ -1,7 +1,35 @@
 {
- "generated_at": "2026-12-31T01:16:42.480Z",
+ "generated_at": "2026-12-31T04:07:24.292Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20261231_0012",
+   "server_slug": "ai-modellix-docs-search",
+   "server_name": "Modellix Docs Search",
+   "server_url": "https://docs.modellix.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.modellix%2Fdocs-search",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "query_docs_filesystem_modellix",
+   "detected_at": "2026-12-31T04:06:57.813Z",
+   "summary": "Description text of query_docs_filesystem_modellix changed (description)",
+   "before_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+   "after_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": {
+    "matched": [
+     "secret_path"
+    ],
+    "pattern_version": "1"
+   },
+   "server_version_before": "1.0.0",
+   "server_version_after": "1.0.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2026-1988"
+  },
   {
    "id": "evt_20261231_0011",
    "server_slug": "app-toolsnap-toolsnap-mcp",
@@ -22297,27 +22325,6 @@
    "server_version_after": "1.0.0",
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-0990"
-  },
-  {
-   "id": "evt_20261220_0251",
-   "server_slug": "ai-foreverlearning-conversations",
-   "server_name": "Conversations API",
-   "server_url": "https://developers.foreverlearning.ai/mcp/conversations",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.foreverlearning%2Fconversations",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "conversations_guide",
-   "detected_at": "2026-12-20T18:59:58.114Z",
-   "summary": "Description text of conversations_guide changed (description)",
-   "before_excerpt": "Read the Conversations API integration guide (snapshot of 2026-12-14, conversations-mcp 0.1.22), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...",
-   "after_excerpt": "Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.23), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": null,
-   "server_version_before": "0.1.22",
-   "server_version_after": "0.1.23",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-0989"
   }
  ]
 }

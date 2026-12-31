@@ -6,7 +6,11 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 01:16:42 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 04:07:24 +0000</lastBuildDate>
+<item><title>Modellix Docs Search: description_change: query_docs_filesystem_modellix</title><link>https://getotero.com/events/evt_20261231_0012/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261231_0012/</guid><pubDate>Thu, 31 Dec 2026 04:06:57 +0000</pubDate><category>description_change</category><category>notice</category><category>security_relevant</category><description>Suspicious wording flagged by pattern match. Description text of query_docs_filesystem_modellix changed (description)
+Before: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user&#39;s computer, the server host, or any network. The filesystem is a san...
+After: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user&#39;s computer, the server host, or any network. The filesystem is a san...
+Source: https://docs.modellix.ai/mcp</description></item>
 <item><title>ToolSnap MCP: description_change: keyword_research</title><link>https://getotero.com/events/evt_20261231_0011/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261231_0011/</guid><pubDate>Thu, 31 Dec 2026 01:16:27 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of keyword_research changed (description)
 Before: Google Ads volume/CPC/competition for 1-20 keywords. $0.04 USDC/call. Paid: calling without a payment payload returns a structured 402 with payment options — that response is the documented behavior, not a failure.
 After: Google Ads volume/CPC/competition for 1-20 keywords. $0.25 USDC/call. Paid: calling without a payment payload returns a structured 402 with payment options — that response is the documented behavior, not a failure.
@@ -368,9 +372,5 @@ Source: https://developers.foreverlearning.ai/mcp/conversations</description></i
 Before: Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-20). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as &quot;conversationChat&quot;, or &quot;POST /v1/conversation/sessions&quot;): that op...
 After: Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-29). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as &quot;conversationChat&quot;, or &quot;POST /v1/conversation/sessions&quot;): that op...
 Source: https://developers.foreverlearning.ai/mcp/conversations</description></item>
-<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: description_change: get_financial_ratios</title><link>https://getotero.com/events/evt_20261229_0098/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261229_0098/</guid><pubDate>Tue, 29 Dec 2026 21:55:26 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of get_financial_ratios changed (input.categories.description, input.period_end_before.description)
-Before: Ratio categories to include (see the enum). Omit to return every category this ticker has except growth and rank, which are returned only when named here. `valuation` (graham_number, ncav_per_share) are precomputed at each fiscal period end. Availability is per-ticker (the envelope lists this tic...
-After: Ratio categories to include (see the enum). Omit for every category this ticker has except growth and rank, returned only when named here. `owner_earnings` is the per-share figure and its growth. `valuation` (graham_number, ncav_per_share) are precomputed at each fiscal period end. The envelope l...
-Source: https://mcp.valuein.biz/mcp</description></item>
 </channel>
 </rss>
