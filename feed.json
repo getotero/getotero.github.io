@@ -6,6 +6,505 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20261231_0025",
+   "url": "https://getotero.com/events/evt_20261231_0025/",
+   "title": "Watchfire by 1Alexander: description_change: get_visibility",
+   "date_published": "2026-12-31T07:29:36.431Z",
+   "content_text": "Description text of get_visibility changed (description)\nBefore: Summarize non-branded visibility and brand knowledge from saved answers. Return weekly mention rates, ranking, changes where prompt coverage matches, and share of voice by engine, overall, and per competitor.\nAfter: Summarize non-branded visibility and brand knowledge from saved answers. Return weekly mention rates, ranking, changes where prompt coverage matches, and share of voice by engine, overall, and per competitor. Set per_prompt_limit to add a weekly breakdown per prompt.\nSource: https://1alexander.ai/watchfire/api/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0025",
+    "server_slug": "ai-1alexander-ai-visibility-tracker",
+    "server_name": "Watchfire by 1Alexander",
+    "server_url": "https://1alexander.ai/watchfire/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_visibility",
+    "detected_at": "2026-12-31T07:29:36.431Z",
+    "summary": "Description text of get_visibility changed (description)",
+    "before_excerpt": "Summarize non-branded visibility and brand knowledge from saved answers. Return weekly mention rates, ranking, changes where prompt coverage matches, and share of voice by engine, overall, and per competitor.",
+    "after_excerpt": "Summarize non-branded visibility and brand knowledge from saved answers. Return weekly mention rates, ranking, changes where prompt coverage matches, and share of voice by engine, overall, and per competitor. Set per_prompt_limit to add a weekly breakdown per prompt.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.2",
+    "server_version_after": "1.0.2",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-2001",
+    "full_before": "Summarize non-branded visibility and brand knowledge from saved answers. Return weekly mention rates, ranking, changes where prompt coverage matches, and share of voice by engine, overall, and per competitor.",
+    "full_after": "Summarize non-branded visibility and brand knowledge from saved answers. Return weekly mention rates, ranking, changes where prompt coverage matches, and share of voice by engine, overall, and per competitor. Set per_prompt_limit to add a weekly breakdown per prompt.",
+    "previous_check_at": "2026-12-30T04:08:40.958Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0024",
+   "url": "https://getotero.com/events/evt_20261231_0024/",
+   "title": "Watchfire by 1Alexander: schema_change: get_visibility",
+   "date_published": "2026-12-31T07:29:36.431Z",
+   "content_text": "Optional argument 'per_prompt_limit' added; optional argument 'per_prompt_offset' added; optional argument 'per_prompt_total' added in get_visibility (0 breaking, 3 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"engine\":{\"description\":\"Filter to answers from this engine.\",\"enum\":[\"chatgpt\",\"gemini\",\"perplex...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"engine\":{\"description\":\"Filter to answers from this engine.\",\"enum\":[\"chatgpt\",\"gemini\",\"perplex...\nSource: https://1alexander.ai/watchfire/api/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0024",
+    "server_slug": "ai-1alexander-ai-visibility-tracker",
+    "server_name": "Watchfire by 1Alexander",
+    "server_url": "https://1alexander.ai/watchfire/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "get_visibility",
+    "detected_at": "2026-12-31T07:29:36.431Z",
+    "summary": "Optional argument 'per_prompt_limit' added; optional argument 'per_prompt_offset' added; optional argument 'per_prompt_total' added in get_visibility (0 breaking, 3 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"engine\":{\"description\":\"Filter to answers from this engine.\",\"enum\":[\"chatgpt\",\"gemini\",\"perplex...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"engine\":{\"description\":\"Filter to answers from this engine.\",\"enum\":[\"chatgpt\",\"gemini\",\"perplex...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.2",
+    "server_version_after": "1.0.2",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-2000",
+    "full_before": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"engine\":{\"description\":\"Filter to answers from this engine.\",\"enum\":[\"chatgpt\",\"gemini\",\"perplexity\",\"google_aio\",\"google_ai_mode\",\"grok\"],\"type\":\"string\"},\"weeks\":{\"default\":8,\"description\":\"Number of weeks of visibility history to request.\",\"maximum\":52,\"minimum\":1,\"type\":\"integer\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"brand_knowledge\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"competitor_share_of_voice\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"competitor_id\":{\"type\":[\"string\",\"null\"]},\"entity_name\":{\"type\":\"string\"},\"entity_type\":{\"enum\":[\"brand\",\"competitor\",\"unmatched\"],\"type\":\"string\"},\"mentions\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"share_of_voice\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"},\"share_pct\":{\"maximum\":100,\"minimum\":0,\"type\":\"number\"},\"tracked\":{\"type\":\"boolean\"}},\"required\":[\"entity_name\",\"entity_type\",\"competitor_id\",\"tracked\",\"mentions\",\"share_of_voice\",\"share_pct\"],\"type\":\"object\"},\"type\":\"array\"},\"effective_weeks\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"error\":{\"type\":\"string\"},\"history_capped\":{\"type\":\"boolean\"},\"history_notice\":{\"type\":\"string\"},\"info_url\":{\"type\":\"string\"},\"message\":{\"type\":\"string\"},\"next_check\":{\"additionalProperties\":false,\"properties\":{\"cadence\":{\"enum\":[\"weekly\",\"daily\",\"monthly\"],\"type\":\"string\"},\"next_check_at\":{\"format\":\"date-time\",\"pattern\":\"^(?:(?:\\\\d\\\\d[2468][048]|\\\\d\\\\d[13579][26]|\\\\d\\\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\\\d|30)|(?:02)-(?:0[1-9]|1\\\\d|2[0-8])))T(?:(?:[01]\\\\d|2[0-3]):[0-5]\\\\d:[0-5]\\\\d(?:\\\\.\\\\d+)?(?:Z))$\",\"type\":\"string\"},\"status\":{\"const\":\"period_check_used\",\"type\":\"string\"}},\"required\":[\"status\",\"next_check_at\",\"cadence\"],\"type\":\"object\"},\"per_prompt\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"prompt_id\":{\"type\":\"string\"},\"weeks\":{\"items\":{\"additionalProperties\":{},\"properties\":{\"ai_visibility_score\":{\"minimum\":0,\"type\":\"number\"},\"ai_visibility_score_per_answer\":{\"maximum\":100,\"minimum\":0,\"type\":\"number\"},\"top_1_mention_rate\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"},\"top_3_mention_rate\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"}},\"required\":[\"ai_visibility_score\",\"ai_visibility_score_per_answer\",\"top_1_mention_rate\",\"top_3_mention_rate\"],\"type\":\"object\"},\"type\":\"array\"}},\"required\":[\"weeks\"],\"type\":\"object\"},\"type\":\"array\"},\"requested_weeks\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"scope\":{\"type\":\"string\"},\"share_of_voice\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"brands\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"entity_name\":{\"type\":\"string\"},\"mentions\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"share_pct\":{\"type\":\"number\"},\"tracked\":{\"type\":\"boolean\"}},\"required\":[\"entity_name\",\"tracked\",\"mentions\",\"share_pct\"],\"type\":\"object\"},\"type\":\"array\"},\"engine\":{\"type\":\"string\"},\"reason\":{\"type\":\"string\"},\"share_of_voice\":{\"type\":[\"number\",\"null\"]},\"week\":{\"type\":\"string\"}},\"required\":[\"week\",\"share_of_voice\",\"brands\",\"engine\"],\"type\":\"object\"},\"type\":\"array\"},\"share_of_voice_overall\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"brands\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"entity_name\":{\"type\":\"string\"},\"mentions\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"share_pct\":{\"type\":\"number\"},\"tracked\":{\"type\":\"boolean\"}},\"required\":[\"entity_name\",\"tracked\",\"mentions\",\"share_pct\"],\"type\":\"object\"},\"type\":\"array\"},\"reason\":{\"type\":\"string\"},\"share_of_voice\":{\"type\":[\"number\",\"null\"]},\"week\":{\"type\":\"string\"}},\"required\":[\"week\",\"share_of_voice\",\"brands\"],\"type\":\"object\"},\"type\":\"array\"},\"status\":{\"type\":\"string\"},\"summary\":{\"type\":\"string\"},\"summary_week\":{\"type\":[\"string\",\"null\"]},\"unbranded\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"weeks\":{\"items\":{\"additionalProperties\":{},\"properties\":{\"ai_visibility_score\":{\"minimum\":0,\"type\":\"number\"},\"ai_visibility_score_per_answer\":{\"maximum\":100,\"minimum\":0,\"type\":\"number\"},\"top_1_mention_rate\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"},\"top_3_mention_rate\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"}},\"required\":[\"ai_visibility_score\",\"ai_visibility_score_per_answer\",\"top_1_mention_rate\",\"top_3_mention_rate\"],\"type\":\"object\"},\"type\":\"array\"},\"window_weeks\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"}},\"type\":\"object\"}}",
+    "full_after": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"engine\":{\"description\":\"Filter to answers from this engine.\",\"enum\":[\"chatgpt\",\"gemini\",\"perplexity\",\"google_aio\",\"google_ai_mode\",\"grok\"],\"type\":\"string\"},\"per_prompt_limit\":{\"default\":0,\"description\":\"How many prompts to break down by week in per_prompt. Defaults to 0, because the breakdown is long.\",\"maximum\":50,\"minimum\":0,\"type\":\"integer\"},\"per_prompt_offset\":{\"default\":0,\"description\":\"How many prompts to skip in per_prompt.\",\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"weeks\":{\"default\":8,\"description\":\"Number of weeks of visibility history to request.\",\"maximum\":52,\"minimum\":1,\"type\":\"integer\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"brand_knowledge\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"competitor_share_of_voice\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"competitor_id\":{\"type\":[\"string\",\"null\"]},\"entity_name\":{\"type\":\"string\"},\"entity_type\":{\"enum\":[\"brand\",\"competitor\",\"unmatched\"],\"type\":\"string\"},\"mentions\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"share_of_voice\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"},\"share_pct\":{\"maximum\":100,\"minimum\":0,\"type\":\"number\"},\"tracked\":{\"type\":\"boolean\"}},\"required\":[\"entity_name\",\"entity_type\",\"competitor_id\",\"tracked\",\"mentions\",\"share_of_voice\",\"share_pct\"],\"type\":\"object\"},\"type\":\"array\"},\"effective_weeks\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"error\":{\"type\":\"string\"},\"history_capped\":{\"type\":\"boolean\"},\"history_notice\":{\"type\":\"string\"},\"info_url\":{\"type\":\"string\"},\"message\":{\"type\":\"string\"},\"next_check\":{\"additionalProperties\":false,\"properties\":{\"cadence\":{\"enum\":[\"weekly\",\"daily\",\"monthly\"],\"type\":\"string\"},\"next_check_at\":{\"format\":\"date-time\",\"pattern\":\"^(?:(?:\\\\d\\\\d[2468][048]|\\\\d\\\\d[13579][26]|\\\\d\\\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\\\d|30)|(?:02)-(?:0[1-9]|1\\\\d|2[0-8])))T(?:(?:[01]\\\\d|2[0-3]):[0-5]\\\\d:[0-5]\\\\d(?:\\\\.\\\\d+)?(?:Z))$\",\"type\":\"string\"},\"status\":{\"const\":\"period_check_used\",\"type\":\"string\"}},\"required\":[\"status\",\"next_check_at\",\"cadence\"],\"type\":\"object\"},\"per_prompt\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"prompt_id\":{\"type\":\"string\"},\"weeks\":{\"items\":{\"additionalProperties\":{},\"properties\":{\"ai_visibility_score\":{\"minimum\":0,\"type\":\"number\"},\"ai_visibility_score_per_answer\":{\"maximum\":100,\"minimum\":0,\"type\":\"number\"},\"top_1_mention_rate\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"},\"top_3_mention_rate\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"}},\"required\":[\"ai_visibility_score\",\"ai_visibility_score_per_answer\",\"top_1_mention_rate\",\"top_3_mention_rate\"],\"type\":\"object\"},\"type\":\"array\"}},\"required\":[\"weeks\"],\"type\":\"object\"},\"type\":\"array\"},\"per_prompt_total\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"requested_weeks\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"scope\":{\"type\":\"string\"},\"share_of_voice\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"brands\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"entity_name\":{\"type\":\"string\"},\"mentions\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"share_pct\":{\"type\":\"number\"},\"tracked\":{\"type\":\"boolean\"}},\"required\":[\"entity_name\",\"tracked\",\"mentions\",\"share_pct\"],\"type\":\"object\"},\"type\":\"array\"},\"engine\":{\"type\":\"string\"},\"reason\":{\"type\":\"string\"},\"share_of_voice\":{\"type\":[\"number\",\"null\"]},\"week\":{\"type\":\"string\"}},\"required\":[\"week\",\"share_of_voice\",\"brands\",\"engine\"],\"type\":\"object\"},\"type\":\"array\"},\"share_of_voice_overall\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"brands\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"entity_name\":{\"type\":\"string\"},\"mentions\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"share_pct\":{\"type\":\"number\"},\"tracked\":{\"type\":\"boolean\"}},\"required\":[\"entity_name\",\"tracked\",\"mentions\",\"share_pct\"],\"type\":\"object\"},\"type\":\"array\"},\"reason\":{\"type\":\"string\"},\"share_of_voice\":{\"type\":[\"number\",\"null\"]},\"week\":{\"type\":\"string\"}},\"required\":[\"week\",\"share_of_voice\",\"brands\"],\"type\":\"object\"},\"type\":\"array\"},\"status\":{\"type\":\"string\"},\"summary\":{\"type\":\"string\"},\"summary_week\":{\"type\":[\"string\",\"null\"]},\"unbranded\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"weeks\":{\"items\":{\"additionalProperties\":{},\"properties\":{\"ai_visibility_score\":{\"minimum\":0,\"type\":\"number\"},\"ai_visibility_score_per_answer\":{\"maximum\":100,\"minimum\":0,\"type\":\"number\"},\"top_1_mention_rate\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"},\"top_3_mention_rate\":{\"maximum\":1,\"minimum\":0,\"type\":\"number\"}},\"required\":[\"ai_visibility_score\",\"ai_visibility_score_per_answer\",\"top_1_mention_rate\",\"top_3_mention_rate\"],\"type\":\"object\"},\"type\":\"array\"},\"window_weeks\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"}},\"type\":\"object\"}}",
+    "previous_check_at": "2026-12-30T04:08:40.958Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0023",
+   "url": "https://getotero.com/events/evt_20261231_0023/",
+   "title": "Watchfire by 1Alexander: schema_change: get_prompt_answers",
+   "date_published": "2026-12-31T07:29:36.431Z",
+   "content_text": "Constraints of 'limit' changed in get_prompt_answers (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"detail\":{\"default\":\"compact\",\"description\":\"Use full for complete answer text and stored citatio...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"detail\":{\"default\":\"compact\",\"description\":\"Use full for complete answer text and stored citatio...\nSource: https://1alexander.ai/watchfire/api/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0023",
+    "server_slug": "ai-1alexander-ai-visibility-tracker",
+    "server_name": "Watchfire by 1Alexander",
+    "server_url": "https://1alexander.ai/watchfire/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "get_prompt_answers",
+    "detected_at": "2026-12-31T07:29:36.431Z",
+    "summary": "Constraints of 'limit' changed in get_prompt_answers (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"detail\":{\"default\":\"compact\",\"description\":\"Use full for complete answer text and stored citatio...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"detail\":{\"default\":\"compact\",\"description\":\"Use full for complete answer text and stored citatio...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.2",
+    "server_version_after": "1.0.2",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1999",
+    "full_before": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"detail\":{\"default\":\"compact\",\"description\":\"Use full for complete answer text and stored citation details.\",\"enum\":[\"compact\",\"full\"],\"type\":\"string\"},\"engine\":{\"description\":\"Filter to answers from this engine.\",\"enum\":[\"chatgpt\",\"gemini\",\"perplexity\",\"google_aio\",\"google_ai_mode\",\"grok\"],\"type\":\"string\"},\"limit\":{\"default\":50,\"description\":\"Maximum number of results to return.\",\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"offset\":{\"default\":0,\"description\":\"Number of results to skip.\",\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"prompt_id\":{\"description\":\"Filter to this tracked prompt ID.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$\",\"type\":\"string\"},\"since\":{\"description\":\"Earliest answer timestamp, inclusive, in ISO 8601 UTC.\",\"format\":\"date-time\",\"pattern\":\"^(?:(?:\\\\d\\\\d[2468][048]|\\\\d\\\\d[13579][26]|\\\\d\\\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\\\d|30)|(?:02)-(?:0[1-9]|1\\\\d|2[0-8])))T(?:(?:[01]\\\\d|2[0-3]):[0-5]\\\\d:[0-5]\\\\d(?:\\\\.\\\\d+)?(?:Z))$\",\"type\":\"string\"},\"until\":{\"description\":\"Latest answer timestamp, inclusive, in ISO 8601 UTC.\",\"format\":\"date-time\",\"pattern\":\"^(?:(?:\\\\d\\\\d[2468][048]|\\\\d\\\\d[13579][26]|\\\\d\\\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\\\d|30)|(?:02)-(?:0[1-9]|1\\\\d|2[0-8])))T(?:(?:[01]\\\\d|2[0-3]):[0-5]\\\\d:[0-5]\\\\d(?:\\\\.\\\\d+)?(?:Z))$\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"answers\":{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},\"error\":{\"type\":\"string\"},\"info_url\":{\"type\":\"string\"},\"message\":{\"type\":\"string\"},\"scope\":{\"type\":\"string\"},\"status\":{\"type\":\"string\"},\"total\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"}},\"type\":\"object\"}}",
+    "full_after": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"detail\":{\"default\":\"compact\",\"description\":\"Use full for complete answer text and stored citation details.\",\"enum\":[\"compact\",\"full\"],\"type\":\"string\"},\"engine\":{\"description\":\"Filter to answers from this engine.\",\"enum\":[\"chatgpt\",\"gemini\",\"perplexity\",\"google_aio\",\"google_ai_mode\",\"grok\"],\"type\":\"string\"},\"limit\":{\"default\":10,\"description\":\"Maximum number of results to return.\",\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"offset\":{\"default\":0,\"description\":\"Number of results to skip.\",\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"prompt_id\":{\"description\":\"Filter to this tracked prompt ID.\",\"format\":\"uuid\",\"pattern\":\"^([0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[1-8][0-9a-fA-F]{3}-[89abAB][0-9a-fA-F]{3}-[0-9a-fA-F]{12}|00000000-0000-0000-0000-000000000000|ffffffff-ffff-ffff-ffff-ffffffffffff)$\",\"type\":\"string\"},\"since\":{\"description\":\"Earliest answer timestamp, inclusive, in ISO 8601 UTC.\",\"format\":\"date-time\",\"pattern\":\"^(?:(?:\\\\d\\\\d[2468][048]|\\\\d\\\\d[13579][26]|\\\\d\\\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\\\d|30)|(?:02)-(?:0[1-9]|1\\\\d|2[0-8])))T(?:(?:[01]\\\\d|2[0-3]):[0-5]\\\\d:[0-5]\\\\d(?:\\\\.\\\\d+)?(?:Z))$\",\"type\":\"string\"},\"until\":{\"description\":\"Latest answer timestamp, inclusive, in ISO 8601 UTC.\",\"format\":\"date-time\",\"pattern\":\"^(?:(?:\\\\d\\\\d[2468][048]|\\\\d\\\\d[13579][26]|\\\\d\\\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\\\d|30)|(?:02)-(?:0[1-9]|1\\\\d|2[0-8])))T(?:(?:[01]\\\\d|2[0-3]):[0-5]\\\\d:[0-5]\\\\d(?:\\\\.\\\\d+)?(?:Z))$\",\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"answers\":{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},\"error\":{\"type\":\"string\"},\"info_url\":{\"type\":\"string\"},\"message\":{\"type\":\"string\"},\"scope\":{\"type\":\"string\"},\"status\":{\"type\":\"string\"},\"total\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"}},\"type\":\"object\"}}",
+    "previous_check_at": "2026-12-30T04:08:40.958Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0022",
+   "url": "https://getotero.com/events/evt_20261231_0022/",
+   "title": "Watchfire by 1Alexander: schema_change: get_csv_export",
+   "date_published": "2026-12-31T07:29:36.431Z",
+   "content_text": "Allowed values of 'resource' widened in get_csv_export (0 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"resource\":{\"description\":\"REST resource to export.\",\"enum\":[\"brands\",\"prompts\",\"prompts/archived...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"resource\":{\"description\":\"REST resource to export.\",\"enum\":[\"brands\",\"prompts\",\"prompts/archived...\nSource: https://1alexander.ai/watchfire/api/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0022",
+    "server_slug": "ai-1alexander-ai-visibility-tracker",
+    "server_name": "Watchfire by 1Alexander",
+    "server_url": "https://1alexander.ai/watchfire/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "get_csv_export",
+    "detected_at": "2026-12-31T07:29:36.431Z",
+    "summary": "Allowed values of 'resource' widened in get_csv_export (0 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"resource\":{\"description\":\"REST resource to export.\",\"enum\":[\"brands\",\"prompts\",\"prompts/archived...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"resource\":{\"description\":\"REST resource to export.\",\"enum\":[\"brands\",\"prompts\",\"prompts/archived...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.2",
+    "server_version_after": "1.0.2",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1998",
+    "full_before": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"resource\":{\"description\":\"REST resource to export.\",\"enum\":[\"brands\",\"prompts\",\"prompts/archived\",\"runs\",\"answers\",\"metrics\",\"competitors\",\"sources/domains\",\"sources/urls\",\"geo-audits\",\"fan-outs\"],\"type\":\"string\"}},\"required\":[\"resource\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"error\":{\"type\":\"string\"},\"info_url\":{\"type\":\"string\"},\"message\":{\"type\":\"string\"},\"scope\":{\"type\":\"string\"},\"status\":{\"type\":\"string\"},\"url\":{\"format\":\"uri\",\"type\":\"string\"}},\"type\":\"object\"}}",
+    "full_after": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"brand_id\":{\"description\":\"Workspace brand ID, exact name, or domain.\",\"maxLength\":253,\"minLength\":1,\"type\":\"string\"},\"resource\":{\"description\":\"REST resource to export.\",\"enum\":[\"brands\",\"prompts\",\"prompts/archived\",\"runs\",\"answers\",\"metrics\",\"competitors\",\"actions\",\"goals\",\"page-changes\",\"sources/domains\",\"sources/urls\",\"geo-audits\",\"fan-outs\"],\"type\":\"string\"}},\"required\":[\"resource\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"error\":{\"type\":\"string\"},\"info_url\":{\"type\":\"string\"},\"message\":{\"type\":\"string\"},\"scope\":{\"type\":\"string\"},\"status\":{\"type\":\"string\"},\"url\":{\"format\":\"uri\",\"type\":\"string\"}},\"type\":\"object\"}}",
+    "previous_check_at": "2026-12-30T04:08:40.958Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0021",
+   "url": "https://getotero.com/events/evt_20261231_0021/",
+   "title": "Watchfire by 1Alexander: tool_added: update_action",
+   "date_published": "2026-12-31T07:29:36.431Z",
+   "content_text": "New tool update_action added\nAfter: Change the status, due date, priority, title or description of an action from list_actions. Fields you omit stay as they are. Only actions someone wrote can be reworded: ones Watchfire suggested keep their title and description.\nSource: https://1alexander.ai/watchfire/api/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0021",
+    "server_slug": "ai-1alexander-ai-visibility-tracker",
+    "server_name": "Watchfire by 1Alexander",
+    "server_url": "https://1alexander.ai/watchfire/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "update_action",
+    "detected_at": "2026-12-31T07:29:36.431Z",
+    "summary": "New tool update_action added",
+    "before_excerpt": null,
+    "after_excerpt": "Change the status, due date, priority, title or description of an action from list_actions. Fields you omit stay as they are. Only actions someone wrote can be reworded: ones Watchfire suggested keep their title and description.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.2",
+    "server_version_after": "1.0.2",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1997",
+    "full_before": null,
+    "full_after": "Change the status, due date, priority, title or description of an action from list_actions. Fields you omit stay as they are. Only actions someone wrote can be reworded: ones Watchfire suggested keep their title and description.",
+    "previous_check_at": "2026-12-30T04:08:40.958Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0020",
+   "url": "https://getotero.com/events/evt_20261231_0020/",
+   "title": "Watchfire by 1Alexander: tool_added: list_page_changes",
+   "date_published": "2026-12-31T07:29:36.431Z",
+   "content_text": "New tool list_page_changes added\nAfter: List a brand's own pages that AI answers started citing (won), stopped citing (lost), cite more or cite fewer times than in the equally long period before, biggest change first. Counts are answers that cite the page. Compare the two answer totals first: more or fewer answers checked also moves th...\nSource: https://1alexander.ai/watchfire/api/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0020",
+    "server_slug": "ai-1alexander-ai-visibility-tracker",
+    "server_name": "Watchfire by 1Alexander",
+    "server_url": "https://1alexander.ai/watchfire/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "list_page_changes",
+    "detected_at": "2026-12-31T07:29:36.431Z",
+    "summary": "New tool list_page_changes added",
+    "before_excerpt": null,
+    "after_excerpt": "List a brand's own pages that AI answers started citing (won), stopped citing (lost), cite more or cite fewer times than in the equally long period before, biggest change first. Counts are answers that cite the page. Compare the two answer totals first: more or fewer answers checked also moves th...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.2",
+    "server_version_after": "1.0.2",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1996",
+    "full_before": null,
+    "full_after": "List a brand's own pages that AI answers started citing (won), stopped citing (lost), cite more or cite fewer times than in the equally long period before, biggest change first. Counts are answers that cite the page. Compare the two answer totals first: more or fewer answers checked also moves these counts. Requires Pro.",
+    "previous_check_at": "2026-12-30T04:08:40.958Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0019",
+   "url": "https://getotero.com/events/evt_20261231_0019/",
+   "title": "Watchfire by 1Alexander: tool_added: list_goals",
+   "date_published": "2026-12-31T07:29:36.431Z",
+   "content_text": "New tool list_goals added\nAfter: List each active brand's mention rate goal, used as source goal (how often answers cite its own site) and drop warning with its rates over the last 7 days, counting every answer. Brands with neither are left out. Percentages run from 0 to 100. Requires Pro.\nSource: https://1alexander.ai/watchfire/api/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0019",
+    "server_slug": "ai-1alexander-ai-visibility-tracker",
+    "server_name": "Watchfire by 1Alexander",
+    "server_url": "https://1alexander.ai/watchfire/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "list_goals",
+    "detected_at": "2026-12-31T07:29:36.431Z",
+    "summary": "New tool list_goals added",
+    "before_excerpt": null,
+    "after_excerpt": "List each active brand's mention rate goal, used as source goal (how often answers cite its own site) and drop warning with its rates over the last 7 days, counting every answer. Brands with neither are left out. Percentages run from 0 to 100. Requires Pro.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.2",
+    "server_version_after": "1.0.2",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1995",
+    "full_before": null,
+    "full_after": "List each active brand's mention rate goal, used as source goal (how often answers cite its own site) and drop warning with its rates over the last 7 days, counting every answer. Brands with neither are left out. Percentages run from 0 to 100. Requires Pro.",
+    "previous_check_at": "2026-12-30T04:08:40.958Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0018",
+   "url": "https://getotero.com/events/evt_20261231_0018/",
+   "title": "Watchfire by 1Alexander: tool_added: list_actions",
+   "date_published": "2026-12-31T07:29:36.431Z",
+   "content_text": "New tool list_actions added\nAfter: List the actions on the Actions page that a teammate accepted or added, nearest due date first. Suggestions nobody has accepted are left out. Reads every active brand when brand_id is omitted.\nSource: https://1alexander.ai/watchfire/api/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0018",
+    "server_slug": "ai-1alexander-ai-visibility-tracker",
+    "server_name": "Watchfire by 1Alexander",
+    "server_url": "https://1alexander.ai/watchfire/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "list_actions",
+    "detected_at": "2026-12-31T07:29:36.431Z",
+    "summary": "New tool list_actions added",
+    "before_excerpt": null,
+    "after_excerpt": "List the actions on the Actions page that a teammate accepted or added, nearest due date first. Suggestions nobody has accepted are left out. Reads every active brand when brand_id is omitted.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.2",
+    "server_version_after": "1.0.2",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1994",
+    "full_before": null,
+    "full_after": "List the actions on the Actions page that a teammate accepted or added, nearest due date first. Suggestions nobody has accepted are left out. Reads every active brand when brand_id is omitted.",
+    "previous_check_at": "2026-12-30T04:08:40.958Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0017",
+   "url": "https://getotero.com/events/evt_20261231_0017/",
+   "title": "Watchfire by 1Alexander: tool_added: create_action",
+   "date_published": "2026-12-31T07:29:36.431Z",
+   "content_text": "New tool create_action added\nAfter: Add an action to a brand’s Actions page as to do. Nobody is assigned and no email is sent.\nSource: https://1alexander.ai/watchfire/api/mcp",
+   "tags": [
+    "tool_added",
+    "info"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0017",
+    "server_slug": "ai-1alexander-ai-visibility-tracker",
+    "server_name": "Watchfire by 1Alexander",
+    "server_url": "https://1alexander.ai/watchfire/api/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.1alexander%2Fai-visibility-tracker",
+    "type": "tool_added",
+    "severity": "info",
+    "tool": "create_action",
+    "detected_at": "2026-12-31T07:29:36.431Z",
+    "summary": "New tool create_action added",
+    "before_excerpt": null,
+    "after_excerpt": "Add an action to a brand’s Actions page as to do. Nobody is assigned and no email is sent.",
+    "excerpt_truncated": false,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.2",
+    "server_version_after": "1.0.2",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1993",
+    "full_before": null,
+    "full_after": "Add an action to a brand’s Actions page as to do. Nobody is assigned and no email is sent.",
+    "previous_check_at": "2026-12-30T04:08:40.958Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0016",
+   "url": "https://getotero.com/events/evt_20261231_0016/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: list_report_versions",
+   "date_published": "2026-12-31T07:29:20.825Z",
+   "content_text": "Description text of list_report_versions changed (input.limit.description, input.report_id.description)\nBefore: Maximum number of archived versions to return (1–100). Defaults to 20.\nAfter: Versions per page.\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0016",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "list_report_versions",
+    "detected_at": "2026-12-31T07:29:20.825Z",
+    "summary": "Description text of list_report_versions changed (input.limit.description, input.report_id.description)",
+    "before_excerpt": "Maximum number of archived versions to return (1–100). Defaults to 20.",
+    "after_excerpt": "Versions per page.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.77.2",
+    "server_version_after": "3.78.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1992",
+    "full_before": "Maximum number of archived versions to return (1–100). Defaults to 20.",
+    "full_after": "Versions per page.",
+    "previous_check_at": "2026-12-31T01:16:10.152Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0015",
+   "url": "https://getotero.com/events/evt_20261231_0015/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: list_report_versions",
+   "date_published": "2026-12-31T07:29:20.825Z",
+   "content_text": "Optional argument 'all_saves' added; required argument 'versions[].edition' added; required argument 'versions[].while_writing' added in list_report_versions (2 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"cursor\":{\"description\":\"Cursor from the previous response's `next_cursor` — the smallest version number on the previous page. Omit for the first page.\",\"exclusiveMinimum\":0,\"maximu...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"all_saves\":{\"default\":false,\"description\":\"Also list the saves made while the report was being written.\",\"type\":\"boolean\"},\"cursor\":{\"description\":\"Cursor from the previous respons...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0015",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "list_report_versions",
+    "detected_at": "2026-12-31T07:29:20.825Z",
+    "summary": "Optional argument 'all_saves' added; required argument 'versions[].edition' added; required argument 'versions[].while_writing' added in list_report_versions (2 breaking, 1 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"cursor\":{\"description\":\"Cursor from the previous response's `next_cursor` — the smallest version number on the previous page. Omit for the first page.\",\"exclusiveMinimum\":0,\"maximu...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"all_saves\":{\"default\":false,\"description\":\"Also list the saves made while the report was being written.\",\"type\":\"boolean\"},\"cursor\":{\"description\":\"Cursor from the previous respons...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.77.2",
+    "server_version_after": "3.78.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1991",
+    "full_before": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"cursor\":{\"description\":\"Cursor from the previous response's `next_cursor` — the smallest version number on the previous page. Omit for the first page.\",\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},\"limit\":{\"default\":20,\"description\":\"Maximum number of archived versions to return (1–100). Defaults to 20.\",\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"report_id\":{\"description\":\"Identifier of the report whose version history to list, as returned by create_report or list_my_reports.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"report_id\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"next_cursor\":{\"anyOf\":[{\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},{\"type\":\"null\"}]},\"versions\":{\"items\":{\"properties\":{\"abstract\":{\"type\":[\"string\",\"null\"]},\"author_id\":{\"type\":\"string\"},\"created_at\":{\"type\":\"number\"},\"r2_key_markdown\":{\"type\":\"string\"},\"r2_key_spec\":{\"type\":\"string\"},\"report_id\":{\"type\":\"string\"},\"summary\":{\"type\":[\"string\",\"null\"]},\"title\":{\"type\":\"string\"},\"version\":{\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"}},\"required\":[\"report_id\",\"version\",\"author_id\",\"title\",\"abstract\",\"r2_key_spec\",\"r2_key_markdown\",\"created_at\",\"summary\"],\"type\":\"object\"},\"type\":\"array\"}},\"required\":[\"_meta\",\"versions\",\"next_cursor\"],\"type\":\"object\"}}",
+    "full_after": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"all_saves\":{\"default\":false,\"description\":\"Also list the saves made while the report was being written.\",\"type\":\"boolean\"},\"cursor\":{\"description\":\"Cursor from the previous response's `next_cursor` — the smallest version number on the previous page. Omit for the first page.\",\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},\"limit\":{\"default\":20,\"description\":\"Versions per page.\",\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"report_id\":{\"description\":\"Id from `create_report` or `list_my_reports`.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"report_id\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"next_cursor\":{\"anyOf\":[{\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},{\"type\":\"null\"}]},\"versions\":{\"items\":{\"properties\":{\"abstract\":{\"type\":[\"string\",\"null\"]},\"author_id\":{\"type\":\"string\"},\"created_at\":{\"type\":\"number\"},\"edition\":{\"description\":\"The number to show a person; `version` is the lock and the archive key.\",\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},\"r2_key_markdown\":{\"type\":\"string\"},\"r2_key_spec\":{\"type\":\"string\"},\"report_id\":{\"type\":\"string\"},\"summary\":{\"type\":[\"string\",\"null\"]},\"title\":{\"type\":\"string\"},\"version\":{\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},\"while_writing\":{\"description\":\"True for a save made while the report was still being written.\",\"type\":\"boolean\"}},\"required\":[\"report_id\",\"version\",\"author_id\",\"title\",\"abstract\",\"r2_key_spec\",\"r2_key_markdown\",\"created_at\",\"summary\",\"edition\",\"while_writing\"],\"type\":\"object\"},\"type\":\"array\"}},\"required\":[\"_meta\",\"versions\",\"next_cursor\"],\"type\":\"object\"}}",
+    "previous_check_at": "2026-12-31T01:16:10.152Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0014",
+   "url": "https://getotero.com/events/evt_20261231_0014/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: get_report_version",
+   "date_published": "2026-12-31T07:29:20.825Z",
+   "content_text": "Description text of get_report_version changed (input.report_id.description)\nBefore: Identifier of the report whose archived version to fetch, as returned by create_report or list_my_reports.\nAfter: Id from `create_report` or `list_my_reports`.\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0014",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_report_version",
+    "detected_at": "2026-12-31T07:29:20.825Z",
+    "summary": "Description text of get_report_version changed (input.report_id.description)",
+    "before_excerpt": "Identifier of the report whose archived version to fetch, as returned by create_report or list_my_reports.",
+    "after_excerpt": "Id from `create_report` or `list_my_reports`.",
+    "excerpt_truncated": false,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.77.2",
+    "server_version_after": "3.78.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1990",
+    "full_before": "Identifier of the report whose archived version to fetch, as returned by create_report or list_my_reports.",
+    "full_after": "Id from `create_report` or `list_my_reports`.",
+    "previous_check_at": "2026-12-31T01:16:10.152Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20261231_0013",
+   "url": "https://getotero.com/events/evt_20261231_0013/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: get_report_version",
+   "date_published": "2026-12-31T07:29:20.825Z",
+   "content_text": "Required argument 'version.edition' added; required argument 'version.while_writing' added in get_report_version (2 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"report_id\":{\"description\":\"Identifier of the report whose archived version to fetch, as returned by create_report or list_my_reports.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"report_id\":{\"description\":\"Id from `create_report` or `list_my_reports`.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"},\"version\":{\"description\":\"Version number to fetch (from lis...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20261231_0013",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "get_report_version",
+    "detected_at": "2026-12-31T07:29:20.825Z",
+    "summary": "Required argument 'version.edition' added; required argument 'version.while_writing' added in get_report_version (2 breaking, 0 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"report_id\":{\"description\":\"Identifier of the report whose archived version to fetch, as returned by create_report or list_my_reports.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"report_id\":{\"description\":\"Id from `create_report` or `list_my_reports`.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"},\"version\":{\"description\":\"Version number to fetch (from lis...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.77.2",
+    "server_version_after": "3.78.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2026-1989",
+    "full_before": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"report_id\":{\"description\":\"Identifier of the report whose archived version to fetch, as returned by create_report or list_my_reports.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"},\"version\":{\"description\":\"Version number to fetch (from list_report_versions).\",\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"}},\"required\":[\"report_id\",\"version\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"payload\":{\"properties\":{\"citations\":{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},\"markdown\":{\"type\":\"string\"},\"sections\":{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},\"structured\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"}},\"required\":[\"sections\",\"citations\",\"structured\",\"markdown\"],\"type\":\"object\"},\"version\":{\"properties\":{\"abstract\":{\"type\":[\"string\",\"null\"]},\"author_id\":{\"type\":\"string\"},\"created_at\":{\"type\":\"number\"},\"r2_key_markdown\":{\"type\":\"string\"},\"r2_key_spec\":{\"type\":\"string\"},\"report_id\":{\"type\":\"string\"},\"summary\":{\"type\":[\"string\",\"null\"]},\"title\":{\"type\":\"string\"},\"version\":{\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"}},\"required\":[\"report_id\",\"version\",\"author_id\",\"title\",\"abstract\",\"r2_key_spec\",\"r2_key_markdown\",\"created_at\",\"summary\"],\"type\":\"object\"}},\"required\":[\"_meta\",\"version\",\"payload\"],\"type\":\"object\"}}",
+    "full_after": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"report_id\":{\"description\":\"Id from `create_report` or `list_my_reports`.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"},\"version\":{\"description\":\"Version number to fetch (from list_report_versions).\",\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"}},\"required\":[\"report_id\",\"version\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"payload\":{\"properties\":{\"citations\":{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},\"markdown\":{\"type\":\"string\"},\"sections\":{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},\"structured\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"}},\"required\":[\"sections\",\"citations\",\"structured\",\"markdown\"],\"type\":\"object\"},\"version\":{\"properties\":{\"abstract\":{\"type\":[\"string\",\"null\"]},\"author_id\":{\"type\":\"string\"},\"created_at\":{\"type\":\"number\"},\"edition\":{\"description\":\"The number to show a person; `version` is the lock and the archive key.\",\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},\"r2_key_markdown\":{\"type\":\"string\"},\"r2_key_spec\":{\"type\":\"string\"},\"report_id\":{\"type\":\"string\"},\"summary\":{\"type\":[\"string\",\"null\"]},\"title\":{\"type\":\"string\"},\"version\":{\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},\"while_writing\":{\"description\":\"True for a save made while the report was still being written.\",\"type\":\"boolean\"}},\"required\":[\"report_id\",\"version\",\"author_id\",\"title\",\"abstract\",\"r2_key_spec\",\"r2_key_markdown\",\"created_at\",\"summary\",\"edition\",\"while_writing\"],\"type\":\"object\"}},\"required\":[\"_meta\",\"version\",\"payload\"],\"type\":\"object\"}}",
+    "previous_check_at": "2026-12-31T01:16:10.152Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261231_0012",
    "url": "https://getotero.com/events/evt_20261231_0012/",
    "title": "Modellix Docs Search: description_change: query_docs_filesystem_modellix",
@@ -3312,523 +3811,6 @@
     "full_before": null,
     "full_after": "Check the custom domain of a vik.bio page: whether its DNS records are found and the address is secured. domainStatus is none, pending (waiting for DNS), securing or active (working). Each check also moves the set-up forward, so check again later if it is still pending. Requires pages:read. If the request can't be done, the result is ok: false with an error to pass on to the user.",
     "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0011",
-   "url": "https://getotero.com/events/evt_20261230_0011/",
-   "title": "AiVikings.ai: tool_added: add_vikbio_link",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool add_vikbio_link added\nAfter: Add a link to a vik.bio page: a web address or an email address. Goes live at once. Without a title the site's name is shown. show_on_page true shows the content on the page instead of a button; it works for public posts on Facebook, Instagram, X, Bluesky, Threads, Pinterest and LinkedIn, and for...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0011",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "add_vikbio_link",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool add_vikbio_link added",
-    "before_excerpt": null,
-    "after_excerpt": "Add a link to a vik.bio page: a web address or an email address. Goes live at once. Without a title the site's name is shown. show_on_page true shows the content on the page instead of a button; it works for public posts on Facebook, Instagram, X, Bluesky, Threads, Pinterest and LinkedIn, and for...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1901",
-    "full_before": null,
-    "full_after": "Add a link to a vik.bio page: a web address or an email address. Goes live at once. Without a title the site's name is shown. show_on_page true shows the content on the page instead of a button; it works for public posts on Facebook, Instagram, X, Bluesky, Threads, Pinterest and LinkedIn, and for YouTube, Vimeo, Loom, TikTok, Spotify, Apple Music, Apple Podcasts and SoundCloud. If link.embed is false in the result, the address can't be shown that way and it is a normal link. collection is the title or id of an existing collection on the page; at_top puts the link first; highlight makes it stand out. visible false adds it hidden. show_from and show_until are ISO 8601 times with a time zone offset (UTC without one) for showing it only in that period. Don't repeat a call that failed without an answer before checking get_vikbio_page, or it may be added twice. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0010",
-   "url": "https://getotero.com/events/evt_20261230_0010/",
-   "title": "AiVikings.ai: tool_added: add_vikbio_document",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool add_vikbio_document added\nAfter: Add a PDF document (report, menu, price list, certificate) to a vik.bio page. Visitors read it on the page and can download it. Goes live at once and is public, so do not add private papers. file_url is a public https address of a PDF up to 20 MB; vik.bio keeps its own copy. Documents can use 100...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0010",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "add_vikbio_document",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool add_vikbio_document added",
-    "before_excerpt": null,
-    "after_excerpt": "Add a PDF document (report, menu, price list, certificate) to a vik.bio page. Visitors read it on the page and can download it. Goes live at once and is public, so do not add private papers. file_url is a public https address of a PDF up to 20 MB; vik.bio keeps its own copy. Documents can use 100...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1900",
-    "full_before": null,
-    "full_after": "Add a PDF document (report, menu, price list, certificate) to a vik.bio page. Visitors read it on the page and can download it. Goes live at once and is public, so do not add private papers. file_url is a public https address of a PDF up to 20 MB; vik.bio keeps its own copy. Documents can use 100 MB in total. Without a title the file name is shown. description is one or two lines about what is in it. collection is the title or id of an existing collection on the page; at_top puts the document first. visible false adds it hidden. hide_from_search asks search engines not to list it. The document has no preview picture until the user makes one in the page editor (editUrl). Only use files the user has the right to share. Don't repeat a call that failed without an answer before checking get_vikbio_page, or it may be added twice. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0009",
-   "url": "https://getotero.com/events/evt_20261230_0009/",
-   "title": "AiVikings.ai: tool_added: add_vikbio_booking_link",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool add_vikbio_booking_link added\nAfter: Add an extra booking link to a vik.bio page: its own address {page}/book/{slug} with its own dates, hours and meeting types, for example for an event or a trade fair. It checks the same calendars as the page's booking. Up to 10 per page. slug is up to 40 lowercase letters, digits and single hyphe...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0009",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "add_vikbio_booking_link",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool add_vikbio_booking_link added",
-    "before_excerpt": null,
-    "after_excerpt": "Add an extra booking link to a vik.bio page: its own address {page}/book/{slug} with its own dates, hours and meeting types, for example for an event or a trade fair. It checks the same calendars as the page's booking. Up to 10 per page. slug is up to 40 lowercase letters, digits and single hyphe...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1899",
-    "full_before": null,
-    "full_after": "Add an extra booking link to a vik.bio page: its own address {page}/book/{slug} with its own dates, hours and meeting types, for example for an event or a trade fair. It checks the same calendars as the page's booking. Up to 10 per page. slug is up to 40 lowercase letters, digits and single hyphens. from_date and to_date (YYYY-MM-DD, at most 366 days apart) limit the days that can be booked; without them horizon_days counts. dates sets the hours per date, {\"2027-03-01\": [[\"09:00\", \"12:00\"]]}, when the link covers at most 14 days; days left out are then closed. What you leave out is copied from the page's booking settings. meeting_types is the whole list in order, 1-6 types: [{\"id\" (leave out for a new type), \"title\" (60 characters), \"minutes\" (15, 20, 30, 45, 60, 90 or 120), \"where\" (meet = video call, phone, place = in person, none = agreed later), \"place\" (needed for place), \"prep\" (how to prepare, 500 characters)}]; a type left out is removed, and a type sent with its id keeps the fields you leave out. hours is the weekly hours, only the days sent change: {\"mon\": [[\"09:00\", \"12:00\"], [\"13:00\", \"16:00\"]], \"sat\": []}, up to 3 times a day, [] = closed. buffer_minutes (break around each meeting) is 0, 5, 10, 15, 30 or 60; notice_minutes (shortest time from booking to meeting) is 0, 60, 120, 240, 720, 1440 or 2880; horizon_days (how far ahead people can book) is 7, 14, 30, 60, 90, 180 or 365. time_zone is like Asia/Colombo. The answer has the link's url and the buttonUrl for a link button. Don't repeat a call that failed without an answer before checking get_vikbio_page, or it may be added twice. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0008",
-   "url": "https://getotero.com/events/evt_20261230_0008/",
-   "title": "SEOcrawl AI: description_change: get_ga4_summary",
-   "date_published": "2026-12-30T13:13:04.224Z",
-   "content_text": "Description text of get_ga4_summary changed (description)\nBefore: Get Google Analytics 4 summary metrics (sessions, users, new users, conversions, engagement rate, sessions per user) for a property over a date range, with the immediately preceding period for comparison. Each metric returns current, prev and delta. `data_synced` is false when the property has no...\nAfter: Get Google Analytics 4 summary metrics (sessions, users, new users, conversions, engagement rate, sessions per user) for a property over a date range, with the immediately preceding period for comparison. Each metric returns current, prev and delta. `users` is GA4 unique users for the whole range...\nSource: https://mcp.seocrawl.ai",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0008",
-    "server_slug": "ai-seocrawl-mcp",
-    "server_name": "SEOcrawl AI",
-    "server_url": "https://mcp.seocrawl.ai",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_ga4_summary",
-    "detected_at": "2026-12-30T13:13:04.224Z",
-    "summary": "Description text of get_ga4_summary changed (description)",
-    "before_excerpt": "Get Google Analytics 4 summary metrics (sessions, users, new users, conversions, engagement rate, sessions per user) for a property over a date range, with the immediately preceding period for comparison. Each metric returns current, prev and delta. `data_synced` is false when the property has no...",
-    "after_excerpt": "Get Google Analytics 4 summary metrics (sessions, users, new users, conversions, engagement rate, sessions per user) for a property over a date range, with the immediately preceding period for comparison. Each metric returns current, prev and delta. `users` is GA4 unique users for the whole range...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1898",
-    "full_before": "Get Google Analytics 4 summary metrics (sessions, users, new users, conversions, engagement rate, sessions per user) for a property over a date range, with the immediately preceding period for comparison. Each metric returns current, prev and delta. `data_synced` is false when the property has no synced GA4 data yet, so an all-zero result is not mistaken for real zeros. `data_start_date` is the earliest synced day: when the requested range — or its preceding period — predates it, the zeros are a coverage gap, not real zeros (e.g. a prev of 0 because the previous period is before `data_start_date`). `partial_coverage.current` / `partial_coverage.previous` state that conclusion directly (also true when the period runs past `data_freshness.last_complete_date`, i.e. days that have not arrived yet): when either is true, treat the numbers for that period, and any delta against it, as a coverage gap rather than a trend. The latest synced day is the `data_freshness.last_complete_date` on every response.\n\nCost: 3 credits per call.\n\nExamples:\n```json\n// GA4 summary metrics for the last 28 days vs the prior period.\n{\"property\":\"sc-domain:example.com\",\"range\":\"last_28_days\"}\n```",
-    "full_after": "Get Google Analytics 4 summary metrics (sessions, users, new users, conversions, engagement rate, sessions per user) for a property over a date range, with the immediately preceding period for comparison. Each metric returns current, prev and delta. `users` is GA4 unique users for the whole range when `users_basis` is `range`. When GA4 does not answer, `users_basis` is `daily_sum` and `users` is the sum of daily users. `data_synced` is false when the property has no synced GA4 data yet, so an all-zero result is not mistaken for real zeros. `data_start_date` is the earliest synced day: when the requested range — or its preceding period — predates it, the zeros are a coverage gap, not real zeros (e.g. a prev of 0 because the previous period is before `data_start_date`). `partial_coverage.current` / `partial_coverage.previous` state that conclusion directly (also true when the period runs past `data_freshness.last_complete_date`, i.e. days that have not arrived yet): when either is true, treat the numbers for that period, and any delta against it, as a coverage gap rather than a trend. The latest synced day is the `data_freshness.last_complete_date` on every response.\n\nCost: 3 credits per call.\n\nExamples:\n```json\n// GA4 summary metrics for the last 28 days vs the prior period.\n{\"property\":\"sc-domain:example.com\",\"range\":\"last_28_days\"}\n```",
-    "previous_check_at": "2026-12-29T16:02:17.146Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0007",
-   "url": "https://getotero.com/events/evt_20261230_0007/",
-   "title": "SEOcrawl AI: schema_change: get_ga4_summary",
-   "date_published": "2026-12-30T13:13:04.224Z",
-   "content_text": "Required argument 'users_basis' added in get_ga4_summary (1 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"from\":{\"description\":\"Start date, Y-m-d, e.g. 2026-10-01. Use with to.\",\"type\":\"string\"},\"property\":{\"description\":\"GA4 project UUID or URL from list_ga4_properties.\",\"type\":\"string\"},\"range\":{\"description\":\"Date-range preset. Required unless from and to are passed....\nAfter: {\"inputSchema\":{\"properties\":{\"from\":{\"description\":\"Start date, Y-m-d, e.g. 2026-10-01. Use with to.\",\"type\":\"string\"},\"property\":{\"description\":\"GA4 project UUID or URL from list_ga4_properties.\",\"type\":\"string\"},\"range\":{\"description\":\"Date-range preset. Required unless from and to are passed....\nSource: https://mcp.seocrawl.ai",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0007",
-    "server_slug": "ai-seocrawl-mcp",
-    "server_name": "SEOcrawl AI",
-    "server_url": "https://mcp.seocrawl.ai",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_ga4_summary",
-    "detected_at": "2026-12-30T13:13:04.224Z",
-    "summary": "Required argument 'users_basis' added in get_ga4_summary (1 breaking, 0 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"from\":{\"description\":\"Start date, Y-m-d, e.g. 2026-10-01. Use with to.\",\"type\":\"string\"},\"property\":{\"description\":\"GA4 project UUID or URL from list_ga4_properties.\",\"type\":\"string\"},\"range\":{\"description\":\"Date-range preset. Required unless from and to are passed....",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"from\":{\"description\":\"Start date, Y-m-d, e.g. 2026-10-01. Use with to.\",\"type\":\"string\"},\"property\":{\"description\":\"GA4 project UUID or URL from list_ga4_properties.\",\"type\":\"string\"},\"range\":{\"description\":\"Date-range preset. Required unless from and to are passed....",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1897",
-    "full_before": "{\"inputSchema\":{\"properties\":{\"from\":{\"description\":\"Start date, Y-m-d, e.g. 2026-10-01. Use with to.\",\"type\":\"string\"},\"property\":{\"description\":\"GA4 project UUID or URL from list_ga4_properties.\",\"type\":\"string\"},\"range\":{\"description\":\"Date-range preset. Required unless from and to are passed.\",\"enum\":[\"last_7_days\",\"last_28_days\",\"last_3_months\",\"last_year\"],\"type\":\"string\"},\"to\":{\"description\":\"End date, Y-m-d, inclusive.\",\"type\":\"string\"}},\"required\":[\"property\"],\"type\":\"object\"},\"outputSchema\":{\"properties\":{\"cost\":{\"properties\":{\"units\":{\"type\":\"integer\"}},\"type\":\"object\"},\"data_freshness\":{\"properties\":{\"applicable\":{\"type\":\"boolean\"},\"last_complete_date\":{\"type\":[\"string\",\"null\"]},\"surface\":{\"type\":\"string\"}},\"type\":\"object\"},\"data_start_date\":{\"type\":[\"string\",\"null\"]},\"data_synced\":{\"type\":\"boolean\"},\"metrics\":{\"properties\":{\"conversions\":{\"properties\":{\"current\":{\"type\":\"number\"},\"delta\":{\"type\":\"number\"},\"prev\":{\"type\":\"number\"}},\"required\":[\"current\",\"prev\",\"delta\"],\"type\":\"object\"},\"engagement_rate\":{\"properties\":{\"current\":{\"type\":\"number\"},\"delta\":{\"type\":\"number\"},\"prev\":{\"type\":\"number\"}},\"required\":[\"current\",\"prev\",\"delta\"],\"type\":\"object\"},\"new_users\":{\"properties\":{\"current\":{\"type\":\"number\"},\"delta\":{\"type\":\"number\"},\"prev\":{\"type\":\"number\"}},\"required\":[\"current\",\"prev\",\"delta\"],\"type\":\"object\"},\"sessions\":{\"properties\":{\"current\":{\"type\":\"number\"},\"delta\":{\"type\":\"number\"},\"prev\":{\"type\":\"number\"}},\"required\":[\"current\",\"prev\",\"delta\"],\"type\":\"object\"},\"sessions_per_user\":{\"properties\":{\"current\":{\"type\":[\"number\",\"null\"]},\"delta\":{\"type\":[\"number\",\"null\"]},\"prev\":{\"type\":[\"number\",\"null\"]}},\"required\":[\"current\",\"prev\",\"delta\"],\"type\":\"object\"},\"users\":{\"properties\":{\"current\":{\"type\":\"number\"},\"delta\":{\"type\":\"number\"},\"prev\":{\"type\":\"number\"}},\"required\":[\"current\",\"prev\",\"delta\"],\"type\":\"object\"}},\"required\":[\"sessions\",\"users\",\"new_users\",\"conversions\",\"engagement_rate\",\"sessions_per_user\"],\"type\":\"object\"},\"partial_coverage\":{\"properties\":{\"current\":{\"type\":\"boolean\"},\"previous\":{\"type\":\"boolean\"}},\"required\":[\"current\",\"previous\"],\"type\":\"object\"},\"period\":{\"description\":\"Y-m-d..Y-m-d\",\"type\":\"string\"},\"prev_period\":{\"description\":\"Y-m-d..Y-m-d\",\"type\":\"string\"},\"property\":{\"type\":\"string\"},\"render_with\":{\"description\":\"Render tool that can display this payload.\",\"type\":\"string\"}},\"required\":[\"property\",\"period\",\"prev_period\",\"data_synced\",\"data_start_date\",\"partial_coverage\",\"metrics\"],\"type\":\"object\"}}",
-    "full_after": "{\"inputSchema\":{\"properties\":{\"from\":{\"description\":\"Start date, Y-m-d, e.g. 2026-10-01. Use with to.\",\"type\":\"string\"},\"property\":{\"description\":\"GA4 project UUID or URL from list_ga4_properties.\",\"type\":\"string\"},\"range\":{\"description\":\"Date-range preset. Required unless from and to are passed.\",\"enum\":[\"last_7_days\",\"last_28_days\",\"last_3_months\",\"last_year\"],\"type\":\"string\"},\"to\":{\"description\":\"End date, Y-m-d, inclusive.\",\"type\":\"string\"}},\"required\":[\"property\"],\"type\":\"object\"},\"outputSchema\":{\"properties\":{\"cost\":{\"properties\":{\"units\":{\"type\":\"integer\"}},\"type\":\"object\"},\"data_freshness\":{\"properties\":{\"applicable\":{\"type\":\"boolean\"},\"last_complete_date\":{\"type\":[\"string\",\"null\"]},\"surface\":{\"type\":\"string\"}},\"type\":\"object\"},\"data_start_date\":{\"type\":[\"string\",\"null\"]},\"data_synced\":{\"type\":\"boolean\"},\"metrics\":{\"properties\":{\"conversions\":{\"properties\":{\"current\":{\"type\":\"number\"},\"delta\":{\"type\":\"number\"},\"prev\":{\"type\":\"number\"}},\"required\":[\"current\",\"prev\",\"delta\"],\"type\":\"object\"},\"engagement_rate\":{\"properties\":{\"current\":{\"type\":\"number\"},\"delta\":{\"type\":\"number\"},\"prev\":{\"type\":\"number\"}},\"required\":[\"current\",\"prev\",\"delta\"],\"type\":\"object\"},\"new_users\":{\"properties\":{\"current\":{\"type\":\"number\"},\"delta\":{\"type\":\"number\"},\"prev\":{\"type\":\"number\"}},\"required\":[\"current\",\"prev\",\"delta\"],\"type\":\"object\"},\"sessions\":{\"properties\":{\"current\":{\"type\":\"number\"},\"delta\":{\"type\":\"number\"},\"prev\":{\"type\":\"number\"}},\"required\":[\"current\",\"prev\",\"delta\"],\"type\":\"object\"},\"sessions_per_user\":{\"properties\":{\"current\":{\"type\":[\"number\",\"null\"]},\"delta\":{\"type\":[\"number\",\"null\"]},\"prev\":{\"type\":[\"number\",\"null\"]}},\"required\":[\"current\",\"prev\",\"delta\"],\"type\":\"object\"},\"users\":{\"properties\":{\"current\":{\"type\":\"number\"},\"delta\":{\"type\":\"number\"},\"prev\":{\"type\":\"number\"}},\"required\":[\"current\",\"prev\",\"delta\"],\"type\":\"object\"}},\"required\":[\"sessions\",\"users\",\"new_users\",\"conversions\",\"engagement_rate\",\"sessions_per_user\"],\"type\":\"object\"},\"partial_coverage\":{\"properties\":{\"current\":{\"type\":\"boolean\"},\"previous\":{\"type\":\"boolean\"}},\"required\":[\"current\",\"previous\"],\"type\":\"object\"},\"period\":{\"description\":\"Y-m-d..Y-m-d\",\"type\":\"string\"},\"prev_period\":{\"description\":\"Y-m-d..Y-m-d\",\"type\":\"string\"},\"property\":{\"type\":\"string\"},\"render_with\":{\"description\":\"Render tool that can display this payload.\",\"type\":\"string\"},\"users_basis\":{\"description\":\"range: GA4 unique users for the whole period. daily_sum: GA4 did not answer, so users is the sum of daily users.\",\"enum\":[\"range\",\"daily_sum\"],\"type\":\"string\"}},\"required\":[\"property\",\"period\",\"prev_period\",\"data_synced\",\"data_start_date\",\"partial_coverage\",\"users_basis\",\"metrics\"],\"type\":\"object\"}}",
-    "previous_check_at": "2026-12-29T16:02:17.146Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0006",
-   "url": "https://getotero.com/events/evt_20261230_0006/",
-   "title": "SEOcrawl AI: schema_change: compare_ga4_date_ranges",
-   "date_published": "2026-12-30T13:13:04.224Z",
-   "content_text": "Required argument 'users_basis' added in compare_ga4_date_ranges (1 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"properties\":{\"periodAFrom\":{\"description\":\"Period A start, Y-m-d, e.g. 2026-10-01. Use with periodATo.\",\"type\":\"string\"},\"periodATo\":{\"description\":\"Period A end, Y-m-d, inclusive.\",\"type\":\"string\"},\"periodBFrom\":{\"description\":\"Period B (comparison) start, Y-m-d. Pass with perio...\nAfter: {\"inputSchema\":{\"properties\":{\"periodAFrom\":{\"description\":\"Period A start, Y-m-d, e.g. 2026-10-01. Use with periodATo.\",\"type\":\"string\"},\"periodATo\":{\"description\":\"Period A end, Y-m-d, inclusive.\",\"type\":\"string\"},\"periodBFrom\":{\"description\":\"Period B (comparison) start, Y-m-d. Pass with perio...\nSource: https://mcp.seocrawl.ai",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0006",
-    "server_slug": "ai-seocrawl-mcp",
-    "server_name": "SEOcrawl AI",
-    "server_url": "https://mcp.seocrawl.ai",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.seocrawl%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "compare_ga4_date_ranges",
-    "detected_at": "2026-12-30T13:13:04.224Z",
-    "summary": "Required argument 'users_basis' added in compare_ga4_date_ranges (1 breaking, 0 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"properties\":{\"periodAFrom\":{\"description\":\"Period A start, Y-m-d, e.g. 2026-10-01. Use with periodATo.\",\"type\":\"string\"},\"periodATo\":{\"description\":\"Period A end, Y-m-d, inclusive.\",\"type\":\"string\"},\"periodBFrom\":{\"description\":\"Period B (comparison) start, Y-m-d. Pass with perio...",
-    "after_excerpt": "{\"inputSchema\":{\"properties\":{\"periodAFrom\":{\"description\":\"Period A start, Y-m-d, e.g. 2026-10-01. Use with periodATo.\",\"type\":\"string\"},\"periodATo\":{\"description\":\"Period A end, Y-m-d, inclusive.\",\"type\":\"string\"},\"periodBFrom\":{\"description\":\"Period B (comparison) start, Y-m-d. Pass with perio...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1896",
-    "full_before": "{\"inputSchema\":{\"properties\":{\"periodAFrom\":{\"description\":\"Period A start, Y-m-d, e.g. 2026-10-01. Use with periodATo.\",\"type\":\"string\"},\"periodATo\":{\"description\":\"Period A end, Y-m-d, inclusive.\",\"type\":\"string\"},\"periodBFrom\":{\"description\":\"Period B (comparison) start, Y-m-d. Pass with periodBTo.\",\"type\":\"string\"},\"periodBTo\":{\"description\":\"Period B end, Y-m-d, inclusive.\",\"type\":\"string\"},\"property\":{\"description\":\"GA4 project UUID or URL from list_ga4_properties.\",\"type\":\"string\"},\"range\":{\"description\":\"Date-range preset for period A. Mutually exclusive with periodAFrom/periodATo; pass either range or both periodAFrom and periodATo.\",\"enum\":[\"last_7_days\",\"last_28_days\",\"last_3_months\",\"last_year\"],\"type\":\"string\"}},\"required\":[\"property\"],\"type\":\"object\"},\"outputSchema\":{\"properties\":{\"cost\":{\"properties\":{\"units\":{\"type\":\"integer\"}},\"type\":\"object\"},\"data_freshness\":{\"properties\":{\"applicable\":{\"type\":\"boolean\"},\"last_complete_date\":{\"type\":[\"string\",\"null\"]},\"surface\":{\"type\":\"string\"}},\"type\":\"object\"},\"data_start_date\":{\"type\":[\"string\",\"null\"]},\"metrics\":{\"properties\":{\"conversions\":{\"properties\":{\"a\":{\"type\":\"number\"},\"b\":{\"type\":\"number\"},\"change_pct\":{\"type\":[\"number\",\"null\"]},\"diff\":{\"type\":\"number\"}},\"required\":[\"a\",\"b\",\"diff\",\"change_pct\"],\"type\":\"object\"},\"engagement_rate\":{\"properties\":{\"a\":{\"type\":\"number\"},\"b\":{\"type\":\"number\"},\"change_pct\":{\"type\":[\"number\",\"null\"]},\"diff\":{\"type\":\"number\"}},\"required\":[\"a\",\"b\",\"diff\",\"change_pct\"],\"type\":\"object\"},\"new_users\":{\"properties\":{\"a\":{\"type\":\"number\"},\"b\":{\"type\":\"number\"},\"change_pct\":{\"type\":[\"number\",\"null\"]},\"diff\":{\"type\":\"number\"}},\"required\":[\"a\",\"b\",\"diff\",\"change_pct\"],\"type\":\"object\"},\"sessions\":{\"properties\":{\"a\":{\"type\":\"number\"},\"b\":{\"type\":\"number\"},\"change_pct\":{\"type\":[\"number\",\"null\"]},\"diff\":{\"type\":\"number\"}},\"required\":[\"a\",\"b\",\"diff\",\"change_pct\"],\"type\":\"object\"},\"users\":{\"properties\":{\"a\":{\"type\":\"number\"},\"b\":{\"type\":\"number\"},\"change_pct\":{\"type\":[\"number\",\"null\"]},\"diff\":{\"type\":\"number\"}},\"required\":[\"a\",\"b\",\"diff\",\"change_pct\"],\"type\":\"object\"}},\"required\":[\"sessions\",\"users\",\"new_users\",\"conversions\",\"engagement_rate\"],\"type\":\"object\"},\"partial_coverage\":{\"properties\":{\"period_a\":{\"type\":\"boolean\"},\"period_b\":{\"type\":\"boolean\"}},\"required\":[\"period_a\",\"period_b\"],\"type\":\"object\"},\"period_a\":{\"properties\":{\"from\":{\"format\":\"date\",\"type\":\"string\"},\"to\":{\"format\":\"date\",\"type\":\"string\"}},\"required\":[\"from\",\"to\"],\"type\":\"object\"},\"period_b\":{\"properties\":{\"from\":{\"format\":\"date\",\"type\":\"string\"},\"to\":{\"format\":\"date\",\"type\":\"string\"}},\"required\":[\"from\",\"to\"],\"type\":\"object\"},\"property\":{\"type\":\"string\"},\"render_with\":{\"description\":\"Render tool that can display this payload.\",\"type\":\"string\"}},\"required\":[\"property\",\"period_a\",\"period_b\",\"data_start_date\",\"partial_coverage\",\"metrics\"],\"type\":\"object\"}}",
-    "full_after": "{\"inputSchema\":{\"properties\":{\"periodAFrom\":{\"description\":\"Period A start, Y-m-d, e.g. 2026-10-01. Use with periodATo.\",\"type\":\"string\"},\"periodATo\":{\"description\":\"Period A end, Y-m-d, inclusive.\",\"type\":\"string\"},\"periodBFrom\":{\"description\":\"Period B (comparison) start, Y-m-d. Pass with periodBTo.\",\"type\":\"string\"},\"periodBTo\":{\"description\":\"Period B end, Y-m-d, inclusive.\",\"type\":\"string\"},\"property\":{\"description\":\"GA4 project UUID or URL from list_ga4_properties.\",\"type\":\"string\"},\"range\":{\"description\":\"Date-range preset for period A. Mutually exclusive with periodAFrom/periodATo; pass either range or both periodAFrom and periodATo.\",\"enum\":[\"last_7_days\",\"last_28_days\",\"last_3_months\",\"last_year\"],\"type\":\"string\"}},\"required\":[\"property\"],\"type\":\"object\"},\"outputSchema\":{\"properties\":{\"cost\":{\"properties\":{\"units\":{\"type\":\"integer\"}},\"type\":\"object\"},\"data_freshness\":{\"properties\":{\"applicable\":{\"type\":\"boolean\"},\"last_complete_date\":{\"type\":[\"string\",\"null\"]},\"surface\":{\"type\":\"string\"}},\"type\":\"object\"},\"data_start_date\":{\"type\":[\"string\",\"null\"]},\"metrics\":{\"properties\":{\"conversions\":{\"properties\":{\"a\":{\"type\":\"number\"},\"b\":{\"type\":\"number\"},\"change_pct\":{\"type\":[\"number\",\"null\"]},\"diff\":{\"type\":\"number\"}},\"required\":[\"a\",\"b\",\"diff\",\"change_pct\"],\"type\":\"object\"},\"engagement_rate\":{\"properties\":{\"a\":{\"type\":\"number\"},\"b\":{\"type\":\"number\"},\"change_pct\":{\"type\":[\"number\",\"null\"]},\"diff\":{\"type\":\"number\"}},\"required\":[\"a\",\"b\",\"diff\",\"change_pct\"],\"type\":\"object\"},\"new_users\":{\"properties\":{\"a\":{\"type\":\"number\"},\"b\":{\"type\":\"number\"},\"change_pct\":{\"type\":[\"number\",\"null\"]},\"diff\":{\"type\":\"number\"}},\"required\":[\"a\",\"b\",\"diff\",\"change_pct\"],\"type\":\"object\"},\"sessions\":{\"properties\":{\"a\":{\"type\":\"number\"},\"b\":{\"type\":\"number\"},\"change_pct\":{\"type\":[\"number\",\"null\"]},\"diff\":{\"type\":\"number\"}},\"required\":[\"a\",\"b\",\"diff\",\"change_pct\"],\"type\":\"object\"},\"users\":{\"properties\":{\"a\":{\"type\":\"number\"},\"b\":{\"type\":\"number\"},\"change_pct\":{\"type\":[\"number\",\"null\"]},\"diff\":{\"type\":\"number\"}},\"required\":[\"a\",\"b\",\"diff\",\"change_pct\"],\"type\":\"object\"}},\"required\":[\"sessions\",\"users\",\"new_users\",\"conversions\",\"engagement_rate\"],\"type\":\"object\"},\"partial_coverage\":{\"properties\":{\"period_a\":{\"type\":\"boolean\"},\"period_b\":{\"type\":\"boolean\"}},\"required\":[\"period_a\",\"period_b\"],\"type\":\"object\"},\"period_a\":{\"properties\":{\"from\":{\"format\":\"date\",\"type\":\"string\"},\"to\":{\"format\":\"date\",\"type\":\"string\"}},\"required\":[\"from\",\"to\"],\"type\":\"object\"},\"period_b\":{\"properties\":{\"from\":{\"format\":\"date\",\"type\":\"string\"},\"to\":{\"format\":\"date\",\"type\":\"string\"}},\"required\":[\"from\",\"to\"],\"type\":\"object\"},\"property\":{\"type\":\"string\"},\"render_with\":{\"description\":\"Render tool that can display this payload.\",\"type\":\"string\"},\"users_basis\":{\"enum\":[\"range\",\"daily_sum\"],\"type\":\"string\"}},\"required\":[\"property\",\"period_a\",\"period_b\",\"data_start_date\",\"partial_coverage\",\"users_basis\",\"metrics\"],\"type\":\"object\"}}",
-    "previous_check_at": "2026-12-29T16:02:17.146Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0005",
-   "url": "https://getotero.com/events/evt_20261230_0005/",
-   "title": "Analytics Legends — SAP AI & Analytics MCP Server: description_change: query_knowledge_graph",
-   "date_published": "2026-12-30T10:01:08.552Z",
-   "content_text": "Description text of query_knowledge_graph changed (description, input.node_type.description)\nBefore: Relations between concepts, Academy modules, studies and vendors: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.\nAfter: Relations of concepts, modules, studies, vendors, challenges: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.\nSource: https://analyticslegends.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0005",
-    "server_slug": "ai-analyticslegends-sap-analytics",
-    "server_name": "Analytics Legends — SAP AI & Analytics MCP Server",
-    "server_url": "https://analyticslegends.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.analyticslegends%2Fsap-analytics",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "query_knowledge_graph",
-    "detected_at": "2026-12-30T10:01:08.552Z",
-    "summary": "Description text of query_knowledge_graph changed (description, input.node_type.description)",
-    "before_excerpt": "Relations between concepts, Academy modules, studies and vendors: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.",
-    "after_excerpt": "Relations of concepts, modules, studies, vendors, challenges: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.2.1",
-    "server_version_after": "1.2.1",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1895",
-    "full_before": "Relations between concepts, Academy modules, studies and vendors: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.",
-    "full_after": "Relations of concepts, modules, studies, vendors, challenges: list nodes (node_type, query) or one node's edges (node_id). The only tool that serves edges. Public.",
-    "previous_check_at": "2026-12-29T19:11:13.210Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0004",
-   "url": "https://getotero.com/events/evt_20261230_0004/",
-   "title": "Analytics Legends — SAP AI & Analytics MCP Server: description_change: get_sap_client_profile",
-   "date_published": "2026-12-30T10:01:08.552Z",
-   "content_text": "Description text of get_sap_client_profile changed (description)\nBefore: One SAP end-customer's profile (products in use, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.\nAfter: One tracked organisation's profile (status, products, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.\nSource: https://analyticslegends.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0004",
-    "server_slug": "ai-analyticslegends-sap-analytics",
-    "server_name": "Analytics Legends — SAP AI & Analytics MCP Server",
-    "server_url": "https://analyticslegends.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.analyticslegends%2Fsap-analytics",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_sap_client_profile",
-    "detected_at": "2026-12-30T10:01:08.552Z",
-    "summary": "Description text of get_sap_client_profile changed (description)",
-    "before_excerpt": "One SAP end-customer's profile (products in use, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.",
-    "after_excerpt": "One tracked organisation's profile (status, products, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.2.1",
-    "server_version_after": "1.2.1",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1894",
-    "full_before": "One SAP end-customer's profile (products in use, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.",
-    "full_after": "One tracked organisation's profile (status, products, modules, analytics solutions, evidence) by id from find_sap_clients. Paid: Legend or Business Pass key.",
-    "previous_check_at": "2026-12-29T19:11:13.210Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0003",
-   "url": "https://getotero.com/events/evt_20261230_0003/",
-   "title": "Analytics Legends — SAP AI & Analytics MCP Server: description_change: find_sap_clients",
-   "date_published": "2026-12-30T10:01:08.552Z",
-   "content_text": "Description text of find_sap_clients changed (description)\nBefore: Search the SAP END-CUSTOMER corpus (companies that run SAP); each row says its verification status. Paid: Legend or Business Pass key.\nAfter: Search tracked organisations. SAP client only if status is 'verified' (public source: use, choice or contract); else SAP use is unproven. Paid: Legend or Business Pass key.\nSource: https://analyticslegends.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0003",
-    "server_slug": "ai-analyticslegends-sap-analytics",
-    "server_name": "Analytics Legends — SAP AI & Analytics MCP Server",
-    "server_url": "https://analyticslegends.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.analyticslegends%2Fsap-analytics",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "find_sap_clients",
-    "detected_at": "2026-12-30T10:01:08.552Z",
-    "summary": "Description text of find_sap_clients changed (description)",
-    "before_excerpt": "Search the SAP END-CUSTOMER corpus (companies that run SAP); each row says its verification status. Paid: Legend or Business Pass key.",
-    "after_excerpt": "Search tracked organisations. SAP client only if status is 'verified' (public source: use, choice or contract); else SAP use is unproven. Paid: Legend or Business Pass key.",
-    "excerpt_truncated": false,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.2.1",
-    "server_version_after": "1.2.1",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1893",
-    "full_before": "Search the SAP END-CUSTOMER corpus (companies that run SAP); each row says its verification status. Paid: Legend or Business Pass key.",
-    "full_after": "Search tracked organisations. SAP client only if status is 'verified' (public source: use, choice or contract); else SAP use is unproven. Paid: Legend or Business Pass key.",
-    "previous_check_at": "2026-12-29T19:11:13.210Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0002",
-   "url": "https://getotero.com/events/evt_20261230_0002/",
-   "title": "Modellix Docs Search: description_change: query_docs_filesystem_modellix",
-   "date_published": "2026-12-30T07:26:15.961Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of query_docs_filesystem_modellix changed (description)\nBefore: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...\nAfter: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...\nSource: https://docs.modellix.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0002",
-    "server_slug": "ai-modellix-docs-search",
-    "server_name": "Modellix Docs Search",
-    "server_url": "https://docs.modellix.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.modellix%2Fdocs-search",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "query_docs_filesystem_modellix",
-    "detected_at": "2026-12-30T07:26:15.961Z",
-    "summary": "Description text of query_docs_filesystem_modellix changed (description)",
-    "before_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
-    "after_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1892",
-    "full_before": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a sandbox backed by documentation chunks.\n\nThis is how you read documentation pages: there is no separate \"get page\" tool. To read a page, pass its `.mdx` path to `head` or `cat` — a page at the URL path `/some/page` lives at `/some/page.mdx`. To search the docs with exact keyword or regex matches, use `rg`. To understand the docs structure, use `tree` or `ls`.\n\n**Paths are specific to this site — never guess them.** Discover real paths with `tree / -L 2`, `ls /`, or the search tool before reading. If a path does not exist, that only means the guess was wrong; it does NOT mean the topic is undocumented — use `rg -il \"keyword\" /` to find where it is covered.\n\n**Workflow:** Start with the search tool for broad or conceptual queries like \"how to authenticate\" or \"rate limiting\". Use this tool when you need exact keyword/regex matching, structural exploration, or to read the full content of a specific page by path.\n\nSupported commands: rg (ripgrep), grep, find, tree, ls, cat, head, tail, stat, wc, sort, uniq, cut, sed, jq, plus basic text utilities. No writes, no network, no process control. Run `--help` on any command for usage.\n\nEach call is STATELESS: the working directory always resets to `/` and no shell variables, aliases, or history carry over between calls. If you need to operate in a subdirectory, chain commands in one call with `&&` or pass absolute paths (e.g., `cd /some-directory && ls` or `ls /some-directory`). Do NOT assume that `cd` in one call affects the next call.\n\nExamples (replace the placeholder paths with real ones from `tree` or search):\n- `tree / -L 2` — see the top-level directory layout\n- `rg -il \"rate limit\" /` — find all files mentioning \"rate limit\"\n- `rg -C 3 \"apiKey\" /some-directory/` — show matches with 3 lines of context around each hit\n- `head -80 /some/page.mdx` — read the top 80 lines of a specific page\n- `head -80 /page-one.mdx /page-two.mdx /section/page-three.mdx` — read multiple pages in one call\n- `cat /some/page.mdx` — read a full page when you need everything\n- `cat /openapi/tools/web-tools.json | jq '.paths | keys'` — list OpenAPI endpoints\n\nOpenAPI specs for this site are mounted under `/openapi`; run `find /openapi -type f` to list them. Use them to answer questions about endpoints, request/response schemas, parameters, and authentication.\n\nOutput is truncated to 30KB per call. Prefer targeted `rg -C` or `head -N` over broad `cat` on large files. To read only the relevant sections of a large file, use `rg -C 3 \"pattern\" /path/file.mdx`. Batch multiple file reads into a single `head` or `cat` call whenever possible.\n\nWhen referencing pages in your response to the user, convert filesystem paths to URL paths by removing the `.mdx` extension. For example, `/some/page.mdx` becomes `/some/page`.",
-    "full_after": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a sandbox backed by documentation chunks.\n\nThis is how you read documentation pages: there is no separate \"get page\" tool. To read a page, pass its `.mdx` path to `head` or `cat` — a page at the URL path `/some/page` lives at `/some/page.mdx`. To search the docs with exact keyword or regex matches, use `rg`. To understand the docs structure, use `tree` or `ls`.\n\n**Paths are specific to this site — never guess them.** Discover real paths with `tree / -L 2`, `ls /`, or the search tool before reading. If a path does not exist, that only means the guess was wrong; it does NOT mean the topic is undocumented — use `rg -il \"keyword\" /` to find where it is covered.\n\n**Workflow:** Start with the search tool for broad or conceptual queries like \"how to authenticate\" or \"rate limiting\". Use this tool when you need exact keyword/regex matching, structural exploration, or to read the full content of a specific page by path.\n\nSupported commands: rg (ripgrep), grep, find, tree, ls, cat, head, tail, stat, wc, sort, uniq, cut, sed, jq, plus basic text utilities. No writes, no network, no process control. Run `--help` on any command for usage.\n\nEach call is STATELESS: the working directory always resets to `/` and no shell variables, aliases, or history carry over between calls. If you need to operate in a subdirectory, chain commands in one call with `&&` or pass absolute paths (e.g., `cd /some-directory && ls` or `ls /some-directory`). Do NOT assume that `cd` in one call affects the next call.\n\nExamples (replace the placeholder paths with real ones from `tree` or search):\n- `tree / -L 2` — see the top-level directory layout\n- `rg -il \"rate limit\" /` — find all files mentioning \"rate limit\"\n- `rg -C 3 \"apiKey\" /some-directory/` — show matches with 3 lines of context around each hit\n- `head -80 /some/page.mdx` — read the top 80 lines of a specific page\n- `head -80 /page-one.mdx /page-two.mdx /section/page-three.mdx` — read multiple pages in one call\n- `cat /some/page.mdx` — read a full page when you need everything\n- `cat /openapi/media-model-api/bytedance/bytedance-t2i.json | jq '.paths | keys'` — list OpenAPI endpoints\n\nOpenAPI specs for this site are mounted under `/openapi`; run `find /openapi -type f` to list them. Use them to answer questions about endpoints, request/response schemas, parameters, and authentication.\n\nOutput is truncated to 30KB per call. Prefer targeted `rg -C` or `head -N` over broad `cat` on large files. To read only the relevant sections of a large file, use `rg -C 3 \"pattern\" /path/file.mdx`. Batch multiple file reads into a single `head` or `cat` call whenever possible.\n\nWhen referencing pages in your response to the user, convert filesystem paths to URL paths by removing the `.mdx` extension. For example, `/some/page.mdx` becomes `/some/page`.",
-    "previous_check_at": "2026-12-29T13:16:19.817Z",
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261230_0001",
-   "url": "https://getotero.com/events/evt_20261230_0001/",
-   "title": "Bankrolled.ai Agent Hub: description_change: remittance_check",
-   "date_published": "2026-12-30T04:08:44.239Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of remittance_check changed (description)\nBefore: What lands if you send £200 from the UK or US$200 from the US to Ghana, Kenya, Bangladesh, Nigeria, the Philippines, Pakistan or India, according to the dated snapshot tables published in Bankrolled corridor guides (Wise and Instarem, payout to a bank account). Each row carries provider, fee, rat...\nAfter: What lands if you send £200 from the UK or US$200 from the US to Ghana, Kenya, Bangladesh, Nigeria, the Philippines, Pakistan or India, according to dated snapshots captured from Wise's public price endpoint (Wise only; payout to a bank account). The 30 Dec 2026 Wise figures were captured directl...\nSource: https://bankrolled.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0001",
-    "server_slug": "ai-bankrolled-agent-hub",
-    "server_name": "Bankrolled.ai Agent Hub",
-    "server_url": "https://bankrolled.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.bankrolled%2Fagent-hub",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "remittance_check",
-    "detected_at": "2026-12-30T04:08:44.239Z",
-    "summary": "Description text of remittance_check changed (description)",
-    "before_excerpt": "What lands if you send £200 from the UK or US$200 from the US to Ghana, Kenya, Bangladesh, Nigeria, the Philippines, Pakistan or India, according to the dated snapshot tables published in Bankrolled corridor guides (Wise and Instarem, payout to a bank account). Each row carries provider, fee, rat...",
-    "after_excerpt": "What lands if you send £200 from the UK or US$200 from the US to Ghana, Kenya, Bangladesh, Nigeria, the Philippines, Pakistan or India, according to dated snapshots captured from Wise's public price endpoint (Wise only; payout to a bank account). The 30 Dec 2026 Wise figures were captured directl...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": {
-     "matched": [
-      "new_url"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1891",
-    "full_before": "What lands if you send £200 from the UK or US$200 from the US to Ghana, Kenya, Bangladesh, Nigeria, the Philippines, Pakistan or India, according to the dated snapshot tables published in Bankrolled corridor guides (Wise and Instarem, payout to a bank account). Each row carries provider, fee, rate, amount received, as_of, the provider source_url and the guide_url. This is a closed catalog of published snapshots, not a live quote: the FX market is open and moving, usable_as_quote is always false, snapshots 8+ days old are flagged stale and 31+ days old are withheld. Not a ranking, not advice. Other amounts, corridors or payout rails return not_in_catalog (never scaled or invented). Does not answer deposit protection; use cross_border_check for that. Free, no key.",
-    "full_after": "What lands if you send £200 from the UK or US$200 from the US to Ghana, Kenya, Bangladesh, Nigeria, the Philippines, Pakistan or India, according to dated snapshots captured from Wise's public price endpoint (Wise only; payout to a bank account). The 30 Dec 2026 Wise figures were captured directly from Wise and may differ from the 30 Nov 2026 snapshots in the Bankrolled corridor guides. Instarem consumer rows are withheld from this tool: Instarem suspended remittance services on 2 Dec 2026 and its consumer business closes on 31 Jan 2027. Source: https://www.instarem.com/founder-note.html Each row carries provider, fee, rate, amount received, as_of, the provider source_url and the guide_url. This is a closed catalog of dated snapshots, not a live quote: the FX market is open and moving, usable_as_quote is always false, snapshots 8+ days old are flagged stale and 31+ days old are withheld. Not a ranking, not advice. Other amounts, corridors or payout rails return not_in_catalog (never scaled or invented). Does not answer deposit protection; use cross_border_check for that. Free, no key.",
-    "previous_check_at": "2026-12-29T13:16:30.278Z",
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261229_0100",
-   "url": "https://getotero.com/events/evt_20261229_0100/",
-   "title": "Conversations API: description_change: conversations_guide",
-   "date_published": "2026-12-29T21:55:55.600Z",
-   "content_text": "Description text of conversations_guide changed (description)\nBefore: Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.24), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...\nAfter: Read the Conversations API integration guide (snapshot of 2026-12-29, conversations-mcp 0.1.25), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...\nSource: https://developers.foreverlearning.ai/mcp/conversations",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261229_0100",
-    "server_slug": "ai-foreverlearning-conversations",
-    "server_name": "Conversations API",
-    "server_url": "https://developers.foreverlearning.ai/mcp/conversations",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.foreverlearning%2Fconversations",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "conversations_guide",
-    "detected_at": "2026-12-29T21:55:55.600Z",
-    "summary": "Description text of conversations_guide changed (description)",
-    "before_excerpt": "Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.24), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...",
-    "after_excerpt": "Read the Conversations API integration guide (snapshot of 2026-12-29, conversations-mcp 0.1.25), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice ro...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.1.24",
-    "server_version_after": "0.1.25",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1890",
-    "full_before": "Read the Conversations API integration guide (snapshot of 2026-12-20, conversations-mcp 0.1.24), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice room inside a product: choosing a room and its characters, preparing a session, the opening and each turn, accepting a turn only on its final done event, the characters' faces and presence, the Coach, the safety status, closing a session and reading the debrief and Insights, optional voices, export and deletion, and the price. For exact request and response fields, use conversations_contract. Answer only from what it says; if it does not cover something, say so instead of guessing. Topics: setup, turns, characters, safety, reads, voice, privacy, workspace-profile, downloads, pricing. Examples: README.md, conversation.ts, conversation.py, conversation.sh. Other developer-site pages, with page: pricing (Pay only for what you use., https://developers.foreverlearning.ai/pricing/; topics: 5-per-turn-that-succeeds, 3-per-text-turn, 0-1-per-turn-checked, 0-3-per-turn-recorded, understand-what-youll-pay, an-api-built-for-your-organization); security (Build the boundary into your integration., https://developers.foreverlearning.ai/security/; topics: keep-secrets-on-the-server, protect-account-changes, respect-the-person-behind-the-conversation, choose-where-content-is-stored, make-escalation-explicit, report-a-concern); changelog (Know what the contract says., https://developers.foreverlearning.ai/changelog/; topics: learn-runtime-2026-12-20-1, 100-free-attempts-with-learn-and-conversations, learn-replies-arrive-as-soon-as-they-are-checked, fifty-free-attempts-with-learn-and-conversations, learn-learning-sessions, replies-regenerate-before-a-turn-fails, failed-turns-resolve-cleanly, characters-that-carry-the-moment, conversations-api-released, current-conversation-contract-documented). Read pricing for what each API costs, security for keys, account changes, end users and escalation, changelog for what changed in the API and when.",
-    "full_after": "Read the Conversations API integration guide (snapshot of 2026-12-29, conversations-mcp 0.1.25), whole or by topic, or one of its runnable examples. Runnable examples are here; a kit's finished code is in conversations_starter_file. Use it for any question about putting a conversation practice room inside a product: choosing a room and its characters, preparing a session, the opening and each turn, accepting a turn only on its final done event, the characters' faces and presence, the Coach, the safety status, closing a session and reading the debrief and Insights, optional voices, export and deletion, and the price. For exact request and response fields, use conversations_contract. Answer only from what it says; if it does not cover something, say so instead of guessing. Topics: setup, turns, characters, safety, reads, voice, privacy, workspace-profile, downloads, pricing. Examples: README.md, conversation.ts, conversation.py, conversation.sh. Other developer-site pages, with page: pricing (Pay only for what you use., https://developers.foreverlearning.ai/pricing/; topics: 5-per-turn-that-succeeds, 3-per-text-turn, 0-1-per-turn-checked, 0-3-per-turn-recorded, understand-what-youll-pay, an-api-built-for-your-organization); security (Build the boundary into your integration., https://developers.foreverlearning.ai/security/; topics: keep-secrets-on-the-server, protect-account-changes, respect-the-person-behind-the-conversation, choose-where-content-is-stored, make-escalation-explicit, report-a-concern); changelog (Know what the contract says., https://developers.foreverlearning.ai/changelog/; topics: learn-runtime-2026-12-21-1, learn-runtime-2026-12-20-1, 100-free-attempts-with-learn-and-conversations, learn-replies-arrive-as-soon-as-they-are-checked, fifty-free-attempts-with-learn-and-conversations, learn-learning-sessions, replies-regenerate-before-a-turn-fails, failed-turns-resolve-cleanly, characters-that-carry-the-moment, conversations-api-released, current-conversation-contract-documented). Read pricing for what each API costs, security for keys, account changes, end users and escalation, changelog for what changed in the API and when.",
-    "previous_check_at": "2026-12-29T13:16:39.978Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261229_0099",
-   "url": "https://getotero.com/events/evt_20261229_0099/",
-   "title": "Conversations API: description_change: conversations_contract",
-   "date_published": "2026-12-29T21:55:55.600Z",
-   "content_text": "Description text of conversations_contract changed (description)\nBefore: Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-20). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as \"conversationChat\", or \"POST /v1/conversation/sessions\"): that op...\nAfter: Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-29). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as \"conversationChat\", or \"POST /v1/conversation/sessions\"): that op...\nSource: https://developers.foreverlearning.ai/mcp/conversations",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261229_0099",
-    "server_slug": "ai-foreverlearning-conversations",
-    "server_name": "Conversations API",
-    "server_url": "https://developers.foreverlearning.ai/mcp/conversations",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.foreverlearning%2Fconversations",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "conversations_contract",
-    "detected_at": "2026-12-29T21:55:55.600Z",
-    "summary": "Description text of conversations_contract changed (description)",
-    "before_excerpt": "Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-20). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as \"conversationChat\", or \"POST /v1/conversation/sessions\"): that op...",
-    "after_excerpt": "Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-29). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as \"conversationChat\", or \"POST /v1/conversation/sessions\"): that op...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "0.1.24",
-    "server_version_after": "0.1.25",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1889",
-    "full_before": "Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-20). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as \"conversationChat\", or \"POST /v1/conversation/sessions\"): that operation with every schema it uses filled in. With schema (a definition name such as \"Turn\", \"StreamEvent\", \"Character\" or \"Debrief\"): that definition filled in. With file: one whole contract file (large). Use only fields the contract defines. For how and why to use an operation, use conversations_guide.",
-    "full_after": "Read the Conversations API contract (OpenAPI 3.1 and JSON Schema, snapshot of 2026-12-29). With no arguments: every operation a Conversations integration uses, by method, path and operationId. With operation (an operationId such as \"conversationChat\", or \"POST /v1/conversation/sessions\"): that operation with every schema it uses filled in. With schema (a definition name such as \"Turn\", \"StreamEvent\", \"Character\" or \"Debrief\"): that definition filled in. With file: one whole contract file (large). Use only fields the contract defines. For how and why to use an operation, use conversations_guide.",
-    "previous_check_at": "2026-12-29T13:16:39.978Z",
     "security_relevant": false,
     "security_reasons": []
    }
