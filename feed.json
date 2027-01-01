@@ -6,6 +6,119 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20270101_0005",
+   "url": "https://getotero.com/events/evt_20270101_0005/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: render_report",
+   "date_published": "2027-01-01T04:09:09.278Z",
+   "content_text": "Description text of render_report changed (input.format.description)\nBefore: `md`: the markdown body, as the editor shows it. `docx`: a Word document. `pdf`: the same document as a PDF. Both carry a citations table linked to the SEC filings. `xlsx`: an Excel workbook with a Report sheet (every block, with its block id) and a Citations sheet (claim, fact ids, accession, fo...\nAfter: `md`: the markdown body, as the editor shows it. `docx`: a Word document. `pdf`: the same as a PDF. Both end with a table of every filing behind the figures, with its link. `xlsx`: a workbook with the sheets Report (every block, with its id), Citations (claim, fact ids, filings, period, link) and...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20270101_0005",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "render_report",
+    "detected_at": "2027-01-01T04:09:09.278Z",
+    "summary": "Description text of render_report changed (input.format.description)",
+    "before_excerpt": "`md`: the markdown body, as the editor shows it. `docx`: a Word document. `pdf`: the same document as a PDF. Both carry a citations table linked to the SEC filings. `xlsx`: an Excel workbook with a Report sheet (every block, with its block id) and a Citations sheet (claim, fact ids, accession, fo...",
+    "after_excerpt": "`md`: the markdown body, as the editor shows it. `docx`: a Word document. `pdf`: the same as a PDF. Both end with a table of every filing behind the figures, with its link. `xlsx`: a workbook with the sheets Report (every block, with its id), Citations (claim, fact ids, filings, period, link) and...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.79.0",
+    "server_version_after": "3.80.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2027-0005",
+    "full_before": "`md`: the markdown body, as the editor shows it. `docx`: a Word document. `pdf`: the same document as a PDF. Both carry a citations table linked to the SEC filings. `xlsx`: an Excel workbook with a Report sheet (every block, with its block id) and a Citations sheet (claim, fact ids, accession, form, period, EDGAR link), so each figure keeps its source.",
+    "full_after": "`md`: the markdown body, as the editor shows it. `docx`: a Word document. `pdf`: the same as a PDF. Both end with a table of every filing behind the figures, with its link. `xlsx`: a workbook with the sheets Report (every block, with its id), Citations (claim, fact ids, filings, period, link) and Sources (every filing).",
+    "previous_check_at": "2026-12-31T13:11:29.049Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20270101_0004",
+   "url": "https://getotero.com/events/evt_20270101_0004/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: get_report",
+   "date_published": "2027-01-01T04:09:09.278Z",
+   "content_text": "Optional argument 'include_sources' added; optional argument 'sources' added in get_report (0 breaking, 2 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"format\":{\"default\":\"markdown\",\"description\":\"`markdown` (default): the rendered body. `json`: sections with `block_ids`, citations and the report type's structured data. `preview`:...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"format\":{\"default\":\"markdown\",\"description\":\"`markdown` (default): the rendered body. `json`: sections with `block_ids`, citations and the report type's structured data. `preview`:...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "schema_change",
+    "non_breaking"
+   ],
+   "_otero": {
+    "id": "evt_20270101_0004",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "schema_change",
+    "severity": "non_breaking",
+    "tool": "get_report",
+    "detected_at": "2027-01-01T04:09:09.278Z",
+    "summary": "Optional argument 'include_sources' added; optional argument 'sources' added in get_report (0 breaking, 2 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"format\":{\"default\":\"markdown\",\"description\":\"`markdown` (default): the rendered body. `json`: sections with `block_ids`, citations and the report type's structured data. `preview`:...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"format\":{\"default\":\"markdown\",\"description\":\"`markdown` (default): the rendered body. `json`: sections with `block_ids`, citations and the report type's structured data. `preview`:...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.79.0",
+    "server_version_after": "3.80.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2027-0004",
+    "full_before": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"format\":{\"default\":\"markdown\",\"description\":\"`markdown` (default): the rendered body. `json`: sections with `block_ids`, citations and the report type's structured data. `preview`: title and abstract only; a guest who is not the author always gets the preview.\",\"enum\":[\"markdown\",\"json\",\"preview\"],\"type\":\"string\"},\"report_id\":{\"description\":\"Id from `create_report` or `list_my_reports`.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"report_id\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"citations\":{\"anyOf\":[{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},{\"type\":\"null\"}]},\"format\":{\"examples\":[\"markdown\",\"json\",\"preview\"],\"type\":\"string\"},\"markdown\":{\"type\":[\"string\",\"null\"]},\"report\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"sections\":{\"anyOf\":[{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},{\"type\":\"null\"}]},\"structured\":{\"anyOf\":[{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},{\"type\":\"null\"}]}},\"required\":[\"_meta\",\"report\",\"format\",\"markdown\",\"sections\",\"citations\",\"structured\"],\"type\":\"object\"}}",
+    "full_after": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"format\":{\"default\":\"markdown\",\"description\":\"`markdown` (default): the rendered body. `json`: sections with `block_ids`, citations and the report type's structured data. `preview`: title and abstract only; a guest who is not the author always gets the preview.\",\"enum\":[\"markdown\",\"json\",\"preview\"],\"type\":\"string\"},\"include_sources\":{\"description\":\"With `json` or `preview`: adds `sources`, every filing behind the figures once, with its link.\",\"type\":\"boolean\"},\"report_id\":{\"description\":\"Id from `create_report` or `list_my_reports`.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"report_id\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"citations\":{\"anyOf\":[{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},{\"type\":\"null\"}]},\"format\":{\"examples\":[\"markdown\",\"json\",\"preview\"],\"type\":\"string\"},\"markdown\":{\"type\":[\"string\",\"null\"]},\"report\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"sections\":{\"anyOf\":[{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},{\"type\":\"null\"}]},\"sources\":{\"description\":\"Only with `include_sources`.\",\"items\":{\"properties\":{\"accession_id\":{\"type\":\"string\"},\"cik\":{\"type\":[\"string\",\"null\"]},\"company\":{\"type\":[\"string\",\"null\"]},\"figure_count\":{\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"filed_at\":{\"type\":[\"string\",\"null\"]},\"form_type\":{\"type\":[\"string\",\"null\"]},\"interactive\":{\"type\":\"boolean\"},\"n\":{\"maximum\":9007199254740991,\"minimum\":-9007199254740991,\"type\":\"integer\"},\"period_end\":{\"type\":[\"string\",\"null\"]},\"source\":{\"examples\":[\"SEC\",\"FDIC\"],\"type\":\"string\"},\"url\":{\"description\":\"SEC's interactive viewer for an Inline XBRL filing, else its document or index page; fdic.gov for an FDIC filing. Null only when no address can be proven.\",\"type\":[\"string\",\"null\"]}},\"required\":[\"n\",\"accession_id\",\"source\",\"cik\",\"company\",\"form_type\",\"filed_at\",\"period_end\",\"url\",\"interactive\",\"figure_count\"],\"type\":\"object\"},\"type\":\"array\"},\"structured\":{\"anyOf\":[{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},{\"type\":\"null\"}]}},\"required\":[\"_meta\",\"report\",\"format\",\"markdown\",\"sections\",\"citations\",\"structured\"],\"type\":\"object\"}}",
+    "previous_check_at": "2026-12-31T13:11:29.049Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20270101_0003",
+   "url": "https://getotero.com/events/evt_20270101_0003/",
+   "title": "Himalayas Remote Jobs: description_change: get_apply_link",
+   "date_published": "2027-01-01T04:09:05.062Z",
+   "content_text": "Description text of get_apply_link changed (description)\nBefore: Get the employer's application link for a job, once the user has decided to apply. Some employers ask screening questions first: the reply then lists them instead of the link, and you call again with the user's own answers in screening_answers (never guess or invent an answer). It returns the lin...\nAfter: Get the employer's application link for a job, once the user has decided to apply. Some employers ask screening questions first: the reply then lists them instead of the link, and you call again with the user's own answers in screening_answers (never guess or invent an answer). It returns the lin...\nSource: https://mcp.himalayas.app/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20270101_0003",
+    "server_slug": "app-himalayas-mcp",
+    "server_name": "Himalayas Remote Jobs",
+    "server_url": "https://mcp.himalayas.app/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.himalayas%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_apply_link",
+    "detected_at": "2027-01-01T04:09:05.062Z",
+    "summary": "Description text of get_apply_link changed (description)",
+    "before_excerpt": "Get the employer's application link for a job, once the user has decided to apply. Some employers ask screening questions first: the reply then lists them instead of the link, and you call again with the user's own answers in screening_answers (never guess or invent an answer). It returns the lin...",
+    "after_excerpt": "Get the employer's application link for a job, once the user has decided to apply. Some employers ask screening questions first: the reply then lists them instead of the link, and you call again with the user's own answers in screening_answers (never guess or invent an answer). It returns the lin...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2027-0003",
+    "full_before": "Get the employer's application link for a job, once the user has decided to apply. Some employers ask screening questions first: the reply then lists them instead of the link, and you call again with the user's own answers in screening_answers (never guess or invent an answer). It returns the link when the answers meet the employer's requirements, and no link when they don't. Uses the connected Himalayas account (no extra sign-in needed); limited to 50 links per account per day. Use the company_slug and job_slug from job listings.",
+    "full_after": "Get the employer's application link for a job, once the user has decided to apply. Some employers ask screening questions first: the reply then lists them instead of the link, and you call again with the user's own answers in screening_answers (never guess or invent an answer). It returns the link when the answers meet the employer's requirements, and no link when they don't. For jobs that take applications on Himalayas, this tool returns a link to the form, and the job isn't marked as applied until the user checks and submits it themselves. Uses the connected Himalayas account (no extra sign-in needed); limited to 50 links per account per day. Use the company_slug and job_slug from job listings.",
+    "previous_check_at": "2026-12-31T07:29:14.977Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20270101_0002",
    "url": "https://getotero.com/events/evt_20270101_0002/",
    "title": "Epinu: description_change: projects_search",
@@ -3705,123 +3818,6 @@
     "otero_id": "OTERO-2026-1927",
     "full_before": null,
     "full_after": "Change the title or description of a PDF document on a vik.bio page, show or hide it, or keep it out of search engines. Goes live at once. Send only what should change; an empty description removes it. Get document_id from get_vikbio_page. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0036",
-   "url": "https://getotero.com/events/evt_20261230_0036/",
-   "title": "AiVikings.ai: tool_added: update_vikbio_collection",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool update_vikbio_collection added\nAfter: Change one collection (a group of links) on a vik.bio page without touching its links. Goes live at once. Send only what should change. Get collection_id from get_vikbio_page. description is up to 280 characters. layout is list, grid, carousel or showcase. mode is fold (folds out on the page), po...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0036",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "update_vikbio_collection",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool update_vikbio_collection added",
-    "before_excerpt": null,
-    "after_excerpt": "Change one collection (a group of links) on a vik.bio page without touching its links. Goes live at once. Send only what should change. Get collection_id from get_vikbio_page. description is up to 280 characters. layout is list, grid, carousel or showcase. mode is fold (folds out on the page), po...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1926",
-    "full_before": null,
-    "full_after": "Change one collection (a group of links) on a vik.bio page without touching its links. Goes live at once. Send only what should change. Get collection_id from get_vikbio_page. description is up to 280 characters. layout is list, grid, carousel or showcase. mode is fold (folds out on the page), portal (opens as its own sub page) or open (always open). icon is none, auto (the website's icon), avatar (the profile photo) or a built-in icon such as i:briefcase, i:calendar, i:doc, i:globe, i:mail, i:music, i:play, i:shop or i:star. image_url gives it its own picture (public https PNG, JPG, WebP or GIF under 1 MB); remove_image true takes the picture away. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0035",
-   "url": "https://getotero.com/events/evt_20261230_0035/",
-   "title": "AiVikings.ai: tool_added: update_vikbio_booking_link",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool update_vikbio_booking_link added\nAfter: Change an extra booking link of a vik.bio page. Goes live at once. Send only what should change; get booking_link_id from get_vikbio_booking (links). A new slug breaks the old address, so ask the user first. clear_dates true removes from_date and to_date, so horizon_days counts again. dates chang...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0035",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "update_vikbio_booking_link",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool update_vikbio_booking_link added",
-    "before_excerpt": null,
-    "after_excerpt": "Change an extra booking link of a vik.bio page. Goes live at once. Send only what should change; get booking_link_id from get_vikbio_booking (links). A new slug breaks the old address, so ask the user first. clear_dates true removes from_date and to_date, so horizon_days counts again. dates chang...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1925",
-    "full_before": null,
-    "full_after": "Change an extra booking link of a vik.bio page. Goes live at once. Send only what should change; get booking_link_id from get_vikbio_booking (links). A new slug breaks the old address, so ask the user first. clear_dates true removes from_date and to_date, so horizon_days counts again. dates changes only the dates sent. meeting_types is the whole list in order, 1-6 types: [{\"id\" (leave out for a new type), \"title\" (60 characters), \"minutes\" (15, 20, 30, 45, 60, 90 or 120), \"where\" (meet = video call, phone, place = in person, none = agreed later), \"place\" (needed for place), \"prep\" (how to prepare, 500 characters)}]; a type left out is removed, and a type sent with its id keeps the fields you leave out. hours is the weekly hours, only the days sent change: {\"mon\": [[\"09:00\", \"12:00\"], [\"13:00\", \"16:00\"]], \"sat\": []}, up to 3 times a day, [] = closed. buffer_minutes (break around each meeting) is 0, 5, 10, 15, 30 or 60; notice_minutes (shortest time from booking to meeting) is 0, 60, 120, 240, 720, 1440 or 2880; horizon_days (how far ahead people can book) is 7, 14, 30, 60, 90, 180 or 365. time_zone is like Asia/Colombo. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0034",
-   "url": "https://getotero.com/events/evt_20261230_0034/",
-   "title": "AiVikings.ai: tool_added: update_vikbio_booking",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool update_vikbio_booking added\nAfter: Change the booking settings of a vik.bio page, where visitors book a meeting with the page's owner. Goes live at once. Read get_vikbio_booking first and send only what should change. enabled turns booking on or off; visitors can book once it is on and missing is empty. booking_calendar is the cal...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0034",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "update_vikbio_booking",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool update_vikbio_booking added",
-    "before_excerpt": null,
-    "after_excerpt": "Change the booking settings of a vik.bio page, where visitors book a meeting with the page's owner. Goes live at once. Read get_vikbio_booking first and send only what should change. enabled turns booking on or off; visitors can book once it is on and missing is empty. booking_calendar is the cal...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1924",
-    "full_before": null,
-    "full_after": "Change the booking settings of a vik.bio page, where visitors book a meeting with the page's owner. Goes live at once. Read get_vikbio_booking first and send only what should change. enabled turns booking on or off; visitors can book once it is on and missing is empty. booking_calendar is the calendar new meetings go to and check_calendars the whole list of other calendars that must be free too, both from list_vikbio_calendars. button_text is up to 40 characters; week_start is mon or sun. meeting_types is the whole list in order, 1-6 types: [{\"id\" (leave out for a new type), \"title\" (60 characters), \"minutes\" (15, 20, 30, 45, 60, 90 or 120), \"where\" (meet = video call, phone, place = in person, none = agreed later), \"place\" (needed for place), \"prep\" (how to prepare, 500 characters)}]; a type left out is removed, and a type sent with its id keeps the fields you leave out. hours is the weekly hours, only the days sent change: {\"mon\": [[\"09:00\", \"12:00\"], [\"13:00\", \"16:00\"]], \"sat\": []}, up to 3 times a day, [] = closed. buffer_minutes (break around each meeting) is 0, 5, 10, 15, 30 or 60; notice_minutes (shortest time from booking to meeting) is 0, 60, 120, 240, 720, 1440 or 2880; horizon_days (how far ahead people can book) is 7, 14, 30, 60, 90, 180 or 365. time_zone is like Asia/Colombo. Ask the user before removing a meeting type. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
     "previous_check_at": "2026-12-29T13:16:31.195Z",
     "security_relevant": false,
     "security_reasons": []
