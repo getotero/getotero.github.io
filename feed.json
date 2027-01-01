@@ -6,6 +6,82 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20270101_0007",
+   "url": "https://getotero.com/events/evt_20270101_0007/",
+   "title": "Markhe Deals: schema_change: check_store_sale",
+   "date_published": "2027-01-01T10:01:26.757Z",
+   "content_text": "Type of 'deal_count' changed; type of 'on_sale' changed in check_store_sale (2 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"store\":{\"description\":\"Store name or website, e.g. \\\"Alo Yoga\\\" or \\\"theiconic.com.au\\\"\",\"maxLength\":80,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"store\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"store\":{\"description\":\"Store name or website, e.g. \\\"Alo Yoga\\\" or \\\"theiconic.com.au\\\"\",\"maxLength\":80,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"store\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://...\nSource: https://markhe.com.au/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20270101_0007",
+    "server_slug": "au-com-markhe-deals",
+    "server_name": "Markhe Deals",
+    "server_url": "https://markhe.com.au/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=au.com.markhe%2Fdeals",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "check_store_sale",
+    "detected_at": "2027-01-01T10:01:26.757Z",
+    "summary": "Type of 'deal_count' changed; type of 'on_sale' changed in check_store_sale (2 breaking, 0 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"store\":{\"description\":\"Store name or website, e.g. \\\"Alo Yoga\\\" or \\\"theiconic.com.au\\\"\",\"maxLength\":80,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"store\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"store\":{\"description\":\"Store name or website, e.g. \\\"Alo Yoga\\\" or \\\"theiconic.com.au\\\"\",\"maxLength\":80,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"store\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.1.0",
+    "server_version_after": "1.1.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2027-0007",
+    "full_before": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"store\":{\"description\":\"Store name or website, e.g. \\\"Alo Yoga\\\" or \\\"theiconic.com.au\\\"\",\"maxLength\":80,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"store\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"checked_at\":{\"type\":[\"string\",\"null\"]},\"commission_disclosure\":{\"type\":\"string\"},\"deal_count\":{\"type\":\"number\"},\"max_percent_off\":{\"type\":[\"number\",\"null\"]},\"on_sale\":{\"type\":\"boolean\"},\"similar_stores\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"store\":{\"type\":\"string\"},\"store_count\":{\"type\":\"number\"},\"store_url\":{\"type\":[\"string\",\"null\"]},\"top_deals\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"brand\":{\"type\":\"string\"},\"checked_at\":{\"type\":\"string\"},\"currency\":{\"description\":\"ISO 4217 currency of price and was\",\"type\":\"string\"},\"market\":{\"description\":\"ISO 3166-1 country the store sells to\",\"type\":\"string\"},\"markhe_url\":{\"type\":\"string\"},\"percent_off\":{\"type\":\"number\"},\"price\":{\"description\":\"Current price in `currency`\",\"type\":\"number\"},\"price_aud\":{\"type\":\"number\"},\"sizes_in_stock\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"store\":{\"type\":\"string\"},\"title\":{\"type\":\"string\"},\"was\":{\"description\":\"Store's previous price in `currency`\",\"type\":\"number\"},\"was_aud\":{\"type\":\"number\"}},\"required\":[\"title\",\"brand\",\"store\",\"price_aud\",\"was_aud\",\"price\",\"was\",\"currency\",\"market\",\"percent_off\",\"sizes_in_stock\",\"checked_at\",\"markhe_url\"],\"type\":\"object\"},\"type\":\"array\"},\"tracked\":{\"type\":\"boolean\"}},\"required\":[\"store\",\"tracked\",\"on_sale\",\"deal_count\",\"max_percent_off\",\"checked_at\",\"store_url\",\"store_count\",\"top_deals\",\"similar_stores\",\"commission_disclosure\"],\"type\":\"object\"}}",
+    "full_after": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"store\":{\"description\":\"Store name or website, e.g. \\\"Alo Yoga\\\" or \\\"theiconic.com.au\\\"\",\"maxLength\":80,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"store\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"checked_at\":{\"type\":[\"string\",\"null\"]},\"commission_disclosure\":{\"type\":\"string\"},\"deal_count\":{\"type\":[\"number\",\"null\"]},\"max_percent_off\":{\"type\":[\"number\",\"null\"]},\"on_sale\":{\"type\":[\"boolean\",\"null\"]},\"similar_stores\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"store\":{\"type\":\"string\"},\"store_count\":{\"type\":\"number\"},\"store_url\":{\"type\":[\"string\",\"null\"]},\"top_deals\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"brand\":{\"type\":\"string\"},\"checked_at\":{\"type\":\"string\"},\"currency\":{\"description\":\"ISO 4217 currency of price and was\",\"type\":\"string\"},\"market\":{\"description\":\"ISO 3166-1 country the store sells to\",\"type\":\"string\"},\"markhe_url\":{\"type\":\"string\"},\"percent_off\":{\"type\":\"number\"},\"price\":{\"description\":\"Current price in `currency`\",\"type\":\"number\"},\"price_aud\":{\"type\":\"number\"},\"sizes_in_stock\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"store\":{\"type\":\"string\"},\"title\":{\"type\":\"string\"},\"was\":{\"description\":\"Store's previous price in `currency`\",\"type\":\"number\"},\"was_aud\":{\"type\":\"number\"}},\"required\":[\"title\",\"brand\",\"store\",\"price_aud\",\"was_aud\",\"price\",\"was\",\"currency\",\"market\",\"percent_off\",\"sizes_in_stock\",\"checked_at\",\"markhe_url\"],\"type\":\"object\"},\"type\":\"array\"},\"tracked\":{\"type\":\"boolean\"}},\"required\":[\"store\",\"tracked\",\"on_sale\",\"deal_count\",\"max_percent_off\",\"checked_at\",\"store_url\",\"store_count\",\"top_deals\",\"similar_stores\",\"commission_disclosure\"],\"type\":\"object\"}}",
+    "previous_check_at": "2026-12-31T19:00:59.012Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20270101_0006",
+   "url": "https://getotero.com/events/evt_20270101_0006/",
+   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: get_company_fundamentals",
+   "date_published": "2027-01-01T10:01:08.366Z",
+   "content_text": "Description text of get_company_fundamentals changed (input.note_topics.description)\nBefore: Add figures from the notes to each period (`note_figures`), up to 3 topics of: debt_maturities, leases, taxes, intangibles, stock_compensation, inventory, pension, commitments, share_claims. E.g. [\"leases\"] for lease payments by year, [\"debt_maturities\"] for when debt comes due. `share_claims` ad...\nAfter: Add figures from the notes to each period (`note_figures`), up to 3 of: debt_maturities, leases, taxes, intangibles, stock_compensation, inventory, pension, commitments, balance_sheet, cash_flow, share_claims. E.g. [\"leases\"] for lease payments by year, [\"debt_maturities\"] for when debt comes due...\nSource: https://mcp.valuein.biz/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20270101_0006",
+    "server_slug": "biz-valuein-mcp",
+    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
+    "server_url": "https://mcp.valuein.biz/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "get_company_fundamentals",
+    "detected_at": "2027-01-01T10:01:08.366Z",
+    "summary": "Description text of get_company_fundamentals changed (input.note_topics.description)",
+    "before_excerpt": "Add figures from the notes to each period (`note_figures`), up to 3 topics of: debt_maturities, leases, taxes, intangibles, stock_compensation, inventory, pension, commitments, share_claims. E.g. [\"leases\"] for lease payments by year, [\"debt_maturities\"] for when debt comes due. `share_claims` ad...",
+    "after_excerpt": "Add figures from the notes to each period (`note_figures`), up to 3 of: debt_maturities, leases, taxes, intangibles, stock_compensation, inventory, pension, commitments, balance_sheet, cash_flow, share_claims. E.g. [\"leases\"] for lease payments by year, [\"debt_maturities\"] for when debt comes due...",
+    "excerpt_truncated": true,
+    "flags": [],
+    "injection_flag": null,
+    "server_version_before": "3.80.0",
+    "server_version_after": "3.81.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2027-0006",
+    "full_before": "Add figures from the notes to each period (`note_figures`), up to 3 topics of: debt_maturities, leases, taxes, intangibles, stock_compensation, inventory, pension, commitments, share_claims. E.g. [\"leases\"] for lease payments by year, [\"debt_maturities\"] for when debt comes due. `share_claims` adds each period's options, share units, warrants and convertibles as `share_claims`.",
+    "full_after": "Add figures from the notes to each period (`note_figures`), up to 3 of: debt_maturities, leases, taxes, intangibles, stock_compensation, inventory, pension, commitments, balance_sheet, cash_flow, share_claims. E.g. [\"leases\"] for lease payments by year, [\"debt_maturities\"] for when debt comes due. `share_claims` adds each period's options, share units, warrants and convertibles as `share_claims`.",
+    "previous_check_at": "2027-01-01T04:09:09.278Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20270101_0005",
    "url": "https://getotero.com/events/evt_20270101_0005/",
    "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: render_report",
@@ -3740,84 +3816,6 @@
     "otero_id": "OTERO-2026-1929",
     "full_before": null,
     "full_after": "Change a vik.bio page's name, bio, social profiles, type, language, colours or desktop layout. Goes live at once. Send only what should change. socials is the whole set in page order (network to handle or address): a network left out is removed, so read the page with get_vikbio_page first and send the full set. new_handle changes the address vik.bio/<handle>: the old address stops working, so ask the user first. name is up to 60 characters, bio up to 280. desktop_layout is classic, split, bento, poster or card. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0038",
-   "url": "https://getotero.com/events/evt_20261230_0038/",
-   "title": "AiVikings.ai: tool_added: update_vikbio_link",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool update_vikbio_link added\nAfter: Change a link on a vik.bio page: its address, title, whether the post or player is shown on the page (show_on_page), highlight, visible, or the period it is shown in. Goes live at once. Send only what should change. To change the period, send both show_from and show_until; clear_times true remove...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0038",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "update_vikbio_link",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool update_vikbio_link added",
-    "before_excerpt": null,
-    "after_excerpt": "Change a link on a vik.bio page: its address, title, whether the post or player is shown on the page (show_on_page), highlight, visible, or the period it is shown in. Goes live at once. Send only what should change. To change the period, send both show_from and show_until; clear_times true remove...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1928",
-    "full_before": null,
-    "full_after": "Change a link on a vik.bio page: its address, title, whether the post or player is shown on the page (show_on_page), highlight, visible, or the period it is shown in. Goes live at once. Send only what should change. To change the period, send both show_from and show_until; clear_times true removes the old ones first. Get link_id from get_vikbio_page. Not for PDF documents or other content blocks. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0037",
-   "url": "https://getotero.com/events/evt_20261230_0037/",
-   "title": "AiVikings.ai: tool_added: update_vikbio_document",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool update_vikbio_document added\nAfter: Change the title or description of a PDF document on a vik.bio page, show or hide it, or keep it out of search engines. Goes live at once. Send only what should change; an empty description removes it. Get document_id from get_vikbio_page. Requires pages:write. If the request can't be done, the r...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0037",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "update_vikbio_document",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool update_vikbio_document added",
-    "before_excerpt": null,
-    "after_excerpt": "Change the title or description of a PDF document on a vik.bio page, show or hide it, or keep it out of search engines. Goes live at once. Send only what should change; an empty description removes it. Get document_id from get_vikbio_page. Requires pages:write. If the request can't be done, the r...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1927",
-    "full_before": null,
-    "full_after": "Change the title or description of a PDF document on a vik.bio page, show or hide it, or keep it out of search engines. Goes live at once. Send only what should change; an empty description removes it. Get document_id from get_vikbio_page. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
     "previous_check_at": "2026-12-29T13:16:31.195Z",
     "security_relevant": false,
     "security_reasons": []
