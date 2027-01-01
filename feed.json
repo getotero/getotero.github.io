@@ -6,6 +6,84 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20270101_0002",
+   "url": "https://getotero.com/events/evt_20270101_0002/",
+   "title": "Epinu: description_change: projects_search",
+   "date_published": "2027-01-01T01:25:23.910Z",
+   "content_text": "Description text of projects_search changed (description)\nBefore: Find Epinu real-asset projects, including livestock medianeria partnerships, with filters and paging. Use search for combined project/marketplace discovery. All inputs optional: query (string, max 120 chars); project_subtype (literal \"a_medias\"); asset_type (string, max 80, e.g. \"AGRICULTURE\"); s...\nAfter: Find Epinu real-asset projects and farms, including livestock medianeria partnerships, with filters and paging. Use search for combined project/marketplace discovery. All inputs optional: query (string, max 120 chars); project_subtype (literal \"a_medias\"); asset_type (string, max 80, e.g. \"AGRICU...\nSource: https://api.epinu.ai/api/agent/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20270101_0002",
+    "server_slug": "ai-epinu-epinu",
+    "server_name": "Epinu",
+    "server_url": "https://api.epinu.ai/api/agent/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.epinu%2Fepinu",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "projects_search",
+    "detected_at": "2027-01-01T01:25:23.910Z",
+    "summary": "Description text of projects_search changed (description)",
+    "before_excerpt": "Find Epinu real-asset projects, including livestock medianeria partnerships, with filters and paging. Use search for combined project/marketplace discovery. All inputs optional: query (string, max 120 chars); project_subtype (literal \"a_medias\"); asset_type (string, max 80, e.g. \"AGRICULTURE\"); s...",
+    "after_excerpt": "Find Epinu real-asset projects and farms, including livestock medianeria partnerships, with filters and paging. Use search for combined project/marketplace discovery. All inputs optional: query (string, max 120 chars); project_subtype (literal \"a_medias\"); asset_type (string, max 80, e.g. \"AGRICU...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2027-0002",
+    "full_before": "Find Epinu real-asset projects, including livestock medianeria partnerships, with filters and paging. Use search for combined project/marketplace discovery. All inputs optional: query (string, max 120 chars); project_subtype (literal \"a_medias\"); asset_type (string, max 80, e.g. \"AGRICULTURE\"); status (string, max 80, e.g. \"listed\"); min_roi (number, minimum parsed expected-return percent); max_funding_goal (number, cap on ask_amount, falling back to funding_goal then 0); limit (integer 1-50, default 10); cursor (string from next_cursor). Example: {\"project_subtype\":\"a_medias\",\"limit\":5}. Returns {projects,next_cursor,limit,dropped_invalid_count?}; summaries include project_id, name, summary, asset_type, status, location, funding_goal, expected_return. Reuse next_cursor with the same filters; null ends paging. For public detail call fetch with project:<project_id>. No token: public data only. With a scoped token: also the owner's archived/draft/unpublished projects for duplicate checks, never another owner's hidden projects. Anonymous MCP budget: 60 requests/minute per client, shared across tools.",
+    "full_after": "Find Epinu real-asset projects and farms, including livestock medianeria partnerships, with filters and paging. Use search for combined project/marketplace discovery. All inputs optional: query (string, max 120 chars); project_subtype (literal \"a_medias\"); asset_type (string, max 80, e.g. \"AGRICULTURE\"); status (string, max 80, e.g. \"listed\"); limit (integer 1-50, default 10); cursor (string from next_cursor). Example: {\"project_subtype\":\"a_medias\",\"limit\":5}. Returns {projects,next_cursor,limit,dropped_invalid_count?}; summaries include project_id, name, summary, asset_type, status, location. Reuse next_cursor with the same filters; null ends paging. For public detail call fetch with project:<project_id>. No token: public data only. With a scoped token: also the owner's archived/draft/unpublished projects for duplicate checks, never another owner's hidden projects. Anonymous MCP budget: 60 requests/minute per client, shared across tools.",
+    "previous_check_at": "2026-12-31T19:01:13.066Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20270101_0001",
+   "url": "https://getotero.com/events/evt_20270101_0001/",
+   "title": "Epinu: schema_change: projects_search",
+   "date_published": "2027-01-01T01:25:23.910Z",
+   "content_text": "Argument 'max_funding_goal' removed; argument 'min_roi' removed in projects_search (2 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"asset_type\":{\"maxLength\":80,\"type\":\"string\"},\"cursor\":{\"type\":\"string\"},\"limit\":{\"default\":10,\"maximum\":50,\"minimum\":1,\"type\":\"integer\"},\"max_funding_goal\":{\"type\":\"number\"},\"min_roi\":{\"type\":\"number\"},\"project_sub...\nAfter: {\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"asset_type\":{\"maxLength\":80,\"type\":\"string\"},\"cursor\":{\"type\":\"string\"},\"limit\":{\"default\":10,\"maximum\":50,\"minimum\":1,\"type\":\"integer\"},\"project_subtype\":{\"const\":\"a_medias\",\"type\":\"string\"},\"query\":{\"maxLength\":1...\nSource: https://api.epinu.ai/api/agent/mcp",
+   "tags": [
+    "schema_change",
+    "breaking"
+   ],
+   "_otero": {
+    "id": "evt_20270101_0001",
+    "server_slug": "ai-epinu-epinu",
+    "server_name": "Epinu",
+    "server_url": "https://api.epinu.ai/api/agent/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.epinu%2Fepinu",
+    "type": "schema_change",
+    "severity": "breaking",
+    "tool": "projects_search",
+    "detected_at": "2027-01-01T01:25:23.910Z",
+    "summary": "Argument 'max_funding_goal' removed; argument 'min_roi' removed in projects_search (2 breaking, 0 non-breaking)",
+    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"asset_type\":{\"maxLength\":80,\"type\":\"string\"},\"cursor\":{\"type\":\"string\"},\"limit\":{\"default\":10,\"maximum\":50,\"minimum\":1,\"type\":\"integer\"},\"max_funding_goal\":{\"type\":\"number\"},\"min_roi\":{\"type\":\"number\"},\"project_sub...",
+    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"asset_type\":{\"maxLength\":80,\"type\":\"string\"},\"cursor\":{\"type\":\"string\"},\"limit\":{\"default\":10,\"maximum\":50,\"minimum\":1,\"type\":\"integer\"},\"project_subtype\":{\"const\":\"a_medias\",\"type\":\"string\"},\"query\":{\"maxLength\":1...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "0.1.0",
+    "server_version_after": "0.1.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2027-0001",
+    "full_before": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"asset_type\":{\"maxLength\":80,\"type\":\"string\"},\"cursor\":{\"type\":\"string\"},\"limit\":{\"default\":10,\"maximum\":50,\"minimum\":1,\"type\":\"integer\"},\"max_funding_goal\":{\"type\":\"number\"},\"min_roi\":{\"type\":\"number\"},\"project_subtype\":{\"const\":\"a_medias\",\"type\":\"string\"},\"query\":{\"maxLength\":120,\"type\":\"string\"},\"status\":{\"maxLength\":80,\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"dropped_invalid_count\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"limit\":{\"type\":\"number\"},\"next_cursor\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}]},\"projects\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"area_sq_meters\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"ask_amount\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"asset_type\":{\"type\":\"string\"},\"categories\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"created_at\":{},\"current_funding\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"expected_return\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}]},\"expected_return_min_percent\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"funding_goal\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"funding_percentage\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"is_owner_project\":{\"type\":\"boolean\"},\"location\":{\"additionalProperties\":false,\"properties\":{\"latitude\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"longitude\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]}},\"required\":[\"latitude\",\"longitude\"],\"type\":\"object\"},\"name\":{\"type\":\"string\"},\"operator_name\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}]},\"operator_verified_capabilities\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"partnership\":{\"anyOf\":[{\"additionalProperties\":false,\"properties\":{\"cycle\":{\"enum\":[\"levante\",\"ceba\",\"cria\",\"otro\"],\"type\":\"string\"},\"duration\":{\"maxLength\":120,\"minLength\":1,\"type\":\"string\"},\"municipio\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"offers\":{\"items\":{\"enum\":[\"pasto_cuidado\",\"animales\",\"capital\"],\"type\":\"string\"},\"maxItems\":3,\"minItems\":1,\"type\":\"array\"},\"risk_clause\":{\"maxLength\":1500,\"minLength\":1,\"type\":\"string\"},\"seeks\":{\"items\":{\"enum\":[\"pasto_cuidado\",\"animales\",\"capital\"],\"type\":\"string\"},\"maxItems\":3,\"minItems\":1,\"type\":\"array\"},\"species\":{\"enum\":[\"bovino\",\"bufalino\",\"ovino\",\"caprino\",\"porcino\",\"otro\"],\"type\":\"string\"},\"split_model\":{\"maxLength\":500,\"minLength\":1,\"type\":\"string\"},\"state\":{\"enum\":[\"Amazonas\",\"Anzoátegui\",\"Apure\",\"Aragua\",\"Barinas\",\"Bolívar\",\"Carabobo\",\"Cojedes\",\"Delta Amacuro\",\"Dependencias Federales\",\"Distrito Capital\",\"Falcón\",\"Guárico\",\"Lara\",\"La Guaira\",\"Mérida\",\"Miranda\",\"Monagas\",\"Nueva Esparta\",\"Portuguesa\",\"Sucre\",\"Táchira\",\"Trujillo\",\"Yaracuy\",\"Zulia\"],\"type\":\"string\"}},\"required\":[\"offers\",\"seeks\",\"species\",\"cycle\",\"state\",\"municipio\"],\"type\":\"object\"},{\"type\":\"null\"}]},\"project_id\":{\"type\":\"string\"},\"project_subtype\":{\"const\":\"a_medias\",\"type\":\"string\"},\"status\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}]},\"summary\":{\"type\":\"string\"}},\"required\":[\"project_id\",\"name\",\"summary\",\"asset_type\",\"categories\",\"status\",\"location\",\"funding_goal\",\"current_funding\",\"funding_percentage\",\"ask_amount\",\"expected_return\",\"expected_return_min_percent\",\"operator_name\",\"operator_verified_capabilities\",\"created_at\"],\"type\":\"object\"},\"type\":\"array\"}},\"required\":[\"projects\",\"next_cursor\",\"limit\"],\"type\":\"object\"}}",
+    "full_after": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"asset_type\":{\"maxLength\":80,\"type\":\"string\"},\"cursor\":{\"type\":\"string\"},\"limit\":{\"default\":10,\"maximum\":50,\"minimum\":1,\"type\":\"integer\"},\"project_subtype\":{\"const\":\"a_medias\",\"type\":\"string\"},\"query\":{\"maxLength\":120,\"type\":\"string\"},\"status\":{\"maxLength\":80,\"type\":\"string\"}},\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"additionalProperties\":false,\"properties\":{\"dropped_invalid_count\":{\"maximum\":9007199254740991,\"minimum\":0,\"type\":\"integer\"},\"limit\":{\"type\":\"number\"},\"next_cursor\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}]},\"projects\":{\"items\":{\"additionalProperties\":false,\"properties\":{\"area_sq_meters\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"ask_amount\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"asset_type\":{\"type\":\"string\"},\"categories\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"created_at\":{},\"current_funding\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"expected_return\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}]},\"expected_return_min_percent\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"funding_goal\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"funding_percentage\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"is_owner_project\":{\"type\":\"boolean\"},\"location\":{\"additionalProperties\":false,\"properties\":{\"latitude\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]},\"longitude\":{\"anyOf\":[{\"type\":\"number\"},{\"type\":\"null\"}]}},\"required\":[\"latitude\",\"longitude\"],\"type\":\"object\"},\"name\":{\"type\":\"string\"},\"operator_name\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}]},\"operator_verified_capabilities\":{\"items\":{\"type\":\"string\"},\"type\":\"array\"},\"partnership\":{\"anyOf\":[{\"additionalProperties\":false,\"properties\":{\"cycle\":{\"enum\":[\"levante\",\"ceba\",\"cria\",\"otro\"],\"type\":\"string\"},\"duration\":{\"maxLength\":120,\"minLength\":1,\"type\":\"string\"},\"municipio\":{\"maxLength\":100,\"minLength\":1,\"type\":\"string\"},\"offers\":{\"items\":{\"enum\":[\"pasto_cuidado\",\"animales\",\"capital\"],\"type\":\"string\"},\"maxItems\":3,\"minItems\":1,\"type\":\"array\"},\"risk_clause\":{\"maxLength\":1500,\"minLength\":1,\"type\":\"string\"},\"seeks\":{\"items\":{\"enum\":[\"pasto_cuidado\",\"animales\",\"capital\"],\"type\":\"string\"},\"maxItems\":3,\"minItems\":1,\"type\":\"array\"},\"species\":{\"enum\":[\"bovino\",\"bufalino\",\"ovino\",\"caprino\",\"porcino\",\"otro\"],\"type\":\"string\"},\"split_model\":{\"maxLength\":500,\"minLength\":1,\"type\":\"string\"},\"state\":{\"enum\":[\"Amazonas\",\"Anzoátegui\",\"Apure\",\"Aragua\",\"Barinas\",\"Bolívar\",\"Carabobo\",\"Cojedes\",\"Delta Amacuro\",\"Dependencias Federales\",\"Distrito Capital\",\"Falcón\",\"Guárico\",\"Lara\",\"La Guaira\",\"Mérida\",\"Miranda\",\"Monagas\",\"Nueva Esparta\",\"Portuguesa\",\"Sucre\",\"Táchira\",\"Trujillo\",\"Yaracuy\",\"Zulia\"],\"type\":\"string\"}},\"required\":[\"offers\",\"seeks\",\"species\",\"cycle\",\"state\",\"municipio\"],\"type\":\"object\"},{\"type\":\"null\"}]},\"project_id\":{\"type\":\"string\"},\"project_subtype\":{\"const\":\"a_medias\",\"type\":\"string\"},\"status\":{\"anyOf\":[{\"type\":\"string\"},{\"type\":\"null\"}]},\"summary\":{\"type\":\"string\"}},\"required\":[\"project_id\",\"name\",\"summary\",\"asset_type\",\"categories\",\"status\",\"location\",\"funding_goal\",\"current_funding\",\"funding_percentage\",\"ask_amount\",\"expected_return\",\"expected_return_min_percent\",\"operator_name\",\"operator_verified_capabilities\",\"created_at\"],\"type\":\"object\"},\"type\":\"array\"}},\"required\":[\"projects\",\"next_cursor\",\"limit\"],\"type\":\"object\"}}",
+    "previous_check_at": "2026-12-31T19:01:13.066Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20261231_0045",
    "url": "https://getotero.com/events/evt_20261231_0045/",
    "title": "Lianex — Australian price comparison: description_change: lianex_search",
@@ -3744,84 +3822,6 @@
     "otero_id": "OTERO-2026-1924",
     "full_before": null,
     "full_after": "Change the booking settings of a vik.bio page, where visitors book a meeting with the page's owner. Goes live at once. Read get_vikbio_booking first and send only what should change. enabled turns booking on or off; visitors can book once it is on and missing is empty. booking_calendar is the calendar new meetings go to and check_calendars the whole list of other calendars that must be free too, both from list_vikbio_calendars. button_text is up to 40 characters; week_start is mon or sun. meeting_types is the whole list in order, 1-6 types: [{\"id\" (leave out for a new type), \"title\" (60 characters), \"minutes\" (15, 20, 30, 45, 60, 90 or 120), \"where\" (meet = video call, phone, place = in person, none = agreed later), \"place\" (needed for place), \"prep\" (how to prepare, 500 characters)}]; a type left out is removed, and a type sent with its id keeps the fields you leave out. hours is the weekly hours, only the days sent change: {\"mon\": [[\"09:00\", \"12:00\"], [\"13:00\", \"16:00\"]], \"sat\": []}, up to 3 times a day, [] = closed. buffer_minutes (break around each meeting) is 0, 5, 10, 15, 30 or 60; notice_minutes (shortest time from booking to meeting) is 0, 60, 120, 240, 720, 1440 or 2880; horizon_days (how far ahead people can book) is 7, 14, 30, 60, 90, 180 or 365. time_zone is like Asia/Colombo. Ask the user before removing a meeting type. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0033",
-   "url": "https://getotero.com/events/evt_20261230_0033/",
-   "title": "AiVikings.ai: tool_added: set_vikbio_links",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool set_vikbio_links added\nAfter: Replace ALL links, blocks and collections of a vik.bio page with the list you send, in page order. Goes live at once: anything left out is removed. Ask the user first and send confirm: true only after their yes. To keep an item and its stats, send it with its id from get_vikbio_page; items withou...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0033",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "set_vikbio_links",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool set_vikbio_links added",
-    "before_excerpt": null,
-    "after_excerpt": "Replace ALL links, blocks and collections of a vik.bio page with the list you send, in page order. Goes live at once: anything left out is removed. Ask the user first and send confirm: true only after their yes. To keep an item and its stats, send it with its id from get_vikbio_page; items withou...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1923",
-    "full_before": null,
-    "full_after": "Replace ALL links, blocks and collections of a vik.bio page with the list you send, in page order. Goes live at once: anything left out is removed. Ask the user first and send confirm: true only after their yes. To keep an item and its stats, send it with its id from get_vikbio_page; items without an id are new. To add or change one item, use add_vikbio_link or update_vikbio_link instead. items uses vik.bio's own format, in page order: a link is {\"type\": \"link\", \"title\", \"url\"}; a block is a link with kind text (title = heading, body), quote (body, title = who said it), work (title, body, url), event, experience or projects; experience and projects have entries [{title, org, place, start, end, now, url, body}], where start and end are YYYY or YYYY-MM and now: true means still there (leave end out). A collection is {\"type\": \"collection\", \"title\", \"links\": [...]}. Limits: 50 links and blocks per page, 20 collections, 20 entries per block; per entry title and org 100 characters, place 80, body 600; body 2000 for text and event, 600 for quote, 300 for work. Pictures can't be sent in items: the user adds them in the page editor (editUrl). Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
-    "previous_check_at": "2026-12-29T13:16:31.195Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261230_0032",
-   "url": "https://getotero.com/events/evt_20261230_0032/",
-   "title": "AiVikings.ai: tool_added: set_vikbio_cover",
-   "date_published": "2026-12-30T13:13:22.670Z",
-   "content_text": "New tool set_vikbio_cover added\nAfter: Set or adjust the cover, the banner across the top of a vik.bio page. Goes live at once and replaces the current cover; a replaced picture is deleted. Send one source: image_url (public https PNG, JPG or WebP under 2 MB, about 1920 px wide because it is not resized), preset (a drawn design), phot...\nSource: https://mcp.aivikings.ai/mcp",
-   "tags": [
-    "tool_added",
-    "info"
-   ],
-   "_otero": {
-    "id": "evt_20261230_0032",
-    "server_slug": "ai-aivikings-registrar",
-    "server_name": "AiVikings.ai",
-    "server_url": "https://mcp.aivikings.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.aivikings%2Fregistrar",
-    "type": "tool_added",
-    "severity": "info",
-    "tool": "set_vikbio_cover",
-    "detected_at": "2026-12-30T13:13:22.670Z",
-    "summary": "New tool set_vikbio_cover added",
-    "before_excerpt": null,
-    "after_excerpt": "Set or adjust the cover, the banner across the top of a vik.bio page. Goes live at once and replaces the current cover; a replaced picture is deleted. Send one source: image_url (public https PNG, JPG or WebP under 2 MB, about 1920 px wide because it is not resized), preset (a drawn design), phot...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": null,
-    "server_version_before": "1.30.0",
-    "server_version_after": "1.30.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1922",
-    "full_before": null,
-    "full_after": "Set or adjust the cover, the banner across the top of a vik.bio page. Goes live at once and replaces the current cover; a replaced picture is deleted. Send one source: image_url (public https PNG, JPG or WebP under 2 MB, about 1920 px wide because it is not resized), preset (a drawn design), photo (a ready-made photo, free to use) or colors (2 or 3 hex colours for a gradient). Or send no source to adjust the current cover. Presets in the page's own colours, which change along with them: soft-blend, soft-glow, soft-horizon, mesh-cloud, mesh-silk, mesh-deep, wave-calm, wave-lines, geo-circles, geo-facets and photo-duo (with the profile photo in two colours, if the page has one). keep_colors: true keeps their colours as they are now; false lets them follow the page again. Presets with fixed colours: dawn, dusk, fjord, forest, aurora, clay, mist and ink. Photos: clouds, dunes, fog (forest), beach, shore, water, lights (city, blurred), paint, yellow (with pencils), skyline (at dusk), city (from above, at night) and desk. focus_x and focus_y (0-100) are the part of the picture that stays visible, from the left and top; a photo starts at a good spot by itself. zoom (1-3) and flip (mirror) work for pictures and photos. darken is 0-80 percent; blur is 0-20 px. Only use pictures the user has the right to use. Requires pages:write. If the request can't be done, the result is ok: false with an error to pass on to the user.",
     "previous_check_at": "2026-12-29T13:16:31.195Z",
     "security_relevant": false,
     "security_reasons": []

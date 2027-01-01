@@ -1,7 +1,53 @@
 {
- "generated_at": "2026-12-31T21:52:53.947Z",
+ "generated_at": "2027-01-01T01:25:34.648Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20270101_0002",
+   "server_slug": "ai-epinu-epinu",
+   "server_name": "Epinu",
+   "server_url": "https://api.epinu.ai/api/agent/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.epinu%2Fepinu",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "projects_search",
+   "detected_at": "2027-01-01T01:25:23.910Z",
+   "summary": "Description text of projects_search changed (description)",
+   "before_excerpt": "Find Epinu real-asset projects, including livestock medianeria partnerships, with filters and paging. Use search for combined project/marketplace discovery. All inputs optional: query (string, max 120 chars); project_subtype (literal \"a_medias\"); asset_type (string, max 80, e.g. \"AGRICULTURE\"); s...",
+   "after_excerpt": "Find Epinu real-asset projects and farms, including livestock medianeria partnerships, with filters and paging. Use search for combined project/marketplace discovery. All inputs optional: query (string, max 120 chars); project_subtype (literal \"a_medias\"); asset_type (string, max 80, e.g. \"AGRICU...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "0.1.0",
+   "server_version_after": "0.1.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0002"
+  },
+  {
+   "id": "evt_20270101_0001",
+   "server_slug": "ai-epinu-epinu",
+   "server_name": "Epinu",
+   "server_url": "https://api.epinu.ai/api/agent/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.epinu%2Fepinu",
+   "type": "schema_change",
+   "severity": "breaking",
+   "tool": "projects_search",
+   "detected_at": "2027-01-01T01:25:23.910Z",
+   "summary": "Argument 'max_funding_goal' removed; argument 'min_roi' removed in projects_search (2 breaking, 0 non-breaking)",
+   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"asset_type\":{\"maxLength\":80,\"type\":\"string\"},\"cursor\":{\"type\":\"string\"},\"limit\":{\"default\":10,\"maximum\":50,\"minimum\":1,\"type\":\"integer\"},\"max_funding_goal\":{\"type\":\"number\"},\"min_roi\":{\"type\":\"number\"},\"project_sub...",
+   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"asset_type\":{\"maxLength\":80,\"type\":\"string\"},\"cursor\":{\"type\":\"string\"},\"limit\":{\"default\":10,\"maximum\":50,\"minimum\":1,\"type\":\"integer\"},\"project_subtype\":{\"const\":\"a_medias\",\"type\":\"string\"},\"query\":{\"maxLength\":1...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "0.1.0",
+   "server_version_after": "0.1.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0001"
+  },
   {
    "id": "evt_20261231_0045",
    "server_slug": "ai-lianex-lianex",
@@ -22274,52 +22320,6 @@
    "server_version_after": "1.0.0",
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-1025"
-  },
-  {
-   "id": "evt_20261220_0286",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "lookup_h1b_sponsorship",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in lookup_h1b_sponsorship (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"company_name\":{\"description\":\"The name of the company to look up (e.g., 'Google').\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. Des...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"company_name\":{\"description\":\"The name of the company to look up (e.g., 'Google').\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1024"
-  },
-  {
-   "id": "evt_20261220_0285",
-   "server_slug": "ai-gighq-gighq",
-   "server_name": "GigHQ.ai",
-   "server_url": "https://mcp.gighq.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.gighq%2Fgighq",
-   "type": "schema_change",
-   "severity": "non_breaking",
-   "tool": "list_job_application_notes",
-   "detected_at": "2026-12-20T18:59:59.967Z",
-   "summary": "Constraints of input changed; constraints of output changed in list_job_application_notes (0 breaking, 2 non-breaking)",
-   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application whose notes to retrieve.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analytics. D...",
-   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"application_id\":{\"description\":\"UUID of the job application whose notes to retrieve.\",\"type\":\"string\"},\"context\":{\"description\":\"A few words on why you are calling this tool, for the server developer's analyti...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1023"
   }
  ]
 }
