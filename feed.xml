@@ -6,7 +6,7 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 04:09:49 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 07:30:52 +0000</lastBuildDate>
 <item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: description_change: render_report</title><link>https://getotero.com/events/evt_20270101_0005/</link><guid isPermaLink="true">https://getotero.com/events/evt_20270101_0005/</guid><pubDate>Fri, 01 Jan 2027 04:09:09 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of render_report changed (input.format.description)
 Before: `md`: the markdown body, as the editor shows it. `docx`: a Word document. `pdf`: the same document as a PDF. Both carry a citations table linked to the SEC filings. `xlsx`: an Excel workbook with a Report sheet (every block, with its block id) and a Citations sheet (claim, fact ids, accession, fo...
 After: `md`: the markdown body, as the editor shows it. `docx`: a Word document. `pdf`: the same as a PDF. Both end with a table of every filing behind the figures, with its link. `xlsx`: a workbook with the sheets Report (every block, with its id), Citations (claim, fact ids, filings, period, link) and...
