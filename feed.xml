@@ -6,7 +6,7 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 16:00:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 19:02:10 +0000</lastBuildDate>
 <item><title>ListPlus: description_change: verify_email</title><link>https://getotero.com/events/evt_20270101_0051/</link><guid isPermaLink="true">https://getotero.com/events/evt_20270101_0051/</guid><pubDate>Fri, 01 Jan 2027 16:00:31 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of verify_email changed (description)
 Before: PAID (needs a key) — Use after check_records, when your user wants to know whether addresses can receive mail before writing to them. To check e-mail addresses, call check_records first: it is free and needs no sign-in. 0.25 credits per address (one checked in the last 7 days: nothing), no estima...
 After: PAID (needs a key) — Use after check_records, when your user wants to know whether addresses can receive mail before writing to them. To check e-mail addresses, call check_records first: it is free and needs no sign-in. 0.25 credits per address (one checked in the last 7 days, or without a clear ...
