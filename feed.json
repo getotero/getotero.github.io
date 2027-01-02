@@ -6,6 +6,45 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20270102_0020",
+   "url": "https://getotero.com/events/evt_20270102_0020/",
+   "title": "Celgrid Pixel-Native Sprite & Animation Studio: description_change: celgrid_generate",
+   "date_published": "2027-01-02T09:53:45.933Z",
+   "content_text": "Description text of celgrid_generate changed (input.model.description)\nBefore: Send claude-sonnet-5-5, the Studio's own default, unless the user or the project sets another. When neither model nor quality is named, stills from 32x32 up and 5 to 8 frame animations of 32 to 47 px use claude-sonnet-5-5 with studio. Otherwise claude-fable-5-2 draws, at about four times the cred...\nAfter: Send claude-sonnet-5-5, the Studio's own default, unless the user or the project sets another. On Celgrid credits stills and movements of up to 8 frames come out the same with every model but Haiku and have one price. claude-fable-5-2 costs more and draws better with your own Anthropic key.\nSource: https://celgrid.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20270102_0020",
+    "server_slug": "ai-celgrid-celgrid",
+    "server_name": "Celgrid Pixel-Native Sprite & Animation Studio",
+    "server_url": "https://celgrid.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.celgrid%2Fcelgrid",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "celgrid_generate",
+    "detected_at": "2027-01-02T09:53:45.933Z",
+    "summary": "Description text of celgrid_generate changed (input.model.description)",
+    "before_excerpt": "Send claude-sonnet-5-5, the Studio's own default, unless the user or the project sets another. When neither model nor quality is named, stills from 32x32 up and 5 to 8 frame animations of 32 to 47 px use claude-sonnet-5-5 with studio. Otherwise claude-fable-5-2 draws, at about four times the cred...",
+    "after_excerpt": "Send claude-sonnet-5-5, the Studio's own default, unless the user or the project sets another. On Celgrid credits stills and movements of up to 8 frames come out the same with every model but Haiku and have one price. claude-fable-5-2 costs more and draws better with your own Anthropic key.",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.0.0",
+    "server_version_after": "1.0.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2027-0071",
+    "full_before": "Send claude-sonnet-5-5, the Studio's own default, unless the user or the project sets another. When neither model nor quality is named, stills from 32x32 up and 5 to 8 frame animations of 32 to 47 px use claude-sonnet-5-5 with studio. Otherwise claude-fable-5-2 draws, at about four times the credits.",
+    "full_after": "Send claude-sonnet-5-5, the Studio's own default, unless the user or the project sets another. On Celgrid credits stills and movements of up to 8 frames come out the same with every model but Haiku and have one price. claude-fable-5-2 costs more and draws better with your own Anthropic key.",
+    "previous_check_at": "2027-01-01T16:00:21.467Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20270102_0019",
    "url": "https://getotero.com/events/evt_20270102_0019/",
    "title": "Liquid Agent: description_change: shop_search",
@@ -3790,43 +3829,6 @@
     "full_before": null,
     "full_after": "Add an action to a brand’s Actions page as to do. Nobody is assigned and no email is sent.",
     "previous_check_at": "2026-12-30T04:08:40.958Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261231_0016",
-   "url": "https://getotero.com/events/evt_20261231_0016/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: list_report_versions",
-   "date_published": "2026-12-31T07:29:20.825Z",
-   "content_text": "Description text of list_report_versions changed (input.limit.description, input.report_id.description)\nBefore: Maximum number of archived versions to return (1–100). Defaults to 20.\nAfter: Versions per page.\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261231_0016",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "list_report_versions",
-    "detected_at": "2026-12-31T07:29:20.825Z",
-    "summary": "Description text of list_report_versions changed (input.limit.description, input.report_id.description)",
-    "before_excerpt": "Maximum number of archived versions to return (1–100). Defaults to 20.",
-    "after_excerpt": "Versions per page.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.77.2",
-    "server_version_after": "3.78.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1992",
-    "full_before": "Maximum number of archived versions to return (1–100). Defaults to 20.",
-    "full_after": "Versions per page.",
-    "previous_check_at": "2026-12-31T01:16:10.152Z",
     "security_relevant": false,
     "security_reasons": []
    }

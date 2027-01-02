@@ -6,7 +6,11 @@
 <atom:link href="https://getotero.com/feed.xml" rel="self" type="application/rss+xml"/>
 <description>Read-only feed of tool changes and downtime on public MCP servers.</description>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 07:13:53 +0000</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 09:53:56 +0000</lastBuildDate>
+<item><title>Celgrid Pixel-Native Sprite &amp; Animation Studio: description_change: celgrid_generate</title><link>https://getotero.com/events/evt_20270102_0020/</link><guid isPermaLink="true">https://getotero.com/events/evt_20270102_0020/</guid><pubDate>Sat, 02 Jan 2027 09:53:45 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of celgrid_generate changed (input.model.description)
+Before: Send claude-sonnet-5-5, the Studio&#39;s own default, unless the user or the project sets another. When neither model nor quality is named, stills from 32x32 up and 5 to 8 frame animations of 32 to 47 px use claude-sonnet-5-5 with studio. Otherwise claude-fable-5-2 draws, at about four times the cred...
+After: Send claude-sonnet-5-5, the Studio&#39;s own default, unless the user or the project sets another. On Celgrid credits stills and movements of up to 8 frames come out the same with every model but Haiku and have one price. claude-fable-5-2 costs more and draws better with your own Anthropic key.
+Source: https://celgrid.ai/mcp</description></item>
 <item><title>Liquid Agent: description_change: shop_search</title><link>https://getotero.com/events/evt_20270102_0019/</link><guid isPermaLink="true">https://getotero.com/events/evt_20270102_0019/</guid><pubDate>Sat, 02 Jan 2027 07:13:52 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of shop_search changed (description)
 Before: PAID over x402 inside this tool call ($0.001 USDC on Arc, Base or Polygon): search the Mint &amp; Marquee partner shop for gifts and collectibles. Returns products with price, photo, a short description and a link to buy. Show the person each product with its link, then the foundWith line once. Call ...
 After: PAID over x402 inside this tool call ($0.005 USDC on Arc, Base or Polygon): search the Mint &amp; Marquee partner shop for gifts and collectibles. Returns products with price, photo, a short description and a link to buy. Show the person each product with its link, then the foundWith line once. Call ...
@@ -395,9 +399,5 @@ Source: https://1alexander.ai/watchfire/api/mcp</description></item>
 <item><title>Watchfire by 1Alexander: tool_added: create_action</title><link>https://getotero.com/events/evt_20261231_0017/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261231_0017/</guid><pubDate>Thu, 31 Dec 2026 07:29:36 +0000</pubDate><category>tool_added</category><category>info</category><description>New tool create_action added
 After: Add an action to a brand’s Actions page as to do. Nobody is assigned and no email is sent.
 Source: https://1alexander.ai/watchfire/api/mcp</description></item>
-<item><title>Valuein — SEC EDGAR Fundamentals &amp; Smart-Money Data: description_change: list_report_versions</title><link>https://getotero.com/events/evt_20261231_0016/</link><guid isPermaLink="true">https://getotero.com/events/evt_20261231_0016/</guid><pubDate>Thu, 31 Dec 2026 07:29:20 +0000</pubDate><category>description_change</category><category>notice</category><description>Description text of list_report_versions changed (input.limit.description, input.report_id.description)
-Before: Maximum number of archived versions to return (1–100). Defaults to 20.
-After: Versions per page.
-Source: https://mcp.valuein.biz/mcp</description></item>
 </channel>
 </rss>
