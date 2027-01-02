@@ -1,7 +1,28 @@
 {
- "generated_at": "2027-01-02T13:02:32.832Z",
+ "generated_at": "2027-01-02T15:47:27.024Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20270102_0027",
+   "server_slug": "ai-zevari-ai-sdr-kit",
+   "server_name": "AI SDR Kit by Zevari",
+   "server_url": "https://kit.zevari.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.zevari%2Fai-sdr-kit",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "campaigns_v2_update_settings",
+   "detected_at": "2027-01-02T15:47:04.379Z",
+   "summary": "Description text of campaigns_v2_update_settings changed (description, input.settings.description)",
+   "before_excerpt": "Campaign V2. Executable steps: connect, message, email_send, view_profile, like_post, comment_on_post, inmail, react_post_comment. MCP tools never send directly; Zevari sends due steps after enroll + approval and send safety checks. scheduled is not sent. Merge-patch sparse policy settings on a v...",
+   "after_excerpt": "Campaign V2. Executable steps: connect, message, email_send, view_profile, like_post, comment_on_post, inmail, react_post_comment. MCP tools never send directly; Zevari sends due steps after enroll + approval and send safety checks. scheduled is not sent. Merge-patch sparse policy settings on a v...",
+   "excerpt_truncated": true,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0078"
+  },
   {
    "id": "evt_20270102_0026",
    "server_slug": "ai-celgrid-celgrid",
@@ -22194,32 +22215,6 @@
    "server_version_after": "0.9.87",
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-1101"
-  },
-  {
-   "id": "evt_20261221_0049",
-   "server_slug": "ai-oobeprotocol-sap-mcp-sap-mcp",
-   "server_name": "SAP MCP Server",
-   "server_url": "https://mcp.sap.oobeprotocol.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.oobeprotocol.sap.mcp%2Fsap-mcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "jupiter_universal_deposit_quote",
-   "detected_at": "2026-12-21T15:59:58.475Z",
-   "summary": "Description text of jupiter_universal_deposit_quote changed (description, input.description)",
-   "before_excerpt": "Jupiter Universal Deposit: generate a deposit address to bridge funds from any EVM chain (Ethereum, Base, Arbitrum, etc.) to Solana USDC. Powered by Relay.link — same infrastructure as jup.ag/deposit. The user sends a normal transfer to the deposit address and receives USDC on Solana automaticall...",
-   "after_excerpt": "Jupiter Universal Deposit: generate a deposit address to bridge funds from any EVM chain (Ethereum, Base, Arbitrum, etc.) to Solana USDC. Powered by Relay.link — same infrastructure as jup.ag/deposit. The user sends a normal transfer to the deposit address and receives USDC on Solana automaticall...",
-   "excerpt_truncated": true,
-   "flags": [],
-   "injection_flag": {
-    "matched": [
-     "secret_path"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "0.9.86",
-   "server_version_after": "0.9.87",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1100"
   }
  ]
 }
