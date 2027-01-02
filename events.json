@@ -1,7 +1,258 @@
 {
- "generated_at": "2027-01-02T01:16:43.975Z",
+ "generated_at": "2027-01-02T04:01:07.391Z",
  "count": 1000,
  "events": [
+  {
+   "id": "evt_20270102_0014",
+   "server_slug": "app-everloot-knowledge",
+   "server_name": "Everloot: WoW Forever data",
+   "server_url": "https://everloot.app/mcp/public",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.everloot%2Fknowledge",
+   "type": "schema_change",
+   "severity": "non_breaking",
+   "tool": "search",
+   "detected_at": "2027-01-02T04:00:34.753Z",
+   "summary": "Optional argument 'note' added in search (0 breaking, 1 non-breaking)",
+   "before_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"query\":{\"description\":\"What to look up: names, questions, keywords. Question words are ignored.\",\"maxLength\":1000,\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http://json-schem...",
+   "after_excerpt": "{\"inputSchema\":{\"$schema\":\"http://json-schema.org/draft-07/schema#\",\"properties\":{\"query\":{\"description\":\"What to look up: names, questions, keywords. Question words are ignored.\",\"maxLength\":1000,\"type\":\"string\"}},\"required\":[\"query\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"http://json-schem...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "0.10.0",
+   "server_version_after": "0.10.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0065"
+  },
+  {
+   "id": "evt_20270102_0013",
+   "server_slug": "app-fojin-fojin-mcp",
+   "server_name": "fojin — Buddhist Canon Tools",
+   "server_url": "https://mcp.fojin.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.fojin%2Ffojin-mcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "verify_quote",
+   "detected_at": "2027-01-02T04:00:25.858Z",
+   "summary": "Description text of verify_quote changed (input.title, input.cite.title, input.juan.title, input.quote.title)",
+   "before_excerpt": "verify_quoteArguments",
+   "after_excerpt": null,
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "0.5.0",
+   "server_version_after": "0.5.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0064"
+  },
+  {
+   "id": "evt_20270102_0012",
+   "server_slug": "app-fojin-fojin-mcp",
+   "server_name": "fojin — Buddhist Canon Tools",
+   "server_url": "https://mcp.fojin.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.fojin%2Ffojin-mcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "search_corpus",
+   "detected_at": "2027-01-02T04:00:25.858Z",
+   "summary": "Description text of search_corpus changed (input.title, input.lang.title, input.limit.title, input.query.title)",
+   "before_excerpt": "search_corpusArguments",
+   "after_excerpt": null,
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "0.5.0",
+   "server_version_after": "0.5.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0063"
+  },
+  {
+   "id": "evt_20270102_0011",
+   "server_slug": "app-fojin-fojin-mcp",
+   "server_name": "fojin — Buddhist Canon Tools",
+   "server_url": "https://mcp.fojin.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.fojin%2Ffojin-mcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "resolve_urn",
+   "detected_at": "2027-01-02T04:00:25.858Z",
+   "summary": "Description text of resolve_urn changed (input.title, input.urn.title)",
+   "before_excerpt": "resolve_urnArguments",
+   "after_excerpt": null,
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "0.5.0",
+   "server_version_after": "0.5.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0062"
+  },
+  {
+   "id": "evt_20270102_0010",
+   "server_slug": "app-fojin-fojin-mcp",
+   "server_name": "fojin — Buddhist Canon Tools",
+   "server_url": "https://mcp.fojin.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.fojin%2Ffojin-mcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "read_passage",
+   "detected_at": "2027-01-02T04:00:25.858Z",
+   "summary": "Description text of read_passage changed (input.title, input.juan_num.title, input.text_id.title)",
+   "before_excerpt": "read_passageArguments",
+   "after_excerpt": null,
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "0.5.0",
+   "server_version_after": "0.5.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0061"
+  },
+  {
+   "id": "evt_20270102_0009",
+   "server_slug": "app-fojin-fojin-mcp",
+   "server_name": "fojin — Buddhist Canon Tools",
+   "server_url": "https://mcp.fojin.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.fojin%2Ffojin-mcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "lookup_entity",
+   "detected_at": "2027-01-02T04:00:25.858Z",
+   "summary": "Description text of lookup_entity changed (input.title, input.limit.title, input.query.title)",
+   "before_excerpt": "lookup_entityArguments",
+   "after_excerpt": null,
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "0.5.0",
+   "server_version_after": "0.5.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0060"
+  },
+  {
+   "id": "evt_20270102_0008",
+   "server_slug": "app-fojin-fojin-mcp",
+   "server_name": "fojin — Buddhist Canon Tools",
+   "server_url": "https://mcp.fojin.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.fojin%2Ffojin-mcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "lookup_dictionary",
+   "detected_at": "2027-01-02T04:00:25.858Z",
+   "summary": "Description text of lookup_dictionary changed (input.title, input.limit.title, input.term.title)",
+   "before_excerpt": "lookup_dictionaryArguments",
+   "after_excerpt": null,
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "0.5.0",
+   "server_version_after": "0.5.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0059"
+  },
+  {
+   "id": "evt_20270102_0007",
+   "server_slug": "app-fojin-fojin-mcp",
+   "server_name": "fojin — Buddhist Canon Tools",
+   "server_url": "https://mcp.fojin.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.fojin%2Ffojin-mcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "get_parallels",
+   "detected_at": "2027-01-02T04:00:25.858Z",
+   "summary": "Description text of get_parallels changed (input.title, input.juan_num.title, input.text_id.title)",
+   "before_excerpt": "get_parallelsArguments",
+   "after_excerpt": null,
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "0.5.0",
+   "server_version_after": "0.5.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0058"
+  },
+  {
+   "id": "evt_20270102_0006",
+   "server_slug": "app-fojin-fojin-mcp",
+   "server_name": "fojin — Buddhist Canon Tools",
+   "server_url": "https://mcp.fojin.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.fojin%2Ffojin-mcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "commentaries",
+   "detected_at": "2027-01-02T04:00:25.858Z",
+   "summary": "Description text of commentaries changed (input.title, input.limit.title, input.quote.title)",
+   "before_excerpt": "commentariesArguments",
+   "after_excerpt": null,
+   "excerpt_truncated": false,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "0.5.0",
+   "server_version_after": "0.5.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0057"
+  },
+  {
+   "id": "evt_20270102_0005",
+   "server_slug": "app-fojin-fojin-mcp",
+   "server_name": "fojin — Buddhist Canon Tools",
+   "server_url": "https://mcp.fojin.ai/mcp",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.fojin%2Ffojin-mcp",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "cite",
+   "detected_at": "2027-01-02T04:00:25.858Z",
+   "summary": "Description text of cite changed (description, input.title, input.quote.title, input.ref.title, input.urn.title)",
+   "before_excerpt": "Paste-ready, machine-readable citation for a Buddhist-canon location (生成引用).\n\n    Use when the user wants to cite a passage (paper, footnote, reference list,\n    Zotero) or when you finish an answer that quoted scripture. Give either a\n    fojin `urn` (e.g. \"fojin:cbeta/T0374.14#p0450a12\", from s...",
+   "after_excerpt": "Paste-ready, machine-readable citation for a Buddhist-canon location (生成引用).\n\n    Use when the user wants to cite a passage (paper, footnote, reference list,\n    Zotero) or when you finish an answer that quoted scripture. Give either a\n    fojin `urn` (e.g. \"fojin:cbeta/T0374.14#p0450a12\", from s...",
+   "excerpt_truncated": true,
+   "flags": [
+    "version_unchanged"
+   ],
+   "injection_flag": null,
+   "server_version_before": "0.5.0",
+   "server_version_after": "0.5.0",
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0056"
+  },
+  {
+   "id": "evt_20270102_0004",
+   "server_slug": "ai-unitedcompute-gpu-prices",
+   "server_name": "GPU Cloud Prices",
+   "server_url": "https://unitedcompute.ai/mcp?src=registry",
+   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.unitedcompute%2Fgpu-prices",
+   "type": "description_change",
+   "severity": "notice",
+   "tool": "search_gpu_offers",
+   "detected_at": "2027-01-02T04:00:25.011Z",
+   "summary": "Description text of search_gpu_offers changed (input.cloud_type.description)",
+   "before_excerpt": "datacenter = provider's own data centers; community = marketplace hosts (cheaper, less reliable)",
+   "after_excerpt": "datacenter = provider's own data centers; community = marketplace hosts (cheaper, less reliable). EverXCloud: datacenter = its Premium group (resold from partner clouds), community = its Marketplace group (independent hosts).",
+   "excerpt_truncated": false,
+   "flags": [],
+   "injection_flag": null,
+   "server_version_before": null,
+   "server_version_after": null,
+   "downtime_minutes": null,
+   "otero_id": "OTERO-2027-0055"
+  },
   {
    "id": "evt_20270102_0003",
    "server_slug": "ai-cueframe-cueframe",
@@ -21960,300 +22211,6 @@
    "server_version_after": null,
    "downtime_minutes": null,
    "otero_id": "OTERO-2026-1088"
-  },
-  {
-   "id": "evt_20261221_0036",
-   "server_slug": "ai-deepsieve-deepsieve",
-   "server_name": "DeepSieve",
-   "server_url": "https://deepsieve.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "answer_blueprint_question",
-   "detected_at": "2026-12-21T07:40:49.719Z",
-   "summary": "Description text of answer_blueprint_question changed (annotations)",
-   "before_excerpt": "{\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer a Blueprint draft question\"}",
-   "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":true,\"readOnlyHint\":false,\"title\":\"Answer a Blueprint draft question\"}",
-   "excerpt_truncated": false,
-   "flags": [
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1087"
-  },
-  {
-   "id": "evt_20261221_0035",
-   "server_slug": "ai-deepsieve-deepsieve",
-   "server_name": "DeepSieve",
-   "server_url": "https://deepsieve.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.deepsieve%2Fdeepsieve",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "adjust_blueprint",
-   "detected_at": "2026-12-21T07:40:49.719Z",
-   "summary": "Description text of adjust_blueprint changed (annotations)",
-   "before_excerpt": "{\"destructiveHint\":false,\"idempotentHint\":false,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Adjust Blueprint draft\"}",
-   "after_excerpt": "{\"destructiveHint\":true,\"idempotentHint\":false,\"openWorldHint\":false,\"readOnlyHint\":false,\"title\":\"Adjust Blueprint draft\"}",
-   "excerpt_truncated": false,
-   "flags": [
-    "annotations_changed"
-   ],
-   "injection_flag": null,
-   "server_version_before": null,
-   "server_version_after": null,
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1086"
-  },
-  {
-   "id": "evt_20261221_0034",
-   "server_slug": "ai-ctxstore-ctxstore-mcp",
-   "server_name": "ctxstore — memory that follows you across models",
-   "server_url": "https://mcp.ctxstore.ai/mcp",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.ctxstore%2Fctxstore-mcp",
-   "type": "tool_added",
-   "severity": "info",
-   "tool": "delete_account",
-   "detected_at": "2026-12-21T07:40:47.232Z",
-   "summary": "New tool delete_account added",
-   "before_excerpt": null,
-   "after_excerpt": "Permanently delete this ctxstore account and ALL of its memory (facts, history, sessions, keys). Cannot be undone. Only when the person you work for asks for it. Two steps: step='request' emails a 6-digit code to the account's address; step='confirm' with code= deletes. From your own account only...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": null,
-   "server_version_before": "1.0.0",
-   "server_version_after": "1.0.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1085"
-  },
-  {
-   "id": "evt_20261221_0033",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "toggle_module",
-   "detected_at": "2026-12-21T07:40:45.188Z",
-   "summary": "Description text of toggle_module changed (description)",
-   "before_excerpt": "Enable or disable an AI module on a site.\n\nThe module must be in the plan's available module list.\n\nRequires: API key with write scope.\n\nArgs:\n    slug: Site identifier\n    module_name: Module to toggle. Available modules:\n                 \"chatbot\" (AI chat widget), \"seo\" (SEO optimization),\n   ...",
-   "after_excerpt": "Enable or disable an AI module on a site.\n\nThe module must be in the plan's available module list.\n\nRequires: API key with write scope.\n\nArgs:\n    slug: Site identifier\n    module_name: Module to toggle, one of the plan's \"available\" list\n                 from list_modules: \"translate\" (content t...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "secret_path"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1084"
-  },
-  {
-   "id": "evt_20261221_0032",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "list_modules",
-   "detected_at": "2026-12-21T07:40:45.188Z",
-   "summary": "Description text of list_modules changed (description)",
-   "before_excerpt": "List AI modules and their enabled/disabled state for a site.\n\nAlso returns the list of modules available for the site's plan.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"modules\": {\"chatbot\": true, \"seo\": false, \"translation\": false,\n     \"content\": false}...",
-   "after_excerpt": "List AI modules and their enabled/disabled state for a site.\n\nAlso returns the list of modules available for the site's plan.\n\nRequires: API key with read scope.\n\nArgs:\n    slug: Site identifier\n\nReturns:\n    {\"modules\": [{\"name\": \"seo\", \"enabled\": true}],\n     \"available\": [\"translate\", \"seo\", \"...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "secret_path"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1083"
-  },
-  {
-   "id": "evt_20261221_0031",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "list_compute_volumes",
-   "detected_at": "2026-12-21T07:40:45.188Z",
-   "summary": "Description text of list_compute_volumes changed (description)",
-   "before_excerpt": "List your compute volumes — machines that survive instance termination.\n\nA volume is a whole machine (packages, drivers, services, users, data)\nstored in Canada. Detaching destroys the instance but keeps the machine;\nattaching restores it onto a fresh instance, optionally of a DIFFERENT\ntype. Tha...",
-   "after_excerpt": "List your compute volumes — machines that survive instance termination.\n\nA volume is a whole machine (packages, drivers, services, users, data)\nstored in the compute region. Detaching destroys the instance but keeps the machine;\nattaching restores it onto a fresh instance, optionally of a DIFFERE...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "secret_path"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1082"
-  },
-  {
-   "id": "evt_20261221_0030",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "list_compute_types",
-   "detected_at": "2026-12-21T07:40:45.188Z",
-   "summary": "Description text of list_compute_types changed (description)",
-   "before_excerpt": "List on-demand compute instance types with hourly CAD prices.\n\nOn-demand instances are real cloud VMs in Canada (Montreal region),\nbilled per minute (1-hour minimum) post-paid onto your existing\nBorealHost subscription. Use them for short-lived extra compute\n(builds, batch jobs, experiments).\n\nRe...",
-   "after_excerpt": "List on-demand compute instance types with hourly CAD prices.\n\nOn-demand instances are real cloud VMs in the region the response\nnames (\"region\"), billed per minute (1-hour minimum) post-paid onto your existing\nBorealHost subscription. Use them for short-lived extra compute\n(builds, batch jobs, e...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "secret_path"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1081"
-  },
-  {
-   "id": "evt_20261221_0029",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "launch_compute_instance",
-   "detected_at": "2026-12-21T07:40:45.188Z",
-   "summary": "Description text of launch_compute_instance changed (description)",
-   "before_excerpt": "Launch an on-demand hourly compute instance (Canada, CAD).\n\nBilling starts at launch (per minute, 1-hour minimum) and runs until\nterminate_compute_instance — stopping does NOT stop the charge. Every\ninstance has a hard TTL\n(max_lifetime_hours, default 72h) after which it is auto-terminated.\nUsage...",
-   "after_excerpt": "Launch an on-demand hourly compute instance (billed in CAD).\n\nBilling starts at launch (per minute, 1-hour minimum) and runs until\nterminate_compute_instance — stopping does NOT stop the charge. Every\ninstance has a hard TTL\n(max_lifetime_hours, default 72h) after which it is auto-terminated.\nUsa...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "secret_path"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1080"
-  },
-  {
-   "id": "evt_20261221_0028",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "description_change",
-   "severity": "notice",
-   "tool": "complete_checkout",
-   "detected_at": "2026-12-21T07:40:45.188Z",
-   "summary": "Description text of complete_checkout changed (description)",
-   "before_excerpt": "Complete checkout with payment and start site provisioning.\n\nThe checkout must be in \"ready\" status.\n\nTwo payment methods:\n- \"stripe_checkout\" (default): Returns a short, chat-safe payment URL.\n  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**\n  The raw Stripe URL has a requir...",
-   "after_excerpt": "Complete checkout with payment and start site provisioning.\n\nThe checkout must be in \"ready\" status.\n\nTwo payment methods:\n- \"stripe_checkout\" (default): Returns a short, chat-safe payment URL.\n  **Present `payment_url` to the human — NOT `stripe_checkout_url`.**\n  The raw Stripe URL has a requir...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "hidden_tag",
-     "secret_path"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1079"
-  },
-  {
-   "id": "evt_20261221_0027",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "tool_added",
-   "severity": "info",
-   "tool": "set_backup_paths",
-   "detected_at": "2026-12-21T07:40:45.188Z",
-   "summary": "New tool set_backup_paths added",
-   "before_excerpt": null,
-   "after_excerpt": "Replace the extra folders the nightly backup of a dedicated server covers.\n\nGive the FULL list ([] removes every extra path). Absolute paths, at most 20;\n/, /proc, /sys, /dev, /run, /tmp and the platform's own state are refused.\nThe server's schedule is re-sent and the setting is stored only if t...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "secret_path"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1078"
-  },
-  {
-   "id": "evt_20261221_0026",
-   "server_slug": "ai-borealhost-mcp",
-   "server_name": "BorealHost",
-   "server_url": "https://borealhost.ai/mcp/",
-   "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.borealhost%2Fmcp",
-   "type": "tool_added",
-   "severity": "info",
-   "tool": "get_backup_paths",
-   "detected_at": "2026-12-21T07:40:45.188Z",
-   "summary": "New tool get_backup_paths added",
-   "before_excerpt": null,
-   "after_excerpt": "What the nightly backup of a dedicated server (VPS) covers.\n\nRequires: API key with read scope.\n\nReturns:\n    {\"site\", \"allowed\", \"default_paths\", \"extra_paths\", \"max_extra_paths\",\n     \"scheduled_paths\" (what the server last accepted, or null),\n     \"last_backup\" ({\"time\", \"paths\", \"skipped_path...",
-   "excerpt_truncated": true,
-   "flags": [
-    "version_unchanged"
-   ],
-   "injection_flag": {
-    "matched": [
-     "secret_path"
-    ],
-    "pattern_version": "1"
-   },
-   "server_version_before": "1.27.0",
-   "server_version_after": "1.27.0",
-   "downtime_minutes": null,
-   "otero_id": "OTERO-2026-1077"
   }
  ]
 }
