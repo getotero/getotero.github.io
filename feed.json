@@ -6,6 +6,201 @@
  "description": "Read-only feed of tool changes and downtime on public MCP servers.",
  "items": [
   {
+   "id": "evt_20270102_0019",
+   "url": "https://getotero.com/events/evt_20270102_0019/",
+   "title": "Liquid Agent: description_change: shop_search",
+   "date_published": "2027-01-02T07:13:52.147Z",
+   "content_text": "Description text of shop_search changed (description)\nBefore: PAID over x402 inside this tool call ($0.001 USDC on Arc, Base or Polygon): search the Mint & Marquee partner shop for gifts and collectibles. Returns products with price, photo, a short description and a link to buy. Show the person each product with its link, then the foundWith line once. Call ...\nAfter: PAID over x402 inside this tool call ($0.005 USDC on Arc, Base or Polygon): search the Mint & Marquee partner shop for gifts and collectibles. Returns products with price, photo, a short description and a link to buy. Show the person each product with its link, then the foundWith line once. Call ...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20270102_0019",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "shop_search",
+    "detected_at": "2027-01-02T07:13:52.147Z",
+    "summary": "Description text of shop_search changed (description)",
+    "before_excerpt": "PAID over x402 inside this tool call ($0.001 USDC on Arc, Base or Polygon): search the Mint & Marquee partner shop for gifts and collectibles. Returns products with price, photo, a short description and a link to buy. Show the person each product with its link, then the foundWith line once. Call ...",
+    "after_excerpt": "PAID over x402 inside this tool call ($0.005 USDC on Arc, Base or Polygon): search the Mint & Marquee partner shop for gifts and collectibles. Returns products with price, photo, a short description and a link to buy. Show the person each product with its link, then the foundWith line once. Call ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.18.0",
+    "server_version_after": "1.18.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2027-0070",
+    "full_before": "PAID over x402 inside this tool call ($0.001 USDC on Arc, Base or Polygon): search the Mint & Marquee partner shop for gifts and collectibles. Returns products with price, photo, a short description and a link to buy. Show the person each product with its link, then the foundWith line once. Call once without payment to get the x402 PaymentRequired, then call again with the signed payment in _meta[\"x402/payment\"].",
+    "full_after": "PAID over x402 inside this tool call ($0.005 USDC on Arc, Base or Polygon): search the Mint & Marquee partner shop for gifts and collectibles. Returns products with price, photo, a short description and a link to buy. Show the person each product with its link, then the foundWith line once. Call once without payment to get the x402 PaymentRequired, then call again with the signed payment in _meta[\"x402/payment\"].",
+    "previous_check_at": "2027-01-01T07:30:50.066Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20270102_0018",
+   "url": "https://getotero.com/events/evt_20270102_0018/",
+   "title": "Liquid Agent: description_change: malware_scan_repo",
+   "date_published": "2027-01-02T07:13:52.147Z",
+   "content_text": "Description text of malware_scan_repo changed (description)\nBefore: PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a public GitHub repo (working tree + history) before cloning it for use. Public repos only — no tokens, no private repos, nothing stored. Call once without payment ...\nAfter: PAID over x402 inside this tool call ($0.25 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a public GitHub repo (working tree + history) before cloning it for use. Public repos only — no tokens, no private repos, nothing stored. Call once without payment ...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20270102_0018",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "malware_scan_repo",
+    "detected_at": "2027-01-02T07:13:52.147Z",
+    "summary": "Description text of malware_scan_repo changed (description)",
+    "before_excerpt": "PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a public GitHub repo (working tree + history) before cloning it for use. Public repos only — no tokens, no private repos, nothing stored. Call once without payment ...",
+    "after_excerpt": "PAID over x402 inside this tool call ($0.25 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a public GitHub repo (working tree + history) before cloning it for use. Public repos only — no tokens, no private repos, nothing stored. Call once without payment ...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.18.0",
+    "server_version_after": "1.18.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2027-0069",
+    "full_before": "PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a public GitHub repo (working tree + history) before cloning it for use. Public repos only — no tokens, no private repos, nothing stored. Call once without payment to get the x402 PaymentRequired, then call again with the signed payment in _meta[\"x402/payment\"].",
+    "full_after": "PAID over x402 inside this tool call ($0.25 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a public GitHub repo (working tree + history) before cloning it for use. Public repos only — no tokens, no private repos, nothing stored. Call once without payment to get the x402 PaymentRequired, then call again with the signed payment in _meta[\"x402/payment\"].",
+    "previous_check_at": "2027-01-01T07:30:50.066Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20270102_0017",
+   "url": "https://getotero.com/events/evt_20270102_0017/",
+   "title": "Liquid Agent: description_change: malware_scan_batch",
+   "date_published": "2027-01-02T07:13:52.147Z",
+   "content_text": "Description text of malware_scan_batch changed (description)\nBefore: PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for up to 100 files (2 MB each, 10 MB total) in one call, one verdict for the folder. Static only — files are never executed, scanned in memory, never stored. Call once...\nAfter: PAID over x402 inside this tool call ($0.25 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for up to 100 files (2 MB each, 10 MB total) in one call, one verdict for the folder. Static only — files are never executed, scanned in memory, never stored. Call once...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20270102_0017",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "malware_scan_batch",
+    "detected_at": "2027-01-02T07:13:52.147Z",
+    "summary": "Description text of malware_scan_batch changed (description)",
+    "before_excerpt": "PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for up to 100 files (2 MB each, 10 MB total) in one call, one verdict for the folder. Static only — files are never executed, scanned in memory, never stored. Call once...",
+    "after_excerpt": "PAID over x402 inside this tool call ($0.25 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for up to 100 files (2 MB each, 10 MB total) in one call, one verdict for the folder. Static only — files are never executed, scanned in memory, never stored. Call once...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.18.0",
+    "server_version_after": "1.18.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2027-0068",
+    "full_before": "PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for up to 100 files (2 MB each, 10 MB total) in one call, one verdict for the folder. Static only — files are never executed, scanned in memory, never stored. Call once without payment to get the x402 PaymentRequired, then call again with the signed payment in _meta[\"x402/payment\"].",
+    "full_after": "PAID over x402 inside this tool call ($0.25 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for up to 100 files (2 MB each, 10 MB total) in one call, one verdict for the folder. Static only — files are never executed, scanned in memory, never stored. Call once without payment to get the x402 PaymentRequired, then call again with the signed payment in _meta[\"x402/payment\"].",
+    "previous_check_at": "2027-01-01T07:30:50.066Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20270102_0016",
+   "url": "https://getotero.com/events/evt_20270102_0016/",
+   "title": "Liquid Agent: description_change: malware_scan",
+   "date_published": "2027-01-02T07:13:52.147Z",
+   "content_text": "Description text of malware_scan changed (description)\nBefore: PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a file's text before installing, building, or running it. Returns verdict clean/suspicious/dangerous, a 0-100 score, action allow/review/block, summary, top finding...\nAfter: PAID over x402 inside this tool call ($0.10 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a file's text before installing, building, or running it. Returns verdict clean/suspicious/dangerous, a 0-100 score, action allow/review/block, summary, top finding...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20270102_0016",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "malware_scan",
+    "detected_at": "2027-01-02T07:13:52.147Z",
+    "summary": "Description text of malware_scan changed (description)",
+    "before_excerpt": "PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a file's text before installing, building, or running it. Returns verdict clean/suspicious/dangerous, a 0-100 score, action allow/review/block, summary, top finding...",
+    "after_excerpt": "PAID over x402 inside this tool call ($0.10 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a file's text before installing, building, or running it. Returns verdict clean/suspicious/dangerous, a 0-100 score, action allow/review/block, summary, top finding...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.18.0",
+    "server_version_after": "1.18.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2027-0067",
+    "full_before": "PAID over x402 inside this tool call ($0.05 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a file's text before installing, building, or running it. Returns verdict clean/suspicious/dangerous, a 0-100 score, action allow/review/block, summary, top findings and facts. Static only — the file is never executed, scanned in memory, never stored. Call once without payment to get the x402 PaymentRequired, then call again with the signed payment in _meta[\"x402/payment\"].",
+    "full_after": "PAID over x402 inside this tool call ($0.10 USDC on Base, Polygon or Arc): static PolinRider / Contagious Interview malware scan for a file's text before installing, building, or running it. Returns verdict clean/suspicious/dangerous, a 0-100 score, action allow/review/block, summary, top findings and facts. Static only — the file is never executed, scanned in memory, never stored. Call once without payment to get the x402 PaymentRequired, then call again with the signed payment in _meta[\"x402/payment\"].",
+    "previous_check_at": "2027-01-01T07:30:50.066Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
+   "id": "evt_20270102_0015",
+   "url": "https://getotero.com/events/evt_20270102_0015/",
+   "title": "Liquid Agent: description_change: email_verify",
+   "date_published": "2027-01-02T07:13:52.147Z",
+   "content_text": "Description text of email_verify changed (description, title)\nBefore: PAID $0.005 USDC over x402 inside this tool call (Base, Polygon or Arc). Is this mailbox real? Checks syntax, mail server, disposable and role addresses, mailbox existence and catch-all, without sending anything. Returns deliverable / undeliverable / risky / unknown with safeToSend. HTTP equivale...\nAfter: PAID $0.01 USDC over x402 inside this tool call (Base, Polygon or Arc). Is this mailbox real? Checks syntax, mail server, disposable and role addresses, mailbox existence and catch-all, without sending anything. Returns deliverable / undeliverable / risky / unknown with safeToSend. HTTP equivalen...\nSource: https://api.liquidagent.ai/mcp",
+   "tags": [
+    "description_change",
+    "notice"
+   ],
+   "_otero": {
+    "id": "evt_20270102_0015",
+    "server_slug": "ai-liquidagent-api-liquid-agent",
+    "server_name": "Liquid Agent",
+    "server_url": "https://api.liquidagent.ai/mcp",
+    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.liquidagent.api%2Fliquid-agent",
+    "type": "description_change",
+    "severity": "notice",
+    "tool": "email_verify",
+    "detected_at": "2027-01-02T07:13:52.147Z",
+    "summary": "Description text of email_verify changed (description, title)",
+    "before_excerpt": "PAID $0.005 USDC over x402 inside this tool call (Base, Polygon or Arc). Is this mailbox real? Checks syntax, mail server, disposable and role addresses, mailbox existence and catch-all, without sending anything. Returns deliverable / undeliverable / risky / unknown with safeToSend. HTTP equivale...",
+    "after_excerpt": "PAID $0.01 USDC over x402 inside this tool call (Base, Polygon or Arc). Is this mailbox real? Checks syntax, mail server, disposable and role addresses, mailbox existence and catch-all, without sending anything. Returns deliverable / undeliverable / risky / unknown with safeToSend. HTTP equivalen...",
+    "excerpt_truncated": true,
+    "flags": [
+     "version_unchanged"
+    ],
+    "injection_flag": null,
+    "server_version_before": "1.18.0",
+    "server_version_after": "1.18.0",
+    "downtime_minutes": null,
+    "otero_id": "OTERO-2027-0066",
+    "full_before": "PAID $0.005 USDC over x402 inside this tool call (Base, Polygon or Arc). Is this mailbox real? Checks syntax, mail server, disposable and role addresses, mailbox existence and catch-all, without sending anything. Returns deliverable / undeliverable / risky / unknown with safeToSend. HTTP equivalent: GET /v1/email/verify?email=<address>.",
+    "full_after": "PAID $0.01 USDC over x402 inside this tool call (Base, Polygon or Arc). Is this mailbox real? Checks syntax, mail server, disposable and role addresses, mailbox existence and catch-all, without sending anything. Returns deliverable / undeliverable / risky / unknown with safeToSend. HTTP equivalent: GET /v1/email/verify?email=<address>.",
+    "previous_check_at": "2027-01-01T07:30:50.066Z",
+    "security_relevant": false,
+    "security_reasons": []
+   }
+  },
+  {
    "id": "evt_20270102_0014",
    "url": "https://getotero.com/events/evt_20270102_0014/",
    "title": "Everloot: WoW Forever data: schema_change: search",
@@ -3632,201 +3827,6 @@
     "full_before": "Maximum number of archived versions to return (1–100). Defaults to 20.",
     "full_after": "Versions per page.",
     "previous_check_at": "2026-12-31T01:16:10.152Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261231_0015",
-   "url": "https://getotero.com/events/evt_20261231_0015/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: list_report_versions",
-   "date_published": "2026-12-31T07:29:20.825Z",
-   "content_text": "Optional argument 'all_saves' added; required argument 'versions[].edition' added; required argument 'versions[].while_writing' added in list_report_versions (2 breaking, 1 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"cursor\":{\"description\":\"Cursor from the previous response's `next_cursor` — the smallest version number on the previous page. Omit for the first page.\",\"exclusiveMinimum\":0,\"maximu...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"all_saves\":{\"default\":false,\"description\":\"Also list the saves made while the report was being written.\",\"type\":\"boolean\"},\"cursor\":{\"description\":\"Cursor from the previous respons...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261231_0015",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "list_report_versions",
-    "detected_at": "2026-12-31T07:29:20.825Z",
-    "summary": "Optional argument 'all_saves' added; required argument 'versions[].edition' added; required argument 'versions[].while_writing' added in list_report_versions (2 breaking, 1 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"cursor\":{\"description\":\"Cursor from the previous response's `next_cursor` — the smallest version number on the previous page. Omit for the first page.\",\"exclusiveMinimum\":0,\"maximu...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"all_saves\":{\"default\":false,\"description\":\"Also list the saves made while the report was being written.\",\"type\":\"boolean\"},\"cursor\":{\"description\":\"Cursor from the previous respons...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.77.2",
-    "server_version_after": "3.78.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1991",
-    "full_before": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"cursor\":{\"description\":\"Cursor from the previous response's `next_cursor` — the smallest version number on the previous page. Omit for the first page.\",\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},\"limit\":{\"default\":20,\"description\":\"Maximum number of archived versions to return (1–100). Defaults to 20.\",\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"report_id\":{\"description\":\"Identifier of the report whose version history to list, as returned by create_report or list_my_reports.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"report_id\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"next_cursor\":{\"anyOf\":[{\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},{\"type\":\"null\"}]},\"versions\":{\"items\":{\"properties\":{\"abstract\":{\"type\":[\"string\",\"null\"]},\"author_id\":{\"type\":\"string\"},\"created_at\":{\"type\":\"number\"},\"r2_key_markdown\":{\"type\":\"string\"},\"r2_key_spec\":{\"type\":\"string\"},\"report_id\":{\"type\":\"string\"},\"summary\":{\"type\":[\"string\",\"null\"]},\"title\":{\"type\":\"string\"},\"version\":{\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"}},\"required\":[\"report_id\",\"version\",\"author_id\",\"title\",\"abstract\",\"r2_key_spec\",\"r2_key_markdown\",\"created_at\",\"summary\"],\"type\":\"object\"},\"type\":\"array\"}},\"required\":[\"_meta\",\"versions\",\"next_cursor\"],\"type\":\"object\"}}",
-    "full_after": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"all_saves\":{\"default\":false,\"description\":\"Also list the saves made while the report was being written.\",\"type\":\"boolean\"},\"cursor\":{\"description\":\"Cursor from the previous response's `next_cursor` — the smallest version number on the previous page. Omit for the first page.\",\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},\"limit\":{\"default\":20,\"description\":\"Versions per page.\",\"maximum\":100,\"minimum\":1,\"type\":\"integer\"},\"report_id\":{\"description\":\"Id from `create_report` or `list_my_reports`.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"}},\"required\":[\"report_id\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"next_cursor\":{\"anyOf\":[{\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},{\"type\":\"null\"}]},\"versions\":{\"items\":{\"properties\":{\"abstract\":{\"type\":[\"string\",\"null\"]},\"author_id\":{\"type\":\"string\"},\"created_at\":{\"type\":\"number\"},\"edition\":{\"description\":\"The number to show a person; `version` is the lock and the archive key.\",\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},\"r2_key_markdown\":{\"type\":\"string\"},\"r2_key_spec\":{\"type\":\"string\"},\"report_id\":{\"type\":\"string\"},\"summary\":{\"type\":[\"string\",\"null\"]},\"title\":{\"type\":\"string\"},\"version\":{\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},\"while_writing\":{\"description\":\"True for a save made while the report was still being written.\",\"type\":\"boolean\"}},\"required\":[\"report_id\",\"version\",\"author_id\",\"title\",\"abstract\",\"r2_key_spec\",\"r2_key_markdown\",\"created_at\",\"summary\",\"edition\",\"while_writing\"],\"type\":\"object\"},\"type\":\"array\"}},\"required\":[\"_meta\",\"versions\",\"next_cursor\"],\"type\":\"object\"}}",
-    "previous_check_at": "2026-12-31T01:16:10.152Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261231_0014",
-   "url": "https://getotero.com/events/evt_20261231_0014/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: description_change: get_report_version",
-   "date_published": "2026-12-31T07:29:20.825Z",
-   "content_text": "Description text of get_report_version changed (input.report_id.description)\nBefore: Identifier of the report whose archived version to fetch, as returned by create_report or list_my_reports.\nAfter: Id from `create_report` or `list_my_reports`.\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261231_0014",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "get_report_version",
-    "detected_at": "2026-12-31T07:29:20.825Z",
-    "summary": "Description text of get_report_version changed (input.report_id.description)",
-    "before_excerpt": "Identifier of the report whose archived version to fetch, as returned by create_report or list_my_reports.",
-    "after_excerpt": "Id from `create_report` or `list_my_reports`.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.77.2",
-    "server_version_after": "3.78.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1990",
-    "full_before": "Identifier of the report whose archived version to fetch, as returned by create_report or list_my_reports.",
-    "full_after": "Id from `create_report` or `list_my_reports`.",
-    "previous_check_at": "2026-12-31T01:16:10.152Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261231_0013",
-   "url": "https://getotero.com/events/evt_20261231_0013/",
-   "title": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data: schema_change: get_report_version",
-   "date_published": "2026-12-31T07:29:20.825Z",
-   "content_text": "Required argument 'version.edition' added; required argument 'version.while_writing' added in get_report_version (2 breaking, 0 non-breaking)\nBefore: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"report_id\":{\"description\":\"Identifier of the report whose archived version to fetch, as returned by create_report or list_my_reports.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"...\nAfter: {\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"report_id\":{\"description\":\"Id from `create_report` or `list_my_reports`.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"},\"version\":{\"description\":\"Version number to fetch (from lis...\nSource: https://mcp.valuein.biz/mcp",
-   "tags": [
-    "schema_change",
-    "breaking"
-   ],
-   "_otero": {
-    "id": "evt_20261231_0013",
-    "server_slug": "biz-valuein-mcp",
-    "server_name": "Valuein — SEC EDGAR Fundamentals & Smart-Money Data",
-    "server_url": "https://mcp.valuein.biz/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=biz.valuein%2Fmcp",
-    "type": "schema_change",
-    "severity": "breaking",
-    "tool": "get_report_version",
-    "detected_at": "2026-12-31T07:29:20.825Z",
-    "summary": "Required argument 'version.edition' added; required argument 'version.while_writing' added in get_report_version (2 breaking, 0 non-breaking)",
-    "before_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"report_id\":{\"description\":\"Identifier of the report whose archived version to fetch, as returned by create_report or list_my_reports.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"...",
-    "after_excerpt": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"report_id\":{\"description\":\"Id from `create_report` or `list_my_reports`.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"},\"version\":{\"description\":\"Version number to fetch (from lis...",
-    "excerpt_truncated": true,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": "3.77.2",
-    "server_version_after": "3.78.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1989",
-    "full_before": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"report_id\":{\"description\":\"Identifier of the report whose archived version to fetch, as returned by create_report or list_my_reports.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"},\"version\":{\"description\":\"Version number to fetch (from list_report_versions).\",\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"}},\"required\":[\"report_id\",\"version\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"payload\":{\"properties\":{\"citations\":{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},\"markdown\":{\"type\":\"string\"},\"sections\":{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},\"structured\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"}},\"required\":[\"sections\",\"citations\",\"structured\",\"markdown\"],\"type\":\"object\"},\"version\":{\"properties\":{\"abstract\":{\"type\":[\"string\",\"null\"]},\"author_id\":{\"type\":\"string\"},\"created_at\":{\"type\":\"number\"},\"r2_key_markdown\":{\"type\":\"string\"},\"r2_key_spec\":{\"type\":\"string\"},\"report_id\":{\"type\":\"string\"},\"summary\":{\"type\":[\"string\",\"null\"]},\"title\":{\"type\":\"string\"},\"version\":{\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"}},\"required\":[\"report_id\",\"version\",\"author_id\",\"title\",\"abstract\",\"r2_key_spec\",\"r2_key_markdown\",\"created_at\",\"summary\"],\"type\":\"object\"}},\"required\":[\"_meta\",\"version\",\"payload\"],\"type\":\"object\"}}",
-    "full_after": "{\"inputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"additionalProperties\":false,\"properties\":{\"report_id\":{\"description\":\"Id from `create_report` or `list_my_reports`.\",\"maxLength\":128,\"minLength\":1,\"type\":\"string\"},\"version\":{\"description\":\"Version number to fetch (from list_report_versions).\",\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"}},\"required\":[\"report_id\",\"version\"],\"type\":\"object\"},\"outputSchema\":{\"$schema\":\"https://json-schema.org/draft/2020-12/schema\",\"properties\":{\"_meta\":{\"additionalProperties\":{},\"description\":\"Response metadata (provenance, point-in-time flag, freshness, request id and warnings). Every field is documented once in the agent contract (agent_contract.meta in the server's manifest.json).\",\"properties\":{},\"type\":\"object\"},\"payload\":{\"properties\":{\"citations\":{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},\"markdown\":{\"type\":\"string\"},\"sections\":{\"items\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"},\"type\":\"array\"},\"structured\":{\"additionalProperties\":{},\"propertyNames\":{\"type\":\"string\"},\"type\":\"object\"}},\"required\":[\"sections\",\"citations\",\"structured\",\"markdown\"],\"type\":\"object\"},\"version\":{\"properties\":{\"abstract\":{\"type\":[\"string\",\"null\"]},\"author_id\":{\"type\":\"string\"},\"created_at\":{\"type\":\"number\"},\"edition\":{\"description\":\"The number to show a person; `version` is the lock and the archive key.\",\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},\"r2_key_markdown\":{\"type\":\"string\"},\"r2_key_spec\":{\"type\":\"string\"},\"report_id\":{\"type\":\"string\"},\"summary\":{\"type\":[\"string\",\"null\"]},\"title\":{\"type\":\"string\"},\"version\":{\"exclusiveMinimum\":0,\"maximum\":9007199254740991,\"type\":\"integer\"},\"while_writing\":{\"description\":\"True for a save made while the report was still being written.\",\"type\":\"boolean\"}},\"required\":[\"report_id\",\"version\",\"author_id\",\"title\",\"abstract\",\"r2_key_spec\",\"r2_key_markdown\",\"created_at\",\"summary\",\"edition\",\"while_writing\"],\"type\":\"object\"}},\"required\":[\"_meta\",\"version\",\"payload\"],\"type\":\"object\"}}",
-    "previous_check_at": "2026-12-31T01:16:10.152Z",
-    "security_relevant": false,
-    "security_reasons": []
-   }
-  },
-  {
-   "id": "evt_20261231_0012",
-   "url": "https://getotero.com/events/evt_20261231_0012/",
-   "title": "Modellix Docs Search: description_change: query_docs_filesystem_modellix",
-   "date_published": "2026-12-31T04:06:57.813Z",
-   "content_text": "Suspicious wording flagged by pattern match. Description text of query_docs_filesystem_modellix changed (description)\nBefore: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...\nAfter: Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...\nSource: https://docs.modellix.ai/mcp",
-   "tags": [
-    "description_change",
-    "notice",
-    "security_relevant"
-   ],
-   "_otero": {
-    "id": "evt_20261231_0012",
-    "server_slug": "ai-modellix-docs-search",
-    "server_name": "Modellix Docs Search",
-    "server_url": "https://docs.modellix.ai/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=ai.modellix%2Fdocs-search",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "query_docs_filesystem_modellix",
-    "detected_at": "2026-12-31T04:06:57.813Z",
-    "summary": "Description text of query_docs_filesystem_modellix changed (description)",
-    "before_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
-    "after_excerpt": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a san...",
-    "excerpt_truncated": true,
-    "flags": [
-     "version_unchanged"
-    ],
-    "injection_flag": {
-     "matched": [
-      "secret_path"
-     ],
-     "pattern_version": "1"
-    },
-    "server_version_before": "1.0.0",
-    "server_version_after": "1.0.0",
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1988",
-    "full_before": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a sandbox backed by documentation chunks.\n\nThis is how you read documentation pages: there is no separate \"get page\" tool. To read a page, pass its `.mdx` path to `head` or `cat` — a page at the URL path `/some/page` lives at `/some/page.mdx`. To search the docs with exact keyword or regex matches, use `rg`. To understand the docs structure, use `tree` or `ls`.\n\n**Paths are specific to this site — never guess them.** Discover real paths with `tree / -L 2`, `ls /`, or the search tool before reading. If a path does not exist, that only means the guess was wrong; it does NOT mean the topic is undocumented — use `rg -il \"keyword\" /` to find where it is covered.\n\n**Workflow:** Start with the search tool for broad or conceptual queries like \"how to authenticate\" or \"rate limiting\". Use this tool when you need exact keyword/regex matching, structural exploration, or to read the full content of a specific page by path.\n\nSupported commands: rg (ripgrep), grep, find, tree, ls, cat, head, tail, stat, wc, sort, uniq, cut, sed, jq, plus basic text utilities. No writes, no network, no process control. Run `--help` on any command for usage.\n\nEach call is STATELESS: the working directory always resets to `/` and no shell variables, aliases, or history carry over between calls. If you need to operate in a subdirectory, chain commands in one call with `&&` or pass absolute paths (e.g., `cd /some-directory && ls` or `ls /some-directory`). Do NOT assume that `cd` in one call affects the next call.\n\nExamples (replace the placeholder paths with real ones from `tree` or search):\n- `tree / -L 2` — see the top-level directory layout\n- `rg -il \"rate limit\" /` — find all files mentioning \"rate limit\"\n- `rg -C 3 \"apiKey\" /some-directory/` — show matches with 3 lines of context around each hit\n- `head -80 /some/page.mdx` — read the top 80 lines of a specific page\n- `head -80 /page-one.mdx /page-two.mdx /section/page-three.mdx` — read multiple pages in one call\n- `cat /some/page.mdx` — read a full page when you need everything\n- `cat /openapi/media-model-api/bytedance/bytedance-t2i.json | jq '.paths | keys'` — list OpenAPI endpoints\n\nOpenAPI specs for this site are mounted under `/openapi`; run `find /openapi -type f` to list them. Use them to answer questions about endpoints, request/response schemas, parameters, and authentication.\n\nOutput is truncated to 30KB per call. Prefer targeted `rg -C` or `head -N` over broad `cat` on large files. To read only the relevant sections of a large file, use `rg -C 3 \"pattern\" /path/file.mdx`. Batch multiple file reads into a single `head` or `cat` call whenever possible.\n\nWhen referencing pages in your response to the user, convert filesystem paths to URL paths by removing the `.mdx` extension. For example, `/some/page.mdx` becomes `/some/page`.",
-    "full_after": "Run a read-only shell-like query against a virtualized, in-memory filesystem rooted at `/` that contains ONLY the Modellix documentation pages and OpenAPI specs. This is NOT a shell on any real machine — nothing runs on the user's computer, the server host, or any network. The filesystem is a sandbox backed by documentation chunks.\n\nThis is how you read documentation pages: there is no separate \"get page\" tool. To read a page, pass its `.mdx` path to `head` or `cat` — a page at the URL path `/some/page` lives at `/some/page.mdx`. To search the docs with exact keyword or regex matches, use `rg`. To understand the docs structure, use `tree` or `ls`.\n\n**Paths are specific to this site — never guess them.** Discover real paths with `tree / -L 2`, `ls /`, or the search tool before reading. If a path does not exist, that only means the guess was wrong; it does NOT mean the topic is undocumented — use `rg -il \"keyword\" /` to find where it is covered.\n\n**Workflow:** Start with the search tool for broad or conceptual queries like \"how to authenticate\" or \"rate limiting\". Use this tool when you need exact keyword/regex matching, structural exploration, or to read the full content of a specific page by path.\n\nSupported commands: rg (ripgrep), grep, find, tree, ls, cat, head, tail, stat, wc, sort, uniq, cut, sed, jq, plus basic text utilities. No writes, no network, no process control. Run `--help` on any command for usage.\n\nEach call is STATELESS: the working directory always resets to `/` and no shell variables, aliases, or history carry over between calls. If you need to operate in a subdirectory, chain commands in one call with `&&` or pass absolute paths (e.g., `cd /some-directory && ls` or `ls /some-directory`). Do NOT assume that `cd` in one call affects the next call.\n\nExamples (replace the placeholder paths with real ones from `tree` or search):\n- `tree / -L 2` — see the top-level directory layout\n- `rg -il \"rate limit\" /` — find all files mentioning \"rate limit\"\n- `rg -C 3 \"apiKey\" /some-directory/` — show matches with 3 lines of context around each hit\n- `head -80 /some/page.mdx` — read the top 80 lines of a specific page\n- `head -80 /page-one.mdx /page-two.mdx /section/page-three.mdx` — read multiple pages in one call\n- `cat /some/page.mdx` — read a full page when you need everything\n- `cat /openapi/media-model-api/bytedance/bytedance-v2v.json | jq '.paths | keys'` — list OpenAPI endpoints\n\nOpenAPI specs for this site are mounted under `/openapi`; run `find /openapi -type f` to list them. Use them to answer questions about endpoints, request/response schemas, parameters, and authentication.\n\nOutput is truncated to 30KB per call. Prefer targeted `rg -C` or `head -N` over broad `cat` on large files. To read only the relevant sections of a large file, use `rg -C 3 \"pattern\" /path/file.mdx`. Batch multiple file reads into a single `head` or `cat` call whenever possible.\n\nWhen referencing pages in your response to the user, convert filesystem paths to URL paths by removing the `.mdx` extension. For example, `/some/page.mdx` becomes `/some/page`.",
-    "previous_check_at": "2026-12-30T07:26:15.961Z",
-    "security_relevant": true,
-    "security_reasons": [
-     "suspicious wording flag"
-    ]
-   }
-  },
-  {
-   "id": "evt_20261231_0011",
-   "url": "https://getotero.com/events/evt_20261231_0011/",
-   "title": "ToolSnap MCP: description_change: keyword_research",
-   "date_published": "2026-12-31T01:16:27.541Z",
-   "content_text": "Description text of keyword_research changed (description)\nBefore: Google Ads volume/CPC/competition for 1-20 keywords. $0.04 USDC/call. Paid: calling without a payment payload returns a structured 402 with payment options — that response is the documented behavior, not a failure.\nAfter: Google Ads volume/CPC/competition for 1-20 keywords. $0.25 USDC/call. Paid: calling without a payment payload returns a structured 402 with payment options — that response is the documented behavior, not a failure.\nSource: https://mcp.toolsnap.app/mcp",
-   "tags": [
-    "description_change",
-    "notice"
-   ],
-   "_otero": {
-    "id": "evt_20261231_0011",
-    "server_slug": "app-toolsnap-toolsnap-mcp",
-    "server_name": "ToolSnap MCP",
-    "server_url": "https://mcp.toolsnap.app/mcp",
-    "registry_url": "https://registry.modelcontextprotocol.io/v0/servers?search=app.toolsnap%2Ftoolsnap-mcp",
-    "type": "description_change",
-    "severity": "notice",
-    "tool": "keyword_research",
-    "detected_at": "2026-12-31T01:16:27.541Z",
-    "summary": "Description text of keyword_research changed (description)",
-    "before_excerpt": "Google Ads volume/CPC/competition for 1-20 keywords. $0.04 USDC/call. Paid: calling without a payment payload returns a structured 402 with payment options — that response is the documented behavior, not a failure.",
-    "after_excerpt": "Google Ads volume/CPC/competition for 1-20 keywords. $0.25 USDC/call. Paid: calling without a payment payload returns a structured 402 with payment options — that response is the documented behavior, not a failure.",
-    "excerpt_truncated": false,
-    "flags": [],
-    "injection_flag": null,
-    "server_version_before": null,
-    "server_version_after": null,
-    "downtime_minutes": null,
-    "otero_id": "OTERO-2026-1987",
-    "full_before": "Google Ads volume/CPC/competition for 1-20 keywords. $0.04 USDC/call. Paid: calling without a payment payload returns a structured 402 with payment options — that response is the documented behavior, not a failure.",
-    "full_after": "Google Ads volume/CPC/competition for 1-20 keywords. $0.25 USDC/call. Paid: calling without a payment payload returns a structured 402 with payment options — that response is the documented behavior, not a failure.",
-    "previous_check_at": "2026-12-30T16:01:42.338Z",
     "security_relevant": false,
     "security_reasons": []
    }

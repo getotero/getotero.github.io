@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T04:01:07.391Z",
+ "generated_at": "2027-01-02T07:13:53.711Z",
  "count": 200,
  "excluded_auth_count": 299,
  "shortfall": null,
@@ -1752,7 +1752,7 @@
    "rank": 175,
    "rank_basis": "repo stars: 0",
    "date_added": "2026-12-12",
-   "status": "active"
+   "status": "skipped_robots"
   },
   {
    "slug": "ai-greyridgesignals-business-verification-mcp",
